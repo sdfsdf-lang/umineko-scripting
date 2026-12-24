@@ -1,792 +1,792 @@
-`"......I see. `
-`So it has begun." `
-`"...Yes." `
+`"......งั้นรึ `
+`เริ่มขึ้นแล้วสินะ" `
+`"...ขอรับ" `
 `"............" `
-`Even though Kinzo had received news of six deaths, his emotions did not waver. `
-`The expression on his face as he gazed out the window...was a smile, as though his opponent in a chess game had just made a spectacular move. `
-`...It was hard to imagine that such an expression could ever appear on a father who had lost so many children at once. `
-`"...Gohda and Kanon followed Rosa-sama's orders and went to call the police. `
-`After that, she ordered us to follow your orders, Master... `
-`...What shall we do?" `
-`"......This island has already been cut off from the real world. `
-`Mere phones will serve no purpose." `
-`"Should I have them stop?" `
-`"...Until the roulette is finished, what they do to pass the time is up to them. `
-`Let them do as they please." `
-`"......Yes sir." `
-`"...Umm, `
-`...what we should tell Rosa-sama?" `
-`"Didn't I say they should pass the time as they pleased?!! `
-`They can sing if they want, dance if they want! `
-`They're even free to hang themselves by the neck or jump into a boiling kettle!! `
-`Until 13 people die, they can spend their time as they like. `
-`If that's too boring, then they can wonder about whether 6 times 9 is 42, or something!! `
-`That's the answer to the mystery of humanity and the universe!!" `
-`"Y-Yes...! `
-`M-My apologies...!" `
-`Shannon cowered in fright at this sudden rage. `
-`...Genji made a gesture as though telling her not to speak out of turn. `
-`Shannon couldn't help but regret saying too much... `
-`"However, `
-`...you two are also free to do as you wish. `
-`...Genji. `
-`And Shannon too. `
-`You have done well serving me until today." `
-`"Y-Your words are too good for me, `
-`...but, umm......" `
-`"......We are furniture who have sworn to serve the Master. `
-`...We stand ready to serve you no matter the time. `
-`...Until the very end." `
+`แม้คินโซจะได้ยินเรื่องความตายของทั้ง 6 คน แต่อารมณ์ของเขากลับไม่มีความสั่นคลอนแม้แต่น้อย `
+`สีหน้าที่ปรากฏยามมองออกไปนอกหน้าต่างนั้น...ราวกับกำลังแสยะยิ้มเมื่อคู่แข่งในกระดานหมากรุกเดินหมากได้อย่างยอดเยี่ยม `
+`...นั่นดูไม่ออกเลยว่าเป็นสีหน้าของคนเป็นพ่อที่เพิ่งสูญเสียลูกๆ ไปพร้อมกันมากมายถึงเพียงนั้น `
+`"...ตามคำสั่งของคุณโรซ่า โกดะกับคาน่อนกำลังโทรศัพท์แจ้งตำรวจขอรับ `
+`แล้วเธอยังสั่งให้มาขอรับคำสั่งหลังจากนี้จากท่านเจ้าบ้านด้วย แต่ว่า... `
+`...จะให้ทำอย่างไรดีขอรับ" `
+`"......เกาะนี้ได้ถูกตัดขาดจากโลกมนุษย์ไปแล้ว `
+`โทรศัพท์พรรค์นั้นไม่มีประโยชน์อันใดหรอก" `
+`"จะให้ไปห้ามไว้หรือไม่ขอรับ" `
+`"...จนกว่ารูเล็ตจะหยุดลง ใครจะใช้เวลาทำอะไรก็ย่อมเป็นอิสระ `
+`ปล่อยให้ทำตามใจชอบไปเถอะ" `
+`"......ขอรับ" `
+`"...คือว่า... `
+`...จะให้แจ้งคุณโรซ่าว่าอย่างไรดีคะ" `
+`"ข้าก็บอกแล้วไงว่าใครจะทำอะไรก็เป็นอิสระทั้งนั้น!! `
+`จะร้องรำทำเพลงก็ตามใจ! `
+`หรือจะผูกคอตาย จะกระโดดลงหม้อต้มเดือดพล่านก็ทำไปได้ตามใจชอบ!! `
+`จนกว่าจะมีคนตายครบ 13 คน ก็จงใช้เวลาตามใจปรารถนาไปเสียเถิด `
+`หากน่าเบื่อนัก ก็ลองไปขบคิดดูเล่นๆ ว่าไฉน 6 คูณ 9 จึงได้ 42 โน่นไป!! `
+`นั่นแหละคือคำตอบแห่งความลี้ลับของมนุษย์และจักรวาล!!" `
+`"ขะ รับทราบค่ะ...! `
+`ข ขออภัยด้วยค่ะ...!" `
+`ชาน่อนตัวหดลีบด้วยความกลัวต่อความเดือดดาลที่ปะทุขึ้นกะทันหัน `
+`...เก็นจิทำท่าทางปรามราวกับจะบอกว่าไม่ควรพูดอะไรเกินจำเป็น `
+`ชาน่อนอดไม่ได้ที่จะนึกเสียใจที่สอดปากพูดออกไป... `
+`"แต่ว่า `
+`...พวกเจ้าสองคนเองก็มีอิสระที่จะทำตามใจเช่นกัน `
+`...เก็นจิ `
+`แล้วก็ชาน่อนด้วย `
+`พวกเจ้าได้รับใช้ข้าเป็นอย่างดีมาจนถึงวันนี้" `
+`"ป เป็นพระคุณล้นพ้นค่ะ...... `
+`...แต่ว่าเรื่องนั้น........." `
+`"......พวกกระผมคือเครื่องเรือนที่สาบานว่าจะรับใช้ท่านเจ้าบ้านขอรับ `
+`...ไม่ว่าจะเวลาใด ก็พร้อมจะคอยรับใช้อยู่เคียงข้างเสมอ `
+`...จนกระทั่งวาระสุดท้ายจะมาถึงขอรับ" `
 `"...... `
-`............I want to tell the two of you... `
-`about everything. `
-`......Shannon. `
-`I shall be writing a will. `
-`Please copy what I say. `
-`...Genji, please, my usual drink." `
-`"Huh...? `
-`......Y-Yes sir...!" `
-`Nanjo often recommended that Kinzo write a will because of his health, but each time he had, Kinzo had gone mad with rage. `
-`...Ever since then, you'd think "will" would've been the word Kinzo hated most. `
-`After hearing such a word come from his lips, Shannon couldn't help doubting her ears for an instant. `
-`Shannon hurriedly prepared the side table and some writing paper. `
-`Genji followed his orders and began preparing that usual green, evil drink... `
-`"I'm ready." `
-`"......Hmm. `
-`......Where should I begin? `
-`...Shall I also speak of my life? `
-`...It would be fun to leave behind a record of my most memorable games. `
-`......It can be truly amusing to read the records of old games from centuries past, ...to journey in search of those players' thoughts. `
-`......So, should the game record of my life lead those in the future to go on a journey in search for my thoughts? `
-`...Hmph." `
-`For a while, Kinzo pondered over where he should begin, strutting all over the room with his hands behind his back... `
-`"Master, `
-`......here." `
-`"Ah, yes. `
-`Thank you, my friend. `
-`......Well then. `
-`If I am to speak of my life, I must begin by writing of my meeting with that witch. `
-`...Shannon, begin writing. `
-`...My first meeting with {f:5:Beatrice} took place a long way back. `
-`What year of the Showa era was it...? `
-`...It must have been...at the end of the war, so..." `
-`We took enough time to regain our calm, `
-`......and we each swore to our parents that we'd catch the culprit. `
-`It would be a lie to say we weren't still torn up. `
-`...Even now, if we let our guards down just a little, we'd probably start going on a rampage just like Jessica, letting our emotions show with some kind of violence. `
-`According to what Gohda-san said after he got back, right now, Kanon-kun was looking after Jessica. `
-`...Apparently, she was still very emotionally high-strung. `
-`"...I see. `
-`Thank you. `
-`...Maybe a young kid would be better at understanding a young kid's feelings. `
-`...It would probably be better if we left them alone for now." `
-`"Rosa-san, `
-`...there is nothing more to be gained by remaining here. `
-`...The phones may not be working, but tomorrow, the boat will come, and we should be able to reach the police. `
-`We should leave this place as it is for the police's investigation." `
-`"...I agree with Doctor Nanjo. `
-`...Staying in a place like this for too long will be bad for your health. `
-`...Let us return and make some black tea..." `
-`"......Yeah. `
-`...I agree with that. `
-`...Battler-kun, George-kun, are you ready...? `
-`Let's lock up here. `
-`We ought to leave this place as it is anyway, for when the police come." `
-`"You're right. `
-`......Battler-kun, ...are you okay...?" `
-`"...Yeah. `
-`...I've cried all I can. `
-`...I'm fine now." `
-`The police would surely find some evidence during their thorough investigation. `
-`...But we weren't adult enough to wait for that. `
-`...I'd investigated the chapel in my own way, trying to grab the culprit before the police arrived. `
-`...And what I figured out was...absolutely nothing, frustratingly. `
-`...I wasn't able to find a single hint. `
-`"Come on, ...let's go out. `
-`...Maria, we're going. `
-`...Don't keep staring at it...!" `
-`"...Uu-." `
-`"Come, come, Maria-sama. `
-`Let us return... `
-`It's cold here." `
-`"......Father, Mother. `
-`...Thank you for everything. `
-`I will...definitely become a man who doesn't betray your expectations..." `
-`George spoke his last words of farewell to his parents. `
-`...After seeing that, Battler followed suit. `
-`"...Dad, Kyrie-san." `
-`Just looking at their faces, ...it looked like they were sleeping, ...but that just made it even more painful... `
-`"......Forgive me for leaving you in a cold place like this... `
-`......I'll definitely get whoever did this... `
-`No matter what..." `
-`"...What is...this? `
-`What a repulsive scribble... `
-`Did the culprit draw it?" `
-`"This is worse than vulgar... `
-`...How horrible..." `
-`When the door to the chapel was closed, we learned about that creepy scribble for the first time. `
-`"When we first found this, it was already drawn here. `
-`...It must have been made by the culprit..." `
-`"...So supposedly, the culprit was a witch, and this is a magic circle to summon a demon or something...?" `
-`"Kihihihihihihihihihihi... `
-`This is the seventh magic circle of the sun. `
-`Don't you even know that...? `
-`Kihihihihihihihihihihihihihihihi. `
-`Ouch." `
-`"Hey!! `
-`Don't I always tell you not to make that creepy laugh?!!" `
-`"Maria, go on. `
-`...What does it mean?" `
-`"It's a magic circle to escape from physical or mental bonds. `
-`...And the part written around the circumference says, 'The Lord has freed me from my chains. `
-`I will offer to you the sacrifice of thanksgiving, and will call on the name of the Lord', in Hebrew." `
-`"...Sacrifice of thanksgiving...? `
-`So, they killed Father and the rest to use them as human sacrifices for this magic circle...?!" `
-`"Calm down, George-kun...! `
-`This is the culprit trying to provoke us. `
-`...I'm sure it doesn't mean anything. `
-`Thinking about it will only poison the heart." `
-`"...And, looks like there's some English written here. `
-`...<Happy Halloween for...Maria>. `
-`...I get it. `
-`And the key to open this door was handed over to Maria... ...Is that what's going on?" `
-`"...Well, this is the chapel, after all. `
-`Maybe Maria doesn't mean Maria-chan, but the Virgin Mary. `
-`...In that case, you could read this as a blasphemy against God, in the name of Halloween. `
-`They say witches who make contracts with demons swear to defile God's name at all times. `
-`...In that sense, this really is a witch-like crime." `
-`"...Sounds like you know a lot about it. `
-`...Did you get that from Maria?" `
-`"...Yeah, something like that." `
-`"The chapel, huh? `
-`...They went to all the trouble of calling them out here and killing them... `
-`......Aunt Rosa, `
-`does this chapel have some special meaning...?" `
-`"What do you mean, ...a special meaning?" `
-`"Well, umm, `
-`......someone carried six human corpses all the way over here and set up these elaborate decorations. `
-`...We can't tell if she called the six of them over here before killing them, or if she killed them before carrying them over here, `
-`...but either way, it'd take a lot of effort... `
-`Why did the culprit ... `
-`{i:want six people to die here}...? `
-`"...True. `
-`By doing something that elaborate, there would be an extremely high chance of some disadvantageous evidence being found when the police arrive. `
-`...It is inconceivable that the culprit would fail to realize this. `
-`...The issue now... `
-`is why the culprit went to all that effort..." `
-`"And that leads us to just one question. `
-`...What meaning is there to this place, where we found the six corpses?" `
-`"...This chapel...was important to Father. `
-`...Ever since I was a kid, I was given strict instructions never to enter it." `
-`"Uu-. `
-`...I came here once too, got in lots of trouble... `
-`Uu-..." `
-`"An important chapel...? `
-`...Does it have some connection to the Ushiromiya Head Family...?" `
-`"I don't know. `
-`...Father viewed this chapel as very sacred, and he treasured it so much that he had it redecorated several times. `
-`...But as everyone knows, `
-`Father wasn't a devout believer, as his passion for black magic demonstrates. `
-`...I've never heard of him coming here to offer his prayers to God." `
-`"...As far as I know, the Master has never come here. `
-`We even call this "the sealed chapel", ...and, umm, `
-`I found it eerie, like a haunted house." `
-`"Even though Father even never approached it himself, for some reason, he made the servants give it a major cleaning several times a year. `
-`It felt like he kept it clean all the time so that it could be used at any moment." `
-`"And even so, it's called the "sealed chapel"... `
-`...Ihihi! `
-`Maybe it's indiscreet to say this, but doesn't that sound pretty cool? `
-`Doctor Nanjo, you're an old friend of Grandfather's, right? `
-`Have you heard anything about it?" `
-`"......I did ask about it once long ago, but I forget exactly how he dodged my question. `
-`...That's right, I believe he said something like... `
-`...someday, perhaps I too will be able to receive a blessing there. `
-`But unless a miracle occurs, that day will never come." `
-`"What does that mean? `
-`......What would he do in a chapel? `
-`He couldn't mean his own funeral, right?" `
-`"I wouldn't believe that of Kinzo-san. `
-`...He was a man much more focused on the living now than matters occuring after death. `
-`......Though, this does seem to be root cause of the current inheritance problem." `
-`"Then what would he do in a chapel? `
-`......Pray? `
-`Aren't confessions done in a chapel too? `
-`.........Anyway, it sounds suspicious." `
-`"...I don't know the reason, `
-`...but just as Doctor Nanjo said, in Grandfather's eyes, `
-`...all this about not being blessed unless a miracle occurred... was set in stone as far back as this chapel's construction." `
-`"How do you know that...?" `
-`"See, ...it's clearly written over there. `
-`...Look, right there." `
-`George-aniki pointed to a relief with rusted gold letters on the arch above the door. `
-`It looked like some message had been written there in English. `
-`...The rust made it clear that the message had been there ever since the chapel's construction. `
-`"......I'm not that good with English. `
-`...What is it...? `
-`...<This door is...opened...only at...probability of>?? `
-`Sorry, my English sucks." `
-`I gave up after failing to finish even the first of the two lines. `
-`...It looked like the others could read it properly. `
-`"...Umm, I think it went "m", "b", "t", "q", so, `
-`...umm, umm...how many did that mean, I think...umm...hmmm... `
+`............กับพวกเจ้าแล้ว ข้าอยากจะเล่า `
+`ทุกสิ่งทุกอย่างให้ฟัง `
+`......ชาน่อน `
+`ข้าจะร่างพินัยกรรม `
+`วานเจ้าช่วยจดบันทึกที `
+`...ส่วนเก็นจิ ช่วยรินเหล้าประจำให้ข้าด้วย" `
+`"เอ๊ะ... `
+`............ข รับทราบค่ะ...!" `
+`คินโซมักจะถูกหมอนันโจเกลี้ยกล่อมให้เขียนพินัยกรรมด้วยเหตุผลเรื่องสุขภาพอยู่บ่อยครั้ง ทว่าในแต่ละครั้งเขาก็จะระเบิดอารมณ์โกรธจัดออกมา `
+`...นับแต่นั้นมา คำว่า "พินัยกรรม" ก็น่าจะเป็นคำที่คินโซรังเกียจที่สุดแท้ๆ `
+`เมื่อได้ยินคำนั้นหลุดออกมาจากปากของเขาเอง ชาน่อนจึงอดไม่ได้ที่จะสงสัยหูตัวเองอยู่ชั่วขณะหนึ่ง `
+`ชาน่อนรีบจัดเตรียมโต๊ะข้างและกระดาษเขียนจดหมายอย่างลนลาน `
+`เก็นจิเองก็เริ่มเตรียมสุราปีศาจสีเขียวแก้วเดิมตามคำสั่ง... `
+`"พร้อมแล้วค่ะ" `
+`"......อืม `
+`......จะเริ่มเล่าจากสิ่งใดดีนะ `
+`...จะเล่าเรื่องชีวิตของข้าด้วยดีหรือไม่ `
+`...การบันทึกกระดานหมากที่เปี่ยมด้วยความทรงจำไว้ในบันทึกหมากรุก ย่อมเป็นเรื่องที่น่าสนุกไม่น้อย `
+`......การได้อ่านบันทึกหมากเมื่อร้อยกว่าปีก่อน ...ออกเดินทางทางความคิดเพื่อค้นหาความรู้สึกนึกคิดของผู้เล่น ก็รื่นรมย์อย่างยิ่ง `
+`.........เช่นนั้นแล้ว บันทึกหมากแห่งชีวิตของข้า จะเชื้อเชิญให้คนรุ่นหลังออกเดินทางตามหาความนึกคิดของข้าได้บ้างหรือไม่นะ `
+`...หึ" `
+`คินโซเอามือกุมไว้ข้างหลังแล้วเดินก้าวยาววนไปมารอบห้องอยู่ครู่หนึ่ง ราวกับกำลังครุ่นคิดว่าจะเริ่มต้นเล่าจากตรงไหนดี... `
+`"ท่านเจ้าบ้าน `
+`......นี่ขอรับ" `
+`"อืม `
+`ขอบใจ สหายข้า `
+`......เอาล่ะ `
+`หากจะเล่าถึงชีวิตของข้า ก็คงต้องเริ่มบันทึกจากการพบพานกับแม่มดผู้นั้นเป็นอย่างแรก `
+`...ชาน่อน เริ่มเขียนได้ `
+`...การพบกันครั้งแรกระหว่างข้ากับ{f:5:เบียทริเช่} ย้อนกลับไปเนิ่นนานมาแล้ว `
+`นั่นมันปีโชวะที่เท่าไรกันนะ... `
+`...ถ้าจำไม่ผิด คงเป็นช่วงสิ้นสุดสงคราม......" `
+`พวกเราใช้เวลามากพอที่จะดึงความสงบกลับคืนมา `
+`.........และต่างคนต่างก็สาบานต่อพ่อแม่ของตนว่าจะต้องจับตัวคนร้ายให้ได้ `
+`หากจะบอกว่าไม่เจ็บแค้นแล้วก็คงเป็นเรื่องโกหก `
+`...แม้แต่ตอนนี้ หากเผลอปล่อยใจไปเพียงนิดเดียว ก็คงถูกความโกรธเกรี้ยวเข้าครอบงำจนอยากจะระบายออกมาด้วยความรุนแรงบางอย่างเหมือนอย่างที่เจสสิก้าเป็น `
+`ตามที่คุณโกดะบอกหลังจากกลับมา ตอนนี้คาน่อนคุงกำลังช่วยดูแลเธออยู่ `
+`...ดูเหมือนว่าอารมณ์ของเธอยังคงพลุ่งพล่านอยู่มาก `
+`"...งั้นเหรอ `
+`ขอบใจนะ `
+`...ความรู้สึกของวัยรุ่น คนรุ่นเดียวกันอาจจะเข้าใจกันได้ดีกว่าก็ได้ `
+`...ตอนนี้ปล่อยให้อยู่กันตามลำพังคงจะดีกว่าสินะ" `
+`"คุณโรซ่าครับ... `
+`...พวกเราอยู่ตรงนี้ต่อไปก็ไม่มีสิ่งใดที่จะทำได้อีกแล้ว `
+`...โทรศัพท์อาจจะใช้การไม่ได้ก็จริง แต่พอถึงวันพรุ่งนี้เรือก็จะมาถึง แล้วพวกเราก็น่าจะติดต่อตำรวจได้ `
+`เพื่อการสืบสวนของตำรวจแล้ว เราควรปล่อยที่นี่ทิ้งไว้ตามเดิมจะดีกว่าครับ" `
+`"...กระผมก็เห็นด้วยกับหมอนันโจครับ `
+`...หากอยู่ที่แบบนี้นานเกินไป จะส่งผลเสียต่อสุขภาพเอานะครับ `
+`...พวกเรากลับไปชงชาฝรั่งกันเถอะครับ..." `
+`"......นั่นสินะ `
+`...ฉันก็เห็นด้วยเหมือนกัน `
+`...แบทเลอร์คุง จอร์จคุง พอแค่นี้ก่อนดีไหม...? `
+`ปิดที่นี่กันเถอะ `
+`เพื่อตอนที่ตำรวจมาถึงด้วย ปล่อยที่นี่ไว้แบบเดิมน่าจะดีกว่า" `
+`"นั่นสินะครับ `
+`.........แบทเลอร์คุง ...ไหวไหม...?" `
+`"...อา `
+`...น้ำตาที่ไหลได้ ฉันร้องจนหมดแล้วล่ะ `
+`.........ไม่เป็นไรแล้วล่ะ" `
+`ถ้าเป็นตำรวจ ด้วยการสืบสวนอย่างถี่ถ้วนจะต้องหาร่องรอยอะไรบางอย่างเจอแน่นอน `
+`...แต่พวกเราก็ยังเป็นผู้ใหญ่ไม่พอที่จะเฝ้ารอเรื่องแบบนั้นได้ `
+`...ผมจึงลงมือสำรวจภายในโบสถ์น้อยในแบบของผมเอง เพื่อที่จะจับกุมตัวคนร้ายให้ได้ก่อนที่พวกตำรวจจะมาถึง `
+`……และสิ่งที่ได้รู้ก็คือ...น่าเจ็บใจนักที่ไม่ได้อะไรเลย `
+`……ไม่พบเบาะแสเลยแม้แต่อย่างเดียว `
+`"เอาล่ะ……ออกไปกันเถอะ `
+`…มาเรีย ไปกันได้แล้ว `
+`……อย่ามัวแต่จ้องอยู่เลยน่า…!" `
+`"……อู-" `
+`"เอาละครับ คุณมาเรีย `
+`กลับกันเถอะครับ… `
+`อยู่ที่นี่เดี๋ยวจะหนาวเอานะครับ" `
+`"…………คุณพ่อ คุณแม่ `
+`……ขอบคุณสำหรับทุกอย่างจนถึงวันนี้นะครับ `
+`…ผมจะต้องเป็นผู้ชายที่ไม่ทรยศต่อความคาดหวังของพวกคุณพ่อให้ได้อย่างแน่นอน…" `
+`จอร์จกล่าวคำอำลาครั้งสุดท้ายแก่พ่อแม่ของตน `
+`……เมื่อเห็นดังนั้น แบทเลอร์ก็ทำตามบ้าง `
+`"…พ่อ คุณคิริเอะ" `
+`ถ้าดูแค่ใบหน้า……ก็ดูราวกับเพียงแค่หลับไป นั่นยิ่งทำให้รู้สึกเจ็บใจเหลือเกิน…… `
+`"………ยกโทษให้ด้วยนะ ที่ต้องทิ้งพวกท่านไว้ในที่ที่หนาวเย็นเกินไปแบบนี้ `
+`………จะล้างแค้นให้อย่างแน่นอน… `
+`อย่างแน่นอนเลยล่ะ…" `
+`"……นี่มัน……อะไรน่ะ? `
+`รอยขีดเขียนที่ชวนสะอิดสะเอียนจังนะ… `
+`คนร้ายเป็นคนวาดงั้นเหรอ" `
+`"รสนิยมแย่เกินไปแล้วนะเนี่ย…… `
+`……นี่มันโหดร้ายเกินไป…" `
+`เมื่อประตูโบสถ์น้อยถูกปิดลง พวกเราจึงเพิ่งรู้ถึงรอยขีดเขียนอันชวนขนลุกนั้นเป็นครั้งแรก `
+`"ตั้งแต่ตอนแรกที่พวกเรามาพบ มันก็ถูกวาดเอาไว้อยู่แล้วครับ `
+`…คงต้องเป็นฝีมือที่คนร้ายวาดเอาไว้ไม่ผิดแน่ครับ…" `
+`"…เพราะคนร้ายคือแม่มด ไอ้รอยนี่ก็เลยเป็นวงเวทมนตร์สำหรับอัญเชิญปีศาจหรืออะไรทำนองนั้นเรอะ……?" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิ… `
+`นี่คือวงเวทมนตร์แห่งดวงอาทิตย์ลำดับที่เจ็ดต่างหากล่ะ `
+`เรื่องแค่นี้ก็ยังไม่รู้เหรอ… `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`โอ๊ย" `
+`"นี่แน่ะ!! `
+`แม่บอกกี่ครั้งแล้วว่าอย่าหัวเราะน่าขนลุกแบบนั้นน่ะหืม?!!" `
+`"มาเรีย พูดต่อสิ `
+`……มันหมายความว่าไง" `
+`"เป็นวงเวทมนตร์เพื่อหลุดพ้นจากพันธนาการทางร่างกายหรือจิตใจน่ะ `
+`……แล้วภาษาฮีบรูที่เขียนอยู่ตรงเส้นรอบวงก็เขียนไว้ว่า 'องค์พระผู้เป็นเจ้าทรงปลดเปลื้องพันธนาการของข้าแล้ว `
+`ข้าจะถวายเครื่องบูชาแห่งการขอบพระคุณแด่พระองค์ และจะขานพระนามขององค์พระผู้เป็นเจ้า'" `
+`"……เครื่องบูชาแห่งการขอบพระคุณ…? `
+`จะบอกว่าที่พวกคุณพ่อถูกฆ่า ก็เพื่อเป็นเครื่องบูชายัญให้กับวงเวทมนตร์นี้งั้นเหรอ…?!" `
+`"ใจเย็นๆ ก่อน จอร์จคุง…! `
+`นี่มันเป็นการยั่วยุของคนร้ายนะ `
+`…ยังไงมันก็ไม่มีความหมายอะไรอยู่แล้วล่ะ `
+`คิดไปก็มีแต่จะเป็นพิษต่อจิตใจเปล่าๆ" `
+`"……แล้วก็ มีภาษาอังกฤษเขียนอยู่ด้วยแฮะ `
+`...<สุขสันต์วันฮาโลวีนนะ...มาเรีย> `
+`……งั้นเหรอ `
+`เพราะงั้น กุญแจที่ไขที่นี่ถึงได้ถูกส่งมอบให้กับมาเรีย… …มันเป็นแบบนี้เองเรอะ" `
+`"…ที่นี่ก็เป็นโบสถ์น้อยด้วยสิ `
+`…อาจไม่ได้หมายถึงมาเรียจัง แต่หมายถึงพระแม่มารีย์ก็ได้นะ `
+`……ถ้าเป็นอย่างนั้น ก็ตีความได้ว่าเป็นการลบหลู่พระเจ้าโดยแอบอ้างชื่อของฮาโลวีน `
+`ว่ากันว่าเหล่าแม่มดที่ทำพันธสัญญาไว้กับปีศาจ จะสาบานว่าจะเหยียบย่ำพระนามของพระเจ้าอย่างต่อเนื่อง `
+`……หากมองจากมุมนั้น นี่ก็เป็นการก่ออาชญากรรมที่สมกับเป็นแม่มดจริงๆ เลยนะ" `
+`"…รู้ละเอียดจังนะ `
+`……เอามาจากมาเรียเหรอจ๊ะ?" `
+`"……ครับ ทำนองนั้นแหละครับ" `
+`"โบสถ์น้อยงั้นเหรอ `
+`……อุตส่าห์เรียกมาฆ่าถึงที่โบสถ์น้อย… `
+`…………น้าโรซ่า `
+`โบสถ์น้อยแห่งนี้ มันมีความหมายพิเศษอะไรหรือเปล่าครับ…?" `
+`"ความหมายพิเศษเหรอ……หมายความว่ายังไง?" `
+`"เปล่าหรอก คือว่านะ `
+`…………แบกศพคนตั้งหกคนข้ามน้ำข้ามทะเลมาถึงที่นี่ แล้วยังจัดฉากตกแต่งอย่างประณีตขนาดนี้ `
+`…จะเรียกทั้งหกคนมาที่นี่ก่อนแล้วค่อยฆ่า หรือฆ่าทั้งหกคนก่อนแล้วค่อยขนมาที่นี่ก็ยังฟันธงไม่ได้หรอก `
+`…แต่ไม่ว่าจะแบบไหนมันก็ต้องเปลืองแรงมหาศาลทั้งนั้น `
+`………สำหรับคนร้ายแล้ว มันมีเหตุผลอะไร `
+`{i:ที่อยากให้หกคนนี้ต้องมาตายที่นี่กันแน่}……? `
+`"……นั่นสินะครับ `
+`หากลงมือทำอย่างประณีตถึงขนาดนั้น โอกาสที่จะถูกตำรวจพบหลักฐานที่เป็นผลเสียตอนมาถึงก็คงสูงมากทีเดียว `
+`……เป็นไปไม่ได้เลยที่คนร้ายจะไม่คาดการณ์เรื่องนั้นเอาไว้ `
+`…ถ้าเช่นนั้น เรื่องที่ว่าทำไมคนร้ายถึงต้องยอมลงทุนลงแรงขนาดนั้นเพื่อทำเรื่องแบบนี้ `
+`ก็จะกลายเป็นประเด็นขึ้นมาสินะครับ…" `
+`"ถ้าแบบนั้น ข้อสงสัยที่จะตามมาก็มีเพียงข้อเดียว `
+`……ที่ตรงนี้ที่เป็นสถานที่พบศพทั้งหกคน มันมีความหมายอะไรซ่อนอยู่กันแน่" `
+`"……ที่นี่น่ะ……เคยเป็นโบสถ์น้อยที่สำคัญของท่านพ่อ `
+`……ตั้งแต่ฉันยังเด็ก ก็ถูกสั่งห้ามอย่างเด็ดขาดไม่ให้เข้าไปเหยียบที่นี่เลยล่ะ" `
+`"อู- `
+`…ก่อนหน้านี้มาเรียเคยมาที่นี่ แล้วโดนดุยกใหญ่เลยล่ะ… `
+`อู-…" `
+`"โบสถ์น้อยที่สำคัญงั้นเหรอ…? `
+`……มีความผูกพันอะไรกับทางตระกูลหลักอุชิโรมิยะหรือเปล่าครับ…?" `
+`"ฉันก็ไม่รู้เหมือนกันจ้ะ `
+`……ท่านพ่อมองว่าโบสถ์น้อยแห่งนี้ศักดิ์สิทธิ์มาก และให้ความสำคัญถึงขนาดสั่งให้บูรณะปรับปรุงตั้งหลายครั้ง `
+`…แต่ว่า ทุกคนก็รู้อยู่แล้วนี่นะ `
+`ท่านพ่อชอบศาสตร์มืดมนตร์ดำขนาดนั้น ไม่ใช่ผู้มีศรัทธาแรงกล้าอะไรหรอก `
+`……ไม่เคยได้ยินมาก่อนเลยสักครั้งว่าท่านเคยมาสวดภาวนาต่อพระเจ้าที่นี่" `
+`"……เท่าที่กระผมทราบ ก็ไม่เคยเห็นท่านเจ้าบ้านมาที่นี่เลยขอรับ `
+`พวกเราเองก็เรียกที่นี่ว่า "โบสถ์น้อยที่ปิดตาย" แล้วก็…เอ่อ `
+`รู้สึกวังเวงน่าขนลุกเหมือนกับเป็นบ้านผีสิงเลยล่ะครับ" `
+`"ทั้งที่ตัวท่านพ่อเองไม่เคยแม้แต่จะเฉียดเข้ามาใกล้ แต่ไม่รู้ทำไมถึงได้สั่งให้คนรับใช้มาทำความสะอาดครั้งใหญ่ปีละหลายหน `
+`……คอยดูแลให้สะอาดอยู่เสมอ ราวกับเตรียมพร้อมไว้ให้ใช้งานได้ทุกเมื่อยังไงยังงั้นแหละ" `
+`"ถึงจะเป็นงั้น แต่กลับเรียกว่า "โบสถ์น้อยที่ปิดตาย" เรอะ… `
+`……อิฮิฮิ! `
+`ถึงจะเสียมารยาทไปหน่อย แต่ฟังดูน่าสนใจไม่เบาเลยนี่หว่า `
+`หมอนันโจ คุณเป็นเพื่อนเก่าแก่ของท่านปู่ใช่ไหมครับ? `
+`เคยได้ยินที่มาที่ไปเรื่องแถวนั้นบ้างไหมครับ?" `
+`"…………เคยถามดูเมื่อนานมาแล้วอยู่เหมือนกันครับ แต่ก็จำไม่ได้แล้วว่าท่านพูดบ่ายเบี่ยงไปว่ายังไง `
+`……ใช่ๆ ดูเหมือนจะเคยพูดทำนองนี้อยู่นะครับ `
+`……สักวันหนึ่ง ตัวข้าเองก็อาจได้รับพรที่นั่นบ้างก็ได้ `
+`แต่หากไม่เกิดปาฏิหาริย์ขึ้นมา วันนั้นก็คงไม่มีทางมาถึง" `
+`"หมายความว่ายังไงกันนะ `
+`………เรื่องที่ต้องทำในโบสถ์น้อยนี่มันคืออะไรกัน? `
+`คงไม่ใช่หมายถึงงานศพของตัวเองหรอกนะ" `
+`"ระดับคุณคินโซไม่มีทางเป็นแบบนั้นหรอกครับ `
+`…ท่านเป็นคนที่ทุ่มเทให้กับชีวิตในปัจจุบันมากกว่าเรื่องหลังความตายเสียอีก `
+`………แต่ก็นั่นแหละครับ ดูเหมือนมันจะกลายเป็นชนวนเหตุให้ปัญหาเรื่องมรดกยุ่งยากขึ้นมาเสียได้" `
+`"แล้วถ้าอย่างนั้น เรื่องที่ต้องทำในโบสถ์น้อยมันคืออะไรกันอีกล่ะ `
+`………สวดภาวนาเหรอ? `
+`การสารภาพบาปก็ทำในโบสถ์น้อยเหมือนกันใช่ไหม? `
+`………………ยังไงก็เถอะ ฟังดูน่าสงสัยชะมัด" `
+`"……พี่ไม่รู้เหตุผลหรอกนะ `
+`……แต่สำหรับท่านปู่แล้ว ก็คงเหมือนกับที่คุณหมอนันโจบอกนั่นแหละ `
+`……เรื่องที่ไม่สามารถรับพรได้หากไม่เกิดปาฏิหาริย์ขึ้นมา… คงเป็นชะตากรรมที่ถูกกำหนดไว้ตั้งแต่ตอนสร้างโบสถ์น้อยแห่งนี้แล้วล่ะนะ" `
+`"ทำไมถึงรู้เรื่องแบบนั้นได้ล่ะ…?" `
+`"ดูสิครับ …ตรงนั้นเขียนสลักไว้อย่างชัดเจนเลย `
+`……ดูตรงนั้นสิครับ" `
+`พี่จอร์จชี้ไปที่ภาพนูนต่ำตัวอักษรสีทองขึ้นสนิมตรงส่วนโค้งเหนือประตู `
+`ดูเหมือนจะมีข้อความบางอย่างเขียนไว้เป็นภาษาอังกฤษ `
+`…จากรอยสนิมนั้น บอกได้เลยว่าเป็นข้อความที่สลักไว้ตั้งแต่ตอนสร้างโบสถ์น้อยแห่งนี้ `
+`"………ภาษาอังกฤษฉันยิ่งอ่อนอยู่ด้วยสิ `
+`……อะไรน้า…? `
+`...<ประตูนี่จะ...เปิดได้...ก็ต่อเมื่อมีความเป็นไปได้เพียง>?? `
+`โทษที ไม่ไหวเรื่องภาษาอังกฤษจริงว่ะ" `
+`ผมยอมแพ้ตั้งแต่ยังอ่านบรรทัดแรกในบรรดาสองบรรทัดไม่จบด้วยซ้ำ `
+`…ดูเหมือนคนอื่นๆ จะอ่านกันออกอย่างถูกต้องสินะ `
+`"…เอ่อ ถ้าจำไม่ผิด นี่คือ m, b, t, q สินะ เพราะงั้น `
+`…เอ่อ คือ… มันหมายถึงจำนวนเท่าไหร่กันนะ ถ้าจำไม่ผิด เอ่อ… อืม… `
 `...... `
-`...Anyway, this is incredible. `
-`Adding up all the fingers on both hands doesn't even get you close. `
-`It really would be impossible unless a miracle occurred." `
-`"...Certainly. `
-`It's quite reminiscent of the old Kinzo-san, who loved using gambling as a metaphor whenever he got the chance." `
-`"Hey, come on, can everyone read it? `
-`Someone tell me what it means too." `
-`"Kihihihihihihi. `
-`...You've gotta at least learn English. `
-`How did you get into high school without even being able to read this much? `
-`Kihihihihihihihihihi, `
-`ouch. `
-`Ouch `
-`ouch `
-`ouch." `
-`"Mind your own business. `
-`So, what's written there?" `
-`"...Simply put, it means something like this: `
-`'Unless a miracle occurs, this door will never be opened. `
-`Unless a miracle occurs, you will never be blessed'." `
-`"...Grandfather's magic is based on astronomically low probabilities. `
-`...In other words, a miracle for opening this door...would probably require an incredibly vast amount of magical power. `
-`...Kihihihihihihihihihihihihihihihihihi. `
-`Ouch." `
-`"Nice job, you can shut up now. `
-`Rosa-san, did you have Maria take English classes? `
-`Looks like it's useless to try and learn English unless you start when you're young after all." `
-`"......The sealed chapel, huh? `
-`...Setting aside whether she was a witch or not, it's rumored that {f:5:Beatrice} actually existed several decades ago... `
-`and was Grandfather's mistress." `
-`"This is, umm, just my imagination, `
-`...but perhaps the Master truly did love {f:5:Beatrice}-sama. `
-`However, he was already married, so they couldn't be united." `
-`"...I see. `
-`......If {f:5:Beatrice} was dead and could be revived with the magic of a miracle, then now that Grandmother's dead, he could marry her openly. `
-`And if they married in this chapel, ......you might end up with a pretty fairy tale-like story, right?" `
-`"...I don't think that story is so preposterous. `
-`...It's a well-known fact that Father still loves {f:5:Beatrice} deeply. `
-`...Also, even though I said I found it creepy, `
-`I seem to remember that the interior of the chapel was quite magnificent. `
-`......The thought that Father built this chapel in the hopes of having a wedding with his dead mistress...might not be that unlikely." `
-`"...By the time he built this chapel, Grandfather probably knew that he would never use it as a church as long as he lived. `
-`...But, he prayed for the witch to be revived by some miracle. `
-`And he thought that if that miracle occurred, they could be married here..." `
-`"...I see. `
-`...If you think of it that way, this would be a place of utmost significance to {f:5:Beatrice}-sama as well... `
-`Even though he knew the chapel would never be opened. `
-`...It's a story of tragic love." `
-`Even though Gohda-san was even bigger than me, his words were touching. `
-`...Everyone was silent, but it seemed that they agreed with that view. `
-`"Even though he knew it was a chapel never to be opened, `
-`...he still probably dreamed of the day that a miracle would occur. `
-`......Kinzo-san was quite the romantic in his younger days. `
-`I think I understand how he felt." `
-`"Ihihi. `
-`I wonder. `
-`...Then again, everyone went in it four times a year to clean, right? `
-`So much for it being "the sealed chapel". `
-`Didn't we just go in ourselves? `
-`That wasn't a miracle or anything. `
-`We brought the key, click, and we're in. `
-`That's all. This is ridiculous." `
-`".........Huh? `
-`......What?! `
-`.........Then, ......what does that mean?" `
-`"Wh-What are you talking about...?" `
-`As far as I could tell, I'd just been joking around, finding myself a bit irritated by the sob story this was turning into. `
-`...But then Aunt Rosa suddenly jumped on me, with a really serious face. `
-`Aunt Rosa's face grew increasingly pale. `
-`...She looked at the magic circle on the door, and then at her hand, back and forth, back and forth. `
-`"...Wh-What is the matter, Rosa-sama...?" `
-`"Hey, Gohda-san! `
-`The key to this chapel! `
-`Didn't Genji-san say it? `
-`{i:He said there was only one}! `
-`".........Huh? `
+`……แต่ถึงยังไง นี่มันก็สุดยอดไปเลยนะ `
+`ใช้นิ้วมือทั้งสองข้างนับยังไงก็ไม่พอหรอก `
+`ถ้าไม่เกิดปาฏิหาริย์ขึ้นมาจริงๆ ก็คงเป็นไปไม่ได้เลยล่ะ" `
+`"……นั่นสินะครับ `
+`เป็นคำพูดสมกับเป็นคุณคินโซในอดีตจริงๆ ที่ชอบเอาทุกเรื่องไปเปรียบเหมือนการเล่นพนัน" `
+`"อะไรกัน ทุกคนอ่านออกกันหมดเลยเรอะ `
+`ใครก็ได้ช่วยบอกความหมายให้ฉันฟังทีสิ" `
+`"คิฮิฮิฮิฮิฮิ `
+`…หัดเรียนภาษาอังกฤษซะบ้างสิ `
+`แค่นี้ยังอ่านไม่ออก สอบเข้า ม.ปลาย ได้ยังไงเนี่ย? `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`โอ๊ย `
+`โอ๊ย `
+`โอ๊ย `
+`โอ๊ย" `
+`"อย่ามายุ่งน่า `
+`แล้วตกลงมันเขียนไว้ว่าไงล่ะ?" `
+`"…สรุปคร่าวๆ ก็ประมาณนี้แหละ `
+`‘ตราบใดที่ปาฏิหาริย์ไม่บังเกิด ประตูบานนี้จะไม่มีวันเปิดออก `
+`ตราบใดที่ปาฏิหาริย์ไม่บังเกิด ท่านจะไม่มีวันได้รับพร’" `
+`"……เวทมนตร์ของท่านปู่มีพื้นฐานมาจากความน่าจะเป็นที่ต่ำระดับดาราศาสตร์ `
+`…นั่นก็คือ ปาฏิหาริย์ที่จะทำให้ประตูนี้เปิดออกได้……คงต้องใช้พลังเวทมหาศาลแบบสุดๆ แน่เลย `
+`……คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`โอ๊ย" `
+`"เอาละ ขอบใจมาก หุบปากได้แล้ว `
+`น้าโรซ่า ให้มาเรียไปเรียนคอร์สสนทนาภาษาอังกฤษมาเหรอครับ? `
+`ภาษาอังกฤษนี่ถ้าไม่เริ่มตั้งแต่เด็กๆ มันก็ไม่ได้เรื่องจริงๆ สินะเนี่ย" `
+`"………โบสถ์น้อยที่ปิดตายงั้นเหรอ `
+`…ไม่ว่าเธอจะเป็นแม่มดจริงๆ หรือไม่ก็ตาม มีข่าวลือว่า {f:5:เบียทริเช่} เป็นผู้หญิงที่มีตัวตนอยู่จริงเมื่อหลายสิบปีก่อน… `
+`และเป็นผู้หญิงที่ว่ากันว่าเป็นภรรยาน้อยของท่านปู่" `
+`"นี่เป็นเพียง เอ่อ การคาดเดาเอาเองของผมนะครับ… `
+`……ท่านเจ้าบ้านคงจะรักท่าน{f:5:เบียทริเช่}อย่างลึกซึ้งเป็นแน่แท้ครับ `
+`ทว่า เนื่องจากแต่งงานอยู่แล้ว จึงไม่อาจเคียงคู่กันได้" `
+`"…อย่างนี้นี่เอง `
+`......ถ้า{f:5:เบียทริเช่}ตายไปแล้ว และฟื้นขึ้นมาใหม่ได้ด้วยเวทมนตร์แห่งปาฏิหาริย์จริงๆ ตอนนี้ที่ท่านย่าตายไปแล้ว เขาก็แต่งงานกับเธอได้อย่างเปิดเผยแล้วสินะ `
+`แล้วก็มาแต่งงานกันในโบสถ์น้อยแห่งนี้ ………หมายความว่าเป็นเรื่องราวโรแมนติกชวนฝันทำนองนั้นน่ะเหรอ?" `
+`"……นั่นก็ไม่ใช่เรื่องเหลวไหลไร้สาระเสียทีเดียวนะ `
+`…การที่ท่านพ่อยังคงรัก{f:5:เบียทริเช่}อย่างลึกซึ้งจนถึงตอนนี้ก็เป็นเรื่องที่รู้กันดีอยู่แล้ว `
+`……อีกอย่าง ถึงแม่จะเคยบอกว่ารู้สึกขนลุกก็เถอะ `
+`แต่ก็จำได้ว่าการตกแต่งภายในของโบสถ์น้อยนั้นงดงามหรูหรามากเลยนะ `
+`………การคาดเดาที่ว่าท่านพ่อสร้างโบสถ์น้อยแห่งนี้ขึ้นมา โดยฝันถึงพิธีแต่งงานกับภรรยาน้อยที่ล่วงลับไปแล้ว… บางทีอาจจะไม่ผิดไปจากความจริงก็ได้" `
+`"…ตั้งแต่ตอนที่สร้างโบสถ์น้อยแห่งนี้ขึ้นมา ท่านปู่ก็คงรู้อยู่แล้วว่าคงไม่มีวันได้ใช้โบสถ์นี้ไปตลอดชีวิตล่ะนะ `
+`……แต่ ก็คงสวดภาวนาขอให้เกิดปาฏิหาริย์บางอย่างที่ทำให้แม่มดคืนชีพขึ้นมา `
+`แล้วถ้าหากปาฏิหาริย์นั้นเกิดขึ้นจริง ก็คิดที่จะมาเคียงคู่กันที่นี่…" `
+`"……เข้าใจแล้วครับ `
+`…หากคิดเช่นนั้นแล้วละก็ ที่แห่งนี้ก็คงเป็นสถานที่ที่มีความหมายอย่างยิ่งสำหรับท่าน{f:5:เบียทริเช่}ด้วยเช่นกันนะครับ… `
+`ทั้งที่รู้ดีอยู่แก่ใจว่าเป็นโบสถ์น้อยที่จะไม่มีวันเปิดออกแท้ๆ `
+`……เป็นเรื่องราวความรักที่น่าเศร้าจริงๆ ครับ" `
+`ทั้งที่ตัวโตยิ่งกว่าผมเสียอีก แต่คุณโกดะกลับพูดเรื่องชวนซาบซึ้งออกมาได้ `
+`…ทุกคนต่างเงียบกริบ แต่ดูเหมือนจะเห็นพ้องกับความคิดเห็นนั้น `
+`"ทั้งที่รู้ดีว่าเป็นโบสถ์น้อยที่ไม่มีวันเปิดออก `
+`……แต่ถึงกระนั้น ก็คงยังฝันถึงวันแห่งปาฏิหาริย์อยู่สินะครับ `
+`………ในวัยหนุ่ม คุณคินโซเป็นคนที่โรแมนติกมากจริงๆ `
+`…ผมรู้สึกเข้าใจความรู้สึกนั้นได้เลยครับ" `
+`"อิฮิฮิ `
+`จะใช่เหรอ `
+`……แต่ว่านะ ทุกคนก็เข้าไปทำความสะอาดกันปีละสี่ครั้งไม่ใช่เหรอ? `
+`"ปิดตายอะไรกันล่ะ `
+`พวกเราเองก็เพิ่งจะเดินเข้าออกกันอยู่เห็นๆ `
+`นั่นมันไม่ใช่ปาฏิหาริย์อะไรสักหน่อย `
+`แค่ถือกุญแจมา บิดแกร๊ก แล้วก็เข้าไปข้างใน `
+`มันก็แค่นั้นเอง ไร้สาระน่า" `
+`"………………เอ๊ะ? `
+`…………เอ๊ะ?! `
+`……………แล้ว………หมายความว่ายังไงกัน?" `
+`"ห-หมายความว่ายังไงเนี่ย อะไรเหรอครับ…" `
+`ผมแค่รู้สึกไม่สบอารมณ์ที่บรรยากาศมันกลายเป็นเรื่องซึ้งไปได้ ก็เลยแค่แกล้งพูดหยอกเล่นแท้ๆ `
+`……แต่น้าโรซ่ากลับหันมาจ้องเขม็งใส่ผมด้วยสีหน้าจริงจังสุดขีดกะทันหัน `
+`สีหน้าของน้าโรซ่าซีดเผือดลงเรื่อยๆ `
+`…แล้วเธอก็มองไปที่ประตูที่มีวงเวทมนตร์ สลับกับมองมือของตัวเอง ซ้ำแล้วซ้ำเล่า `
+`"ป-……เป็นอะไรไปหรือครับ คุณโรซ่า…" `
+`"นี่ คุณโกดะ! `
+`กุญแจของโบสถ์น้อยนี้น่ะ! `
+`เรื่องนี้คุณเก็นจิเคยพูดไว้ไม่ใช่เหรอ? `
+`{i:ว่ามีอยู่ดอกเดียวน่ะ}! `
+`"…………………เอ๊ะ? `
 `........." `
-`"...Kihihihihihihihihihihihihihihihihihihi. `
-`...It took you all way too long to figure it out. `
-`Kihihihihihihihihihihihihihihihihi..." `
-`...When a kid pulls a prank, it sometimes goes unnoticed by the adults, and the kid who did it gets all disappointed. `
-`...If such a prank then gets sprung on someone much later, it can really make a kid's day. `
-`...Maria's celebration just now looked a lot like that... `
-`"...U-Um, yes, that's right. `
-`There is only one of those keys. `
-`It's the key to the Master's treasured chapel, so there is only one, with no duplicates. `
-`...It is normally kept safe in the key box in the servant room, but..." `
-`"That's right. `
-`And Genji-san said it had gone missing. `
-`...So, someone stole it, ...put it in an envelope, and handed it to Maria?! `
-`And they did it yesterday!" `
-`"......What the...? `
-`So in other words, `
-`......isn't that strange?" `
-`"...That's absurd. `
-`......This is getting bizarre." `
-`"Wh-What do you mean...? `
-`I don't have a clue what you're talking about..." `
-`"Me neither. `
-`...Would you explain it for us...?" `
-`...Gohda and Nanjo's failure to understand definitely wasn't because they were stupid. `
-`...They didn't know. `
-`...They didn't know how long the only key to the chapel had been in Maria's possession. `
-`"There's no mistake! `
-`It was locked up!! `
-`I unlocked it!! `
-`There's no doubt!!" `
-`Aunt Rosa kept closing the door, locking it, pulling on it to check the lock, and opening it again. `
-`Her face was becoming pale again... `
-`"Until I took the key out of Maria's envelope and opened this door, `
-`it was definitely locked!! `
-`But this key was in an envelope placed in Maria's care! `
-`And that happened yesterday before noon!!!" `
-`"......What did you say......?" `
-`"But that...doesn't make any sense...!" `
-`"You're right. `
-`......Maria received a one-of-a-kind key from a woman calling herself a witch midday yesterday. `
-`In other words, from midday yesterday until this morning, when Rosa-san unlocked the door, this chapel was a closed room." `
-`"......How did they get those six people in here, and then how did they kill them?!" `
-`The deaths of six people had shaken us badly. `
-`When we learned about that weird magic circle and the history of the chapel, we felt as though we'd figured at least part of this puzzle out. `
-`...But that was all absolutely trivial! `
-`From midday yesterday until this morning, this chapel was a closed room. `
-`But our parents were with us until last night. `
-`How did the culprit get into this building?! `
-`And how did they lock it up again?! `
-`"...What are you trying to pull? `
-`...Again? `
-`A closed room again?! `
-`Are you trying to say you unlocked it with the power of magic?!! `
-`Don't take me for a fool!!" `
-`"If you're demanding that I show you how to open locks with my power, I wouldn't mind. `
-`...But that wouldn't be the same as me forcing you to surrender." `
-`"You keep trying to "explain it all with humans"! `
-`Only when I've cornered all your theories completely...will I have my victory!! `
-`Come now, how will you undermine my defenses? `
-`What trick could a human have used to defeat them, hmm?" `
-`"It's just like the closed rooms last time. `
-`...Not enough information!! `
-`It's impossible to reason like this! `
-`Any excuse could be made, any trick could work!! `
-`There's no way to reason it out!" `
-`"Ha! `
-`That again? `
-`There's not enough information, so you'll wait and see? `
-`Your information is uncertain, so it's impossible to use your reasoning...? `
-`Ha, this is always the excuse you humans use to let yourselves stop thinking. `
-`Who do you think you are, lowly human?!" `
-`"Are you saying you can't even think unless you're like Laplace's demon, you incompetent fool?!! `
-`...Besides, you make it seem like a lack of information works against you, but it's the other way around, you see?" `
-`"The more information you're given, the more it will make you suffer! `
-`It'll only increase the strength of the compressor that's squeezing you! `
-`*cackle*cackle*cackle*cackle*cackle*!!" `
-`"Oh, in that case, let me say this. `
-`It's impossible to verify that this is a closed room in the first place!! `
-`If we're already talking about demons, I can play that game too." `
-`"...It'd be possible to prove that this {i:isn't} a closed room. `
-`Just show how someone could've gone in or out, and you're done!" `
-`"But it's impossible to prove that this {i:is} a closed room!! `
-`You could never deny the endless set of possible methods for getting in. `
-`In other words, this is one of those Devil's Proofs!! `
-`This concept of a closed room is actually something that can never be proved!!" `
-`"So, first you stop thinking, with a lack of information as an excuse, and now this. `
-`...Very well. `
-`If that is your move, then I will accept it. `
-`Continue." `
-`"First off, it looks like you're trying to claim that the chapel's a closed room. `
-`...Just a short while ago, I spent some time looking around in there, and I couldn't find any way in or out except for the door." `
-`"...But that {i:just means I couldn't find one}. It doesn't prove it was a closed room!!" `
-`"If there's a "hidden door" or something that I wasn't able to find, your premise would be blown away completely!! `
-`In other words, whether I managed to find a hidden door or not, you'll never be able to deny that there existed some method X that'd let you into the closed room!" `
-`"And this method X would be something that could be carried out without magic. `
-`After all, it's a "hidden door"! `
-`I'm sure that in this chapel, there's some hidden door that's impossible to find. `
-`That's why there's no reason for me to reason it out, and magic is still impossible!!" `
-`"......Hohoh, so you'll use that logic. `
-`*cackle*cackle* How naive. `
-`An expected move. `
-`Let me make my move in response. `
-`...These "closed rooms" used in detective novels made by mere humans always seem utterly ridiculous to me." `
-`"Why? `
-`Because they're used the wrong way. `
-`...When a closed room appears in a detective novel, do you really think it's a closed room? `
-`You don't, do you?!" `
-`"{i:What trick did they use to make this look like a closed room}?! `
-`That's what you think." `
-`"In other words, there hasn't been a completed closed room in the any of closed room murders that humans have built over the last century!!" `
-`"Oooh!! `
-`Better not say that, unless you wanna face the wrath of the mystery fans! `
-`Christie's probably grinding her teeth in her grave!" `
-`"Hmph!! `
-`But I am different. `
-`I have given birth to a true closed room! `
-`And I can demonstrate it. `
-`Why? `
-`Because I am a witch!!" `
-`"For the Devil's Proof, you only had to bring someone a demon to prove that they exist, correct? `
-`Well, I conveniently happen to be a witch, meaning that demons are my good friends, and I can bring you as many of them as you like!!" `
-`"Sounds great!! `
-`"Dad and the rest used a hidden door to enter the chapel or were carried in through it"! `
-`How do you plan to beat that move?!" `
-`"With this. `
-`Regardless of whether they were alive or dead, `
-`"the six definitely entered through the door"!!" `
-`"Huh?!?! `
-`Dumbass!! `
-`The door was locked, so how'd they do it?!!" `
-`"I opened it with magic and invited them inside!!" `
-`"That can't be true!! `
-`Since I can't accept magic, there's no way I'll accept that!! `
-`You're lying!! `
-`That door can be opened with some trick. `
-`Or maybe there's a hidden door, but I won't accept any other way!!" `
-`"...Perpetual check!! `
-`That's what we call an endless repetition of moves in chess. `
-`It's the same endless repetition as a discussion that won't advance because both sides deny the basis of each other's claims, like our game. `
-`...In most games, this would be resolved as a draw, but that would put a terrible damper on our fun!! `
-`We will have no draws. `
-`You will either accept me and submit to me, or you will deny me!!" `
-`"At least I agree with you there!! `
-`We'll settle this without fail, just as you wish!!" `
-`"*cackle*cackle*! `
-`I like that attitude! `
-`......So, I had a thought. `
-`I think I'll add a new rule to this game between the two of us." `
-`"A new rule?! `
-`...I'll bet it's something that'll give you an advantage, right?!" `
-`"Of course not. `
-`I'll give you the thing people like you always demand. `
-`The reason you always stop thinking and then moan about it...is "a lack of information"! `
-`And if you are then given information, you start doubting whether the information is true or not by "rejecting the source"!" `
-`"Isn't that convenient? `
-`What clever little words to hide your own incompetence. `
-`I'm offering to eliminate that convenient excuse of yours. `
-`You should thank me, *cackle*!" `
-`"You said they entered through the door, and I said that couldn't happen. `
-`...Are you calling that an evasive answer?" `
-`"Exactly. `
-`So from now on, `
-`{p:1:when I speak the truth, I will use red}." `
-`"Wh-What is this...?! `
-`Keep explaining!" `
-`"No matter what magical move I use, `
-`you can always keep running away by chanting "lack of information" and by "rejecting the source"." `
-`"...Even though I would still win in the end that way, it would be extremely boring. `
-`...Because of that, I'd be happy to I give you the "information" and "sources" you so desire." `
-`"However, you'll probably doubt each word I say. `
-`That isn't bad in itself. `
-`I also will use every possible move to make you submit. `
-`I don't dislike our posture of searching out our best moves for our own goals." `
-`"...But that won't make a game. `
-`So I set up this rule." `
+`"...คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`...ทุกคนรู้ตัวช้าเกินไปแล้ว `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ..." `
+`...การแกล้งเล่นของเด็ก บางครั้งผู้ใหญ่ก็ไม่ทันสังเกตเห็น และทำให้เด็กที่แกล้งต้องผิดหวัง `
+`......หากการแกล้งเช่นนั้นมีใครสักคนมาติดกับในภายหลัง ย่อมทำให้ดีใจจากก้นบึ้งของหัวใจ `
+`......ท่าทางดีใจของมาเรียเมื่อครู่นี้ คล้ายกับความรู้สึกนั้นมากเหลือเกิน... `
+`"...เอ่อ......ครับ ใช่แล้วครับ `
+`กุญแจดอกนั้นมีอยู่เพียงดอกเดียวครับ `
+`เพราะเป็นกุญแจโบสถ์น้อยอันล้ำค่าของท่านเจ้าบ้าน จึงมีอยู่เพียงดอกเดียวและไม่มีการทำกุญแจสำรองไว้ `
+`...ปกติจะถูกเก็บรักษาไว้อย่างดีในกล่องกุญแจของห้องคนรับใช้ แต่ว่่า..." `
+`"ใช่แล้วล่ะ `
+`แล้วคุณเก็นจิก็บอกว่ามันหายไป `
+`......มีใครบางคนขโมยมันไป......ใส่ซองจดหมายแล้วส่งให้มาเรียยังไงล่ะคะ?! `
+`แถมยังเป็นเมื่อวานนี้ด้วย!" `
+`"............ว่าไงนะ...? `
+`ถ้าอย่างนั้นก็หมายความว่า `
+`.........มันไม่แปลกไปหน่อยเรอะ" `
+`"...เป็นไปไม่ได้น่า `
+`.........เรื่องนี้ชักจะพิลึกขึ้นมาแล้วสิ" `
+`"หมะ...หมายความว่าอย่างไรกันหรือครับ...? `
+`กระผมไม่เข้าใจเลยสักนิดเดียว..." `
+`"ผมเองก็เหมือนกันครับ `
+`......จะมีใครช่วยอธิบายให้ฟังหน่อยได้ไหมครับ..." `
+`...การที่โกดะกับนันโจไม่เข้าใจนั้น มิใช่เพราะพวกเขาสมองทึบแต่อย่างใด `
+`......เพราะพวกเขาไม่รู้ `
+`...พวกเขาไม่รู้ว่ากุญแจโบสถ์น้อยที่มีอยู่เพียงดอกเดียวนั้น ไปอยู่ในมือของมาเรียตั้งแต่เมื่อไหร่ `
+`"ไม่ผิดแน่! `
+`มันปิดอยู่!! `
+`ฉันเป็นคนไขเองนะ!! `
+`ไม่ผิดแน่ๆ!!" `
+`น้าโรซ่าปิดประตูโบสถ์น้อย ล็อกกุญแจแล้วลองดึงดูเพื่อตรวจเช็ก แล้วก็ไขเปิดใหม่อีกซ้ำแล้วซ้ำเล่า `
+`สีหน้าของเธอกลับมาซีดเผือดลงอีกครั้ง... `
+`"จนกระทั่งฉันเอากุญแจออกจากซองของมาเรียแล้วมาเปิดที่นี่! `
+`ประตูนี้น่ะถูกล็อกไว้แน่นอน!! `
+`แต่กุญแจดอกนี้มันถูกใส่ไว้ในซองจดหมายแล้วฝากไว้กับมาเรียไม่ใช่เหรอ?! `
+`แถมเรื่องนั้นมันเกิดขึ้นตั้งแต่ก่อนเที่ยงของเมื่อวานนี้แล้วนะ?!!?" `
+`".........ว่าอย่างไรนะครับ........." `
+`"ถ้าเช่นนั้น...มันก็แปลกพิลึกไม่ใช่หรือครับ......!" `
+`"ใช่แล้วล่ะ `
+`.........กุญแจดอกเดียวนั่น มาเรียได้รับมาจากผู้หญิงที่อ้างตัวว่าเป็นแม่มดตั้งแต่เที่ยงเมื่อวาน `
+`พูดง่ายๆ ก็คือ ตั้งแต่เที่ยงเมื่อวานจนถึงเมื่อเช้านี้ตอนที่น้าโรซ่าไขประตู โบสถ์น้อยหลังนี้ก็คือห้องปิดตาย" `
+`".........พวกพ่อทั้งหกคนเข้าไปข้างในนี้ได้ยังไง แล้วแถมยังถูกฆ่าได้ยังไงกันเล่า?!" `
+`พวกเรากำลังสับสนกับความตายของคนทั้งหก `
+`พอได้ยินเรื่องวงเวทมนตร์ประหลาดและประวัติความเป็นมาของโบสถ์น้อย ก็พานคิดไปว่าพอจะเข้าใจอะไรบางอย่างขึ้นมาบ้างแล้ว `
+`......แต่นั่นมันเป็นปัญหาที่ขี้ปะติ๋วสิ้นดี! `
+`ตั้งแต่เที่ยงของเมื่อวานจนถึงเมื่อเช้านี้ โบสถ์น้อยแห่งนี้เป็นห้องปิดตาย `
+`แต่ว่า พวกพ่อแม่ยังอยู่กับพวกเราจนถึงเมื่อคืนนี้ `
+`คนร้ายเปิดที่นี่ได้ยังไงกัน?! `
+`แล้วล็อกที่นี่ไว้อีกครั้งได้ยังไงกัน?! `
+`"...เล่นตลกอะไรน่ารำคาญชะมัด `
+`...อีกแล้วเหรอวะ `
+`ห้องปิดตายอีกแล้วเรอะ! `
+`จะบอกว่าเปิดกุญแจด้วยพลังเวทมนตร์งั้นเรอะ จะพูดแบบนั้นใช่ไหมฟะ!! `
+`อย่ามาดูถูกกันนะโว้ย!!" `
+`"หากเจ้าปรารถนาจะให้แสดงการเปิดกุญแจด้วยพลังของข้าให้ดู ข้าจะแสดงให้ดูก็ย่อมได้ `
+`......ทว่านั่นหาได้แปลว่าข้าทำให้เจ้าศิโรราบได้ไม่" `
+`""คำอธิบายด้วยฝีมือมนุษย์" ที่เจ้าเอ่ยถึงนั่น! `
+`ยามที่สิ่งนั้นสิ้นหนทางลงอย่างสมบูรณ์ นั่นแหละจึงจะเป็นยามแห่งชัยชนะของข้า!! `
+`เอาสิ เอาล่ะ จะพังทลายมันลงมาเช่นไรเล่า? `
+`หากเป็นมนุษย์ จะใช้ทริกแบบไหนพังทลายมันลงมาได้กัน หืมมม~?" `
+`"ก็เหมือนกับห้องปิดตายคราวก่อนนั่นแหละ `
+`...ข้อมูลมันไม่พอโว้ย!! `
+`แบบนี้มันสืบหาเหตุผลไม่ได้หรอก! `
+`จะแก้ตัวยังไงก็ได้ จะใช้กลปาหี่แบบไหนก็ผ่านหมด!! `
+`มันไม่มีทางให้คิดหาเหตุผลได้เลยสักนิด!" `
+`"ฮะ! `
+`มุกเดิมอีกแล้วรึ? `
+`เพราะข้อมูลไม่พอจึงขอดูเชิงไปก่อน? `
+`เพราะมีข้อมูลที่ไม่แน่นอนจึงไม่อาจใช้เหตุผลได้งั้นรึ...? `
+`ฮะ ข้ออ้างเพื่อหยุดคิดของพวกมนุษย์อย่างเจ้าน่ะ มันก็มีอยู่แค่นี้เสมอนั่นแหละ `
+`เป็นแค่มนุษย์แท้ๆ จะมาวางท่าไปไย!" `
+`"หากไม่ก้าวขึ้นสู่จุดเดียวกับปีศาจของลาปลาซ ก็ไม่อาจขบคิดพิจารณาแม้สักเรื่องเดียวได้เชียวรึ เจ้าคนไร้ความสามารถเอ๊ย!! `
+`......อีกทั้งเจ้ายังพูดราวกับว่าการขาดข้อมูลทำให้ตนเสียเปรียบ แต่ความจริงแล้วมันตรงกันข้ามเลยมิใช่รึ?" `
+`"ยิ่งเจ้าได้รับข้อมูลมากขึ้นเท่าใด เจ้าก็รังแต่จะยิ่งทุกข์ทรมานมากขึ้นเท่านั้น! `
+`มันรังแต่จะเพิ่มแรงบีบอัดของเครื่องอัดที่บดขยี้ตัวเจ้าเองเท่านั้นเล่า! `
+`คุ-คุ-คุ-คุ-คุ!!" `
+`"โฮ่ ถ้าว่ายังงั้นล่ะก็ ขอพูดอะไรหน่อยเหอะ `
+`เดิมทีแล้วเรื่องนี้จะเป็น "ห้องปิดตาย" จริงหรือเปล่า มันก็พิสูจน์ยืนยันไม่ได้อยู่แล้วโว้ย!! `
+`ในเมื่อยกเรื่องปีศาจขึ้นมาพูดแล้ว ฉันเองก็ขอว่าตามนั้นบ้างล่ะกัน" `
+`"...การจะอธิบายว่ามัน{i:ไม่ใช่}ห้องปิดตายน่ะทำได้ `
+`ก็แค่แสดงให้เห็นว่ามีวิธีเข้าออกได้แบบนี้ ก็จบเรื่องแล้วนี่หว่า!" `
+`"แต่การพิสูจน์ว่ามัน{i:เป็น}ห้องปิดตายน่ะ มันเป็นไปไม่ได้!! `
+`ไม่มีทางปฏิเสธความเป็นไปได้ของวิธีการนับไม่ถ้วนได้หรอก `
+`พูดง่ายๆ ก็คือ สิ่งที่เรียกว่าการพิสูจน์ปีศาจไงล่ะเฟ้ย!! `
+`นิยามที่เรียกว่าห้องปิดตายน่ะ ความจริงแล้วมันพิสูจน์ไม่ได้ตั้งแต่แรกแล้ว!!" `
+`"หลังจากหยุดคิดโดยอ้างเรื่องข้อมูลไม่พอ คราวนี้มาไม้นี้งั้นรึ `
+`......เอาเถิด `
+`หากนั่นคือตาเดินของเจ้า ข้าก็จะขอยอมรับไว้ `
+`จงว่าต่อไปเถิด" `
+`"ก่อนอื่นเลย ดูเหมือนเธอจะอยากบอกว่าโบสถ์น้อยนี่เป็นห้องปิดตายสินะ `
+`...อันที่จริง เมื่อกี้ฉันก็ลองเดินดูรอบๆ ข้างในแล้ว ก็ไม่พบวิธีเข้าออกทางอื่นนอกจากประตูจริงๆ นั่นแหละ" `
+`"...แต่นั่นมัน{i:แค่ฉันหาไม่เจอเท่านั้นเอง} มันไม่ได้เป็นข้อพิสูจน์ว่าเป็นห้องปิดตายสักหน่อย!!" `
+`"ถ้าหากมี "ประตูลับ" หรืออะไรเทือกนั้นที่ฉันหาไม่เจอล่ะก็ สมมติฐานทั้งหมดของเธอก็พังกระจุยหมดน่ะสิวะ!! `
+`สรุปก็คือ ไม่ว่าฉันจะหาประตูลับเจอหรือไม่เจอ เธอก็ไม่มีทางปฏิเสธวิธี X ที่จะทำให้เข้าออกจากห้องปิดตายได้อยู่ดีนั่นแหละ!" `
+`"แล้ววิธี X นั้นน่ะ ก็สามารถทำได้โดยไม่ต้องพึ่งเวทมนตร์ด้วย `
+`ก็มันเป็น "ประตูลับ" นี่หว่า! `
+`ในโบสถ์น้อยนี่ก็เหมือนกัน ยังไงซะก็ต้องมีประตูลับที่หาไม่เจออยู่แน่ `
+`เพราะงั้นถึงไม่จำเป็นต้องสืบหาเหตุผลอะไรทั้งนั้น แล้วเวทมนตร์ก็ไม่มีทางมีอยู่จริงด้วยยังไงล่ะ!!" `
+`".........โฮ่ ใช้ตรรกะแบบนั้นรึ `
+`คุ-คุ-คุ ช่างอ่อนหัดนัก `
+`เป็นหมากตาที่ข้าคาดไว้อยู่แล้ว `
+`เช่นนั้นข้าก็จะเดินหมากรับมือเสียหน่อย `
+`......ข้าคิดอยู่เสมอว่า "ห้องปิดตาย" ในสิ่งที่เรียกว่านิยายสืบสวนของพวกมนุษย์น่ะ ช่างไร้สาระสิ้นดี" `
+`"เพราะเหตุใดน่ะรึ? `
+`เพราะวิธีใช้นั้นผิดเพี้ยนไปอย่างไรเล่า `
+`......ห้องปิดตายที่ปรากฏในนิยายสืบสวนน่ะ เจ้าคิดว่ามันเป็น "ห้องปิดตาย" จริงๆ หรือ? `
+`มิได้คิดเช่นนั้นเลยใช่หรือไม่ล่ะ?!" `
+`"{i:ใช้ทริกแบบไหนตบตาให้ดูเหมือนเป็นห้องปิดตายกันแน่}! `
+`เจ้าคิดเช่นนี้ต่างหาก" `
+`"กล่าวคือ ฆาตกรรมห้องปิดตายตลอดหนึ่งศตวรรษที่พวกมนุษย์สั่งสมมา ไม่เคยมีครั้งใดที่สำเร็จอย่างแท้จริงเลยแม้แต่หนเดียว!!" `
+`"ฮิ้ววว!! `
+`พูดจาปากกล้าจังนะ แฟนพันธุ์แท้นิยายสืบสวนน่ากลัวนะเว้ย?! `
+`คริสตี้คงกัดฟันกรอดอยู่ใต้หลุมศพแล้วมั้งเนี่ย!" `
+`"หึ!! `
+`แต่ข้าหาได้เป็นเช่นนั้นไม่ `
+`ข้าได้ให้กำเนิดห้องปิดตายที่แท้จริงขึ้นมาแล้ว! `
+`และข้าสามารถพิสูจน์มันได้ด้วย `
+`เพราะเหตุใดน่ะรึ? `
+`เพราะข้าคือแม่มดยังไงเล่า!!" `
+`"การพิสูจน์ของปีศาจน่ะ เพียงแค่พาปีศาจมาให้เห็นก็พิสูจน์ได้แล้วมิใช่รึ? `
+`เช่นนั้นก็ช่างประจวบเหมาะนัก สำหรับแม่มดแล้ว ปีศาจคือสหายที่ดี ข้าจะพามาให้เจ้าดูสักกี่ตนก็ได้ทั้งนั้น!!" `
+`"ก็สวยสิวะ!! `
+`"พวกพ่อใช้ประตูลับเข้าไปในโบสถ์น้อยหรือไม่ก็ถูกแบกเข้าไปทางนั้น"! `
+`หมากตานี้ แกจะหาทางหลบเลี่ยงมันยังไงล่ะฮะ?!" `
+`"เช่นนี้อย่างไรเล่า `
+`เรื่องเป็นหรือตายขอละไว้ `
+`"คนทั้งหกเข้าไปทางประตูอย่างแน่นอน"!!" `
+`"หาาา?!?! `
+`ไอ้งี่เง่าเอ๊ย!! `
+`ประตูล็อกอยู่แท้ๆ แล้วจะเข้าไปได้ยังไงวะ!!" `
+`"ข้าใช้เวทมนตร์เปิดออก แล้วเชื้อเชิญเข้าไปข้างในอย่างไรเล่า!!" `
+`"มันจะไปมีเรื่องพรรค์นั้นได้ยังไงเล่า!! `
+`ในเมื่อฉันไม่มีทางยอมรับเรื่องเวทมนตร์ มีเหรอที่จะยอมรับเรื่องนั้นน่ะ!! `
+`แกกำลังโกหกอยู่!! `
+`ประตูบานนั้นต้องเปิดได้ด้วยลูกเล่นกลโกงอะไรสักอย่างสิ `
+`หรือไม่ก็มีประตูลับ ฉันยอมรับแค่สองอย่างนี้เท่านั้นแหละเว้ย!!" `
+`"……เพอร์เพทชวล!! `
+`ในหมากรุกสากลจะเรียกการเดินหมากซ้ำซากไม่รู้จบเช่นนี้ `
+`การที่ต่างฝ่ายต่างปฏิเสธหลักฐานของอีกฝ่ายจนการถกเถียงไม่คืบหน้า ก็ไม่ต่างอะไรกับการเดินหมากวนซ้ำในเกมของพวกเรา `
+`……ในหลายๆ เกมจะตัดสินให้เสมอกัน แต่หากเป็นเช่นนั้นก็ช่างกร่อยสิ้นดี!! `
+`ระหว่างพวกเราจะไม่มีคำว่าเสมอ `
+`มีเพียงเจ้าจะยอมรับข้าแล้วสยบยอม หรือปฏิเสธข้าเท่านั้น!!" `
+`"เรื่องนั้นล่ะที่ฉันเห็นด้วยกับแก!! `
+`ตามที่แกต้องการเลย จะตัดสินให้รู้ดำรู้แดงกันไปข้างหนึ่งแน่นอน!!" `
+`"คุ-คุ-คุ! `
+`ความฮึกเหิมเช่นนั้นนับว่าดียิ่ง! `
+`……ด้วยเหตุนี้ ข้าจึงได้คิดขึ้นมา `
+`ข้าคิดว่าจะเพิ่มกฎใหม่ลงในเกมระหว่างข้ากับเจ้า" `
+`"กฎใหม่เนี่ยนะ?! `
+`…ยังไงซะก็คงเป็นกฎที่ทำให้แกได้เปรียบล่ะสิไม่ว่า?!" `
+`"จะใช่เช่นนั้นได้อย่างไรเล่า `
+`ข้าจะมอบสิ่งที่พวกเจ้าปรารถนาไม่หยุดหย่อนให้ต่างหาก `
+`เหตุผลที่ทำให้พวกไร้ความสามารถอย่างเจ้าหยุดคิดแล้วเอาแต่โอดครวญอยู่เสมอนั่นก็คือ "ข้อมูลไม่เพียงพอ"! `
+`และพอมอบข้อมูลให้ เจ้าก็หันมาสงสัยความจริงเท็จของข้อมูลนั้นด้วยการ "ปฏิเสธหลักฐาน" อีก!" `
+`"ช่างสะดวกดายเหลือเกินมิใช่รึ? `
+`เป็นถ้อยคำช่างประจบที่ยกมากลบเกลื่อนความไร้ความสามารถของตนได้น่าชื่นใจนัก `
+`ข้ากำลังจะช่วยริบข้ออ้างอันแสนสะดวกนี้ไปจากเจ้าเสีย `
+`สำนึกบุญคุณเสียเถิด คุ-คุ-คุ!" `
+`"แกบอกว่าเข้าไปทางประตู ส่วนฉันก็ปฏิเสธไปว่าไม่มีทางเป็นแบบนั้น `
+`…จะบอกว่าการปฏิเสธนั่นคือข้อแก้ตัวงั้นเหรอ" `
+`"ถูกต้องแล้ว `
+`เพราะฉะนั้น นับแต่นี้เป็นต้นไป `
+`{p:1:ยามที่ข้ากล่าวความจริง ข้าจะใช้สีแดง}" `
+`"มะ หมายความว่ายังไงกันวะ……?! `
+`อธิบายต่อมาซิ!" `
+`"ไม่ว่าข้าจะลงหมากแห่งเวทมนตร์แบบใดไป `
+`เจ้าก็สามารถหลบหนีไปได้อย่างไม่มีที่สิ้นสุด ด้วยการพร่ำพูดว่า "ข้อมูลไม่เพียงพอ" หรือ "ปฏิเสธหลักฐาน" ซ้ำแล้วซ้ำเล่า" `
+`"……แม้ว่าสุดท้ายแล้วชัยชนะจะยังเป็นของข้าไม่เปลี่ยน แต่เช่นนี้มันช่างน่าเบื่อหน่ายอย่างที่สุด `
+`……ดังนั้น ข้าจึงคิดจะมอบ "ข้อมูล" และ "หลักฐาน" ที่เจ้าปรารถนานักหนาให้นั่นเอง" `
+`"ทว่า เจ้าก็คงจะคอยเคลือบแคลงสงสัยในทุกถ้อยคำของข้าอยู่ดี `
+`ตัวมันเองก็มิใช่เรื่องเลวร้ายอะไร `
+`ข้าเองก็จะเดินหมากทุกวิถีทางเพื่อให้เจ้าสยบยอมเช่นกัน `
+`ท่าทีที่ต่างฝ่ายต่างเสาะหาหมากตาที่ดีที่สุดเพื่อตนเองนั้น ข้ามิได้รังเกียจหรอก" `
+`"……แต่หากเป็นเช่นนั้น มันก็ไม่เป็นเกมกันพอดี `
+`ข้าจึงได้ตั้งกฎนี้ขึ้นมา" `
 `" `
-`{p:1:Everything I speak in red is the truth}! `
-`There's absolutely no need to doubt it!" `
-`"Are you telling me to believe that...?!" `
-`"This is a game between you and me. `
-`In a game, the rules are sacred!! `
-`Those who take that lightly are not qualified to play!!" `
-`"Okay, I get you, I'll accept that rule!! `
-`Even an elementary school kid can get into an endless argument and find fault with everything. `
-`Then let's start it up again, continuing where we left off. `
-`I'll say it one more time. `
-`"Dad and the rest used a hidden door to enter the chapel or were carried in through it"!" `
-`"Then I shall repeat what I said. `
-`"{p:1:Regardless of whether they were alive or dead, `
-`the six definitely entered through the door}"!" `
-`".........I‐is there any proof? `" `
-`"Stop! `
-`I will supplement the rule." `
-`"...When I speak the truth, I will use red, `
-`{i:and when I do, I will not bear the responsibility of establishing that claim by showing proof}! `
-`They will simply be facts and the truth!!" `
-`"My reason is simple. `
-`I carried out all the crimes with magic. `
-`So for any impossible crime, all I have to do is wave my magic staff and show you how it's done." `
-`"But that wouldn't make a game! `
-`It would be as barbaric as ignoring victory and defeat in a chess match and punching your opponent in the face!" `
-`"...W-Well, that makes sense. `
-`...Since you're a witch, `
-`{i:there's no need for you to show evidence for what happened}. `
-`...Since you can do anything with magic, dammit... `
-`Talk about an unfair game...!" `
-`"So, shall we resume once more? `
-`The six definitely entered through the door. `
-`I unlocked it with magic. `
-`...How will you get around this magic, this closed room?!" `
-`"...Th-The key! `
-`Genji-san and the others said there was only one key, but that's impossible to prove! `
-`The culprit secretly made a duplicate key...!" `
-`"*cackle*cackle*cackle*cackle*! `
-`{p:1:Only one key to the chapel exists}!" `
-`"Arg... `
-`Th-Then what about this. `
-`The culprit made something other than a legitimate key and opened it! `
-`I don't know what, but maybe a wire! `
-`A tool for picking locks!!" `
-`"What is this naive move? `
-`{p:1:It is impossible to unlock the lock to the chapel with anything but the chapel's key}!! `
-`Although it can be opened with the power of magic, right...?" `
-`"Then what about this!! `
-`There's something wrong with the door itself! `
-`There was some way to pass through it even while it was locked...! `
-`As to what that is, I can think of a few ways! `
-`Maybe it's like those big doors on a castle that have a smaller door in them! `
-`It's also possible that they removed the hinges, and then removed the whole door before entering!!" `
-`"Wahahahahahahahahahaha! `
-`Is {i:this} the best a century of human wisdom can manage, Battleeeeeeer?! `
-`{p:1:When the door to the chapel is locked, it prevents any and all methods of entry or exit}!!" `
-`Assuming you can't use magic, right...? `
-`*cackle*! `
-`Is it about time for checkmate?!" `
-`"Not even close!! `
-`You said those six people entered through a door, but you didn't say it was the front door! `
-`They might've entered through another door, a secret one!!" `
-`"You talk too much, you incompetent fool. `
-`Then let me expand on my earlier move. `
-`{p:1:The six definitely entered through {i:this front door}}!!" `
-`"That's screwed up!! `
-`The door was locked, it was impossible to unlock without using that single key, and yet six people entered through it?!?! `
-`How?!! `
-`With magic, you say?! `
-`Damn it, dammit dammit dammit dammit dammit!!!" `
-`"Wahahahahahahaaah!! `
-`Are we already seeing the limits of what humanity can manage?" `
-`"Then shout that you resign!! `
-`When one admits defeat, it's customary to shout it out and knock over their own king. `
-`So, do you resign?! `
-`Then announce your surrender and knock your king over by kneeling!! `
-`Then you may kiss my shoes! `
-`There could be no greater joy than forcing a man like you to lick my shoes, *cackle*cackle*cackle*kakakakakakakaka!!" `
-`......Damn iiiiiiiiit... `
-`It's useless, useless, useless... `
-`So I can't win against the witch...?! `
-`This isn't chess at all, I've just been made to take the losing side in a chess puzzle...! `
-`Is quibbling about details and getting a draw the best I can manage...? `
-`"That's the one thing that'll never happen...! `
-`Either I will surrender, or you will!! `
-`There can be no other resolution!! `
-`What happened to that bravery you displayed when you said this would be torture for us both?!" `
-`"Hey, hey, hey, what a disappointment, what a total let doooooown, `
-`wouldn't you say, Ushiromiya Battleeeeeeeeeeer...????" `
-`Damn iiiiiiiiiiiit, what should I do, what should I do?!! `
-`I can see it, I can see the place where I'll face checkmate...!! `
-`Aaaaaaaaah, it's useless it's useless, all my hard-fought moves have been nothing more than me desperately moving my king around, running away from check. `
-`...No matter how many times I move, I can't escape from check. `
-`So even without waiting for the next several moves, I can see checkmate in my future!! `
-`Aaaaaaaaaaaaaaaaaaaaahhh, damn iiiiiiiiiiiiiiiiiiiit......!! `
-`......After a few more moves, ...I can see where I'll face...checkmate...? `
+`{p:1:ทุกสิ่งที่ข้ากล่าวด้วยสีแดงคือความจริง}! `
+`ไม่มีความจำเป็นใดต้องสงสัยเลยแม้แต่น้อย!" `
+`"จะให้ฉันเชื่อตามนั้นเนี่ยนะ…!" `
+`"ข้ากำลังเล่นเกมกับเจ้าอยู่ `
+`กฎของเกมนั้นศักดิ์สิทธิ์!! `
+`ผู้ที่ดูแคลนมัน ย่อมไม่มีคุณสมบัติในการเข้าร่วม!!" `
+`"เอาสิวะ ได้เลย ฉันยอมรับกฎนั้นก็ได้!! `
+`เรื่องเถียงข้างๆ คูๆ กับการจับผิดน่ะ เด็กประถมก็ทำได้เว้ย `
+`งั้นก็มาเริ่มต่อจากเมื่อกี้กันเลยดีกว่า `
+`ฉันจะขอย้ำอีกรอบ `
+`"พวกพ่อใช้ประตูลับเข้าไปในโบสถ์น้อยหรือไม่ก็ถูกแบกเข้าไปทางนั้น"!" `
+`"เช่นนั้นข้าก็จะขอย้ำอีกครั้งเล่า `
+`"{p:1:ไม่สนว่าจะเป็นหรือตาย `
+`ทั้งหกคนผ่านเข้ามาทางประตูอย่างแน่นอน}"!" `
+`"………มะ มีหลักฐานเรื่องนั้นหรือไงกัน?!'" `
+`"หยุด!! `
+`ข้าจะขอเสริมกฎ" `
+`"……แม้ข้าจะใช้สีแดงยามกล่าวความจริง `
+`{i:แต่ข้าก็ไม่มีภาระหน้าที่ต้องแสดงหลักฐานเพื่อพิสูจน์สิ่งนั้น}! `
+`มันเป็นเพียงข้อเท็จจริงและความจริงเท่านั้น!!" `
+`"เหตุผลนั้นง่ายมาก `
+`ข้าก่อคดีทั้งหมดขึ้นด้วยเวทมนตร์ `
+`ดังนั้นไม่ว่าจะเป็นคดีที่เป็นไปไม่ได้แบบไหน เพียงแค่ข้ากวัดแกว่งไม้เท้าเวทมนตร์ให้เจ้าเห็นต่อหน้าต่อตาก็เป็นอันจบแล้ว" `
+`"แต่หากทำเช่นนั้นมันก็ไม่เป็นเกมน่ะสิ! `
+`มันก็ป่าเถื่อนไม่ต่างอะไรกับการเล่นหมากรุกแล้วไม่สนแพ้ชนะ แต่พุ่งเข้าไปชกหน้าฝ่ายตรงข้ามเลยนั่นแหละ!" `
+`"...ก...ก็จริงของเธอแฮะ `
+`...ในเมื่อเธอเป็นแม่มด `
+`{i:ก็เลยไม่มีความจำเป็นต้องแสดงหลักฐาน} `
+`...เพราะทำอะไรก็ได้ด้วยเวทมนตร์นี่หว่า บัดซบเอ๊ย... `
+`ช่างเป็นเกมที่เสียเปรียบอะไรขนาดนี้...!" `
+`"ถ้าเช่นนั้น เรามาเริ่มต่อกันอีกครั้งไหมเล่า? `
+`คนทั้งหกเข้าไปทางประตูอย่างแน่นอน `
+`ข้าเป็นคนใช้เวทมนตร์เปิดกุญแจ `
+`...เจ้าจะหลบเลี่ยงเวทมนตร์นี้ หลบเลี่ยงห้องปิดตายนี้อย่างไรกันเล่า?!" `
+`"...ก...กุญแจไงล่ะ! `
+`พวกคุณเก็นจิบอกว่ากุญแจมีแค่ดอกเดียวก็จริง แต่นั่นมันพิสูจน์ไม่ได้สักหน่อย! `
+`คนร้ายแอบทำกุญแจผีไว้ต่างหากล่ะ...!" `
+`"คุ-คุ-คุ-คุ-คุ-คุ! `
+`{p:1:กุญแจของโบสถ์น้อยมีอยู่เพียงดอกเดียวเท่านั้น}!" `
+`"อึ่ก... `
+`ง...งั้นก็แบบนี้เป็นไง `
+`คนร้ายใช้สิ่งอื่นที่ไม่ใช่กุญแจจริงเปิดเข้าไปน่ะสิ! `
+`ฉันก็ไม่รู้หรอกว่าใช้อะไร แต่คงเป็นลวดอะไรทำนองนั้น! `
+`อุปกรณ์สะเดาะกุญแจไงล่ะ!!" `
+`"อะไรกัน หมากตานั้นมันช่างอ่อนหัดเสียจริง `
+`{p:1:การลงกลอนของโบสถ์น้อยไม่สามารถปลดล็อกได้ด้วยสิ่งอื่นใดนอกจากกุญแจของโบสถ์น้อย}!! `
+`ทว่าหากเป็นพลังแห่งเวทมนตร์ล่ะก็ย่อมเปิดได้อยู่หรอกนะ...?" `
+`"งั้นก็แบบนี้ล่ะวะ!! `
+`ตัวประตูมันต้องมีอะไรผิดปกติแน่! `
+`มันต้องมีกลไกที่ทำให้ผ่านเข้าไปได้ ทั้งที่ยังอยู่ในสภาพล็อกอยู่สิ...! `
+`จะเป็นแบบไหน มันก็คิดได้ตั้งหลายวิธีโว้ย! `
+`เหมือนประตูบานใหญ่ในปราสาทที่มีช่องทางเข้าเล็กๆ อยู่อีกที มันอาจจะมีประตูอีกบานซ่อนอยู่ก็ได้! `
+`หรืออาจจะถอดบานพับออก แล้วยกประตูออกทั้งบานเพื่อเข้าไปก็ยังเป็นไปได้เลย!!" `
+`"วาฮะฮะฮะฮะฮะฮะฮะฮะฮะ! `
+`ปัญญาหนึ่งร้อยปีของพวกมนุษย์ทำได้แค่{i:เท่านี้}เองรึ แบทเลอร์~~~~?! `
+`{p:1:ในยามที่ลงกลอน ประตูโบสถ์น้อยจะปฏิเสธการเข้าออกไม่ว่าจะด้วยวิธีการใดก็ตาม}!!" `
+`ตราบใดที่ใช้เวทมนตร์ไม่ได้น่ะนะ...? `
+`คุ-คุ-คุ! `
+`ใกล้จะถึงเวลาเช็คเมตแล้วหรือยังล่ะ?!" `
+`"ยังหรอกเว้ย!! `
+`เธอบอกว่าหกคนนั้นเข้าไปทางประตู แต่ไม่ได้บอกว่าเป็นประตูหน้าบานนี้นี่หว่า! `
+`อาจจะเข้าไปจากประตูลับบานอื่นก็ได้!!" `
+`"น่ารำคาญเสียจริง เจ้าคนไร้ความสามารถ `
+`ถ้าเช่นนั้น ข้าจะเดินหมากตาเมื่อครู่ต่อให้อีกขั้นหนึ่ง `
+`{p:1:คนทั้งหกเข้าไปทาง {i:ประตูหน้าบานนี้} อย่างแน่นอน}!!" `
+`"บ้าไปแล้ว!! `
+`ประตูล็อกอยู่ แถมปลดล็อกไม่ได้ถ้าไม่ใช่กุญแจที่มีแค่ดอกเดียวดอกนั้น ทั้งที่เป็นอย่างนั้น แต่คนหกคนกลับเข้าออกผ่านประตูนี้ได้เนี่ยนะ?!?! `
+`ทำได้ยังไงกันวะ!! `
+`ด้วยเวทมนตร์งั้นเรอะ?! `
+`โธ่เว้ย โธ่เว้ยๆๆๆๆๆ!!!" `
+`"วาฮะฮะฮะฮะฮะฮะฮ่าาา!! `
+`ขีดจำกัดของมนุษย์เผยออกมาเร็วขนาดนี้เชียวรึ?" `
+`"ถ้าเช่นนั้นจงตะโกนยอมแพ้ออกมาเสียสิ!! `
+`ธรรมเนียมของผู้ยอมแพ้ก็คือการตะโกนเช่นนั้นแล้วล้มคิงของตนลง `
+`ว่าอย่างไรเล่า จะยอมจำนนแล้วหรือยัง?! `
+`ถ้าเช่นนั้นจงประกาศยอมแพ้ แล้วคุกเข่าลงเหมือนล้มคิงเสียสิ!! `
+`แล้วจงจุมพิตรองเท้าของข้าซะ! `
+`ไม่มีความเปรมปรีดิ์ใดจะยิ่งใหญ่ไปกว่าการได้เห็นชายอย่างเจ้าเลียรองเท้าข้าอีกแล้ว คุ-คุ-คุ-คุ-คุ-คุ-ฮ่าๆๆๆๆๆๆๆๆ!!" `
+`......โธ่เว้ยยยย... `
+`ไม่ไหวแล้ว ไม่ไหวแล้ว ไม่ไหวแล้ว... `
+`ฉันไม่มีทางเอาชนะแม่มดได้เลยงั้นเหรอ...?! `
+`นี่มันไม่ใช่หมากรุกด้วยซ้ำ แต่เป็นการโดนจับให้อยู่ฝั่งแพ้ในโจทย์หมากรุกชัดๆ...! `
+`สิ่งที่ฉันทำได้ อย่างมากที่สุดก็คงแค่แถเอาจนได้ผลเสมอแค่นั้นเองเหรอ...? `
+`"เรื่องนั้นไม่มีวันเกิดขึ้นเด็ดขาด...! `
+`ไม่ข้ายอมจำนน เจ้าก็ต้องยอมจำนน!! `
+`ไม่มีผลลัพธ์อื่นใดนอกเหนือจากนี้อีกแล้ว!! `
+`ความกล้าหาญในตอนที่เปรียบเทียบว่านี่คือการทรมานซึ่งกันและกันน่ะ มันหายไปไหนเสียแล้วเล่า?!" `
+`"นี่ๆๆๆ ช่างน่าผิดหวังเสียจริง น่าผิดหวังเหลือเกิ๊นนนน `
+`เจ้าว่าอย่างนั้นหรือไม่เล่า อุชิโรมิยะ แบทเลอร์รรรร...????" `
+`โธ่เว้ยยยยยยย จะทำยังไงดี จะทำยังไงดีวะ!! `
+`ฉันมองเห็นแล้ว มองเห็นจุดที่ตัวเองจะโดนรุกจนมุม...!! `
+`อ้ากกก ไม่ไหว ไม่ไหวแล้ว แต่ละตาที่ฉันดิ้นรนแทบตายเพื่อเดินไป มันก็เป็นแค่การหนีการรุกฆาตไปทีละตาแบบเอาตัวรอดไปวันๆ เท่านั้นเอง `
+`...ต่อให้หนีไปได้กี่ตาก็ไม่พ้นจากการโดนรุก `
+`และโดยไม่ต้องรอไปอีกกี่ตา ฉันก็มองเห็นอนาคตที่ตัวเองจะโดนเช็คเมตแล้ว!!! `
+`อ้าาาาาาาาาาาา โธ่เว้ยยยยยยยยยย......!! `
+`......อีกแค่ไม่กี่ตา ...มองเห็นจุดที่จะโดน...เช็คเมต...เหรอ...? `
 `............ `
-`...Don't give up, Ushiromiya Battler. `
-`If I can see myself getting closed in upon... `
-`...Then if I spin the chessboard around, ...I should be able to anticipate her next move, right...? `
-`Remember what Kyrie-san said... `
-`When you're thinking about something, then the closer you get to the very, very end, ...the easier it becomes to anticipate. `
-`Spin it around. `
-`...Spin the chessboard around...!! `
+`...อย่ายอมแพ้นะ อุชิโรมิยะ แบทเลอร์ `
+`การที่มองเห็นจุดที่ตัวเองจะโดนไล่ต้อนจนมุมได้น่ะ `
+`...ก็แปลว่าถ้าพลิกกระดานหมากรุกดู... ก็ต้องอ่านตาเดินต่อไปของยัยนั่นออกไม่ใช่เหรอ... `
+`จำที่คุณคิริเอะเคยพูดไว้สิ... `
+`กระบวนการคิดน่ะ ยิ่งเข้าใกล้ช่วงท้ายเกมสุดท้ายมากเท่าไหร่... มันก็ยิ่งอ่านทางได้ง่ายขึ้นเท่านั้น `
+`พลิกกระดานสิ `
+`...พลิกกระดานหมากรุกกลับมา...!! `
 `".................." `
-`"...What happened? `
-`You fell silent all of a sudden. `
-`Fear not. `
-`Surrender is but a momentary shame. `
-`After that, all that remains is the joy of entrusting your fate entirely to the hands of your new master... `
-`...*cackle*cackle*cackle*cackle*!! `
-`Come on, cry out in resignation. `
-`......I can't hear you. `
-`Speak up and say it clearly." `
-`"......Enough babbling. `
-`You're just refusing to listen. `
-`...So I'll say it once more. `
-`...I won't resign. `
-`...Continue. `
-`Resume the game." `
-`"......Hoh. `
-`Very well. `
-`It is your turn, after all. `
-`...*cackle*cackle*" `
-`"I made the mistake of thinking this rule you made was your own weapon. `
-`...However, I've realized that it can also become a weapon for me. `
-`......It all comes down to this." `
-`"Please do give it a try." `
-`"I've been focusing all this time on how they entered the closed room of the chapel... `
-`......That approach was useless. `
-`...Aaah, it's useless, it's all useless. `
-`...Spin the chessboard around." `
-`"......That's right. `
-`I was thinking about it backwards. `
-`...This is how I should approach it. `
-`......How was the chapel, which wasn't a closed room in the first place, made to look like a closed room?" `
-`"Here it comes. `
-`...That thinking technique humans gave birth to over the course of a century. `
-`Give it a try, *cackle*cackle*!!" `
-`"...Say this in red for me. `
-`If you can't, then refuse. `
-`...Here I go." `
-`...Does this man...intend to reverse his defensive posture? `
-`Impudence... `
-`"I get that the only way to enter the chapel is through the door...and that there's only one key. `
-`...But wait. `
-`...The question is whether that key really was handed over to Maria yesterday before noon." `
-`"......My, but you're dragging this on. `
-`Do try and get to the point." `
-`"It's something like this. `
-`...We've been under the impression that the key's been unusable since midday yesterday. `
-`So, we've assumed that this was a closed room from midday yesterday until this morning!" `
-`"I want to hear you say that this impression of ours is a solid fact." `
-`"Interesting. `
-`...So you turn your reasoning not to the door, but to the key." `
-`"Yesterday, Maria received an envelope from you. `
-`She didn't open it, but she might've felt it and known there was key inside. `
-`...But it's not like she'd have been able to confirm absolutely that it was the key to the chapel." `
-`"......Here's what I'm getting at: `
-`...the thing inside the envelope given to Maria was a fake." `
-`"...If you think about what you're saying, it's ridiculous. `
-`{p:1:This morning, Rosa definitely took an envelope out of Maria's handbag,} `
-`{p:1:and from that obtained the genuine key to the chapel}. `
-`...It wasn't a fake, as you suggest." `
-`"Heheh... `
-`I know that much. `
-`I'll continue. `
-`...In that case, when Maria first received the envelope, the thing inside it was definitely that same key to the chapel, right?" `
+`"...เป็นอะไรไปเล่า? `
+`จู่ๆ ก็เงียบกริบไปเชียว `
+`ไม่ต้องกลัวไปหรอก `
+`การยอมจำนนน่ะเป็นความอับอายเพียงชั่วครู่ชั่วยามเท่านั้น `
+`หลังจากนั้น สิ่งที่รออยู่ก็มีเพียงความสุขล้นในการมอบกายถวายชีวิตให้เจ้านายคนใหม่เท่านั้น... `
+`...คุ-คุ-คุ-คุ-คุ-คุ!! `
+`เอาสิ จงตะโกนยอมแพ้ออกมาเสีย `
+`......ไม่ได้ยินเลยนี่? `
+`เปล่งเสียงออกมาให้ชัดๆ ดังๆ หน่อยสิ" `
+`"......เพ้อเจ้อพอได้แล้ว `
+`เธอก็แค่แกล้งทำเป็นไม่ได้ยินต่างหาก `
+`...งั้นฉันจะพูดอีกครั้ง `
+`...ไม่มีการยอมแพ้ทั้งนั้น `
+`...ลุยต่อ `
+`มาเริ่มเกมกันต่อได้แล้ว" `
+`"......โฮ่ `
+`ดีล่ะ `
+`เริ่มจากตาของเจ้าล่ะนะ `
+`...คุ-คุ-คุ-คุ" `
+`"ฉันเข้าใจผิดไปเองว่ากฎที่เธอตั้งขึ้นมา มันคืออาวุธของเธอ `
+`......แต่ว่านะ ฉันเพิ่งนึกขึ้นได้ว่ามันก็กลายมาเป็นอาวุธของฉันได้เหมือนกัน `
+`......หมายความว่าอย่างนี้นี่ไงล่ะ" `
+`"ก็ลองดูสิ" `
+`"ที่ผ่านมาฉันมัวแต่ยึดติดอยู่กับเรื่องที่ว่าจะเข้าไปในโบสถ์น้อยที่เป็นห้องปิดตายได้ยังไง... `
+`......คิดแบบนั้นมันใช้ไม่ได้หรอก `
+`......อา ใช้ไม่ได้เลย ไม่ได้เรื่องเลยสักนิด `
+`......ต้องพลิกกระดานเชสดู" `
+`"......ใช่แล้ว `
+`ทิศทางการคิดมันตรงกันข้ามต่างหาก `
+`......วิธีคิดที่แท้จริงคือแบบนี้ `
+`......ทำยังไงถึงทำให้โบสถ์น้อยที่แต่เดิมไม่ใช่ห้องปิดตาย ดูเหมือนเป็นห้องปิดตายขึ้นมาได้ต่างหากล่ะ" `
+`"มาแล้วสินะ `
+`......ศาสตร์แห่งการคิดอันยาวนานนับศตวรรษที่พวกมนุษย์ให้กำเนิดขึ้นรึ `
+`ก็ลองดูให้เต็มที่สิ คุ-คุ-คุ-คุ!!" `
+`"...ขอให้พูดออกมาด้วยสีแดงหน่อยเถอะ `
+`ถ้าทำไม่ได้ก็จงปฏิเสธมา `
+`...จะลุยละนะ" `
+`......ชายผู้นี้ คิดจะพลิกจากฝ่ายตั้งรับงั้นหรือ `
+`อวดดีนัก... `
+`"ฉันเข้าใจแล้วว่าทางที่จะเข้าไปในโบสถ์น้อยได้มีแค่ประตูบานนี้ แถมกุญแจก็มีเพียงดอกเดียวเท่านั้น `
+`......แต่เดี๋ยวก่อน `
+`...ประเด็นคือ กุญแจดอกนั้นตกไปอยู่ในมือของมาเรียตั้งแต่ก่อนเที่ยงของเมื่อวานจริงรึเปล่าต่างหาก" `
+`"......ยืดยาดจริง `
+`เข้าประเด็นเสียทีสิ" `
+`"ก็คือแบบนี้ไงล่ะ `
+`...พวกเราพากันปักใจเชื่อไปเองว่ากุญแจนั้นใช้งานไม่ได้ตั้งแต่ช่วงเที่ยงของเมื่อวาน `
+`ก็เลยคิดเอาเองว่าตั้งแต่เที่ยงของเมื่อวานจนถึงเมื่อเช้านี้ มันเป็นห้องปิดตายยังไงล่ะ!" `
+`"ฉันอยากจะให้เธอประกาศออกมาอย่างชัดเจนเลยว่านั่นไม่ใช่แค่การคิดไปเอง แต่มันคือข้อเท็จจริง" `
+`"น่าสนใจ `
+`......หันมาหยิบยกเรื่องกุญแจมาเป็นประเด็น แทนที่จะเป็นประตูงั้นรึ" `
+`"เมื่อวานนี้ มาเรียได้รับซองจดหมายมาจากเธอ `
+`ถึงมาเรียจะไม่ได้เปิดดู แต่การสัมผัสอาจทำให้รู้ว่ามีกุญแจอยู่ข้างใน `
+`......แต่ก็ใช่ว่าจะสามารถยืนยันได้อย่างแน่นอนสักหน่อย ว่านั่นคือกุญแจของโบสถ์น้อยน่ะ" `
+`"......สรุปก็คือแบบนี้ `
+`......ของที่อยู่ในซองจดหมายที่เธอส่งให้มาเรีย มันคือของปลอมต่างหากล่ะ" `
+`"...นึกว่าจะพูดอะไร ที่แท้ก็เรื่องไร้สาระ `
+`{p:1:เมื่อเช้านี้ โรซ่าหยิบซองจดหมายออกมาจากกระเป๋าถือของมาเรียอย่างแน่นอน} `
+`{p:1:และได้รับกุญแจของโบสถ์น้อยของแท้แน่นอนจากในนั้น} `
+`...ไม่มีทางเป็นของปลอมไปได้หรอก" `
+`"เฮะๆ... `
+`เรื่องพรรค์นั้นฉันรู้อยู่แล้วน่า `
+`จะต่อละนะ `
+`...ถ้าอย่างนั้น ตอนที่มาเรียได้รับซองจดหมายไป ของข้างในนั้นคือกุญแจโบสถ์น้อยดอกเดียวกันอย่างไม่ต้องสงสัยเลยงั้นเหรอ?" `
 `"............ `
-`......Hoh." `
-`"See what I'm getting at? `
-`...Midday yesterday, you gave Maria an envelope with a key inside. `
-`And you told her that she mustn't open it. `
-`......Maria probably realized it had a key inside." `
-`"Later on, Aunt Rosa used the thing inside the envelope to open the door to the chapel, `
-`{i:and that's why we assumed it was the key to the chapel all along}. `
-`This is the suspicious part!" `
-`".........So is this what you're trying to say? `
-`That when I entrusted Maria with a key, that key was a fake? `
-`And then, by the time Rosa obtained it, it had been switched with the real thing...?" `
-`"Yeah, that's it. `
-`...What's wrong, {f:5:Beatrice}-sama? `
-`You've been looking a bit pale for a while now, huh...?" `
-`"...Those close to me sometimes call me {ruby:bay-ah-tow:Beato}. `
-`Beato will do." `
-`"It's your turn, Beato. `
-`The Turn of the Golden Witch! `
-`...Let's see you dodge this." `
-`"......Very well. `
-`...{p:1:The key to the chapel truly was the object inside the envelope I gave Maria}." `
-`"I'll move forward. `
-`...Can you repeat it in red? `
-`..."That envelope was completely under Maria's supervision until Aunt Rosa opened it"." `
+`.........โฮ่" `
+`"ก็คืออย่างนี้ไง `
+`......เมื่อวานตอนเที่ยง เธอมอบซองจดหมายที่มีกุญแจอยู่ข้างในให้มาเรีย `
+`แถมยังกำชับว่าห้ามเปิดเด็ดขาด `
+`......มาเรียคงจะรู้ตัวว่าข้างในมีกุญแจอยู่" `
+`"แล้วหลังจากนั้น น้าโรซ่าก็เอาของข้างในนั้นไปเปิดประตูโบสถ์น้อย `
+`{i:ก็เลยกลายเป็นว่าของสิ่งนั้นคือกุญแจโบสถ์น้อยมาตั้งแต่แรก} `
+`จุดที่น่าสงสัยมันอยู่ตรงนี้ต่างหาก!" `
+`"..................จะบอกอย่างนี้สินะ `
+`ณ ตอนที่ข้าฝากกุญแจไว้กับมาเรียนั้น กุญแจดอกนั้นเป็นของปลอม `
+`และระหว่างนั้นจนกว่าจะถึงตอนที่โรซ่าได้กุญแจไป ก็มีคนสับเปลี่ยนมันกับของจริงงั้นรึ..." `
+`"อา ใช่แล้วล่ะ `
+`......เป็นอะไรไป ท่าน{f:5:เบียทริเช่} `
+`ดูท่าทางไม่ค่อยดีมาตั้งแต่เมื่อกี้แล้วนะ...?" `
+`"...คนสนิทบางครั้งก็เรียกข้าว่า{ruby:เบียโตะ:เบียโตะ} `
+`เรียกเบียโตะก็ได้" `
+`"ตาของเธอแล้ว เบียโตะ `
+`การพลิกผันของแม่มดทองคำ! `
+`...หลบให้พ้นดูสิ" `
+`"............ก็ได้ `
+`...{p:1:ของข้างในซองจดหมายที่ข้าฝากไว้กับมาเรียนั้น คือกุญแจของโบสถ์น้อยอย่างแน่นอน}" `
+`"ตามต่อล่ะนะ `
+`......ทวนคำด้วยสีแดงได้ไหมล่ะ? `
+`..."ซองจดหมายนั้น อยู่ภายใต้การจับตาดูของมาเรียอย่างสมบูรณ์จนกระทั่งน้าโรซ่าเปิดออก"" `
 `"............" `
-`"...If you can't say it, then say you refuse. `
-`Check." `
-`"......Nng, .........I refuse." `
-`"I've spun it all around with just one move. `
-`...Now it's your king on the run, Beato." `
-`"...Hmph, I have a reason for refusing. `
-`It regards the definition of the phrase "under her supervision". `
-`...In its purest meaning, Maria would need to have her eyes on it around the clock for that to be true." `
-`"...But Maria didn't go that far. `
-`It may have been completely under her supervision when she took it out of her handbag, but after she put it inside, it disappeared from her field of vision. `
-`In that sense, the phrase "under her supervision" would be inappropriate, so I couldn't use the red, nothing more. `
-`............Nng..." `
-`"...I'll bet that move hurt. `
-`And your face tells me you've guessed the next one. `
-`.........Sorry. `
-`I'm kind to women. `
-`I don't hurt them. `
-`{i:And I never betray a woman's expectations}! `
-`......It's time for you to repeat it in red, if you think you can. `
-`"No one was able to touch Maria's handbag until Aunt Rosa took out the envelope"." `
-`".........I will also...refuse this one. `
-`...I won't explain the reason." `
-`"That's wrong. `
-`...It's not that you won't explain it, `
-`it's that you can't explain it. `
-`......That move gives us checkmate, doesn't it...?" `
-`"............Nng..." `
-`"If you can't do it, then I'll explain. `
-`......The key to the chapel really was in the envelope you handed to Maria. `
-`...Then Maria put it in her handbag, and the next morning, Aunt Rosa took it out and opened the lock." `
-`"......However! `
-`Maria didn't have the handbag under her complete supervision! `
-`There's no need for magic. `
-`It's a closed room trick that's possible for a human!" `
-`"The Human culprit handed Maria the key, `
-`and by making Aunt Rosa use it the next morning, they created the illusion that there was a closed room during that time." `
-`"You can't deny the possibility that during that time, the culprit took the key from Maria's handbag, used it, `
-`and returned it by morning!!" `
-`"Can you say it in red?! `
-`Repeat it! If you can say it, then say it!! `
-`It's check again!!!" `
-`"...N-Not yet. `
-`I remove the check... `
-`...The envelope with the key in it should have been sealed with wax...! `
-`Rosa took it from an unopened envelope..." `
-`"Really? Then try saying it!! `
-`Repeat it!! `
-`"The envelope handed over midday yesterday and one Aunt Rosa opened are the same thing"." `
-`"Th-That I can repeat. `
-`{p:1:The envelope I handed over to Maria and the one Rosa opened are the same thing}!!" `
-`"...Hah...! `
-`...Aaaaah, it's useless, it's all useless. `
-`That doesn't even matter anymore. `
-`...I expected more from you. `
-`...I figured that if you were a bit better at reading between the lines, you'd resign right there. `
-`...So I'm disappointed. `
-`......{i:You've betrayed my expectations}." `
-`"......Wh-Wha...aat......!!" `
-`"Who cares if the envelopes were the same? `
-`...Envelopes can be sealed with wax over and over! `
-`The key inside is what's important." `
-`"...Nngg, .........nnnnnnggg......" `
-`"This time, it's all over, Golden Witch. `
-`It's a real checkmate. `
-`...I'll say it one more time, repeat it!! `
-`If you can say it, try saying it!" `
-`""The key to the chapel inside the envelope Maria received wasn't used even once until Aunt Rosa opened the envelope"!!" `
-`"..................h... `
-`......Nnggg, `
-`......how... `
+`"...ถ้าพูดไม่ได้ ก็ประกาศปฏิเสธมาซะ `
+`รุก" `
+`"............อึ่ก ...............ขอปฏิเสธ" `
+`"แค่นี้ความได้เปรียบหนึ่งตาก็พลิกกลับมาแล้ว `
+`...คราวนี้ถึงตาเธอต้องพาคิงหนีแล้วล่ะ เบียโตะ" `
+`"...หึ การปฏิเสธย่อมมีเหตุผล `
+`นั่นเป็นเพราะนิยามของคำว่าอยู่ภายใต้การจับตาดูที่เจ้าว่าต่างหาก `
+`...หากยึดตามความหมายอันบริสุทธิ์แล้วล่ะก็ มันจะต้องถูกมาเรียจับจ้องอยู่ตลอดเวลาทั้งวันทั้งคืนเท่านั้น" `
+`"...แต่ว่า มาเรียไม่ได้ทำถึงขนาดนั้น `
+`ตอนที่หยิบออกมาจากกระเป๋าถือก็คงอยู่ใต้สายตาอย่างสมบูรณ์อยู่หรอก แต่หลังจากใส่ลงไปในกระเป๋าถือแล้ว มันก็ลับไปจากสายตา `
+`......ในแง่นั้น คำว่าอยู่ภายใต้การจับตาดูจึงไม่เหมาะสม ข้าเพียงแค่ใช้สีแดงไม่ได้ก็เท่านั้นเอง `
+`.....................อึ่ก..." `
+`"...เป็นตาที่เข้าตาจนสินะ `
+`สีหน้าเธอมันฟ้องว่าอ่านตาต่อไปของฉันออกแล้วด้วย `
+`............โทษทีนะ `
+`ฉันเป็นคนอ่อนโยนกับผู้หญิงน่ะ `
+`ไม่คิดจะทำร้ายผู้หญิง `
+`{i:และไม่เคยหักหลังความคาดหวังของผู้หญิงด้วย}! `
+`.........ขอให้ทวนคำด้วยสีแดงหน่อย ถ้าพูดได้ก็ลองพูดดูสิ `
+`"กระเป๋าถือของมาเรีย ไม่มีใครสามารถแตะต้องได้เลยจนกระทั่งน้าโรซ่าหยิบซองจดหมายออกมา"" `
+`"..................ข้อนี้ก็...ขอปฏิเสธ `
+`...จะไม่อธิบายเหตุผล" `
+`"ไม่ใช่หรอก `
+`......ไม่ใช่ไม่อธิบาย `
+`แต่อธิบายไม่ได้ต่างหากล่ะ `
+`......ตานี้มันเช็คเมตแล้วไม่ใช่เหรอไง...?" `
+`"...........................อึ่ก..." `
+`"ถ้าเธอทำไม่ได้ ฉันจะอธิบายให้เอง `
+`......ในซองจดหมายที่เธอส่งให้มาเรียน่ะ มีกุญแจของโบสถ์น้อยอยู่จริง `
+`...แล้วมาเรียก็เก็บมันไว้ในกระเป๋าถือ พอเช้าวันต่อมา น้าโรซ่าก็หยิบมันออกมาจากในนั้นแล้วไขเปิดกุญแจ" `
+`"......แต่นั่นน่ะ! `
+`มาเรียไม่ได้คอยจับตาดูกระเป๋าถืออยู่ตลอดเวลา! `
+`ไม่ต้องพึ่งเวทมนตร์อะไรเลย `
+`นี่มันเป็นทริกห้องปิดตายที่มนุษย์ทำได้ต่างหาก!" `
+`"คนร้ายที่เป็นมนุษย์ส่งกุญแจให้มาเรีย `
+`แล้วพอน้าโรซ่าเอาไปใช้ในเช้าวันถัดไป ก็สร้างภาพลวงตาขึ้นมาว่าช่วงเวลานั้นเป็นห้องปิดตายยังไงล่ะ" `
+`"แกปฏิเสธความเป็นไปได้ที่ว่า ในช่วงเวลานั้น มีคนร้ายหยิบกุญแจออกมาจากกระเป๋าถือของมาเรีย เอาไปใช้ `
+`ก็ยังปฏิเสธความเป็นไปได้ที่ว่า เอาไปคืนไว้ในกระเป๋าถือตอนเช้าไม่ได้อยู่ดี!!" `
+`"พูดด้วยสีแดงได้ไหมล่ะ?! `
+`ขอให้ทวนคำ ถ้าพูดได้ก็ลองพูดดูสิวะ!! `
+`เช็คอีกรอบโว้ย!!!" `
+`"ย...ยังหรอก `
+`ข้าจะหลุดจากการรุกนี้... `
+`...ซองจดหมายที่ใส่กุญแจไว้ควรจะถูกปิดผนึกด้วยครั่งสิ...! `
+`โรซ่าเอาออกมาจากซองจดหมายที่ยังไม่ได้เปิด..." `
+`"งั้นเหรอ ถ้างั้นก็ลองพูดดูสิวะ!! `
+`ขอให้ทวนคำ!! `
+`"ซองจดหมายที่ส่งมอบให้ตอนเที่ยงของเมื่อวาน กับซองจดหมายที่น้าโรซ่าเปิดออก เป็นซองเดียวกัน"" `
+`"ร-เรื่องนั้น ข้าทวนคำได้ `
+`{p:1:ซองจดหมายที่ข้ามอบให้มาเรีย กับซองจดหมายที่โรซ่าเปิดออก เป็นซองเดียวกัน}!!" `
+`"...เฮ้อ...! `
+`...อาา ไม่ได้เรื่องเลย ไม่ได้เรื่องเอาซะเลย `
+`เรื่องพรรค์นั้นมันจะไปสำคัญอะไรอีกล่ะวะ `
+`...ฉันอุตส่าห์คาดหวังแท้ๆ `
+`...คิดว่าถ้ายอมแพ้ตรงนี้ แกคงจะพอดูเกมออกอยู่บ้างแท้ๆ `
+`...ผิดหวังชะมัด `
+`......{i:แกทำให้ฉันผิดหวังนะเนี่ย}?" `
+`"หนะ......หนอย...แก......!!" `
+`"เรื่องซองจดหมายเป็นอันเดียวกันมันไม่ใช่เรื่องใหญ่อะไรสักนิด `
+`...เพราะครั่งน่ะจะประทับปิดกี่ครั้งก็ทำได้ทั้งนั้นแหละ! `
+`สิ่งที่สำคัญคือกุญแจข้างในต่างหากล่ะ" `
+`"...อึ่ก............อึกกกก..." `
+`"คราวนี้แหละจบสิ้นจริงแล้ว แม่มดทองคำ `
+`เช็คเมตของจริงล่ะ `
+`...ฉันขอเรียกร้องอีกรอบ ขอให้ทวนคำ!! `
+`ถ้าแน่จริงก็พูดออกมาให้ได้สิวะ!" `
+`""กุญแจโบสถ์น้อยในซองจดหมายที่มาเรียได้รับมา ไม่เคยถูกใช้งานเลยแม้แต่ครั้งเดียว จนกระทั่งน้าโรซ่าเปิดซองออกมา"!!" `
+`"..................อ... `
+`......อึ่ก `
+`......ไอ้... `
 `......! `
-`How...... `
-`c- `
-`could I... `
-`...Against a lowly human......!!" `
-`"I'll keep on saying it, {f:5:Beatrice}!!! `
-`Repeat it!! `
-`"The key to the chapel inside the envelope Maria received wasn't used even once until Aunt Rosa opened the envelope"!!" `
-`"...Nnngaaah, ...ooooooooooooooooooooooooooohhh!!!" `
-`"If you're gonna yell, then say you resign! `
-`This settles it!! `
-`This is the truth." `
-`"Before Aunt Rosa obtained Maria's key this morning, at one point, it passed to someone else's hands." `
-`"Then they used it, resealed it, and returned it to Maria's handbag, making it look like it hadn't been used!" `
-`"This is a trick with a cheap loophole, the assumption that the key wasn't used because the sealing wax wasn't opened!!" `
-`"Checkmate!! `
-`There's no magic, and it's nothing more than a trick that's possible for humans!!" `
-`"I-In that case, ...who do you say stole the key?! `
-`Try answering! `
-`This time, you try repeating it...!!" `
-`"That's right, I'm making you repeat things all the time. `
-`I probably have to answer every once in a while..." `
-`"{i:But I refuse}!! `
-`My condition for victory is denying a witch's existence. `
-`I'll prove that this impossible crime done with your magic was actually possible by human hands!!" `
-`"I've smashed your closed room with something possible even for humans. `
-`However, I won't specifically investigate who the culprit is." `
-`"Because I believe in humans!! `
-`Because I definitely won't accept that there's a person among us who would steal the key from Maria, use it, and do something so horrible!!" `
-`"Heh, hehehehehhahahahahahahaha!!! `
-`I give up, I resign! `
-`Just once, for this skirmish, I'll give up. `
-`...But, you really are naive, Battler." `
-`"Parting remarks are a loser's privilege. `
-`Say as many as you like." `
-`"...Nngg...! `
-`Since you continue to deny my existence, you will eventually be cornered..." `
-`"After all, since you deny me, you will have to suspect those relatives that you can't stop loving...! `
-`In the last moment, when you have to suspect one who is beloved to you, then you will surely accept my existence...!!" `
-`"*cackle*cackle* True, you have defeated me in this skirmish alone. `
-`...However, that naive logic will definitely destroy you... `
-`...You can't win against me after all!! `
-`Ushiromiya Battleeeeeeeeeeeeeeeeeeeer!!" `
+`เจ้าหมอนี่...... `
+`ข... `
+`......ข้าจะ...... `
+`ต้องมาเพลี่ยงพล้ำต่อมนุษย์กระจ้อยร่อย......!!" `
+`"ฉันจะพูดย้ำอีกกี่รอบก็ได้ {f:5:เบียทริเช่}!!! `
+`ขอให้ทวนคำ!! `
+`"กุญแจโบสถ์น้อยในซองจดหมายที่มาเรียได้รับ ไม่เคยถูกนำมาใช้เลยแม้แต่ครั้งเดียวจนกระทั่งน้าโรซ่าเปิดซองออก"!!" `
+`"...อึก...กึ๊ก...โอ้~~~~~~~~~~ยยย!!!" `
+`"ถ้าจะเอาแต่คำราม ก็พูดออกมาสิ คำว่ารีไซน์น่ะ ยอมแพ้ไงล่ะ! `
+`เท่านี้ก็ตัดสินได้แล้วโว้ย!! `
+`นี่แหละคือความจริง" `
+`"กุญแจของมาเรียน่ะ ช่วงก่อนที่น้าโรซ่าจะได้ไปเมื่อเช้านี้ มันเคยตกไปอยู่ในมือของใครบางคนมาครั้งหนึ่งแล้ว" `
+`"แล้วคนคนนั้นก็เอากุญแจไปใช้ ประทับครั่งใหม่ แกล้งทำเหมือนยังไม่ได้ใช้งาน แล้วเอากลับไปใส่ไว้ในกระเป๋าถือของมาเรีย!" `
+`"มันเป็นแค่ทริกราคาถูกที่อาศัยช่องโหว่จากการคิดไปเองว่า ตราบใดที่ยังไม่ได้เปิดครั่ง กุญแจก็ยังไม่ได้ถูกใช้ต่างหากล่ะ!!" `
+`"เช็คเมต!! `
+`ไม่ใช่เวทมนตร์อะไรทั้งนั้น เป็นแค่ทริกที่มนุษย์ทำได้ต่างหากเล่า!!" `
+`"ถ-ถ้าเช่นนั้น... เจ้าจะบอกว่าคนที่ขโมยกุญแจไปคือใครกันล่ะ! `
+`ลองตอบมาให้ดูหน่อยซิ! `
+`คราวนี้ตาเจ้าต้องทวนคำให้ดูบ้างล่ะ...!!" `
+`"นั่นสินะ เอาแต่สั่งให้แกทวนคำฝ่ายเดียว `
+`นานๆ ทีฉันคงต้องตอบให้บ้างล่ะมั้ง......" `
+`"{i:แต่ฉันขอปฏิเสธ}!! `
+`เงื่อนไขชัยชนะของฉันคือการปฏิเสธการมีตัวตนของแม่มดต่างหากล่ะ `
+`แค่พิสูจน์ให้เห็นว่าอาชญากรรมที่เป็นไปไม่ได้ด้วยเวทมนตร์ของแก แท้จริงแล้วสามารถกระทำด้วยน้ำมือของมนุษย์ได้ก็พอแล้ว!!" `
+`"ฉันทำลายห้องปิดตายของแกลงได้ด้วยวิธีที่แม้แต่มนุษย์ก็ทำได้แล้ว `
+`แต่ถึงอย่างนั้น ฉันก็จะไม่ไล่ต้อนเจาะจงหรอกนะว่าใครเป็นคนร้าย" `
+`"เพราะฉันยังเชื่อในมนุษย์อยู่น่ะสิวะ!! `
+`เพราะฉันไม่มีทางยอมรับเด็ดขาด ว่าในหมู่พวกเราจะมีมนุษย์ที่แย่งกุญแจไปจากมาเรีย แล้วใช้มันทำเรื่องเลวร้ายพรรค์นั้นอยู่!!" `
+`"หึ หึๆๆๆ ฮ่าๆๆๆๆๆๆๆๆๆ!!! `
+`ยอมแพ้แล้ว ยอมแพ้เลย! `
+`เฉพาะกระดานนี้เท่านั้นแหละที่ข้าจะยอมแพ้ให้สักครั้ง `
+`...แต่เจ้ายังอ่อนหัดเหมือนเคยเลยนะ แบทเลอร์" `
+`"คำพูดทิ้งท้ายน่ะมันเอกสิทธิ์ของคนแพ้ว่ะ `
+`อยากพูดอะไรก็พูดตามสบายเถอะ" `
+`"...ชิ...! `
+`ตราบใดที่เจ้ายังปฏิเสธการมีตัวตนของข้าต่อไป ในไม่ช้าเจ้าก็จะถูกต้อนจนจนมุมอยู่ดี..." `
+`"เพราะว่าเมื่อเจ้าปฏิเสธข้า เจ้าก็เลี่ยงไม่ได้ที่จะต้องสงสัยเหล่าญาติที่เจ้ารักนักหนาเหล่านั้นยังไงล่ะ...! `
+`ในชั่วพริบตาสุดท้ายที่เจ้าจำต้องสงสัยผู้เป็นที่รัก เมื่อนั้นเจ้าจะต้องยอมรับการมีตัวตนของข้าอย่างแน่นอน...!!" `
+`"คุ-คุ-คุ จริงอยู่ว่าเฉพาะกระดานนี้ เจ้าเป็นฝ่ายคว้าชัยไป `
+`...ทว่า หมากที่เดินอย่างอ่อนหัดนั่นจะทำลายตัวเจ้าเองอย่างแน่นอน... `
+`...ท้ายที่สุดแล้ว เจ้าก็ไม่มีวันเอาชนะข้าได้หรอก!! `
+`อุชิโรมิยะ แบทเลอร์~~~~~~!!" `

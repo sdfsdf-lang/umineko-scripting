@@ -1,240 +1,240 @@
-`"Well then, `
-`...did you find that `
-`game enjoyable?" `
-`"...A game that one-sided goes beyond being riveting. It's boring." `
-`"*cackle*cackle* My, my, but you're as harsh as always. `
-`...Considering how proud I was to have created a development so `
-`impactful that it might satisfy even the boredom-hating Lady {f:5:Bernkastel}, this response is quite harsh." `
-`"...Well, I'll admit it was impactful. `
-`...However, it was horrible as a fair game. `
-`Unless you make the conditions a bit more even-" `
-`"...Are you saying there's no way to win? `
-`Not even for Lady {f:5:Bernkastel}? `
-`...*cackle*cackle*." `
-`".........I wonder what you mean by that, Beato." `
-`"There's no need to try and fool me. `
-`I already know. `
-`...That {i:you're no bystander}." `
+`"เอาล่ะ `
+`...เพลิดเพลินกับเกม `
+`ในครานี้หรือไม่เล่า?" `
+`"......ถ้าเป็นเกมที่ต้อนอยู่ฝ่ายเดียวขนาดนี้ มันข้ามคำว่าน่าตื่นตาตื่นใจไปเป็นน่าเบื่อแล้วล่ะ" `
+`"คุ-คุ-คุ-คุ แหมๆ ให้คะแนนแล้งน้ำใจไม่เปลี่ยนเลยนะ `
+`...อุตส่าห์ภาคภูมิใจว่าเป็นการดำเนินเรื่องอันทรงพลัง `
+`ที่คู่ควรกับท่าน{f:5:เบิร์นคัสเทล}ผู้ไม่พิสมัยความน่าเบื่อแท้ๆ แต่คำตอบกลับรุนแรงเหลือเกิน" `
+`"...เรื่องความดุเดือด ฉันยอมรับให้ก็ได้ `
+`...แต่ในฐานะเกมที่แฟร์ๆ มันแย่มากเลยนะ `
+`ถ้าเงื่อนไขไม่สูสีกันกว่านี้สักหน่อย-" `
+`"...จะบอกว่าไม่มีโอกาสชนะอย่างนั้นหรือ? `
+`แม้แต่ท่าน{f:5:เบิร์นคัสเทล}น่ะหรือ? `
+`...คุ-คุ-คุ-คุ-คุ" `
+`"...............หมายความว่ายังไงกัน เบียโตะ" `
+`"ไม่ต้องแกล้งทำไขสือหรอก `
+`ข้ารู้อยู่แล้ว `
+`...ว่า{i:เจ้าหาใช่ผู้ชมธรรมดาไม่}" `
 `"............" `
-`"Were you planning on hiding it? `
-`You're an outrageous person to come into someone else's territory from such a great distance to work against them. `
-`You came to watch from the sidelines, and probably to push strongly for my defeat. `
-`I've guessed right, haven't I...?" `
+`"คิดว่าจะปิดบังข้าได้ตลอดรอดฝั่งงั้นหรือ? `
+`เจ้าช่างเป็นคนอุกอาจนักที่ถ่อมาไกลถึงถิ่นของผู้อื่นเพื่อแทงข้างตรงข้ามกับข้า `
+`ทำทีเป็นมานั่งดูเกมของข้า แต่แท้จริงคงทุ่มวางเดิมพันไว้ที่ความพ่ายแพ้ของข้าสินะ `
+`ข้าเดาถูกใช่ไหมล่ะ...?" `
 `"......... `
-`And if so?" `
-`"...*cackle*cackle*! `
-`Truly amusing! `
-`That I should be granted a chance to fight against Lady {f:5:Bernkastel}, the strongest of witches who defeated Lady {f:5:Lambdadelta}, is truly a pleasure!!" `
-`"...Yes. `
-`I'm also pleased. `
-`I came all this way because I really wanted to see you, brimming with confidence, fall apart and lose." `
-`"What an honest person. `
-`*cackle*cackle*!! `
-`Even so, it would be a shame if the contest between me and the great Lady {f:5:Bernkastel} `
-`was resolved without at least one observer." `
+`แล้วถ้าใช่ล่ะ?" `
+`"...คุ-คุ-คุ-คุ-คุ! `
+`น่าขันสิ้นดี! `
+`การได้รับโอกาสประมือกับท่าน{f:5:เบิร์นคัสเทล} แม่มดผู้แข็งแกร่งที่สุดที่เคยขับไล่ท่าน{f:5:แลมด้าเดลต้า}มาได้ ช่างน่ายินดีเสียจริง!!" `
+`"...นั่นสินะ `
+`ฉันเองก็ยินดีเหมือนกัน `
+`ก็ฉันถ่อมาตั้งไกลเพราะอยากเห็นคนมั่นใจล้นเหลืออย่างเธอพ่ายแพ้ยับเยินน่ะสิ" `
+`"ช่างเป็นคนที่ซื่อตรงอะไรเช่นนี้ `
+`คุ-คุ-คุ-คุ!! `
+`แต่ถึงกระนั้น การดวลระหว่างข้ากับท่าน{f:5:เบิร์นคัสเทล}ผู้ยิ่งใหญ่ `
+`หากไม่มีผู้ชมแม้แต่คนเดียว มันคงน่าเสียดายแย่" `
 `"......... `
-`...You called her here, didn't you. `
-`That kid." `
-`"Hohohohohoh! `
-`I found you, I've finally found you, {f:5:Bernkastel}!!" `
-`"......How are you, Lambda? `
-`Looks like you've got lots of spare time too. `
-`I wonder if it's fate that the pair who hates boredom should run into each other again..." `
-`"Stupid kid. `
-`Can't you see you only won against me because of a little luck and a problem of compatibility? `
-`After that, you became such a brag, and now you're even picking a fight with {f:5:Beatrice}? Shouldn't you learn your place?" `
-`"*giggle* {f:5:Beatrice} is strong. `
-`And she's even more brutal than I am. `
-`Just a bit!" `
-`"And by the way, don't go shortening people's names without their permission!" `
-`"......You're dumb too, Beato. `
-`If this kid's in your game, she'll make a mess of everything." `
-`"I certainly didn't just bring Lady {f:5:Lambdadelta} here to watch from the sidelines. `
-`After informing me that you were betting against me, she said that she would bet against you." `
-`"............You're still holding a grudge, aren't you." `
-`"Hohohohoh!! `
-`Because I'm the strongest witch in the universe. `
-`But I lost to you, which means I'm not the strongest! `
-`So any enemy of yours is my ally!!" `
-`"*cackle*cackle*! `
-`And there you have it. `
-`With the great Lady {f:5:Bernkastel} as our opponent, this may not even count as a handicap, but it should make for good entertainment." `
-`"......Do as you like. `
-`...Now that I've been exposed, allow me to get serious." `
-`"That would be well. `
-`"Going easy" has never been written in my dictionary. `
-`*cackle*cackle*cackle*cackle*cackle*! `
-`Lady {f:5:Lambdadelta}, let us enjoy our precious time together." `
-`"Yeah, I'll be counting on you, Lady {f:5:Beatrice}! `
-`I've been betrayed pretty bad by her too. `
-`Until the two of us smash her up and pay her back double, I won't be able to rest!!" `
-`"......I'll be counting on you, Lambda. `
-`And you, Beato. `
-`...No matter what we fight over, this will be a very significant battle for us all." `
-`"That's right. `
-`Of course, I don't plan on losing, but we've got a goal beyond who wins and who loses." `
-`"After all, we hate boredom." `
-`The three witches giggled, cackled, and guffawed. `
-`"...That's right. `
-`I should thank you, Beato. `
-`It looks like I'll finally be able to escape my boredom. `
-`Do your best to entertain me. `
-`Along with {f:5:Lambdadelta}." `
-`"Leave it to me. `
-`*cackle*cackle*...!!" `
-`"If we're decided, Beato, then let's start a strategy meeting right now! `
-`I know all of this girl's weak points, and I'll teach you all of them!" `
-`"And yet, Lady {f:5:Lambdadelta}, you were defeated by her, *cackle*cackle*...!" `
-`"Urrrrrrrrgggh, I won't tell you, I won't tell you! `
-`Tsun!" `
-`"*cackle*cackle* Hahhahahahahahaha! `
-`...She's never boring, that Lady {f:5:Lambdadelta}." `
-`"......Isn't she? `
-`Take care of her. `
-`She gets lonely easily." `
-`"I see. `
-`So she's one of "those" that are popular these days. `
-`*cackle* As expected from Lady {f:5:Lambdadelta}. `
-`Quite cutting edge. `
-`*cackle*cackle*cackle*cackle*." `
-`"Go already. `
-`That kid's waiting for you to chase after her." `
-`"...Then, if you'll excuse me. `
-`See you next game. `
-`*cackle*cackle*cackle*cackle*cackle*!" `
-`...I'm sorry. `
-`That troublesome one came, but don't mind it. `
-`More importantly, `
-`......things sure got ugly. `
-`I thought I experienced a very tragic end in Lambda's game, `
-`......but this one is...exceptionally horrible. `
-`...I can't say I don't understand why you're hugging your knees and closing up your heart. `
-`If you meet a fate like that a few more times, `
-`it'll take a lot less than a hundred years to kill your heart. `
-`...Beato saw through me, so I'll confess. `
-`You are now just like I was in the past, when I was imprisoned inside Lambda's world. `
-`Shut inside a labyrinth of cruel fate, tormented by a witch, in a manner of speaking. `
-`...I am a witch who was born from there. `
-`...So maybe I'm like an older sister to you. `
-`So I decided that I'd lend you my power. `
-`However, `
-`......even compared to my fate, `
-`...yours is...truly brutal. `
-`Not only do I sympathize with you, I'm almost brought to tears by your tragic fate. `
-`But please, don't lose heart. `
-`Please don't submit to Beato, no matter what. `
-`Certainly, that child's game is quite unfair. `
-`I've only been allowed a glimpse of the game board, `
-`but the unfair and clever devices set up on the stage are so disgusting...that I imagine they far surpass those on {f:5:Lambdadelta}'s game board. `
-`And what's even more frightening...is that when that kid moves a piece, she doesn't always make the best possible move. `
-`This is where she's very different from Lambda. `
-`Lambda always uses an overpowering number of pieces to make the best possible move in order to win. `
-`But Beato sometimes intentionally goes easy on her opponent when she moves her pieces. `
-`Since, when we're in trouble, we try to seek out our opponent's strategy by looking at their moves, `
-`this creates a very formidable amount of noise in our information. `
-`That might cause a troublesome amount of disorder. `
-`...However, as in chess, `
-`though a player might be able to create some noise for their opponent with a useless move, they'll still miss out on the more valuable move they avoided. `
-`In other words, it's not like your opportunities to take advantage of this are zero. `
-`Although you may not be able to believe it, that analogy holds true for this game as well. `
-`...Even though those developments looked so overpowering, `
-`...there actually was a weak point. `
-`A weak point that almost looks like she wanted you to take advantage of it. `
-`...Though, I don't know if it's a trap or if she's testing us. `
-`Anyway, don't surrender. `
-`Don't stop thinking. `
-`Don't deny any possibility. `
-`As long as you continue to hold the will to fight, Beato will not win. `
-`What's the most important element in defense during a witch's battle? `
-`Rather than trying to win, try not to lose. `
-`...If accepting her means your defeat, then you definitely mustn't accept her. `
-`...Making you accept witches. `
-`There is no longer any doubt that this is one of {f:5:Beatrice}'s victory conditions. `
-`Now that I have announced that I'm your ally, I too will make as great an effort as possible to lend you my power. `
-`Make an effort yourself as well. `
-`If you're still hugging your knees, quickly stand back up. `
-`......Umm, in times like this, what did I use to say again? `
-`......Umm, uh, `
-`......g- `
-`go for it, `
-`yea~h. `
-`Meep, `
-`nipah~{p:0:☆} `
-`......It's so embarrassing, doing this. `
-`...I've done this much for you, so quickly stand back up. `
-`"...Ah, there you are. `
-`I wonder where Bern shrank off to? `
-`*giggle* Could she be any more lame?" `
-`Even so. `
-`Just like usual, the pieces Bern chooses are pretty shabby. `
-`It's the same with chess, right? `
-`If all of your pieces were pawns, you'd have zero chance to win, right? `
-`If all of your pieces were rooks and bishops, you definitely wouldn't lose. `
-`...W-Well, last time, right when I felt just a little pity and said she could start with her pieces anywhere she wanted, `
-`that idiot Bern, without taking notice of my compassion, started with all of her pawns on my side of the board!! `
-`What's up with that? That wasn't a loss or anything!! `
-`Aaah, just remembering it makes me queasy. `
-`Because of that, I won't be able to rest until I see Bern's speechless face. `
-`And since you, Bern's piece, fucked up so bad, I'm feeling just great! `
-`Plus, she may not look it, but that girl really hates to lose, `
-`so I'll bet she's off somewhere grinding her teeth and crying her eyes out right now. `
-`How totally lame, *giggle*, hoohohohohohohohoh! `
-`C'mon, laugh with me, ohohohohoh! `
-`......Wait a sec. `
-`Are you still hugging your knees? `
-`You're already like this just because Beato got a little serious? `
-`Could you be any more pathetic? `
-`You're so pathetic, I'll help you just a little bit. `
-`I, the great Lady {f:5:Lambdadelta}, the Witch of Certainty and the strongest in the universe, `
-`will associate myself just a tiny bit with you and your hopeless chances at winning. `
-`You should thank me. `
-`You know, {f:5:Beatrice} may really be a cruel and powerful witch, but she's no match for me. `
-`Why? `
-`Because she's soft. `
-`Though she'll set up the board in a way that'll let her win with just a few more moves, she'll intentionally avoid cornering you. `
-`She'll do things like take worthless pieces and place excess pieces on the board to make things more one-sided. `
-`Simply put, she's got the bad habit of playing around as soon as she thinks she's won. `
-`Almost all the various attacks that hurt you and Bern...... `
-`look like utter waste and overkill to me. `
-`...In other words, she's got a weakness, and you've got a chance. `
-`See? `
-`She isn't an opponent to be afraid of, right? `
-`She sometimes mistakes her means for her ends. `
-`And she has too much dark fun. `
-`Sometimes, that even ends up creating and exposing her own weak points. `
-`For a super-powerful witch like me, it's hard to understand why she's able to act so tough. `
-`Why she lowers her own chances of winning. `
-`......But, well. `
-`Because of that, a witch like Bern, who likes to thoroughly read her opponent, has a really bad affinity with her. `
-`Because reading her doesn't work. `
-`...Maybe it's really easy for Bern to read and handle a straightforward and honest type like me. `
-`Annoyingly enough! `
-`...Well, still, a super firepower type like me can flat out beat up a light, wide-range barrage type like {f:5:Beatrice}, `
-`so it's kinda like rock-paper-scissors. `
-`If I'm paper, Beato is rock. `
-`Which means Bern is scissors. `
-`Well, maybe that doesn't matter. `
-`Even though my paper loses to Bern's scissors, `
-`if I was a sheet of super-paper, which is way more awesome than normal paper, I could beat even scissors, right?! `
-`Bascially, I, Lady {f:5:Lambdadelta}, `
-`am {ruby:a moron:super-paper}! `
-`Hohohohoh! `
-`It looks like you've regained a bit of your color. `
-`That Beato, she's having fun torturing some piece called Rosa. `
-`At a glance, you'd think she has really nasty tastes, right? `
-`Wrong. `
-`...She's just killing time, hoping that you'll stand back up and return. `
-`It's a move to fire up your righteous indignation by intentionally doing something detestable. `
-`Ah man, I hate kids like that! `
-`Anyway, I'll head on back. `
-`Ah! `
-`Don't tell anyone about me helping you out just a little bit! `
-`I mean, it's not like I helped you because I wanted to save you, okay?! `
-`I, the strongest witch in the universe, had my throne stolen away when I lost to Bern! `
-`So I've gotta take that throne back from her, `
-`but if she loses to Beato here, then it's Beato who'll get the position of strongest next, right?! `
-`...Well, it's not like I'm complaining. It'd be easier to steal the throne back from Beato, but then I wouldn't be satisfied, you see?! `
-`I will defeat Bern! `
-`And I'll take back my position as the strongest! `
-`It's not like I'm really helping you, okay?! `
-`I won't forgive you if you make Bern cry! `
+`...เธอเรียกมาสินะ `
+`เด็กคนนั้นน่ะ" `
+`"โฮะๆๆๆๆ! `
+`เจอตัวแล้ว ในที่สุดก็เจอจนได้นะ {f:5:เบิร์นคัสเทล}!!" `
+`"............สบายดีไหม แลมด้า `
+`เธอก็ว่างพอกันสินะ `
+`...คนที่ไม่ชอบความน่าเบื่อเหมือนกันต้องกลับมาเจอกันอีก นี่คงเป็นโชคชะตาล่ะมั้ง...?" `
+`"เด็กโง่เอ๊ย `
+`ทำไมถึงไม่รู้ตัวนะว่าที่ชนะฉันได้ มันก็แค่เรื่องโชคกับดวงเข้าทางนิดหน่อยเท่านั้นเอง? `
+`พอชนะเข้าหน่อยก็เหลิง ถึงขนาดริอาจมาท้าตีท้าต่อยกับ{f:5:เบียทริเช่}เนี่ย ไม่เจียมตัวเอาซะเลยนะ?" `
+`"คิกคิก {f:5:เบียทริเช่}น่ะเก่งกาจจะตายไป `
+`แถมยังโหดเหี้ยมกว่าฉันอีกนะ `
+`แค่นิดเดียวล่ะนะ!" `
+`"แล้วก็นะ อย่ามาย่อชื่อคนอื่นว่าแลมด้าตามใจชอบสิยะ-!" `
+`".........เบียโตะก็โง่เหมือนกัน `
+`ถ้าเด็กคนนี้เข้ามาวุ่นวายล่ะก็ ถึงจะเป็นเกมของเธอ มันก็พังเละเทะไม่เป็นท่าแน่" `
+`"ข้าไม่ได้เชิญท่าน{f:5:แลมด้าเดลต้า}มาเพื่อเป็นเพียงผู้ชมข้างสนามหรอกนะ `
+`พอข้าบอกว่าเจ้าแทงข้างตรงข้ามกับข้า ท่านก็ตรัสว่าจะแทงข้างตรงข้ามกับเจ้ายังไงล่ะ" `
+`".....................เธอนี่ยังฝังใจไม่เลิกเลยนะ" `
+`"โฮะๆๆๆ!! `
+`ก็ฉันเป็นแม่มดที่แข็งแกร่งที่สุดในจักรวาลนี่นา `
+`แต่ดันแพ้ให้เธอ มันก็แปลว่าฉันไม่ใช่คนที่แกร่งที่สุดน่ะสิ! `
+`เพราะงั้นไม่ว่าใครที่เป็นศัตรูกับเธอ ฉันก็จะไปเข้าข้างหมดนั่นแหละย่ะ-!!" `
+`"คุ-คุ-คุ-คุ! `
+`ก็อย่างที่ว่านั่นแหละ `
+`หากคู่ต่อสู้คือท่าน{f:5:เบิร์นคัสเทล}ผู้ยิ่งใหญ่ เพียงแค่นี้คงไม่นับเป็นแต้มต่อด้วยซ้ำ แต่ก็เหมาะจะเป็นมหรสพดีมิใช่หรือ" `
+`"............ตามใจเถอะ `
+`...ในเมื่อความแตกแล้ว ฉันก็ขอเอาจริงบ้างละกัน" `
+`"เช่นนั้นก็ดี `
+`"เดิมทีในพจนานุกรมของข้าก็ไม่มีคำว่าออมมืออยู่แล้ว `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ! `
+`ท่าน{f:5:แลมด้าเดลต้า} เรามารื่นรมย์กับสายสัมพันธ์อันล้ำค่าในครานี้กันเถิด" `
+`"อื้อ ทางนี้ก็ฝากตัวด้วยนะ ท่าน{f:5:เบียทริเช่}! `
+`ยัยนี่เคยทำฉันเจ็บแสบมานักต่อนักแล้ว `
+`ถ้าเราสองคนไม่ร่วมมือกันขยี้ให้จมดินแล้วเอาคืนเป็นสองเท่า ฉันไม่ยอมหายแค้นหรอกนะย่ะ!!" `
+`"............ทางนี้ก็ฝากตัวด้วยนะ แลมด้า `
+`และเธอก็ด้วย เบียโตะ `
+`...ไม่ว่าผลแพ้ชนะจะออกมาเป็นแบบไหน นี่ก็จะเป็นการต่อสู้ที่มีความหมายสำหรับพวกเราอย่างแน่นอน" `
+`"นั่นสินะ `
+`แน่นอนว่าฉันไม่คิดจะแพ้หรอก แต่สำหรับพวกเราแล้ว มันมีความหมายยิ่งกว่าเรื่องแพ้ชนะเสียอีก" `
+`"ก็พวกเราไม่พิสมัยความน่าเบื่อนี่นะ" `
+`แม่มดทั้งสามหัวเราะ บ้างก็คิกคัก บ้างก็ร่าเริง บ้างก็หัวเราะลั่น `
+`"...ถูกต้องแล้วล่ะ `
+`ขอบใจนะ เบียโตะ `
+`ดูท่าฉันจะหนีพ้นจากความน่าเบื่อได้เสียที `
+`ทำให้ฉันเพลิดเพลินให้เต็มที่ล่ะ `
+`ร่วมมือกับ{f:5:แลมด้าเดลต้า}สองคนนั่นแหละ" `
+`"ปล่อยให้เป็นหน้าที่ของข้าเถอะ `
+`คุ-คุ-คุ-คุ-คุ...!!" `
+`"ในเมื่อตกลงกันตามนี้แล้วล่ะก็ เบียโตะ รีบมาเปิดประชุมวางแผนกันเดี๋ยวนี้เลย! `
+`ฉันรู้จุดอ่อนของยัยเด็กนั่นหมดทุกซอกทุกมุม จะถ่ายทอดให้หมดเปลือกเลย!" `
+`"ถึงกระนั้น ท่าน{f:5:แลมด้าเดลต้า}ก็ยังปราชัยให้แก่นางอยู่ดีมิใช่หรือ คุ-คุ-คุ-คุ...!" `
+`"โธ่ ไม่บอกให้แล้ว ไม่บอกให้แล้วด้วย! `
+`เชิดใส่ซะเลย!" `
+`"คุ-คุ-คุ ฮะฮ่าฮ่าฮ่าฮ่าฮ่า! `
+`...ช่างเป็นคนที่ไม่ทำให้เบื่อเลยจริงๆ นะ ท่าน{f:5:แลมด้าเดลต้า}เนี่ย" `
+`"............ใช่ไหมล่ะ? `
+`ฝากดูแลด้วยนะ `
+`เห็นแบบนั้นแต่ขี้เหงาจะตายไป" `
+`"อย่างนี้นี่เอง `
+`ประเภทที่เขากำลังฮิตกันช่วงนี้สินะ `
+`คุ-คุ-คุ สมกับเป็นท่าน{f:5:แลมด้าเดลต้า} `
+`นำสมัยเสียจริง `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ" `
+`"รีบไปได้แล้วไป `
+`เด็กคนนั้นน่ะ กำลังรอให้เธอวิ่งตามไปอยู่นะ" `
+`"...ถ้าเช่นนั้น ข้าขอตัวก่อน `
+`แล้วพบกันในเกมหน้านะ `
+`คุ-คุ-คุ-คุ-คุ!" `
+`...ขอโทษด้วยนะ `
+`ตัวปัญหามันโผล่มาน่ะ แต่ไม่ต้องไปใส่ใจหรอก `
+`ยิ่งไปกว่านั้น `
+`......กลายเป็นเรื่องเลวร้ายเข้าจนได้สินะ `
+`ฉันเองก็คิดว่าเคยผ่านจุดจบอันน่าเวทนามาโชกโชนในเกมกับแลมด้าแล้วแท้ๆ `
+`......แต่ครั้งนี้น่ะ...โหดร้ายกินขาดเลยล่ะ `
+`...ฉันก็ไม่ใช่ไม่เข้าใจความรู้สึกที่เธอต้องนั่งกอดเข่าและปิดกั้นหัวใจหรอกนะ `
+`ถ้าต้องเจอจุดจบแบบนี้เข้าอีกซ้ำๆ `
+`หัวใจคงถูกฆ่าตายก่อนจะครบหนึ่งร้อยปีเสียอีก `
+`...ในเมื่อถูกเบียโตะมองออกแล้ว ฉันจะยอมสารภาพก็ได้ `
+`เธอในตอนนี้ เหมือนกับฉันในอดีตตอนที่ถูกขังอยู่ในโลกของแลมด้าไม่มีผิด `
+`ถูกขังไว้ในเขาวงกตแห่งโชคชะตาอันโหดร้าย และถูกแม่มดทรมานเล่นตามใจชอบ `
+`...ฉันคือแม่มดที่ถือกำเนิดขึ้นมาจากที่นั่น `
+`......ดังนั้น จะมองว่าฉันเป็นพี่สาวของเธอก็คงได้ละมั้ง `
+`ฉันถึงได้ตัดสินใจว่าจะมอบพลังช่วยเหลือเธอไงล่ะ `
+`ทว่า `
+`............แม้จะเทียบกับชะตากรรมของฉันแล้วก็ตาม `
+`...ชะตากรรมของเธอนั้น...ช่างโหดร้ายเหลือเกิน `
+`อย่าว่าแต่ความเห็นอกเห็นใจเลย ชะตากรรมอันน่าเวทนานี้แทบจะบีบน้ำตาออกมาด้วยซ้ำ `
+`แต่ว่า ได้โปรดอย่าย่อท้อเลยนะ `
+`อย่าได้ยอมจำนนต่อเบียโตะเป็นอันขาด `
+`จริงอยู่ที่เกมของเด็กคนนั้นมันช่างต่ำช้าเหลือเกิน `
+`ฉันได้เห็นกระดานเกมเพียงแค่แวบเดียวเท่านั้น แต่กลไกบนเวทีนั้นทั้งต่ำช้าและเจ้าเล่ห์ `
+`ความน่ารังเกียจของกลไกบนเวทีนั่น คงจะเหนือกว่ากระดานเกมของ{f:5:แลมด้าเดลต้า}ไปไกลโขเลยล่ะ `
+`แถมสิ่งที่น่าสะพรึงกลัวยิ่งกว่า...คือเวลาเด็กคนนั้นเดินหมาก เธอไม่ได้เดินตาที่ดีที่สุดเสมอไป `
+`ตรงจุดนี้นี่แหละที่ต่างจากแลมด้าอย่างมาก `
+`แลมด้าจะเดินหมากด้วยตาที่ดีที่สุดเสมอเพื่อเอาชนะ ด้วยจำนวนหมากที่ท่วมท้น `
+`แต่เบียโตะ บางครั้งกลับจงใจออมมือเวลาเดินหมาก `
+`สำหรับพวกเราที่กำลังลำบากและพยายามจะอ่านแผนการจากตาเดินของอีกฝ่าย `
+`นี่ถือเป็นสัญญาณรบกวนข้อมูลที่รับมือได้ยากเย็นยิ่งนัก `
+`มันอาจกลายเป็นการปั่นป่วนที่ชวนปวดหัวได้เลยล่ะ `
+`...ทว่า หากเปรียบกับหมากรุก `
+`แม้การเดินตาไร้ประโยชน์จะสร้างสัญญาณรบกวนให้อีกฝ่ายได้ แต่ก็ปฏิเสธไม่ได้ว่าตัวเองต้องเสียตาเดินอันล้ำค่าไปหนึ่งตาเช่นกัน `
+`พูดอีกอย่างก็คือ ช่องให้ฉวยโอกาสมันไม่ได้เป็นศูนย์เสียทีเดียว `
+`เธออาจจะไม่อยากเชื่อ แต่ในเกมคราวนี้ก็เป็นเช่นนั้นเหมือนกัน `
+`......ทั้งที่รูปเกมดูเหนือกว่าอย่างท่วมท้นขนาดนั้น `
+`...แต่ความจริงแล้วมีช่องโหว่อยู่ `
+`มีช่องโหว่ราวกับจงใจอยากให้ฉวยโอกาส `
+`......ถึงจะไม่รู้ว่านั่นเป็นกับดัก หรือกำลังลองเชิงฝั่งนี้อยู่ก็เถอะ `
+`ยังไงก็ตาม อย่ายอมจำนนเด็ดขาด `
+`อย่าหยุดคิด `
+`อย่าปฏิเสธทุกความเป็นไปได้ `
+`ตราบใดที่เธอยังคงเจตจำนงที่จะต่อสู้ต่อไป เบียโตะก็ไม่มีวันชนะ `
+`ในการต่อสู้ของแม่มด การตั้งรับคือหัวใจสำคัญนะรู้ไหม? `
+`แทนที่จะพยายามเอาชนะ จงทำให้ตัวเองไม่แพ้เสียก่อน `
+`...ถ้ายอมรับแล้วเท่ากับแพ้ ก็ห้ามยอมรับโดยเด็ดขาด `
+`......การทำให้เธอยอมรับแม่มด `
+`สิ่งนี้เป็นหนึ่งในเงื่อนไขชัยชนะของ{f:5:เบียทริเช่}อย่างไม่ต้องสงสัยอีกต่อไปแล้ว `
+`ในเมื่อฉันประกาศตัวว่าเป็นพวกพ้องของเธอแล้ว ฉันก็จะพยายามมอบพลังช่วยเหลือให้ได้มากที่สุดเท่าที่จะทำได้ `
+`เธอเองก็พยายามเข้าด้วยล่ะ `
+`ถ้ายังกอดเข่าอยู่ล่ะก็ รีบลุกขึ้นมาได้แล้ว `
+`......เอ่อ เวลาแบบนี้ เขาพูดกันว่ายังไงนะ `
+`.........เอ่อ คือว่า `
+`.........ส- `
+`...สู้ๆ `
+`นะ~ `
+`มิ- `
+`นิปา~{p:0:☆} `
+`............น่าอายชะมัด อะไรแบบนี้ `
+`......ฉันอุตส่าห์ยอมทำถึงขนาดนี้แล้ว ก็รีบลุกขึ้นมาให้ไวเลยนะ `
+`"...อยู่นี่เอง `
+`เบิร์นงอนหนีไปไหนแล้วล่ะเนี่ย? `
+`คิกคิก น่าสมเพชจนทนดูไม่ได้เลยจริงๆ" `
+`ว่าแต่ว่านะ `
+`หมากที่เบิร์นเลือกเนี่ย กระจอกไม่เปลี่ยนเลยน้า `
+`หมากรุกเองก็เหมือนกันใช่ไหมล่ะ? `
+`ถ้าหมากทั้งหมดเป็นเบี้ย โอกาสชนะก็เป็นศูนย์ไม่ใช่เหรอ? `
+`ถ้าหมากทั้งหมดเป็นรูคกับบิชอป ยังไงก็ไม่มีทางแพ้หรอกย่ะ `
+`...ก-ก็นะ คราวก่อนฉันอุตส่าห์นึกสมเพชขึ้นมานิดหน่อย เลยบอกไปว่าอยากจะเริ่มเดินหมากจากตรงไหนก็ได้แท้ๆ `
+`ยัยบื้อเบิร์นกลับไม่ดูตาม้าตาเรือถึงความเมตตาของฉัน ดันเริ่มด้วยการเอาเบี้ยในมือทั้งห-ม-ดบุกเข้าแดนฝั่งฉันตั้งแต่แรกเนี่ยสิ!! `
+`อะไรของยัยนั่นกันฮะ แบบนั้นไม่ได้เรียกว่าแพ้สักนิดเลยนะยะ!! `
+`อา แค่นึกถึงขึ้นมาก็หงุดหงิดจะแย่แล้ว `
+`ด้วยเหตุนั้น ถ้าฉันคนนี้ไม่ได้เห็นหน้าเบิร์นตอนจนมุมจนเถียงไม่ออกล่ะก็ อารมณ์มันไม่ยอมสงบลงหรอกนะ `
+`เพราะงั้น ในเมื่อแกที่เป็นหมากของเบิร์นมีสภาพดูไม่จืดขนาดนั้น ฉันก็เลยอารมณ์ดีสุดๆ ไปเลยไงล่ะ! `
+`แถมยัยเด็กนั่นเห็นแบบนั้นก็เกลียดความพ่ายแพ้เป็นบ้า `
+`ป่านนี้คงจะไปแอบกัดฟันกรอดๆ ร้องไห้น้ำตาพรากอยู่แถวไหนสักแห่งแน่ๆ เลยล่ะ `
+`น่าสมเพชจริงๆ เล้ย คิกคิก โฮะๆๆๆๆๆ! `
+`นี่ หัวเราะด้วยกันสิยะ โอะโฮะๆๆๆๆ! `
+`......เดี๋ยวก่อนสิ `
+`แกยังนั่งกอดเข่าอยู่อีกเหรอ? `
+`โดนเบียโตะเอาจริงใส่นิดหน่อย ก็ลงไปกองสภาพนั้นแล้วเรอะ? `
+`น่าสมเพชจนทนดูไม่ได้จริงๆ `
+`เพราะน่าสมเพชเกินไป ฉันจะยอมช่วยสักนิดนึงก็ได้ย่ะ `
+`ท่าน{f:5:แลมด้าเดลต้า}ผู้ยิ่งใหญ่ แม่มดแห่งความแน่นอนผู้แข็งแกร่งที่สุดในเอกภพคนนี้ `
+`จะช่วยดึงอัตราการชนะอันสิ้นหวังของแก ให้เข้าใกล้ความแน่นอนขึ้นมาอีกสักจึ๋งนึงก็แล้วกัน `
+`ซาบซึ้งไว้ซะสิ `
+`จะบอกให้เอามั้ย {f:5:เบียทริเช่}น่ะ จริงอยู่ที่อาจจะเป็นแม่มดที่โหดเหี้ยมและทรงพลัง แต่ก็ไม่ใช่คู่มือของฉันคนนี้หรอกนะ `
+`ทำไมงั้นเหรอ? `
+`ก็เพราะยัยนั่นมันอ่อนหัดยังไงล่ะ `
+`ยัยเด็กนั่นน่ะชอบสร้างสถานการณ์ที่เดินอีกแค่ไม่กี่ตาก็เช็คเมตได้แท้ๆ แต่กลับจงใจไม่ปิดฉาก `
+`ชอบทำเรื่องอย่างกินหมากไร้สาระ หรือวางหมากที่ไม่จำเป็นเพื่อทำให้กระดานมันขาดลอยยิ่งขึ้น `
+`พูดง่ายๆ ก็คือ พอเริ่มเห็นแววว่าจะชนะ ก็มีนิสัยเสียชอบเล่นไปเรื่อยยังไงล่ะ `
+`ตารุกสารพัดที่ทำให้แกกับเบิร์นต้องทรมานเกือบทั้งหมดนั่นน่ะ...... `
+`ถ้ามองจากมุมฉัน มันก็แค่การกระทำเกินเหตุที่เปล่าประโยชน์สิ้นดี `
+`...พูดอีกอย่างก็คือ นั่นน่ะเป็นทั้งช่องโหว่ แล้วก็เป็นโอกาสของแกด้วยยังไงล่ะ `
+`เห็นมั้ยล่ะ? `
+`ไม่ใช่คู่ต่อสู้ที่คู่ควรให้ต้องกลัวเลยสักนิดใช่มั้ยล่ะ? `
+`ยัยนั่นบางครั้งก็สับสนระหว่างวิธีการกับเป้าหมาย `
+`แถมยังเล่นพิเรนทร์มากเกินไปด้วย `
+`ผลลัพธ์คือกลายเป็นการสร้างจุดอ่อนและเปิดช่องให้เห็นซะเอง `
+`เมื่อมองจากมุมของแม่มดที่แข็งแกร่งที่สุดอย่างฉันล่ะก็ ไม่เข้าใจเลยว่าทำไมถึงต้องทำเป็นใจเย็นขนาดนั้น `
+`ทั้งที่ทำให้โอกาสชนะของตัวเองลดลงแท้ๆ `
+`......แต่ก็เอาเถอะ `
+`เพราะเหตุนั้น สำหรับแม่มดประเภทที่ชอบอ่านทางคู่ต่อสู้เพื่อหลบหลีกอย่างเบิร์น ถึงได้แพ้ทางยัยนั่นอย่างที่สุดยังไงล่ะ `
+`เพราะการอ่านทางมันใช้ไม่ได้ผล `
+`...สำหรับเบิร์นแล้ว พวกที่ซื่อตรงเปิดเผยอย่างฉัน คงจะอ่านง่ายแล้วก็รับมือง่ายกว่าล่ะมั้งนะ `
+`น่าหงุดหงิดชะมัด! `
+`...แต่ก็นะ สายพลังทำลายล้างมหาศาลอย่างฉันเนี่ย สามารถบดขยี้สายยิงสาดเบาๆ วงกว้างอย่าง{f:5:เบียทริเช่}จากด้านหน้าตรงๆ ได้เลย `
+`ก็เหมือนกับการเป่ายิ้งฉุบที่แพ้ทางกันนั่นแหละมั้ง `
+`ถ้าฉันเป็นกระดาษ เบียโตะก็คือค้อน `
+`ส่วนเบิร์นก็คือกรรไกรยังไงล่ะ `
+`ก็นะ ช่างมันเถอะ `
+`ถึงกระดาษของฉันจะแพ้กรรไกรของเบิร์นก็จริง `
+`แต่ถ้าเป็นซูเปอร์กระดาษที่สุดยอดยิ่งกว่ากระดาษทั่วไปล่ะก็ ชนะได้แม้กระทั่งกรรไกรเลยไม่ใช่เหรอ?! `
+`กล่าวคือ ตัวท่าน{f:5:แลมด้าเดลต้า}ผู้นี้เนี่ย `
+`ก็คือ{ruby:คนบ้า:ซูเปอร์กระดาษ}ยังไงล่ะ! `
+`โฮ่ะโฮ่ะโฮ่ะโฮ่ะ! `
+`ดูเหมือนว่าสีหน้าจะเริ่มมีเลือดฝาดกลับมาบ้างแล้วสินะ `
+`ยัยเบียโตะนั่น กำลังทรมานหมากที่ชื่อโรซ่าเล่นอย่างสนุกสนานเลยล่ะ `
+`มองเผินๆ คงคิดว่าเป็นยัยรสนิยมแย่จริงๆ ใช่ไหมล่ะ? `
+`ไม่ใช่หรอกนะ `
+`......ยัยนั่นแค่ฆ่าเวลารอ โดยหวังว่าเธอจะลุกขึ้นยืนแล้วกลับมาได้อีกครั้งต่างหาก `
+`เป็นแผนจงใจทำเรื่องน่ารังเกียจ เพื่อปลุกความโกรธแค้นอันชอบธรรมของเธอออกมายังไงล่ะ `
+`อา ไม่ชอบเลยจริงๆ เด็กแบบนั้นน่ะ! `
+`งั้นฉันกลับล่ะนะ `
+`อ๊ะ! `
+`เรื่องที่ฉันช่วยเธอแค่นิดหน่อยนั่น ห้ามบอกใครเด็ดขาดนะ! `
+`ไม่ใช่ว่าฉันอยากช่วยเธอถึงได้ยื่นมือเข้าช่วยหรอกนะจะบอกให้?! `
+`ฉันผู้เป็นแม่มดที่แข็งแกร่งที่สุดในจักรวาล ดันแพ้ให้เบิร์นจนโดนแย่งบัลลังก์ของผู้ที่แข็งแกร่งที่สุดไปแท้ๆ! `
+`เพราะงั้นฉันเลยต้องชิงบัลลังก์นั้นกลับมาจากเบิร์นให้ได้ `
+`แต่ถ้าเบิร์นมาแพ้ให้เบียโตะตรงนี้ บัลลังก์ของผู้ที่แข็งแกร่งที่สุดคราวนี้ก็จะตกไปเป็นของเบียโตะแทนไม่ใช่รึไงกัน?! `
+`...ก็นะ ที่จริงการชิงคืนมาจากเบียโตะมันง่ายกว่าก็ดีอยู่หรอก แต่ถ้าเป็นแบบนั้นฉันก็ยอมรับไม่ได้น่ะสิ เข้าใจไหม?! `
+`คนที่เอาชนะเบิร์นต้องเป็นฉัน! `
+`แล้วฉันก็จะชิงตำแหน่งผู้ที่แข็งแกร่งที่สุดกลับคืนมาด้วย! `
+`ไม่ได้ตั้งใจจะช่วยเธอจริงๆ สักหน่อย เข้าใจนะ?! `
+`ถ้าทำเบิร์นร้องไห้ล่ะก็ ฉันไม่ยกโทษให้แน่เลยคอยดู๊-! `

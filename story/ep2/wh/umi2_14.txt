@@ -1,881 +1,881 @@
-`"Doctor Nanjo and Kumasawa-san were?! `
-`What on earth are you talking about?!" `
-`"Aaah, Shannon! `
-`Thank goodness you're safe...! `
-`If something had happened to you, I...!" `
-`"...George-sama, `
-`...uuuuu......" `
-`"George-kun, be quiet for a second! `
-`A murder occurred before your very eyes, right?! `
-`Did you see the culprit?! `
-`Or not?!!" `
-`"...Th-That is, umm, `
-`...how should I explain...?! `
-`G-Genji-san." `
-`"......Even we cannot adequately explain what happened in front of us." `
-`"It certainly, umm, ...happened right before our eyes! `
-`{i:It} was right in front of my eyes! `
-`However, `
-`...it was, umm, `
-`......what was it...? `
-`Even I don't understand!" `
-`"What are you saying?! `
-`You couldn't have met anyone except the witch, {f:5:Beatrice}, whose location has been unknown since yesterday, `
-`or Kanon-kun, who's gone missing! `
-`Was it a man or a woman?! `
-`You should be able to tell me at least that much, right?!" `
-`"Aunt Rosa, calm down a bit...! `
-`Anyone would be confused if two people were taken out right in front of them! `
-`Gohda-san, Genji-san, `
-`there's no need to rush. `
-`Tell us what happened, one thing at a time." `
-`"......As to that, ...how should I say it..." `
+`"หมอนันโจกับคุมาซาวะซังเนี่ยนะ?! `
+`มันหมายความว่ายังไงกันแน่คะ?!" `
+`"อา ชาน่อน! `
+`ปลอดภัยดีก็โล่งอกแล้ว...! `
+`ถ้าเธอเป็นอะไรไปล่ะก็ ผมคง...!" `
+`"...ท่านจอร์จ... `
+`...ฮึก ฮือออ......" `
+`"จอร์จคุง เงียบสักเดี๋ยวสิ! `
+`มีการฆาตกรรมเกิดขึ้นต่อหน้าต่อตาพวกเธอใช่ไหม?! `
+`เห็นคนร้ายหรือเปล่า! `
+`หรือไม่เห็นกันแน่!!" `
+`"ค...คือว่าเรื่องนั้น แบบว่า `
+`...จะอธิบายยังไงดีล่ะครับ...! `
+`ค-คุณเก็นจิ" `
+`"............แม้แต่พวกเรา ก็ไม่อาจอธิบายสิ่งที่เห็นได้ดีพอขอรับ" `
+`"แน่นอนครับ แบบว่า...เรื่องนั้นเกิดขึ้นต่อหน้าต่อตาพวกเราจริง ๆ! `
+`มี{i:ตัวอะไรบางอย่าง}อยู่ตรงหน้าผมจริง ๆ! `
+`แต่ว่า `
+`...สิ่งนั้นน่ะ แบบว่า `
+`.........มันคืออะไรกันแน่ล่ะนั่น... `
+`แม้แต่ผมก็ยังไม่เข้าใจเลยครับ!" `
+`"พูดเรื่องอะไรกัน?! `
+`คนที่พวกเธอได้พบ ไม่แม่มด{f:5:เบียทริเช่}ที่หายสาบสูญไปตั้งแต่เมื่อคืนวาน `
+`ก็ต้องเป็นคาน่อนคุงที่หายตัวไป มีแค่สองคนนี้เท่านั้นแหละ! `
+`ผู้ชายหรือผู้หญิงล่ะ! `
+`แค่นั้นก็น่าจะตอบได้ไม่ใช่เหรอคะ?!" `
+`"น้าโรซ่า ใจเย็นลงหน่อยสิครับ...! `
+`โดนจัดการไปสองคนต่อหน้าต่อตา เป็นใครก็ต้องสับสนกันทั้งนั้นแหละ! `
+`คุณโกดะ คุณเก็นจิ `
+`ไม่ต้องรีบร้อนก็ได้ครับ `
+`เกิดอะไรขึ้นบ้าง ค่อย ๆ เล่ามาทีละเรื่องเถอะครับ" `
+`"............เรื่องนั้น... ผมควรจะพูดยังไงดีล่ะครับ......" `
 `"............" `
-`Doctor Nanjo and Kumasawa-san had been killed. `
-`We understood that much. `
-`...And it seemed that it had occurred in front of these people's eyes. `
-`But even so, they spoke awkwardly. `
-`They admitted that they had definitely seen the crime with their own eyes. `
-`But when asked to explain what they had seen, their mouths went suddenly shut. `
-`I could understand why Aunt Rosa was irritated and flaring up... `
-`"...Shannon, `
-`did you see it? `
-`When Doctor Nanjo was attacked?" `
-`"...Y-Yes." `
-`"Tell me. `
-`...Just what you understand. `
-`What in the world happened?" `
-`"......Someone came...... `
-`...to the back door." `
-`"...Th-That's right. `
-`Someone came up to the back door. `
-`Then, wondering who it was, I opened the door..." `
-`"Someone at the back door? `
-`Who was it?!" `
-`"Let them finish! `
-`And after that?!" `
-`"......That person was...stained with blood...and had a large wound. `
-`...We carried that person to the servant room, and Doctor Nanjo immediately began first aid. `
-`...It was...a very deep wound." `
-`"Like I said, who are you talking about?!" `
-`"...I don't know! `
-`Certainly, ...in the beginning, I thought that was the case. `
-`No, I still think that! `
-`But......what in the world was that!! `
-`...I don't know, ...I don't know!!" `
-`In a manner that didn't match his large body, Gohda held his head and scratched at it... `
-`I didn't have a clue if he was confused because he couldn't remember... `
-`or because he'd seen something terrifying and couldn't accept it. `
-`And Shannon looked the same way. `
-`If she let her guard down, what she'd seen just a short while ago would quickly melt away like a daydream, `
-`and she wouldn't be able to remember anything. `
-`...That's what she looked like. `
-`Only Genji looked composed as usual. `
-`...So the questions were naturally directed at him. `
-`However, even Genji took quite some time before he spoke, and he had to gather his thoughts. `
-`"Genji-san, `
-`you saw it, right? `
-`Who came in through the back door?!" `
-`"......At first, ...we believed that person...was Kanon." `
-`"You see!! `
-`He was alive after all! `
-`My theory was correct!!" `
-`"...By "at first", you mean that your impression changed later, right...?" `
-`"Yes. `
-`......I cannot explain with words what happened after that. `
-`...He killed Doctor Nanjo and Kumasawa, ...then disappeared. `
-`At that time, he was definitely not Kanon..." `
-`"Yes! `
-`That's right! `
-`It's just as Genji-san says!! `
-`You really couldn't explain it with words!" `
-`"...Do you have the same opinion?" `
-`"...Yes...... `
-`I...can only say the same thing..." `
+`หมอนันโจกับคุมาซาวะซังถูกฆ่าตาย `
+`ที่รู้แน่ชัดมีเพียงแค่นั้น `
+`...และดูเหมือนว่ามันจะเกิดขึ้นต่อหน้าต่อตาพวกเขา `
+`ถึงกระนั้น ถ้อยคำของพวกเขากลับตะกุกตะกัก `
+`พวกเขายอมรับว่าเห็นการก่ออาชญากรรมต่อหน้าต่อตาอย่างแน่นอน `
+`ทว่า พอถูกขอให้อธิบายว่าเห็นอะไร จู่ ๆ กลับพากันปิดปากเงียบ `
+`นั่นมันน่าหงุดหงิด จึงพอเข้าใจได้ที่น้าโรซ่าจะเริ่มอารมณ์ร้อน... `
+`"...ชาน่อน `
+`เธอเห็นหรือเปล่า? `
+`ตอนที่หมอนันโจถูกทำร้ายน่ะ" `
+`"...ค...ค่ะ" `
+`"บอกผมหน่อยสิ `
+`...เท่าที่เข้าใจก็ได้ `
+`มันเกิดอะไรขึ้นกันแน่" `
+`"............ที่ประตูหลัง............ `
+`...มีคนมาค่ะ" `
+`"...ช...ใช่แล้วครับ `
+`มีใครบางคนมาที่ประตูหลัง `
+`แล้วผมก็คิดว่าใครกัน เลยเปิดประตูออกไป..." `
+`"มีคนมาที่ประตูหลังงั้นเหรอ? `
+`คนคนนั้นคือใครกันคะ?!" `
+`"ให้เขาพูดให้จบก่อนสิครับ! `
+`แล้วหลังจากนั้นล่ะ?!" `
+`".........หมอนั่น... โชกไปด้วยเลือด และบาดเจ็บสาหัสมากครับ `
+`...พวกเราก็เลยช่วยกันพยุงเข้าไปในห้องคนรับใช้ แล้วหมอนันโจก็รีบปฐมพยาบาลให้ทันที `
+`...คือ... มันเป็นแผลที่ลึกมากจริง ๆ ครับ" `
+`"ถึงได้ถามอยู่นี่ไงว่านั่นมันใครกันแน่คะ?!" `
+`"...ไม่ทราบเหมือนกันครับ! `
+`จริงอยู่ที่...ตอนแรกผมก็คิดว่าเป็นอย่างนั้น `
+`ไม่สิ ตอนนี้ผมก็ยังคิดอย่างนั้นอยู่! `
+`แต่ว่า.........นั่นมันอะไรกันแน่ครับเนี่ย!! `
+`...ไม่รู้... ไม่รู้แล้วครับ!!" `
+`โกดะยกมือขึ้นกุมหัวแล้วทึ้งผมอย่างไม่เข้ากับร่างยักษ์ของตน... `
+`ที่เขาสับสนอยู่นี้ เป็นเพราะจำไม่ได้... `
+`หรือเพราะเห็นสิ่งน่าสะพรึงกลัวจนไม่อาจยอมรับได้กันแน่... ผมเองก็เดาไม่ออกเลยสักนิด `
+`และชาน่อนก็ดูมีท่าทีไม่ต่างกัน `
+`เพียงแค่เผลอใจไปนิดเดียว สิ่งที่เพิ่งเห็นเมื่อครู่นี้ก็พร้อมจะละลายปนเปไปกับฝันกลางวัน `
+`จนจำไม่ได้แม้กระทั่งว่าตัวเองมองเห็นอะไรไป `
+`...เธอดูเป็นเช่นนั้นเลย `
+`มีเพียงเก็นจิคนเดียวที่ยังดูสุขุมเยือกเย็นตามปกติ `
+`...เป้าคำถามจึงหันเหไปทางเก็นจิโดยปริยาย `
+`ทว่า แม้แต่เก็นจิก็ยังต้องใช้เวลาพักใหญ่กว่าจะเปิดปาก และต้องจัดระเบียบความคิดเสียก่อน `
+`"คุณเก็นจิ `
+`คุณเห็นใช่ไหมคะ? `
+`คนที่มาที่ประตูหลังน่ะคือใคร?!" `
+`"............ในคราแรก... พวกเราเชื่อว่าบุคคลผู้นั้น...คือคาน่อนขอรับ" `
+`"เห็นไหมล่ะ!! `
+`เขายังมีชีวิตอยู่จริง ๆ ด้วย! `
+`ข้อสันนิษฐานของฉันถูกต้อง!!" `
+`"...คำว่าในคราแรกเนี่ย หมายความว่าความเข้าใจนั้นเปลี่ยนไปในภายหลังเหรอครับ...?" `
+`"ขอรับ `
+`.........สิ่งที่เกิดขึ้นหลังจากนั้น ไม่อาจอธิบายเป็นคำพูดได้เลยขอรับ `
+`...เขาฆ่าหมอนันโจกับคุมาซาวะ...แล้วก็หายตัวไป `
+`ในยามนั้น เขาไม่ใช่คาน่อนอย่างแน่นอนขอรับ" `
+`"ใช่แล้วครับ! `
+`เป็นแบบนั้นจริง ๆ! `
+`เป็นไปตามที่คุณเก็นจิพูดเลยครับ!! `
+`ไม่สามารถอธิบายเป็นคำพูดได้จริง ๆ!" `
+`"...เธอเองก็คิดเหมือนกันเหรอ" `
+`"...ค่ะ............ `
+`ดิฉันเอง...ก็คงกราบเรียนได้เพียงสิ่งเดียวกันค่ะ......" `
 `"............" `
-`...If we give their claims the benefit of the doubt, `
-`...it means that Aunt Rosa's first conclusion was correct. `
-`Kanon had appeared near the back door to the kitchen with a serious injury. `
-`Then, he had been taken to the servant room and cared for. `
-`...And after that, something terrifying had happened. `
-`So, were these people so convinced that Kanon-kun couldn't possibly have done such a thing... `
-`that they'd started to suspect whether it had even been Kanon-kun at all? `
-`In other words, that means...Kanon-kun did appear. `
-`No matter how confused they are, no matter how they muddle their words, that's what it means in the end. `
-`So, does that mean that, after all, Kanon-kun used some trick to escape that room even though it was locked?! `
-`No, that doesn't matter anymore. `
-`The real problem is that Doctor Nanjo and Kumasawa-san were killed. `
-`Aunt Rosa has claimed that Kanon-kun was behind this from the very beginning. `
-`No matter how confused these people are, no matter how much they try to deny it, ...they're halfway confirming that she was right. `
-`...But even so, for some reason, I felt like their awkwardness couldn't be explained by confusion alone... `
-`...What did they see? `
-`Like they said, did they really {i:see something that couldn't be explained with words}...? `
-`Aunt Rosa, who'd decided that further talk wouldn't get us anywhere, `
-`concluded her questioning and said she wanted to check the two bodies. `
-`That was something I'd been wanting to do too. `
-`The witnesses had been unable to figure anything out, but they'd been shaken. `
-`...If those of us who hadn't been at the scene calmly looked at the corpses, we might find something. `
-`......But it was a little surprising to learn that Aunt Rosa was also concerned about the bodies. `
-`Even at this point, I still wanted to use any clues I could find to expose the culprit and the truth myself. `
-`But it should've been different in Aunt Rosa's case. `
-`...Hasn't Aunt Rosa prioritized staying safe over finding the culprit? `
-`I couldn't really see why she would go to all the trouble of leaving our barricade in the parlor, just because she wanted to check the bodies. `
-`"We will all go to the servant room together. `
-`If we all move together, it'll be safe. `
-`Maria, stop playing with scribbles!" `
-`"Uu-. `
-`Not scribbles. `
-`I'm solving {f:5:Beatrice}'s puzzle. `
-`Uu-..." `
-`"{f:5:Beatrice}'s puzzle? `
-`What's that? Show me too." `
-`"...Aunt Rosa, are you, ...umm, bringing Maria-chan too?" `
-`It seemed that George-aniki was against the idea of bringing Maria to the bloody crime scene. `
-`...But considering that Maria would be all alone if left here, it'd surely be much safer to take Maria with us. `
-`...In the end, it was just Aniki's irresponsible humanism. `
-`We decided that all of us, including Maria, would go to the servant room. `
-`The bed in the servant room was stained with bright-red blood. `
-`...No, not just the bed. `
-`The whole room was covered with a gruesome paint from countless blood stains. `
-`That dreadful scene alone was enough to give us an idea of the repulsive sight they'd been trying to describe... `
-`"...Uu-. `
-`I wanna look too!" `
-`"Maria-chan, wait here with me." `
-`George-aniki was standing by the entrance, covering Maria's eyes, with his back to the room. `
-`...He probably didn't want to dirty an innocent girl's retinas with the repulsive blood in this room. `
-`That was surely the correct decision. `
-`...I was acting tough right now, so I didn't mind, `
-`...but for the rest of my life, whenever I see red paint scattered around, `
-`I'll probably remember this room and start to vomit. `
-`...My retinas have already had this room burned into them. `
-`...In other words, it's already too late for me... `
-`"......Huh..." `
-`"Wh-Where did they...?!" `
-`Right after they entered the servant room, Gohda-san and Shannon-chan trembled. `
-`...We shook, wondering what horrible new situation had arisen to make them tremble again. `
-`"What happened? `
-`What is it?" `
-`Aunt Rosa also shuddered, raised her gun high, and searched for whatever it was that had made them shudder. `
-`...But she couldn't find it. `
-`...It was only natural. `
-`...They were trembling because they couldn't find it. `
-`"Hey, what in the world's going on...?" `
-`"......The two bodies...aren't here." `
-`"What does this mean?" `
-`"...Th-That can't be...! `
-`Those two were definitely...here...!" `
-`"...Wait, wait, wait. `
-`What the hell, are you saying the corpses just walked off somewhere? `
-`That couldn't happen, right? `
-`I mean, wasn't the servant room locked? `
-`Didn't you unlock the door when you came in just now, Gohda-san?!" `
-`"...So what does that mean? `
-`...Isn't this the same as Jessica's room?! `
-`Someone's disappeared from inside a closed room again?! `
-`That's ridiculous!!" `
-`"I don't have a clue what happened either!! `
-`When we left this room, we definitely locked it, ......!! `
-`I don't have a clue what's going on anymore...!!" `
-`There was a timid, pitiful smile on Gohda-san's face that he definitely wouldn't have let show normally. `
-`Shannon was the same. `
-`"Two corpses disappeared! `
-`And furthermore, they disappeared while the door was locked! `
-`Even if Kanon-kun was the culprit, he shouldn't have a master key anymore!!" `
-`"That's wrong...! `
-`Kanon-kun isn't the culprit...!!" `
-`"...Shannon... `
-`I believe Shannon. `
-`Kanon-kun is not the culprit. `
-`This must be the doing of someone who looks a lot like him." `
-`"No. `
-`Kanon-kun could have gotten a master key. `
-`...After all, his master key was found in the pocket of Jessica-chan's corpse. `
-`...And who took that key?" `
-`"!! `
-`Th-That's right! `
-`It was Doctor Nanjo...!!" `
-`That's right. `
-`Back then, it definitely was Doctor Nanjo who searched through Jessica's clothes and found the master key...! `
-`So, if someone had the opportunity to search Doctor Nanjo's corpse, it would've been easy for them to take the master key back... `
-`Aunt Rosa searched under the bed and in the locker. `
-`...By now, I also understood what that meant. `
-`If you assume there are two culprits, this can be easily explained. `
-`The first person was Kanon-kun, or maybe an impostor who looked like him. `
-`He finished off Doctor Nanjo and ran off somewhere. `
-`The second person was...probably the 19th person, {f:5:Beatrice}, whose location was unknown. `
-`That person hid under the bed in the servant room beforehand, and while Doctor Nanjo's body was enshrined here, they waited for Genji-san and the rest to leave. `
-`Then later, they crawled out, took the master key back from Doctor Nanjo's pocket, and carried the two corpses away for some reason. `
-`If they then locked the door with the master key, you'd end up with this closed room. `
-`"*cackle*cackle* `
-`You constructed that one pretty fast, basing it off your reasoning from Jessica's room. `
-`With that method, you could create a closed room even without magic. `
-`Should I give you passing marks? `
-`However, interestingly enough, ...there's one thing you mustn't forget." `
-`"...If the culprit took back the master key as you suggest, `
-`......that culprit... `
-`they {i:must have known that Nanjo took the master key from Jessica's body}." `
-`"...You don't have to tell me that... `
-`You're probably trying to say that it's information only the people in that place, at that time, could know..." `
-`"...Hah! `
-`This third closed room was crushed so fast that you're stuck trying to make hurtful remarks like that. `
-`There's no art in repeating the same content over and over..." `
-`I may have managed to bluff, but that move of the witch's hurts bad... `
-`...I can tell that I'm cracking under the thing I want to deny the most. `
-`This person's trying to close in on me from two directions. `
-`On the one hand, there's the frontal attack, where she tries to force me to believe there's a witch using closed room tricks that only a witch could do. `
-`...And on the other hand, there's the rear attack, where she tries to lure me into wanting a witch to exist... by strengthening my suspicions of those close to me. `
-`In the first closed room, the chapel, she used the frontal attack, but it didn't work on me. `
-`So by the second closed room, and now on the third closed room, she's definitely changing the direction of her attack... `
-`However, the fact that she {i:is} changing the direction of her attack proves that my resistance is having some effect. `
-`...And she must've given up on the frontal attack because she clearly can't win with it... `
-`......I tried to settle my unease by thinking these things. `
-`But apparently, the witch had seen through me long ago. `
-`"*cackle*cackle* `
-`I will not abandon my frontal attack. `
-`...A rear attack only has meaning because it advances at the same time as the front. `
-`If I were to degenerate into only using the rear attack, it would merely result in a foolish plan where my means have became my goal." `
-`"...Ihihi, really? `
-`Well then, won't you repeat "someone was hiding in the servant room" using that red you're so proud of?" `
-`"There is no need. `
-`The premise of your theory is about to be destroyed." `
-`"Oh, really?! `
-`You refuse?! `
-`So someone really is hiding?!" `
-`"Rosa will destroy your premise right now. `
-`...*cackle*cackle*! `
-`Come, let's listen in." `
-`"Please believe us, Rosa-sama...!! `
-`The two corpses were definitely lying here! `
-`The bright-red blood on the floor is theirs...!!" `
-`Aunt Rosa began to search through various objects around the room, her back to Gohda-san as he cried out in supplication. `
-`...Eventually, she found something, and for a while, stopped moving. `
-`"Rosa-sama, we definitely aren't lying...!! `
-`The two corpses were definitely here!!" `
-`"Be quiet. `
-`......The person who hid the corpses has confessed that they took them to another place. `
-`......With this." `
-`Rosa showed them a single sheet of paper over her shoulder. `
-`"What on Earth is that?! `
-`Could it be...a letter in a sealed envelope, just like in the chapel?!" `
-`"...Yes, that's right. `
-`It was set here, out in the open. `
-`I'll read it." `
-`{e:070:Members of the Ushiromiya Family and its household.`
-`Have you now reached the climax of the riddle of the gold's epitaph?`
-`There is only one way you all can stop me: by solving the epitaph's riddle.}`
-`{e:070:There are no other options left to you that will result in the suspension of my ceremony.`
-`I humbly ask that you take care not to misunderstand your current situation.}`
-`{e:070:Searching for me will prove useless.`
-`Attempting to escape will prove useless.`
-`Trying to deny me will prove useless.`
-`—{f:5:Beatrice} the Golden.}`
-`"...P.S. `
-`I borrowed those two corpses for my ceremony. `
-`They will be returned to you in due time, so I crave your indulgence. `
-`...Also, these keys belong to you, so I return them to you now.." `
-`As Rosa read that aloud, the contents of the envelope lay exposed on the palm of her hand. `
-`They were two master keys. `
-`The master key that Nanjo had found in Jessica's pocket, which had originally been Kanon's, and Kumasawa's master key. `
-`"What the heeeeeell...? `
-`So what does that mean...? `
-`Damn you, again?! `
-`You're saying I can only suspect the servants with keys again?!" `
-`"I won't say it in red, okay...? `
-`I won't deny the possibility that after they locked the door and left, someone was hiding in this room, okay...? `
-`*cackle*cackle*cackle*!" `
-`"...If they hid under the bed, it still would've been possible for them to carry the corpses somewhere. `
-`But they wouldn't have been able to lock the door! `
-`The master key they went to all that trouble to get was left right here! `
-`...That's right, I'd forgotten. `
-`What about the keys specifically for this room, the "servant room keys"?!" `
-`"Indeed. `
-`Those {p:1:are in the key box in the center of the servant room}. `
-`There are several servant room keys, but {p:1:all of those are inside the key box}." `
-`"Which means the situation is exactly the same as Jessica's room... `
-`It's not like the servants would walk around with an unnecessary key when they have those convenient master keys. `
-`I can accept that they're all kept in the key box..." `
-`"And the other conditions remain unchanged as well. `
-`{p:1:Entry and exit are impossible except for the single door and the single window}. `
-`Therefore, hidden doors and irregular methods of entry cannot exist. `
-`Rejoice, great detectives. `
-`*cackle*!" `
+`...หากมองคำพูดของพวกเขาในแง่ดี `
+`...ความหมายมันก็เท่ากับข้อสรุปที่น้าโรซ่าตัดสินไว้แต่แรกนั่นเอง `
+`คาน่อนคุงปรากฏตัวขึ้นที่ประตูหลังห้องครัวพร้อมบาดแผลฉกรรจ์ `
+`จากนั้นก็ถูกพยุงไปยังห้องคนรับใช้เพื่อรับการรักษา `
+`...แล้วหลังจากนั้น บางสิ่งอันน่าสะพรึงกลัวก็เกิดขึ้น `
+`เพราะจินตนาการไม่ออกว่าคาน่อนคุงจะทำเรื่องพรรค์นั้นลงไปได้ จึงเริ่มแคลงใจว่านั่นใช่คาน่อนคุงจริง ๆ หรือไม่ `
+`เรื่องมันเป็นแบบนั้นสินะ `
+`นั่นหมายความว่า...คาน่อนคุงปรากฏตัวขึ้นมาจริง ๆ `
+`ไม่ว่าพวกเขาจะสับสนแค่ไหน หรือจะพยายามพูดอ้อมค้อมเพียงใด สุดท้ายแล้วความหมายมันก็คือแบบนั้น `
+`แปลว่าสุดท้ายแล้ว คาน่อนคุงใช้ทริกบางอย่างหลบหนีออกจากห้องนั้นทั้งที่ยังลงกลอนอยู่จริง ๆ งั้นหรือ?! `
+`ไม่สิ ตอนนี้เรื่องนั้นยังไงก็ได้แล้ว `
+`ปัญหาที่สำคัญกว่านั้นคือการที่หมอนันโจกับคุณคุมาซาวะถูกฆ่าต่างหาก `
+`น้าโรซ่าปักใจเชื่อตั้งแต่แรกแล้วว่าเป็นฝีมือของคาน่อนคุง `
+`ต่อให้พวกเขาจะสับสนและพยายามปฏิเสธแค่ไหน...แต่สิ่งที่พูดออกมาก็เท่ากับยอมรับกลาย ๆ ไปแล้วครึ่งหนึ่ง `
+`......แต่ถึงอย่างนั้น ท่าทีอึกอักของพวกเขาก็ให้ความรู้สึกว่าไม่อาจอธิบายได้ด้วยความสับสนเพียงอย่างเดียว... `
+`......พวกเขาไปเห็นอะไรมากันแน่? `
+`พวกเขา{i:เห็นสิ่งที่ไม่สามารถอธิบายเป็นคำพูดได้}...จริง ๆ อย่างที่ว่ามาหรือเปล่า? `
+`น้าโรซ่าที่ตัดสินใจว่าถามไปมากกว่านี้คงไม่ได้ความอะไร จึงตัดบทแค่นั้น `
+`แล้วบอกว่าอยากไปตรวจดูศพของทั้งสองคน `
+`นั่นเป็นเรื่องที่ฉันเองก็สนใจอยู่เหมือนกัน `
+`แม้คนที่สับสนจนจับต้นชนปลายไม่ถูกอย่างพวกเขาจะไม่เข้าใจอะไรเลย `
+`...แต่พวกเราที่ไม่ได้อยู่ในที่เกิดเหตุ หากมองดูศพอย่างเยือกเย็น อาจจะสังเกตเห็นอะไรบางอย่างขึ้นมาก็ได้ `
+`.........ทว่า การที่น้าโรซ่าเองก็ติดใจเรื่องศพเหมือนกับฉัน เป็นเรื่องที่ค่อนข้างแปลกใจอยู่นิดหน่อย `
+`ตัวฉันถึงจะมาถึงขั้นนี้แล้ว แต่ถ้ามีเบาะแสสักนิด ก็ยังอยากจะเปิดโปงตัวคนร้ายและความจริงด้วยมือคู่นี้อยู่ `
+`แต่น้าโรซ่าน่าจะไม่ใช่แบบนั้น `
+`......ถ้ายึดตามหลักของน้าโรซ่า ความปลอดภัยในชีวิตน่าจะต้องมาก่อนการตามหาคนร้ายไม่ใช่หรือ `
+`ฉันจึงไม่ค่อยเข้าใจเหตุผลที่น้าโรซ่าต้องอุตส่าห์ออกจากห้องรับแขกที่ใช้ตั้งมั่น เพียงเพื่อจะไปตรวจดูศพ `
+`"พวกเราจะไปที่ห้องคนรับใช้ด้วยกันทุกคนค่ะ `
+`ถ้าเคลื่อนไหวพร้อมกันหมดทุกคนก็จะปลอดภัย `
+`มาเรีย เลิกเล่นขีด ๆ เขียน ๆ ได้แล้ว!" `
+`"อู- `
+`ไม่ได้ขีดเขียนเล่นนะ- `
+`กำลังแก้ปริศนาของ{f:5:เบียทริเช่}อยู่ต่างหาก- `
+`อู-..." `
+`"ปริศนาของ{f:5:เบียทริเช่}งั้นเหรอ? `
+`เรื่องอะไรน่ะ บอกฉันด้วยสิ" `
+`"...คุณน้าโรซ่าครับ จะพา...เอ่อ มาเรียจังไปด้วยเหรอครับ" `
+`ดูเหมือนพี่จอร์จจะรู้สึกลำบากใจที่จะพามาเรียไปยังที่เกิดเหตุอันคาวเลือด `
+`...แต่ถ้าลองคิดดูว่าการทิ้งมาเรียไว้คนเดียวมันอันตรายแค่ไหน การพาไปด้วยกันย่อมปลอดภัยกว่าเห็น ๆ `
+`......สุดท้ายแล้ว มันก็เป็นแค่มนุษยธรรมอันไร้ความรับผิดชอบของพี่ชายเท่านั้นเอง `
+`พวกเราจึงตัดสินใจไปที่ห้องคนรับใช้กันทุกคน รวมทั้งมาเรียด้วย `
+`เตียงในห้องคนรับใช้ชุ่มโชกไปด้วยเลือดสีแดงฉาน `
+`...ไม่สิ ไม่ใช่แค่เตียง `
+`ทั่วทั้งห้องถูกแต่งแต้มอย่างสยดสยองด้วยคราบเลือดนับไม่ถ้วน `
+`เพียงแค่ภาพอันน่าสะพรึงกลัวนั้น ก็ทำให้รับรู้ได้ถึงเค้าลางแห่งความน่าขยะแขยงของสิ่งที่พวกเขาพยายามจะเล่า... `
+`"......อู- `
+`มาเรียจะดูด้วย-!" `
+`"มาเรียจังรออยู่ตรงนี้กับพี่นะจ๊ะ" `
+`พี่จอร์จยืนเอามือบังตามาเรียไว้ตรงทางเข้า โดยหันหลังให้กับห้องนั้น `
+`......เขาคงไม่อยากให้สีแดงอันน่าสะอิดสะเอียนในห้องนี้ มาแปดเปื้อนจอประสาทตาของเด็กสาวผู้ไร้เดียงสา `
+`นั่นเป็นการตัดสินใจที่ถูกต้องอย่างแน่นอน `
+`......ตอนนี้ฉันมัวแต่ทำเป็นใจแข็งเลยไม่ทันรู้สึกอะไร `
+`......แต่หลังจากนี้ในชีวิต ไม่ว่าจะเห็นสีทาบ้านสีแดงสาดกระจายเมื่อไหร่ `
+`ฉันก็คงจะนึกถึงห้องนี้จนรู้สึกคลื่นไส้ไปตลอดแน่ `
+`......ภาพห้องนี้ได้ถูกเผาไหม้ฝังลึกลงในจอประสาทตาของฉันไปเรียบร้อยแล้ว `
+`...กล่าวคือ สำหรับตัวฉัน มันสายเกินไปแล้ว... `
+`".........เอ๊ะ......" `
+`"ปะ...ไปไหนกันหมด...ครับเนี่ย!" `
+`ทันทีที่ก้าวเข้าไปในห้องคนรับใช้ คุณโกดะกับชาน่อนจังก็ตกตะลึง `
+`...พวกเราต่างใจหายวาบ คิดไปว่ามีเรื่องเลวร้ายอะไรเกิดขึ้นใหม่อีก จนทำให้พวกเขาต้องตื่นตระหนกกันขนาดนี้ `
+`"เกิดอะไรขึ้นน่ะ? `
+`มีเรื่องอะไรกัน?" `
+`น้าโรซ่าเองก็สะทกสะท้าน รีบยกปืนขึ้นเล็งสูงพลางกวาดสายตามองหาสิ่งที่ทำให้พวกเขากระวนกระวาย `
+`......ทว่ากลับหาไม่เจอ `
+`...ก็ไม่แปลกหรอก `
+`...ที่พวกเขาตื่นตระหนก ก็เพราะว่าหามันไม่เจอต่างหาก `
+`"อะไรกัน อะไรกันเนี่ย มันเกิดอะไรขึ้นวะเนี่ย..." `
+`".........ศพของทั้งสองท่าน ไม่อยู่ขอรับ" `
+`"มันหมายความว่ายังไงกันคะ?" `
+`"......มะ ไม่จริงใช่ไหมคะ...! `
+`ทั้งสองท่านอยู่ตรงนี้แน่นอนแท้ ๆ......!" `
+`"...เฮ้ย ๆ ๆ `
+`อะไรวะ จะบอกว่าศพเดินหนีไปที่อื่นเองหรือไง? `
+`มันจะเป็นไปได้ยังไงกันเล่า? `
+`ก็ห้องคนรับใช้นี้มันถูกล็อกไว้อยู่ไม่ใช่เหรอ? `
+`แล้วเมื่อกี้นี้คุณโกดะก็เพิ่งไขกุญแจเปิดเข้าไปไม่ใช่หรือไง!" `
+`"...ถ้าอย่างนั้นมันแปลว่าอะไรกันวะ `
+`...แบบนี้มันก็เหมือนกับห้องของเจสสิก้าเลยไม่ใช่เรอะ?! `
+`มีคนหายตัวไปจากในห้องปิดตายอีกแล้วเหรอวะ?! `
+`บ้าน่า เป็นไปไม่ได้หรอก!!" `
+`"ผมเองก็ไม่เข้าใจเลยสักนิดเหมือนกันครับ!! `
+`ตอนที่พวกเราออกจากห้องนี้ไป พวกเราลงกลอนกุญแจไว้เรียบร้อยแล้วจริง ๆ นะครับ......!! `
+`ตัวกระผมเองก็ไม่รู้แล้วว่าอะไรเป็นอะไรแล้วครับผม...!!" `
+`คุณโกดะเผยยิ้มเจื่อนอย่างขลาดกลัว ซึ่งปกติไม่มีทางที่เขาจะแสดงสีหน้าแบบนี้ออกมาให้เห็นเด็ดขาด `
+`ชาน่อนเองก็เช่นเดียวกัน `
+`"ศพสองศพหายไป! `
+`แถมยังหายไปทั้งที่ประตูก็ล็อกอยู่เนี่ยนะ! `
+`ต่อให้คาน่อนคุงเป็นคนร้ายจริง ๆ คาน่อนคุงก็ไม่น่าจะมีกุญแจมาสเตอร์อยู่อีกแล้วไม่ใช่เรอะ!!" `
+`"ไม่ใช่ค่ะ...! `
+`คาน่อนคุงไม่ใช่คนร้ายนะคะ...!!" `
+`"...ชาน่อน... `
+`ผมเชื่อชาน่อนนะ `
+`คาน่อนคุงไม่ใช่คนร้ายหรอก `
+`นี่ต้องเป็นฝีมือของใครบางคนที่หน้าตาคล้ายเขามากแน่ ๆ" `
+`"ไม่หรอกค่ะ `
+`คาน่อนคุงสามารถได้กุญแจมาสเตอร์ไปได้อยู่นะคะ `
+`......ก็กุญแจมาสเตอร์ของเขาน่ะ พบอยู่ในกระเป๋าเสื้อของศพหนูเจสสิก้านี่นา `
+`...แล้วกุญแจดอกนั้น ใครเป็นคนเก็บไปล่ะคะ?" `
+`!!" `
+`จ...จริงด้วย! `
+`หมอนันโจเป็นคนเก็บไปนี่นา......!!" `
+`จริงด้วยสิ `
+`ตอนนั้น หมอนันโจเป็นคนค้นดูเสื้อผ้าของเจสสิก้าแล้วเจอกุญแจมาสเตอร์จริง ๆ...! `
+`ถ้าอย่างนั้น หากมีโอกาสได้ค้นศพของหมอนันโจ การจะแย่งเอากุญแจมาสเตอร์กลับไปก็เป็นเรื่องง่ายนิดเดียว... `
+`น้าโรซ่ากำลังค้นดูตามใต้เตียงและข้างในล็อกเกอร์ `
+`...ถึงตอนนี้ ตัวฉันเองก็เข้าใจความหมายของการกระทำนั้นแล้ว `
+`ถ้าคิดว่าคนร้ายมีอยู่สองคน ก็จะอธิบายเรื่องทั้งหมดนี้ได้อย่างง่ายดาย `
+`คนแรกคือฝีมือของคาน่อนคุง หรือไม่ก็ใครบางคนที่หน้าตาคล้ายเขามาก `
+`เขาจัดการหมอนันโจ แล้วหนีหายไปที่ไหนสักแห่ง `
+`ส่วนคนที่สอง...ก็คงเป็นบุคคลที่ 19 ผู้ไม่รู้ว่าอยู่ที่ไหน {f:5:เบียทริเช่} `
+`ยัยนั่นแอบอยู่ใต้เตียงในห้องคนรับใช้ไว้ล่วงหน้า แล้วรอให้พวกคุณเก็นจิจากไปโดยทิ้งศพของหมอนันโจไว้ที่นี่ `
+`จากนั้นก็ค่อยคลานออกมา แย่งเอากุญแจมาสเตอร์กลับคืนมาจากกระเป๋าของหมอนันโจ แล้วขนศพของทั้งสองคนออกไปเพื่อเหตุผลบางอย่าง `
+`แล้วถ้าล็อกประตูด้วยกุญแจมาสเตอร์ ก็จะได้ห้องปิดตายนี้ขึ้นมาพอดี `
+`"คุ-คุ-คุ-คุ `
+`ต่อยอดจากการสันนิษฐานเรื่องห้องของเจสสิก้า แล้วปะติดปะต่อได้เร็วไม่เลวเลยนี่ `
+`หากใช้วิธีนั้น ก็คงสร้างห้องปิดตายได้โดยไม่ต้องพึ่งเวทมนตร์ `
+`จะถือว่าสอบผ่านขั้นต้นดีไหมนะ? `
+`ทว่า น่าสนใจจริงๆ...เจ้ายังมีเรื่องหนึ่งที่ห้ามลืมเด็ดขาดอยู่นะ?" `
+`"...หากคนร้ายแย่งกุญแจมาสเตอร์กลับคืนไปด้วยวิธีที่เจ้าว่ามาจริง `
+`......คนร้ายผู้นั้น `
+`{i:ก็แปลว่าจะต้องรู้ว่านันโจเก็บกุญแจมาสเตอร์ไปจากศพของเจสสิก้า}" `
+`"...ไม่ต้องบอกฉันก็รู้อยู่แล้วโว้ย... `
+`จะบอกว่านั่นเป็นข้อมูลที่มีแต่คนที่อยู่ในที่แห่งนั้น ณ ตอนนั้นเท่านั้นถึงจะรู้ใช่ไหมล่ะ..." `
+`"...เหอะ! `
+`พอห้องปิดตายที่สามนี้โดนทำลายลงอย่างง่ายดาย ก็เลยเหลือแค่วิธีแขวะฉันแบบนี้สินะ `
+`เล่นมุกเดิมซ้ำๆ มันไร้ชั้นเชิงไปหน่อยว่ะ..." `
+`ถึงจะทำเป็นปากดี แต่หมากตานั้นของแม่มดก็ทิ่มแทงจนเจ็บจุก... `
+`...ฉันรู้สึกได้ว่าสิ่งที่ตัวเองอยากปฏิเสธมากที่สุด กำลังเริ่มมีรอยร้าว `
+`ยัยนี่กำลังบีบต้อนฉันจากสองทิศทาง `
+`ด้านหนึ่งคือการบุกตรงๆ ซึ่งใช้พลังเข้าข่มโดยพยายามบังคับให้ฉันเชื่อเรื่องแม่มด ด้วยทริกห้องปิดตายที่มีแต่แม่มดเท่านั้นที่ทำได้ `
+`...ส่วนอีกด้านคือการตลบหลัง โดยการทำให้ความสงสัยต่อคนกันเองทวีความรุนแรงขึ้น เพื่อชักนำให้ฉันคิดว่าเชื่อเรื่องแม่มดยังจะดีซะกว่า `
+`ตอนห้องปิดตายแรกอย่างโบสถ์น้อย ยัยนั่นบุกตรงๆ แต่ก็ใช้กับฉันไม่ได้ผล `
+`พอมารอบห้องปิดตายที่สอง และตอนนี้ห้องปิดตายที่สาม ยัยนั่นถึงได้เปลี่ยนทิศทางการบุกแน่ๆ... `
+`ทว่า การที่อีกฝ่ายเปลี่ยนทิศทางการโจมตี ก็เป็นหลักฐานว่าการดิ้นรนของฉัน{i:พอจะส่งผล}อยู่บ้าง `
+`...และการที่ทิ้งการบุกตรงๆ ไป ก็ต้องเป็นเพราะมีจุดอ่อนจนเอาชนะอย่างผ่าเผยด้วยการบุกตรงๆ ไม่ได้เป็นแน่... `
+`.........ฉันคิดเช่นนั้นเพื่อพยายามกล่อมให้ตัวเองสบายใจ `
+`แต่ดูเหมือนว่าแม่มดจะอ่านความคิดนั้นของฉันออกทะลุปรุโปร่งตั้งนานแล้ว `
+`"คุ-คุ-คุ-คุ `
+`ข้ามิได้ละทิ้งการบุกตรงๆ หรอก `
+`...การตลบหลังน่ะ มันมีความหมายก็ต่อเมื่อรุกไปพร้อมกับการบุกตรงๆ เท่านั้น `
+`หากลดตัวไปใช้เพียงการตลบหลัง ก็เป็นได้แค่อุบายโง่เขลาที่เกิดขึ้นยามวิธีการกลายเป็นเป้าหมายเสียเอง" `
+`"...อิฮิฮิ งั้นเหรอครับ `
+`งั้นก็ช่วยทวนคำด้วยสีแดงที่ถนัดนักหนาให้ฟังหน่อยสิว่า "มีใครบางคนแอบอยู่ในห้องคนรับใช้" น่ะ" `
+`"หาจำเป็นไม่ `
+`เพราะข้อสมมุติในการสันนิษฐานของเจ้า กำลังจะพังทลายลงเดี๋ยวนี้แล้ว" `
+`"โอ๊ะ โอ๋?! `
+`ปฏิเสธเรอะ?! `
+`แปลว่ามีใครแอบอยู่จริงๆ สินะ?!" `
+`"โรซ่าจะพังข้อสมมุติของเจ้าให้ดูเดี๋ยวนี้แหละ `
+`...คุ-คุ-คุ-คุ! `
+`เอ้า เงี่ยหูฟังดูสิ" `
+`"ได้โปรดเชื่อพวกเราด้วยเถอะครับ คุณโรซ่า...!! `
+`พวกเราวางศพของทั้งสองคนไว้ที่นี่จริงๆ นะครับ! `
+`เลือดสีแดงฉานบนพื้นนี้ก็เป็นของพวกเขาครับ...!!" `
+`คุณน้าโรซ่าหันหลังให้คุณโกดะที่ตะโกนวิงวอน แล้วเริ่มค้นดูข้าวของต่างๆ ภายในห้อง `
+`......ในที่สุด เธอก็พบอะไรบางอย่าง และหยุดนิ่งไปชั่วครู่ `
+`"คุณโรซ่าครับ พวกเราไม่ได้โกหกอย่างเด็ดขาดเลยนะครับ...!! `
+`ศพของทั้งสองคนเคยอยู่ที่นี่จริงๆ นะครับ!!" `
+`"เงียบก่อน `
+`.........คนที่ซ่อนศพเขาสารภาพมาเองแล้วล่ะ ว่าได้ขนศพไปไว้ที่อื่นแล้ว `
+`.........ด้วยสิ่งนี้น่ะ" `
+`โรซ่าเอี้ยวตัวชูกระดาษจดหมายแผ่นหนึ่งให้ดู `
+`"นั่นมันอะไรกันน่ะ?! `
+`หรือว่า...จะเป็นจดหมายในซองประทับตราเหมือนกับที่อยู่ในโบสถ์น้อย?!" `
+`"...ใช่แล้วล่ะ `
+`มันวางเปิดเผยไว้ตรงนี้เลย `
+`ฉันจะอ่านให้ฟังนะ" `
+`{e:070:แด่ทุกท่านแห่งตระกูลอุชิโรมิยะ`
+`การไขปริศนาจารึกทองคำ ได้เข้าสู่ช่วงเข้มข้นแล้วหรือยัง`
+`หนทางเดียวที่ทุกท่านจะหยุดยั้งข้าได้ มีเพียงการไขปริศนาแห่งจารึกนี้เท่านั้น}`
+`{e:070:ต่อให้ใช้วิธีอื่นใดนอกจากนี้ ก็มิอาจหยุดยั้งตัวข้าและพิธีกรรมได้`
+`ขอความกรุณาอย่าได้สำคัญเป้าหมายของทุกท่านผิดไปเป็นอันขาด}`
+`{e:070:แม้คิดจะตามหาข้า ก็เปล่าประโยชน์`
+`แม้คิดจะหลบหนีจากข้า ก็เปล่าประโยชน์`
+`แม้คิดจะปฏิเสธข้า ก็เปล่าประโยชน์ทั้งสิ้น`
+`—{f:5:เบียทริเช่} ผู้เป็นทองคำ}`
+`"...ข้อความเพิ่มเติม `
+`ข้าขอยืมศพของทั้งสองมาใช้ในพิธีกรรม `
+`ไว้ภายหลังจะนำมาส่งคืนให้ จึงใคร่ขออภัยในความไม่สะดวกมา ณ ที่นี้ `
+`...อนึ่ง กุญแจนี้เป็นของทุกท่าน ข้าจึงขอนำมาส่งคืนให้" `
+`เมื่อโรซ่าอ่านจบ เธอก็เผยของที่อยู่ในซองจดหมายลงบนฝ่ามือ `
+`มันคือกุญแจมาสเตอร์สองดอก `
+`กุญแจมาสเตอร์ที่หมอนันโจพบในกระเป๋าเสื้อของเจสสิก้า ซึ่งเดิมทีเป็นของคาน่อน กับกุญแจมาสเตอร์ของคุมาซาวะ รวมเป็นสองดอก `
+`"ว่าไงน้าาาาาา...... `
+`แล้วมันหมายความว่ายังไงกันฟะ... `
+`อย่ามาล้อเล่นน่า อีกแล้วเหรอวะ! `
+`จะบอกว่าให้สงสัยได้แค่คนรับใช้ที่ถือกุญแจมาสเตอร์อีกแล้วงั้นเรอะ?!" `
+`"ข้าไม่ได้พูดด้วยสีแดงเสียหน่อยนะ...? `
+`ข้าไม่ได้ปฏิเสธความเป็นไปได้ที่ว่า ตอนที่พวกล็อกประตูแล้วจากไป อาจมีใครบางคนแอบอยู่ในห้องนี้เสียหน่อยนะ...? `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ!" `
+`"...ถ้าแอบอยู่ใต้เตียง การจะขนศพออกไปไว้ที่อื่นก็ใช่ว่าจะเป็นไปไม่ได้ `
+`แต่มันก็ล็อกประตูไม่ได้อยู่ดีนี่หว่า! `
+`กุญแจมาสเตอร์ที่อุตส่าห์แย่งมาได้ ดันถูกทิ้งไว้ที่นี่ซะงั้น! `
+`...จริงสิ ลืมไปเลย `
+`แล้วกุญแจดั้งเดิมของห้องนี้ อย่าง "กุญแจห้องคนรับใช้" มันเป็นยังไงบ้างล่ะ?!" `
+`"อืม `
+`ถ้าเป็นสิ่งนั้น {p:1:มันถูกเก็บอยู่ในกล่องกุญแจด้านในห้องคนรับใช้อย่างไรเล่า} `
+`กุญแจห้องคนรับใช้นั้นมีอยู่หลายดอก ทว่า {p:1:ทั้งหมดล้วนถูกเก็บอยู่ในกล่องกุญแจ}" `
+`"แปลว่าสถานการณ์มันก็ไม่ได้ต่างไปจากตอนกุญแจห้องของเจสสิก้าเลยสักนิดสิ... `
+`ถ้าคนรับใช้มีกุญแจมาสเตอร์ที่แสนสะดวกอยู่แล้ว ก็คงไม่พกกุญแจที่ไม่จำเป็นติดตัวไปไหนมาไหนหรอก `
+`การที่มันจะถูกเก็บทิ้งไว้ในกล่องกุญแจทั้งหมดก็สมเหตุสมผลอยู่หรอก..." `
+`"เงื่อนไขอื่นๆ ก็มิได้เปลี่ยนไปเช่นกัน `
+`{p:1:การเข้าออกเป็นไปไม่ได้นอกจากประตูบานเดียวและหน้าต่างบานเดียว} `
+`ดังนั้น ทางเข้าออกผิดปกติอย่างประตูลับจึงถูกปฏิเสธ `
+`จงยินดีเถิด เหล่ายอดนักสืบ `
+`คุ-คุ-คุ!" `
 `" `
-`{p:1:And those were both locked}. `
-`{p:1:The door and the window do not permit any kind of entry or exit when they are locked}. `
-`So it wouldn't work to remove the door and make a crack to slide in through or anything like that while the lock is still set. `
-`And obviously, {p:1:it is impossible to unlock the door without the servant room key or a master key}." `
-`"...It's a pain having to read all these aloud every time. `
-`Sooner or later, I should think of a word to put this all together and abbreviate it." `
-`"But you can't repeat that someone was hiding in this room! `
-`...However, that alone won't break open the door of a closed room... `
-`Aaah, damn it, damn it!! `
-`It's useless, it's useless, it's all useless...!" `
-`"*cackle*cackle*! `
-`What happened to that spinning the chessboard around thing that you're so proud of...? `
-`Please, announce your boastful strange theory." `
-`"...Spin...the chessboard around. `
-`......What would I do if I were the culprit? `
-`I carry the corpses off somewhere. `
-`...I leave a letter. `
-`......I lock the door from the inside. `
-`...Then I just have to escape this room by some means. `
-`......Damn it, is that even possible?! `
-`I was told in red that you can't get outside except through the door or the window...! `
-`.........Ah-" `
-`...At that moment, ...I got it. `
-`That's right. `
-`...The culprit carried away the corpses, left the letter... `
-`...And since they didn't use a "hidden door", {i:they weren't able to escape}... `
-`...That's it. `
-`This isn't a question, it's an answer... `
-`"Beato, `
-`...before I ask you to repeat anything, I want to check {i:the definition of hidden doors} that you're using." `
-`"What have you thought of? `
-`Very well, I'll explain. `
-`A hidden door refers to an entrance or exit that cannot be recognized as such by those who don't know of it beforehand, of course. `
-`Even children know that." `
-`"...So in other words, if you can't get outside the room with it, it isn't a hidden door?" `
-`"Hoh. `
-`......So that's your game." `
-`"I kept thinking there needed to be some way for the culprit to escape from the closed room. `
-`...That's wrong. `
-`The culprit couldn't escape! `
-`So they decided to hide until we all left!" `
-`During the second closed room, I tried applying this theory to Kanon-kun. `
-`...But after hearing "Kanon-kun was killed" in red, I gave it up. `
-`After that, I proposed that a third person might've been in the room, before escaping through a hidden door. `
-`And then, for the first time, I was faced with the red claim that "no hidden doors exist". `
-`Now move from there to what I've just learned. `
-`That term, "hidden door", refers to things that make it possible to enter or leave a room. `
-`...In other words, that category doesn't cover things that don't actually lead in or out of the room, even if these things could never be recognized by people who didn't know about them beforehand. `
-`So, if we had something like a "hidden shelf" or a "secret closet", for example, that wouldn't count as a "hidden door"! `
-`That means the third person from Jessica's room is hiding here, waiting for us to leave! `
-`Heh, how pathetic, it was all just a bit of wordplay! `
-`Looks like that technique should be enough to handle even this third closed room. `
-`If there's a hidden shelf under the bed or anything like that, that'd be enough. `
-`The culprit's hiding somewhere, waiting for us to leave. `
-`......The culprit is also trapped in this closed room even now!! `
-`Which means...at this very moment! `
-`The culprit is still hiding in the servant room, holding their breath...!!! `
-`And that means......what the hell... `
-`Even though we've been tortured by closed rooms three times, `
-`...at this very moment, we've actually gotten the culprit in checkmate!! `
-`"I'm finally starting to see it. `
-`...Eat this, Beato!! `
-`Repeat it! `
-`"There is no one in this room other than us"! `
-`By us, I mean me, George-aniki, Maria, Aunt Rosa, Genji-san, Gohda-san, and Shannon-chan, got it?! `
-`What do you think?!! You can't say it, right?!" `
-`"......Hoh... `
-`......hoh...!" `
-`"I'll bet that hit you where it hurts!! `
-`If you refuse, then say it, dammit!! `
-`Here comes the next one!! `
-`Repeat it!!" `
-`I don't know how they're hiding in this room. `
-`But if they are, then this solves the second closed room, Jessica's room, at the same time!! `
-`I've finally caught her by the tail! `
-`With this, I can explain everything! `
-`Witches don't exist, and I don't have to suspect anyone!! `
-`All right, starting now, I'll spin it all around! `
-`Now I'll have her repeat that- `
+`{p:1:และสิ่งเหล่านั้นต่างก็ถูกลงกลอนไว้} `
+`{p:1:ทั้งประตูและหน้าต่าง เมื่อลงกลอนแล้ว ย่อมไม่อนุญาตให้มีการเข้าออกใดๆ ทั้งสิ้น} `
+`สรุปก็คือ การคงการลงกลอนไว้แล้วถอดประตูออก หรือแง้มช่องว่างให้แทรกตัวผ่านไปได้ อะไรทำนองนั้นใช้การไม่ได้ทั้งสิ้น `
+`และแน่นอนอยู่แล้ว {p:1:การปลดกลอนประตูนอกจากใช้กุญแจห้องคนรับใช้กับมาสเตอร์คีย์แล้ว ย่อมเป็นไปไม่ได้}" `
+`"...ต้องมาอ่านออกเสียงสิ่งนี้ทุกรอบ ช่างน่ารำคาญเสียจริง `
+`คราวหน้าคงต้องคิดคำย่อสั้นๆ รวบยอดสิ่งนี้เสียหน่อยแล้ว" `
+`"แต่เรื่องที่มีใครซ่อนตัวอยู่ในห้องนี้ แกทวนคำไม่ได้ใช่ไหมล่ะ! `
+`...แต่แค่นั้นก็ยังพังประตูห้องปิดตายไม่ได้อยู่ดี... `
+`โธ่เว้ย บัดซบเอ๊ย!! `
+`ไม่ได้เรื่อง ไม่ได้เรื่อง ไม่ได้เรื่องเลยสักนิด...!" `
+`"คุ-คุ-คุ-คุ! `
+`การพลิกกระดานหมากรุกที่เจ้าแสนภูมิใจนักหนามันหายไปไหนเสียแล้วล่ะ...? `
+`จงแสดงทฤษฎีประหลาดอันน่าภาคภูมิใจนั่นให้ชมหน่อยเป็นไร" `
+`"...พลิก...กระดานหมากรุก `
+`......ถ้าฉันเป็นคนร้าย ฉันจะทำยังไง `
+`ขนศพออกไปที่ไหนสักแห่ง `
+`...ทิ้งจดหมายไว้ `
+`......ล็อกประตูจากข้างใน `
+`...แล้วก็แค่หาทางหนีออกจากห้องนี้ไปให้ได้เท่านั้นเอง `
+`......บัดซบเอ๊ย วิธีพรรค์นั้นมันจะมีได้เรอะ?! `
+`ก็แกเพิ่งพูดด้วยสีแดงไปหยกๆ ว่านอกจากประตูและหน้าต่างแล้วออกไปข้างนอกไม่ได้...! `
+`.........อ๊ะ-" `
+`...จังหวะนั้นเอง ...ประกายความคิดก็วาบขึ้นมา `
+`จริงด้วยสิ `
+`...ขนศพออกไป ทิ้งจดหมายไว้... `
+`...และเมื่อไม่พึ่งพา "ประตูลับ" {i:ก็แปลว่าหนีออกไปไม่ได้}... `
+`...ใช่แล้ว `
+`นี่ไม่ใช่คำถาม แต่มันคือคำตอบต่างหาก...... `
+`"เบียโตะ `
+`...ก่อนจะขอให้ทวนคำ ฉันขอเช็ก{i:นิยามของประตูลับ}ที่แกพูดถึงหน่อย" `
+`"นึกอะไรพิเรนทร์ขึ้นมาได้อีกล่ะ `
+`เอาเถิด ข้าจะอธิบายให้ฟัง `
+`ประตูลับ ย่อมหมายถึงทางเข้าออกที่ผู้ไม่รู้ไม่อาจรับรู้ได้ว่าเป็นเช่นนั้นอยู่แล้วมิใช่หรือ `
+`เรื่องพรรค์นั้นแม้แต่เด็กก็ยังรู้" `
+`"...งั้นก็แปลว่า ถ้าไม่ได้พาออกไปนอกห้อง มันก็ไม่ใช่ประตูลับ ถูกไหม?" `
+`"โฮ่ `
+`.........มาไม้นี้รึ" `
+`"ฉันมัวแต่คิดว่าคนร้ายต้องหนีรอดออกไปจากห้องปิดตายให้ได้อยู่ตลอด `
+`...มันไม่ใช่เลย `
+`คนร้ายเองก็หนีออกจากห้องปิดตายไม่ได้เหมือนกันนั่นแหละ! `
+`ก็เลยแอบซ่อนตัวรอจนพวกเราจากไปไงล่ะ!" `
+`ตอนห้องปิดตายแห่งที่สอง ผมเคยสันนิษฐานทฤษฎีนี้ว่าคาน่อนคุงอาจจะทำแบบนั้น `
+`...แต่พอยายแม่มดนั่นยืนยันด้วยสีแดงว่า "คาน่อนคุงถูกฆ่าแล้ว" ผมก็เลยต้องพับข้อสันนิษฐานนี้ไป `
+`จากนั้นก็สันนิษฐานต่อว่า ถ้ามีบุคคลที่สามอยู่ในห้อง ก็อาจใช้ประตูลับหนีออกไปได้ `
+`แล้วตรงนี้เองที่เป็นครั้งแรกที่ถูกตัดบทด้วยสีแดงว่า "ไม่มีประตูลับดำรงอยู่" `
+`แล้วสิ่งที่เพิ่งเข้าใจเมื่อกี้ `
+`คำว่า "ประตูลับ" ที่แม่มดพูดถึง หมายถึงสิ่งที่ใช้เข้าออกจากภายนอก `
+`...กล่าวคือ สิ่งที่ใช้เข้าออกจากภายนอกไม่ได้ และคนที่ไม่รู้ก็สังเกตไม่เห็น จะไม่นับอยู่ในนิยามของ "ประตูลับ `
+`นั่นหมายความว่า อย่างเช่น "ชั้นลับ" หรือ "ตู้เสื้อผ้าลับ" ย่อมไม่ถูกนับเป็น "ประตูลับ" ยังไงล่ะ! `
+`งั้นก็แปลว่า บุคคลที่สามในห้องของเจสสิก้าก็ซ่อนตัวอยู่ในนี้เพื่อรอให้พวกเราออกไป! `
+`เหอะ ไร้สาระชะมัด ก็แค่การเล่นคำนิดๆ หน่อยๆ เองนี่หว่า! `
+`ด้วยวิธีนี้ ห้องคนรับใช้ซึ่งเป็นห้องปิดตายแห่งที่สามก็คงพอจะจัดการได้เหมือนกัน `
+`ใต้เตียงก็ได้ ชั้นลับก็ได้ อะไรก็ได้ทั้งนั้น `
+`ซุ่มซ่อนอยู่ที่ไหนสักแห่ง รอคอยจังหวะที่พวกเราจะผละจากไป `
+`.........คนร้ายเองก็ยังถูกขังอยู่ในห้องปิดตายนี้มาตลอดต่างหากเล่า!! `
+`ถ้าอย่างนั้นก็แปลว่า...... ณ วินาทีนี้เอง! `
+`ในห้องคนรับใช้นี้ ยังมีคนร้ายแอบซ่อนตัวกลั้นหายใจอยู่อย่างนั้น...!!! `
+`ถ้าอย่างนั้นก็แปลว่า.........ให้ตายสิ... `
+`ทั้งที่พวกเราถูกทรมานด้วยห้องปิดตายถึงสามครั้งสามคราแท้ๆ `
+`...แต่แท้จริงแล้ว ณ วินาทีนี้ พวกเรากำลังเช็คเมตคนร้ายอยู่ต่างหากเล่า!! `
+`"ในที่สุดก็เริ่มมองเห็นทางแล้วโว้ย `
+`...กินนี่เข้าไปซะ เบียโตะ!! `
+`ขอให้ทวนคำ! `
+`"‘ในห้องนี้ไม่มีใครอื่นนอกจากพวกเรา’! `
+`พวกเราที่ว่าก็คือ ฉัน พี่จอร์จ มาเรีย น้าโรซ่า คุณเก็นจิ คุณโกดะ แล้วก็ชาน่อนจัง เข้าใจไหม?! `
+`เป็นไงล่ะ!! พูดไม่ได้ใช่ไหมล่ะ?!" `
+`".........โฮ่...... `
+`.........โฮ่......!" `
+`"แทงใจดำเข้าเต็มเปาเลยล่ะสิ!! `
+`ถ้าจะปฏิเสธก็บอกมาว่าปฏิเสธสิวะ!! `
+`ต่อไป ดอกต่อไปล่ะนะ!! `
+`ขอให้ทวนคำ!!" `
+`ผมไม่รู้หรอกว่าซ่อนตัวอยู่ในห้องนี้ยังไงและตรงไหน `
+`แต่ถ้าเป็นเรื่องจริง เรื่องห้องของเจสสิก้าที่เป็นห้องปิดตายแห่งที่สองก็จะคลี่คลายลงได้ในคราวเดียวเลย!! `
+`ในที่สุดก็จับหางได้แล้ว! `
+`เท่านี้ก็อธิบายได้ทั้งหมดแล้ว! `
+`แม่มดอะไรนั่นไม่มีจริง และผมก็ไม่ต้องสงสัยใครหน้าไหนทั้งนั้นแล้ว!! `
+`เอาล่ะ จากตรงนี้แหละที่จะพลิกกระดานกลับมา! `
+`ต่อไปที่จะขอให้ทวนคำก็คือ- `
 `" `
-`{p:1:No one exists in this room except your group}. `
-`{p:1:"Your group" refers to Battler, George, Maria, Rosa, Genji, Gohda, and Shannon}." `
-`"...Wha......" `
-`"Let's go back to Jessica's room. `
-`{p:1:At the time of Jessica's corpse discovery, `
-`only Battler, George, Maria, Rosa, Genji, Gohda, Shannon, Kumasawa, and Nanjo were in Jessica's room}." `
-`Whoops, the corpse of {p:1:Jessica is also included}. `
-`{p:1:Therefore, both in the case of Jessica's room and the case of this servant room, no humans exist that you were not aware of}. `
-`{p:1:No one is hiding}." `
-`"And I'll say more. `
-`{p:1:No method exists by which the doors can be locked from the outside without using a key}. `
-`{p:1:Regarding the windows, no method exists by which they could somehow be locked from the outside}." `
-`"And let me also say this. `
-`{p:1:You are incompetent}!" `
-`"*cackle*cackle*cackle*cackle*, {p:1:hiiihhi{0}hi{0}hhi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hihihi}!!" `
-`"...D-Dumbaaaaass... `
-`So, ......it's really...a closed room, isn't it......? `
-`A-And just when I'd finally managed to think of a way out. `
-`If you were hiding, ...that would fit everything. `
-`Just when I thought I'd broken through to your trick, ......damn iiit..." `
-`"......N-Nnngyaaaaaaaaaaaaahhhhhhhhhh!!" `
-`It's useless it's useless it's useless it's all useless!! `
-`For a second, I thought I had it! `
-`It was all useless!! `
-`Dammit, `
-`, I was so sure that I'd finally seen through her, `
-`that I'd seen how she distracted me with her clever red wordplay and fooled me. `
-`......Just when I thought I'd seen a light in the darkness, `
-`......it disappeared... `
-`just disappeared... `
-`swallowed up...... `
-`by a blood-red sea......! `
-`Red, `
+`{p:1:ในห้องนี้ นอกจากพวกเจ้าแล้วไม่มีผู้ใดอื่นดำรงอยู่} `
+`{p:1:นิยามของพวกเจ้า หมายถึง แบทเลอร์ จอร์จ มาเรีย โรซ่า เก็นจิ โกดะ และชาน่อน}" `
+`"...อะ......ไรกัน......" `
+`"ขอย้อนกลับไปที่ห้องของเจสสิก้า `
+`{p:1:ขณะที่พบศพของเจสสิก้า ผู้ที่อยู่ในห้องของเจสสิก้า `
+`มีเพียงแบทเลอร์ จอร์จ มาเรีย โรซ่า เก็นจิ โกดะ ชาน่อน คุมาซาวะ และนันโจเท่านั้น}" `
+`อ้อ ย่อม{p:1:รวมร่างไร้วิญญาณของเจสสิก้าด้วยเช่นกัน} `
+`{p:1:ดังนั้น ทั้งในกรณีห้องของเจสสิก้า และกรณีห้องคนรับใช้นี้ ย่อมไม่มีมนุษย์คนใดดำรงอยู่นอกเหนือจากที่เจ้ารับรู้อีก} `
+`{p:1:ไม่มีผู้ใดซ่อนตัวอยู่ทั้งสิ้น}" `
+`"และข้าจะบอกให้อีกอย่าง `
+`{p:1:ไม่มีวิธีการใดที่สามารถลงกลอนประตูจากภายนอกโดยไม่ใช้กุญแจดำรงอยู่} `
+`{p:1:ในส่วนของหน้าต่างนั้น ไม่มีวิธีการใดที่จะลงกลอนจากภายนอกได้ดำรงอยู่เลย}" `
+`"แล้วก็ขอบอกแถมให้อีกข้อ `
+`{p:1:เจ้าน่ะมันไร้ความสามารถ}!" `
+`"คุ-คุ-คุ-คุ-คุ {p:1:ฮี่ๆๆๆๆๆๆๆๆๆๆๆๆๆ{0}{0}{0}{0}{0}{0}{0}{0}{0}{0}}!!" `
+`"...ไ-ไอ้งี่เง่าเอ๊ย...... `
+`ถ้าอย่างนั้น......มันก็เป็น...ห้องปิดตายจริงๆ น่ะสิ.........? `
+`ท-ทั้งที่อุตส่าห์คิดออกแท้ๆ `
+`ถ้าแกซ่อนตัวอยู่ล่ะก็... ทุกอย่างมันก็จะอธิบายได้หมดแท้ๆ `
+`ทั้งที่นึกว่าทำลายทริกของแกได้แล้วเชียว...... โธ่เว้ย..." `
+`"......อ-อ๊ากกกกกกกกกกกกกกกกกกกกกกกกกกกก!!" `
+`ไม่ได้เรื่อง ไม่ได้เรื่อง ไม่ได้เรื่อง ไม่ได้เรื่องเลยสักนิดเดียว!! `
+`ชั่วพริบตาหนึ่ง นึกว่าปิ๊งไอเดียแล้วเชียว! `
+`มันไม่ได้เรื่องเลยสักนิดเดียว!! `
+`นังเบียทริเช่เอ๊ย `
+`ฉันอุตส่าห์มั่นใจว่ามองทะลุแล้วแท้ๆ ว่ายัยนั่นใช้การเล่นคำด้วยสีแดงมาปั่นหัว `
+`แล้วหลอกฉันได้อย่างแนบเนียนแน่ๆ...!! `
+`......ทั้งที่คิดว่าในที่สุดก็เห็นแสงสว่างในความมืดแล้วแท้ๆ `
+`......แต่กลับมลายหายไป... `
+`มลายหายไปหมดสิ้น......... `
+`ถูกกลืนกิน...... `
+`ลงสู่ท้องทะเลสีแดงฉาน.........!! `
+`สีแดง `
 `... `
 `... `
-`red `
-`red `
-`red `
-`red!! `
-`No one is hiding! `
-`And there's no hidden door, and no way to get past the door or the window while they're locked!! `
-`Have you just proven that it's all impossible?! `
-`Has the Devil's Proof... `
-`been fulfilled... `
-`with a frontal attack?! `
-`Impossible, `
-`...that's impossible!! `
-`"What's wrong, Ushiromiya Battleer? `
-`Weren't you so confident in your ability to deny witches? `
-`Why are you groveling and wringing out bitter tears in a place like that?" `
-`"Yes, what a truly splendid tactic. `
-`Truly splendid how you're trying to make me fall over and drown in a sea of tears from my own laughter. `
-`That {i:is} what you're trying to do, right? `
-`You're trying to make me laugh and laugh and laugh myself to death, right, `
-`U `
-`shiro `
-`miya `
-`Batt `
-`le `
-`e `
-`er `
+`สีแดง `
+`สีแดง `
+`สีแดง `
+`สีแดงทั้งนั้น!! `
+`ไม่มีใครซ่อนตัวอยู่! `
+`แล้วก็ไม่มีประตูลับ ทั้งยังไม่มีวิธีตบตาประตูหรือหน้าต่างที่ลงกลอนอยู่ด้วย!! `
+`นี่แกพิสูจน์จนหมดสิ้นแล้วงั้นเรอะ ว่าทุกอย่างเป็นไปไม่ได้น่ะ?! `
+`การพิสูจน์ของปีศาจนั่น... `
+`แกบรรลุมันได้... `
+`ด้วยการบุกซึ่งหน้าแบบนี้เลยเรอะ?! `
+`เป็นไปไม่ได้ `
+`......เรื่องพรรค์นี้มันเป็นไปไม่ได้หรอกโว้ย!! `
+`"เป็นอะไรไปเล่า อุชิโรมิยะ แบทเลอร์? `
+`เมื่อครู่ยังฮึกเหิมจะปฏิเสธแม่มดอยู่เลยมิใช่หรือ `
+`ไฉนถึงไปหมอบกราบคั้นน้ำตาแห่งความเจ็บใจอยู่ตรงนั้นเล่า?" `
+`"อ้า นั่นช่างเป็นวิธีอันยอดเยี่ยมยิ่ง `
+`ความคิดที่จะทำให้ข้าขำกลิ้งจนจมทะเลน้ำตาแห่งเสียงหัวเราะตายน่ะ ยอดเยี่ยมจริงๆ นั่นแหละ `
+`ความจริง{i:เป็นแบบนั้น}ใช่ไหมเล่า? `
+`นี่คือแผนการที่จะทำให้ข้าหัวเราะแล้วหัวเราะอีกจนหัวเราะตายใช่ไหมเล่า `
+`อุ `
+`ชิ `
+`โร `
+`มิ `
+`ยะ `
+`แบท `
+`เลอร์ `
 `???" `
-`"What are you calling magic?! I'll definitely prove that witches don't exist!! `
-`I definitely won't believe in you!! `
-`You used the power of magic... `
-`and bullied and killed everyone for fun? `
-`...I definitely won't accept thaaaaaaaat!!" `
-`"Hey, Battler? `
-`Sorry for bullying you so much. `
-`I'll "spin the chessboard around" from my side. `
-`I'll stand in your place and show you the best possible move you could make. `
-`Want to heeeeeaar??" `
-`"Don't screw with me, I don't want to hear, I don't want to hear!!" `
-`"Consider Jessica's room. `
-`You were off to a good start, you know that...? `
-`All that about hiding and waiting for everyone else to leave. `
-`That truly was well spotted." `
-`"...But why did you only think of Kanon and me, the 19th person...? `
-`I see, so the "hide" part of hiding and waiting got in the way, which prevented you from getting any further." `
-`"...Come on, you see what I'm getting at, don't you? `
-`It's Jessica. `
-`Jeeeessicaaaaaa!!" `
-`If Jessica were the culprit, ...a farce like this could be easily constructed!! `
-`She killed Kanon-kun and carried him off somewhere! `
-`Then, she played dead and let us walk by! `
-`But that's ridiculous!! `
-`Doctor Nanjo definitely confirmed that she was dead! `
-`So was Doctor Nanjo an accomplice too?! `
-`That's wrong!! `
-`I also confirmed that Jessica was dead! `
-`Of course, I've never examined a corpse before, but she was definitely dead! `
-`I think she was dead!! `
-`No, that's probably surely definitely what I thought but certainly wait... `
-`...she was dead!! `
-`She was dead!!! `
-`"Jessica was in on it. `
-`And Nanjo, who examined her corpse, was in on it too. `
-`*cackle*cackle*cackle*cackle*cackle*cackle*cackle*!! `
-`And that makes the third closed room a farce, doesn't it?" `
-`Yeah, then it's simple. `
-`Doctor Nanjo was in on it, so in other words, he's on the culprit's side, ...which means...which means... `
-`he was never dead in the first place?! `
-`We thought his body disappeared after he was killed, but what if he was never in the servant room to begin with?! `
-`So, if Kumasawa baa-chan disappeared with him, does that mean she's in on it too?! `
-`...That's not all, that's not all! `
-`The servants who all agreed to keep to that story, Genji-san and Gohda-san, and even Shannon-chan, were also in on it! `
-`Then, the one who stole the key from Maria's handbag was Jessica... `
-`no, it could even have been George-aniki! `
-`After all, if Shannon-chan is on the culprit's side, that automatically makes George-aniki on the culprit's side!! `
-`Wait a second, just wait a second, they're all wolves... `
-`They're all wolves!! `
-`Not only am I drowning in an ocean of bright-red blood, `
-`there are packs of wolves clamoring on the banks, whose blazing eyes tell me that they'll eat me if I crawl out!! `
-`Which way should I die?! `
-`Should I deny everything and drown in a bright-red sea?! `
-`Or should I learn the truth and have my whole body chewed to bits by the wolves?! `
-`It's either one hell or the other!! `
-`I can't choose! `
-`Gaaaaaaaaaaaaaaaaaaaaahhhhh!!! `
-`"That's why I'm here...!! `
-`{p:1:Come on, Ushiromiya Battler, kneel}. `
-`Swear your eternal loyalty and lick my shoes...!! `
-`"{p:1:If you accept me, all of the riddles will be resolved}. `
-`{p:1:With my power, any kind of locked room can be created or destroyed}!!" `
-`"Battler, don't you want to abandon yourself to the joy of surrendering to one with poweeeer?? `
-`{p:1:I'll make you my favorite piece of furniture}. `
-`{p:1:I'll love you so much and make you my toy until you turn to ashes}..." `
-`"{p:1:*cackle*cackle*cackle*hihihi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hya{0}hya{0}hya{0}hha{0}hha{0}ha{0}ha{0}ha{0}hha{0}ha{0}ha{0}hha{0}hha{0}hha{0}hha{0}hha{0}hhahha}!!!" `
-`".........Now, it's clear. `
-`There's no longer any reason to doubt." `
-`"Huh...? `
-`...What are you saying...?" `
-`"You kept saying those two were dead, but they aren't here. `
-`...And now we have this letter from {f:5:Beatrice}, where she's been kind enough to confess that she carried the corpses off." `
-`"...It's as simple as that. `
-`I've had enough of this farce!!" `
-`As Aunt Rosa yelled this, she looked at all of us with a fierce expression. `
-`'W- `
-`What do you mean... `
-`by farce...?!" `
-`"I said it in Jessica-chan's room. `
-`...You can't trust anyone but yourself and those whose corpses have been found. `
-`And since we can't find the corpses of those two people, we must not accept that they've been killed." `
-`"...P-Please wait, Aunt Rosa. `
-`What do you mean by that...?!" `
-`"Doctor Nanjo and Kumasawa-san aren't dead, they're alive! `
-`We're supposed to believe that they've been killed, but they're definitely hiding somewhere in this mansion. `
-`So that they can attack us!!" `
-`"How could you know that?! `
-`Are you saying that Gohda-san and the rest are lying?!" `
-`"...Rosa-sama!! `
-`I, Gohda...no, all of the Ushiromiya family servants! `
-`We all swear that nothing of the sort happened!!" `
-`"You all say that those two were killed. `
-`But since there are no corpses, we mustn't believe you. `
-`There's a chance that you worked out a story beforehand, that you're lying!!" `
-`"There's a good way to prove your innocence, isn't there? `
-`Find Doctor Nanjo's and Kumasawa-san's bodies!!" `
-`"If you can find them, then maybe I'll start listening to your story. `
-`But until you do, you cannot deny that you are all wolves!!" `
-`"You! `
-`And you!! `
-`I'll bet you were all bought by that witch, that your eyes were blinded by gold!! `
-`Do you really want money that much?! `
-`That's right, isn't it?! `
-`You want to live the easy life for as long as you live?! `
-`What value could a life like that possibly have?!!" `
-`"Rosa-sama...!! `
-`We...couldn't have!" `
-`"Be silent! `
-`And Shannon, don't get any closer!! `
-`To think you'd repay a ten-year-long debt of gratitude with betrayal!! `
-`I'll pull the trigger without mercy!!" `
-`"How...... `
-`......how could you...? `
-`...It's too... `
-`cruel..." `
-`"...A-Aunt Rosa!! `
-`That's horrible!! `
-`A murder occurred in this room! `
-`And then the culprit carried the corpses away! `
-`All they're doing is honestly reporting what they saw!!" `
-`"......Aaah, aaaaaaaaaaaaaahhhhhhh!!!" `
-`Shannon had finally broken down in tears... `
-`She had sacrificed 10 years to the Ushiromiya family. `
-`She had sacrificed 10 of the most brilliant years of her life. `
-`......She'd believed that she'd built up a friendly relationship with Rosa. `
-`...And this was what she got in return!! `
-`You can kill a person without using a knife... `
-`I didn't have to be George-aniki... `
-`to realize that Shannon-chan had been stabbed deep in the heart, that she was shedding tears like blood... `
-`"Shannon-san, stay back... `
-`...Rosa-sama, it is true that I, Gohda, have not served for many years, and I understand that I have not earned your trust..." `
-`"...However...could you not believe in Shannon-san at least...?! `
-`She has sacrificed a full 10 years in service to the Ushiromiya family...! `
-`I'm not telling you to believe me...! `
-`At the very least, can't you believe in Shannon-san...?!!" `
-`...But...even I don't understand anymore!! `
-`I don't understand!! `
-`We can't search for an answer without suspecting them!!! `
-`Yeah, bit by bit, I'm starting to understand... `
-`...It's {i:because} we've been searching an answer, ...that's why everything keeps going wrong... `
-`We don't need...an answer. `
-`These are all...strange murders, committed with bizarre magic by the 19th person, the witch {f:5:Beatrice}, in accordance with some creepy ceremony. `
-`......Isn't that...enough......? `
-`I don't...want to suspect...anyone anymore...... `
-`Shannon-chan and Gohda-san were protesting their innocence, half-crying. `
-`Genji-san quietly put a stop to that. `
-`"......Enough. `
-`...What Rosa-sama says is quite sensible. `
-`...Until we find the corpses, `
-`{i:we cannot prove Doctor Nanjo and Kumasawa's innocence}." `
-`That's right. `
-`...By Rosa-san's argument, if their corpses can be found, then the innocence of those people alone can be proven. `
-`But that only counted for the corpses. `
-`Even if the survivors searched the mansion and found the corpses, in the end, their own innocence would never be proven. `
-`"They kidnapped Doctor Nanjo and Kumasawa-san, killed them in another place, and locked the closed room with their own master keys." `
-`Unless the closed room could be broken by a method other than that one, `
-`...it would be impossible to prove their innocence... `
-`...But......that couldn't be done!! `
-`They only have one chance to prove their innocence. `
-`...That can only happen if they meet with the culprit, become corpses, and are then reunited with Aunt Rosa. `
-`Isn't that strange?!! `
-`They're innocent if they die, but guilty as long as they're alive, just like a witch trial! `
-`...Oh, right, the enemy's a witch. `
-`So everything's cool, is that it...? `
-`"...Rosa-sama, `
-`we are furniture in service to the Ushiromiya family. `
-`...Whether you trust us or not is no business of ours. `
-`No matter what assessment you give us, we will merely continue to serve until our final hour." `
-`"You really are a model servant. `
-`...I deeply understand why Father trusts you. `
-`It really is heartrending that I must suspect even you." `
+`"เวทมนตร์บ้าบออะไรกัน แม่มดพรรค์นั้นฉันจะปฏิเสธให้ดู!! `
+`คนอย่างแก ฉันไม่มีวันเชื่อเด็ดขาด!! `
+`การที่ใช้พลังเวทมนตร์... `
+`......เที่ยวกลั่นแกล้งฆ่าทุกคนเพื่อความสนุกเนี่ย, `
+`......ฉันไม่มีวันยอมรับเด็ดขาดดดดดด!!" `
+`"นี่ แบทเลอร์? `
+`แกล้งเจ้าหนักไปหน่อย ข้าขอโทษด้วยนะ `
+`ข้าจะลอง 'พลิกกระดานหมากรุก' จากฝั่งข้าดูให้ `
+`ข้าจะยืนในจุดของเจ้า แล้วบอกตาเดินที่ดีที่สุดของฝั่งเจ้าให้เอง `
+`อยากฟังไหมเล่าาา??" `
+`"อย่ามาล้อเล่นนะ ไม่อยากฟัง ไม่อยากฟังเว้ย!!" `
+`"เรื่องห้องของเจสสิก้านั่น `
+`เจ้าน่ะแทงใจดำได้เข้าเป้ามากทีเดียวรู้หรือไม่...? `
+`เรื่องที่ว่าซ่อนตัวแล้วรอให้คนอื่นผ่านไปนั่น `
+`นั่นเป็นมุมมองที่ดีจริงๆ เชียวล่ะ" `
+`"...แต่ทว่า เหตุใดเจ้าจึงคิดถึงเรื่องนั้นแค่กับคาน่อนและข้าที่เป็นบุคคลที่ 19 เล่า......? `
+`งั้นรึ เพราะคำว่า 'ซ่อนตัว' ในการซ่อนตัวรอจังหวะมันเกะกะ ความคิดเจ้าก็เลยไปไม่ถึงสินะ" `
+`"...ดูสิ เจ้าก็น่าจะเข้าใจแล้วมิใช่หรือ? `
+`เจสสิก้าไงเล่า `
+`เจสสสสสิก้าาาา!!" `
+`ถ้าหากเจสสิก้าเป็นคนร้ายล่ะก็ ...ละครปาหี่พรรค์นี้ก็จัดฉากขึ้นมาได้ง่ายๆ เลยน่ะสิ!! `
+`เธอฆ่าคาน่อนคุง แล้วแบกออกไปไว้ที่ไหนสักแห่ง! `
+`จากนั้น ก็แกล้งทำเป็นถูกฆ่าเพื่อรอให้พวกเราผ่านไป! `
+`แต่บ้าไปแล้ว!! `
+`หมอนันโจก็ช่วยยืนยันการตายให้ชัดเจนแล้วนี่! `
+`ถ้าอย่างนั้นหมอนันโจก็เป็นผู้สมรู้ร่วมคิดด้วยงั้นเรอะ?! `
+`ไม่ใช่!! `
+`เรื่องที่เจสสิก้าตายจริงๆ ฉันเองก็ตรวจดูแล้ว! `
+`จริงอยู่ว่าฉันไม่เคยชันสูตรศพมาก่อน แต่เธอก็ตายไปแล้วจริงๆ นี่! `
+`ฉันคิดว่าเธอตายแล้ว!! `
+`ไม่สิ ถึงจะคิดว่าอาจจะ แน่ๆ หรือตายสนิทร้อยเปอร์เซ็นต์ก็เถอะ แต่ว่า เดี๋ยวสิ ไม่นะ...... `
+`...เธอตายแล้ว!! `
+`เธอตายไปแล้วจริงๆ นะโว้ย!!! `
+`"เจสสิก้าเองก็เป็นผู้สมรู้ร่วมคิดไงล่ะ `
+`แล้วนันโจที่ชันสูตรศพก็เป็นผู้สมรู้ร่วมคิดด้วย `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ!! `
+`ถ้าเป็นเช่นนั้น ห้องปิดตายลำดับที่สามก็เป็นเพียงแค่เรื่องปาหี่มิใช่หรือไรเล่าาา" `
+`อา ถ้าเป็นงั้นก็ง่ายเลย `
+`ในเมื่อหมอนันโจเป็นผู้สมรู้ร่วมคิด ก็หมายความว่าเขาอยู่ฝั่งคนร้าย แปลว่า แปลว่า... `
+`แต่แรกเขาก็ไม่ได้ถูกฆ่าตายงั้นเรอะ?! `
+`แค่กุเรื่องขึ้นมาว่าถูกฆ่าแล้วศพหายไป แต่จริงๆ ไม่ได้อยู่ในห้องคนรับใช้มาตั้งแต่แรกแล้วงั้นเรอะ?! `
+`ถ้าอย่างนั้น ยายคุมาซาวะที่หายตัวไปพร้อมกันก็เป็นผู้สมรู้ร่วมคิดด้วยเรอะ?! `
+`......ไม่เพียงแค่นั้น ไม่ได้มีแค่นั้นแน่! `
+`พวกคนรับใช้ที่เตี๊ยมคำให้การให้ตรงกัน ทั้งคุณเก็นจิ ทั้งคุณโกดะ แล้วก็แม้แต่ชาน่อนจังก็เป็นผู้สมรู้ร่วมคิดด้วย! `
+`ถ้าอย่างนั้น คนที่ขโมยกุญแจจากกระเป๋าถือของมาเรียก็คือเจสสิก้า... `
+`...ไม่สิ ไม่ใช่ แม้แต่พี่จอร์จเองก็ทำได้เหมือนกัน! `
+`ก็ถ้าชาน่อนจังอยู่ฝั่งคนร้าย พี่จอร์จก็ต้องอยู่ฝั่งคนร้ายไปโดยปริยายด้วยอยู่แล้วนี่!! `
+`เดี๋ยวสิ รอก่อนสิโว้ย หมาป่าเต็มไปหมด... `
+`มีแต่หมาป่าเต็มไปหมดเลยนี่หว่า!! `
+`นอกจากฉันจะกำลังจมอยู่ในทะเลเลือดสีแดงฉานแล้ว, `
+`บนฝั่งยังมีฝูงหมาป่าเบียดเสียดกันแน่นขนัด ตาเป็นประกายวาววับพร้อมจะรุมขย้ำฉันทันทีที่ตะเกียกตะกายขึ้นไปอีก!! `
+`ฉันควรจะตายแบบไหนดีล่ะ?! `
+`ถูกปฏิเสธทุกสิ่งทุกอย่างแล้วจมทะเลสีแดงฉานตายไปงั้นเหรอ?! `
+`หรือจะยอมรับความจริง แล้วปล่อยให้ฝูงหมาป่ารุมฉีกเนื้อทั้งตัวเป็นชิ้นๆ ดีล่ะ?! `
+`มันมีแต่นรกกับนรกเท่านั้นนี่หว่า!! `
+`เลือกไม่ได้โว้ย! `
+`ฮี๊ยยยยยยยยยยยยยยยยยยย!!! `
+`"เพราะอย่างนั้นจึงมีข้าอยู่ตรงนี้อย่างไรเล่า...!! `
+`{p:1:เอาล่ะ อุชิโรมิยะ แบทเลอร์ จงคุกเข่าลงเสีย} `
+`แล้วจงสาบานว่าจะภักดีชั่วกาลนานพร้อมกับเลียรองเท้าของข้าซะเถิด...!! `
+`"{p:1:หากเจอยอมรับข้า ปริศนาทั้งหมดก็จะกระจ่างสิ้น} `
+`{p:1:ด้วยพลังของข้า จะเป็นห้องปิดตายแบบไหนก็สามารถสร้างขึ้นมา และทำลายลงได้ทั้งนั้น}!!" `
+`"แบทเลอร์ เจ้าไม่อยากปล่อยกายใจให้เคลิบเคลิ้มไปกับความยินดีในการสยบยอมต่อผู้มีอำนาจหรือออ?? `
+`{p:1:ข้าจะทำให้เจ้ากลายเป็นเครื่องเรือนชิ้นโปรดที่สุดของข้า} `
+`{p:1:ข้าจะรักเจ้า รักเจ้า แล้วทำให้เจ้าเป็นของเล่นของข้าจนกว่าจะมอดไหม้กลายเป็นเถ้าถ่านเลยเชียว}..." `
+`"{p:1:คุ-คุ-คุ-ฮิฮิฮิ{0}ฮิ{0}ฮิ{0}ฮิ{0}ฮิ{0}ฮิ{0}ฮิ{0}ฮิ{0}ฮยา{0}ฮยา{0}ฮยา{0}ฮ่า{0}ฮ่า{0}ฮะ{0}ฮะ{0}ฮะ{0}ฮ่า{0}ฮะ{0}ฮะ{0}ฮ่า{0}ฮ่า{0}ฮ่า{0}ฮ่า{0}ฮ่า{0}ฮ่าฮ่า}!!!" `
+`".........เท่านี้ ก็ชัดเจนแล้วล่ะค่ะ `
+`ไม่มีทางให้สงสัยได้อีกแล้ว" `
+`"เอ๊ะ...? `
+`...ที่ว่านั่น หมายความว่ายังไงหรือครับ...?" `
+`"สองคนที่พวกแกเอาแต่บอกว่าตายแล้วน่ะ ไม่ได้อยู่ที่นี่เสียหน่อย `
+`...แล้วยังมีจดหมายจาก{f:5:เบียทริเช่}ที่อุตส่าห์มีน้ำใจสารภาพว่าเอาศพไปแล้วอีก" `
+`"...เรื่องมันก็แค่นั้นแหละ `
+`ฉันเอียนกับปาหี่พรรค์นี้เต็มทนแล้ว!!" `
+`พอน้าโรซ่าตะโกนเช่นนั้น เธอก็กวาดสายตามองทุกคนด้วยสีหน้าถมึงทึง `
+`ป- `
+`...ที่ว่าปาหี่... `
+`...หมายความว่ายังไงกันคะ...!" `
+`"ฉันบอกไปแล้วนี่ที่ห้องของเจสสิก้าจัง `
+`...ว่าคนที่เราจะเชื่อใจได้มีแค่ตัวเองกับคนที่ถูกพบเป็นศพแล้วเท่านั้นน่ะ `
+`และตราบใดที่ยังหาศพไม่เจอ ฉันก็ไม่มีวันยอมรับหรอกว่าสองคนนั้นถูกฆ่าไปแล้ว" `
+`"...ด-เดี๋ยวสิครับ น้าโรซ่า `
+`นั่นมันหมายความว่ายังไงกันครับ...!" `
+`"หมอนันโจกับคุณคุมาซาวะยังไม่ตาย พวกเขายังมีชีวิตอยู่! `
+`แกล้งทำเป็นว่าถูกฆ่าตาย แล้วแอบซ่อนตัวอยู่ที่ไหนสักแห่งในคฤหาสน์หลังนี้ต่างหากล่ะ `
+`เพื่อที่จะได้ลอบเล่นงานพวกเราไงล่ะ!!" `
+`"ทำไมถึงรู้เรื่องแบบนั้นได้ล่ะครับ! `
+`จะบอกว่าพวกคุณโกดะโกหกงั้นเหรอครับ?!" `
+`"...คุณโรซ่าครับ!! `
+`กระผมโกดะคนนี้...ไม่สิ คนรับใช้ตระกูลอุชิโรมิยะทุกคน! `
+`ขอสาบานเลยครับว่าพวกเราไม่มีทางทำเรื่องแบบนั้นเด็ดขาด!!" `
+`"พวกแกเอาแต่บอกว่าหมอนันโจกับคนอื่นถูกฆ่า `
+`แต่ตราบใดที่ไม่มีศพ ฉันก็ไม่มีทางเชื่อหรอก `
+`มันมีความเป็นไปได้ที่พวกแกจะเตี๊ยมกันโกหกแบบนั้นขึ้นมานี่!!" `
+`"วิธีพิสูจน์ความบริสุทธิ์ของพวกแกน่ะมีอยู่ไม่ใช่หรือไง? `
+`ก็แค่หาศพของหมอนันโจกับคุณคุมาซาวะให้เจอยังไงล่ะ!!" `
+`"ถ้าหาเจอเมื่อไหร่ ฉันอาจจะยอมรับฟังเรื่องที่พวกแกเล่าขึ้นมาบ้างก็ได้ `
+`แต่ตราบใดที่ยังหาไม่พบ พวกแกก็ปฏิเสธไม่ได้หรอกว่าตัวเองคือหมาป่า!!" `
+`"ทั้งแก! `
+`แล้วก็แกด้วย!! `
+`คงจะถูกทองคำบังตาจนยอมให้แม่มดตนนั้นซื้อตัวไปสินะ!! `
+`อยากได้เงินกันขนาดนั้นเลยเหรอ?! `
+`มันจริงใช่ไหมล่ะ?! `
+`อยากจะเสวยสุขสบายไปตลอดชีวิตงั้นสิ?! `
+`ชีวิตพรรค์นั้นมันจะมีค่าอะไรกันนักหนาฮะ!!" `
+`"คุณโรซ่าคะ...!! `
+`พวกดิฉัน...ไม่มีทางทำแบบนั้นหรอกค่ะ!" `
+`"หุบปาก! `
+`แล้วชาน่อน อย่าเข้ามาใกล้มากกว่านี้นะ!! `
+`อุตส่าห์ได้รับความเมตตามาตั้ง 10 ปี แต่กลับตอบแทนด้วยการทรยศหักหลังเนี่ยนะ!! `
+`ฉันจะเหนี่ยวไกใส่โดยไม่ปรานีแน่!!" `
+`"ไม่จริง... `
+`...ทำไมถึง... `
+`...ใจร้ายเกินไป... `
+`...แล้วค่ะ..." `
+`"...น-น้าโรซ่าครับ!! `
+`พูดจารุนแรงเกินไปแล้วนะครับ!! `
+`การฆาตกรรมเกิดขึ้นในห้องนี้จริงๆ! `
+`แล้วคนร้ายก็เอาศพไป! `
+`พวกเธอแค่รายงานสิ่งที่เห็นออกไปตามตรงเท่านั้นเองนะครับ!!" `
+`"......ฮึก... ฮืออออออออออออออออออออ!!" `
+`ในที่สุดชาน่อนก็หลั่งน้ำตาหยดโตออกมา... `
+`เธออุทิศเวลา 10 ปีให้กับตระกูลอุชิโรมิยะ `
+`อุทิศช่วงเวลา 10 ปีอันเจิดจรัสที่สุดในชีวิตให้ `
+`......และเชื่อมั่นมาตลอดว่าได้สร้างความสัมพันธ์อันดีกับโรซ่าไว้แล้ว `
+`...แต่ผลตอบแทนกลับเป็นแบบนี้เนี่ยนะ!! `
+`คนเราสามารถฆ่าคนได้โดยไม่ต้องใช้มีดเลยสักเล่ม... `
+`ไม่ต้องถึงมือพี่จอร์จหรอก... `
+`...แม้แต่ฉันก็ยังรู้ว่าหัวใจของชาน่อนจังถูกทิ่มแทงอย่างลึกซึ้ง และเธอก็กำลังหลั่งน้ำตาต่างสายเลือด... `
+`"คุณชาน่อน ถอยไปเถอะครับ... `
+`...คุณโรซ่าครับ จริงอยู่ว่ากระผมโกดะเพิ่งมารับใช้ได้ไม่นาน และเข้าใจดีว่ายังไม่ได้รับความไว้วางใจ..." `
+`"...แต่ทว่า... ขอเพียงแค่คุณชาน่อนคนเดียว จะช่วยเชื่อใจเธอหน่อยไม่ได้หรือครับ...?! `
+`เธออุทิศตนรับใช้ตระกูลอุชิโรมิยะมาถึง 10 ปีเต็มเลยนะครับ...! `
+`กระผมไม่ได้ขอให้เชื่อตัวกระผมหรอกครับ...! `
+`แต่อย่างน้อยที่สุด ช่วยเชื่อใจคุณชาน่อนหน่อยไม่ได้หรือครับ...!!" `
+`...แต่ทว่า... แม้แต่ฉันเองก็ไม่เข้าใจอะไรอีกต่อไปแล้ว!! `
+`ไม่เข้าใจเลยสักนิด!! `
+`หากไม่สงสัยพวกเขา ก็คงไม่อาจค้นหาคำตอบได้หรอกน่า!!! `
+`อา ใช่ ฉันเริ่มจะเข้าใจทีละนิดแล้วล่ะ... `
+`...{i:เพราะ}มัวแต่หาคำตอบนั่นแหละ... ทุกสิ่งทุกอย่างถึงได้บิดเบี้ยวผิดเพี้ยนไปเรื่อยๆ แบบนี้... `
+`คำตอบพรรค์นั้นน่ะ ไม่จำเป็นต้องมีหรอก `
+`ทั้งหมดนี้ล้วนเป็น...การฆาตกรรมอันแปลกประหลาดที่บุคคลที่ 19 แม่มด{f:5:เบียทริเช่}ก่อขึ้นด้วยเวทมนตร์น่าสงสัย ตามพิธีกรรมอันชวนขนลุก `
+`......แค่นั้น...มันก็ดีแล้วไม่ใช่เหรอ......... `
+`ฉัน...ไม่อยากจะสงสัย...ใครอีกแล้ว......... `
+`ชาน่อนจังกับคุณโกดะร่ำร้องอ้อนวอนเพื่อความบริสุทธิ์ของตนทั้งน้ำตา `
+`แต่คุณเก็นจิก็เอ่ยห้ามทั้งสองคนเอาไว้อย่างเงียบๆ `
+`"......พอเถอะ `
+`...สิ่งที่คุณโรซ่าพูดนั้นสมเหตุสมผลแล้วขอรับ `
+`...ตราบใดที่ยังหาศพไม่พบ `
+`{i:พวกเราก็ไม่อาจพิสูจน์ความบริสุทธิ์ของหมอนันโจและคุมาซาวะได้}" `
+`จริงด้วยสิ `
+`...หากว่ากันตามตรรกะของคุณโรซ่า ขอเพียงพบศพ ก็จะพิสูจน์ได้แค่ความบริสุทธิ์ของบุคคลผู้นั้นเท่านั้น `
+`แต่ก็แค่บุคคลที่เป็นศพเท่านั้นแหละ `
+`ต่อให้พวกเขาเที่ยวค้นหาไปทั่วคฤหาสน์จนพบศพเข้า ท้ายที่สุด ความบริสุทธิ์ของพวกเขาก็ไม่มีวันได้รับการพิสูจน์อยู่ดี `
+`"พวกลักพาตัวพวกหมอนันโจไปฆ่าที่อื่น แล้วก็ล็อกห้องปิดตายด้วยกุญแจมาสเตอร์ของตัวเอง" `
+`ตราบใดที่ไม่สามารถทำลายห้องปิดตายด้วยวิธีอื่นนอกจากนี้ได้ `
+`...ก็ไม่มีทางพิสูจน์ความบริสุทธิ์ของพวกเขาได้เลย... `
+`...ทว่า......มันทำแบบนั้นไม่ได้น่ะสิ!! `
+`โอกาสที่พวกเขาจะพิสูจน์ความบริสุทธิ์ได้มีเพียงแค่หนทางเดียวเท่านั้น `
+`...นั่นคือเวลาที่พวกเขาถูกคนร้ายลงมือ กลายเป็นศพ และได้พบกับน้าโรซ่าอีกครั้งเท่านั้น `
+`แบบนั้นมันไม่แปลกไปหน่อยเหรอวะ!! `
+`ตายแล้วถึงจะบริสุทธิ์ แต่ตราบที่ยังมีชีวิตอยู่ก็ถือว่าผิด ราวกับศาลล่าแม่มดไม่มีผิด! `
+`...อ้อ จริงสิ ศัตรูเป็นแม่มดนี่หว่า `
+`ถ้าเป็นแบบนั้นก็ไม่เป็นไรแล้วงั้นสิ... `
+`"...คุณโรซ่า `
+`พวกเราคือเครื่องเรือนที่คอยรับใช้ตระกูลอุชิโรมิยะขอรับ `
+`...การที่ท่านจะเชื่อใจพวกเราหรือไม่นั้น หาใช่เรื่องที่พวกเราจะล่วงรู้หรือก้าวก่ายได้ไม่ `
+`ต่อให้ท่านจะประเมินค่าพวกเราเช่นไร พวกเราก็เพียงแค่ทำหน้าที่รับใช้ไปจนถึงวาระสุดท้ายเท่านั้นขอรับ" `
+`"คุณเป็นแบบอย่างของคนรับใช้จริงๆ นะคะ `
+`...เข้าใจดีเลยค่ะว่าทำไมท่านพ่อถึงได้วางใจ `
+`การที่ต้องมาสงสัยแม้กระทั่งคนแบบคุณเนี่ย ช่างปวดใจจริงๆ" `
 `"............" `
-`Genji-san stuck his hand into his pocket and pulled out a master key. `
-`...Then, he set it on a nearby table. `
-`"...I believe I was given this as a sign of the trust placed in me. `
-`If that trust has been lost, I think it only natural that I return it." `
+`คุณเก็นจิล้วงมือเข้าไปในกระเป๋า แล้วหยิบกุญแจมาสเตอร์ออกมา `
+`...แล้วเขาก็วางมันลงบนโต๊ะข้างๆ `
+`"...กระผมเชื่อว่าตนได้รับสิ่งนี้มาไว้ในครอบครองเพื่อเป็นสัญลักษณ์แห่งความไว้วางใจขอรับ `
+`หากความไว้วางใจนั้นสูญสิ้นไปแล้ว กระผมคิดว่าเป็นเรื่องสมควรแล้วที่จะส่งคืนมันกลับไปขอรับ" `
 `"......... `
-`...That's a good decision. `
-`Those master keys are the main reason you've been suspected several times today. `
-`It may seem elementary that letting go of those might clear away that suspicion, `
-`but I don't think it's a bad thing." `
-`"......You two." `
-`Genji-san looked at Gohda-san and Shannon-chan. `
-`...The two of them nodded and set their own master keys on the table. `
-`Aunt Rosa lay the two master keys that had come out of the envelope on top. `
-`With that, all five master keys were gathered in this place. `
-`In other words, this was proof that all of the servants' service until today had been negated, `
-`with even the final honor they should have been permitted stripped from them... `
-`"Maria, give me that handbag." `
-`"...Uu-! `
-`Give it back!!" `
-`Aunt Rosa snatched Maria's handbag, tossed the master keys in there, and held up one of them for all to see. `
-`She was showing us that she now had all the master keys. `
-`"...A-Are you satisfied now, Aunt Rosa? `
-`...Now you have all the master keys. `
-`...Doesn't that satisfy you?!!" `
-`"Yes, I'm satisfied. `
-`Even if I can't trust anyone else, I can at least trust myself!" `
-`"I've been able get the gun and all the master keys for myself! `
-`Now, I don't have to suspect anyone. `
-`You all are happy too, I take it? `
-`Now you don't have to be suspected anymore! `
-`Ahahahahahahahahaha, hahahahahahahah!" `
-`"......Kiihihihihi." `
-`At that time, Maria, who alone seemed to be watching this as though it were a show, sneered at her mother. `
-`...Aunt Rosa reacted nervously to that laugh and turned around. `
-`"...Keys don't have anything to do with this. `
-`...{f:5:Beatrice} can open doors with magic. `
-`She doesn't need keys. `
-`...It doesn't matter who has or doesn't have something like that. `
-`Kihihihihihihihihihihihihihi...!" `
-`"Don't I always tell you to stop laughing like that?!! `
+`...เป็นการตัดสินใจที่ดีนะ `
+`หลักฐานชิ้นใหญ่ที่สุดที่ทำให้พวกเธอถูกสงสัยซ้ำแล้วซ้ำเล่าในวันนี้ ก็คือกุญแจมาสเตอร์นี่แหละ `
+`การคิดว่าถ้าสละมันไปแล้วจะพ้นข้อสงสัยได้ อาจจะดูตื้นเขินไปหน่อย `
+`แต่ฉันก็คิดว่าไม่ใช่เรื่องเสียหายหรอกนะ" `
+`"......ทั้งสองคน" `
+`คุณเก็นจิมองไปยังคุณโกดะกับชาน่อนจัง `
+`...ทั้งสองคนพยักหน้า แล้ววางกุญแจมาสเตอร์ของแต่ละคนลงบนโต๊ะ `
+`จากนั้น คุณน้าโรซ่าก็วางกุญแจมาสเตอร์สองดอกที่ออกมาจากซองจดหมายทับซ้อนลงไป `
+`เท่านี้ กุญแจมาสเตอร์ทั้งห้าดอกก็มารวมกันอยู่ที่นี่จนครบ `
+`นั่นหมายความว่า มันคือหลักฐานที่ปฏิเสธความเหนื่อยยากจนถึงวันนี้ของคนรับใช้ทุกคนจนหมดสิ้น `
+`และช่วงชิงแม้กระทั่งเกียรติยศสุดท้ายที่พวกเขาพึงได้รับไป... `
+`"มาเรีย ขอกระเป๋าถือนั่นมาซิ" `
+`"...อู-!! `
+`เอาคืนมานะ--!!" `
+`คุณน้าโรซ่ากระชากกระเป๋าถือของมาเรียไป โกยกุญแจมาสเตอร์ใส่ลงไปข้างใน แล้วชูดอกหนึ่งขึ้นมาอวด `
+`เป็นการประกาศว่าตนได้กุญแจมาสเตอร์ทั้งหมดมาไว้ในมือแล้ว `
+`"...พ พอใจแล้วใช่ไหมครับ คุณน้าโรซ่า `
+`...เท่านี้กุญแจมาสเตอร์ก็อยู่ที่คุณน้าโรซ่าคนเดียวแล้ว `
+`...เท่านี้ก็พอใจแล้วสินะครับ!!" `
+`"ใช่แล้ว พอใจมากเลยล่ะจ้ะ `
+`ต่อให้เชื่อใครไม่ได้เลยสักคน แต่อย่างน้อยฉันก็ยังเชื่อใจตัวเองได้!" `
+`"แล้วตัวฉันคนนี้ก็ครอบครองทั้งปืนและกุญแจมาสเตอร์ไว้คนเดียวหมดแล้ว! `
+`เท่านี้ฉันก็ไม่ต้องไปคอยสงสัยใครอีก `
+`พวกเธอก็ดีใจด้วยใช่ไหมล่ะ? `
+`เท่านี้ก็ไม่ต้องถูกสงสัยอีกแล้ว! `
+`อะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า ฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!" `
+`"......คิฮิฮิฮิฮิ" `
+`ตอนนั้นเอง มาเรียที่ดูเหมือนจะยืนดูอยู่เฉยๆ เพียงคนเดียว ก็หัวเราะเยาะแม่ของตน `
+`...คุณน้าโรซ่าหันขวับกลับมาอย่างไวต่อเสียงหัวเราะนั้น `
+`"...กุญแจอะไรนั่นไม่เกี่ยวหรอกนะ `
+`...{f:5:เบียทริเช่}น่ะเปิดประตูด้วยเวทมนตร์ได้ `
+`กุญแจน่ะไม่จำเป็นหรอก `
+`...ของพรรค์นั้นน่ะ ใครจะมีหรือไม่มีก็ไม่เกี่ยวกันเลยสักนิด `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ...!" `
+`"บอกตั้งกี่ครั้งแล้วว่าให้เลิกหัวเราะแบบนั้นซะทีน่ะหืม!! `
 `...? `
-`What is it, Battler-kun?" `
-`...I had just cut in between the two of them. `
-`...No, that's not it. `
-`...I was on my knees...and hugging Maria's head. `
-`...I was...crying. `
-`"Just...stop it already, Aunt Rosa... `
-`...Maria was...right..." `
-`"...Wh-What are you talking about...?" `
-`"......Maria, `
-`I'm sorry... `
-`...for doubting. `
-`...I'm sorry... `
-`...for not believing." `
-`"......Battler." `
-`"It was all... `
-`the witch's doing... `
-`...The witch's... `
-`doing... `
-`...All that stuff about tricks and closed rooms didn't matter... `
-`......It's just, it's just... `
-`...that the witch {f:5:Beatrice} actually exists, `
-`......and she's really a witch... `
-`...And because I didn't believe, `
-`......it's been so painful... `
-`...and so sad......" `
-`"......You...believe in {f:5:Beatrice}...?" `
-`"Yes...! `
-`I believe. `
-`...{f:5:Beatrice} "exists". `
-`And she's a witch, who uses strange magic...!" `
-`"Battler..." `
-`Maria let go of my hand, ...and then she was the one holding my head. `
-`"...That's enough, Battler. `
-`......{f:5:Beatrice} "existed". `
-`...You had so much trouble believing, so you couldn't see her. `
-`......Witches "exist". `
-`They "exist". `
-`And will "come" soon." `
-`"......You believed in Beato, so you'll surely be invited to the Golden Land. `
-`...Very soon now. `
-`...It will happen very soon. `
-`So there's nothing to be afraid of anymore. `
-`......There's no need to be afraid, okay? `
-`Stay with me, hands joined, ...okay...? `
-`Let's think about the riddle of the epitaph together. `
-`Let's think about Beato's puzzle. `
-`......Beato has been saying it from the beginning. `
-`She hasn't said anything other than "let's play and solve this puzzle"." `
-`"Right, ...she did... `
-`Searching for the culprit was just a waste of time... `
-`......If only we had... `
-`...just believed in...... `
-`...the witch......" `
-`After gently brushing my cheek as my tears kept dripping down, `
-`...Maria kissed my forehead, as soft as a feather. `
-`For just that instant, ...Maria's smile, which had once seemed creepy to me, looked like that of an angel... `
-`"We have returned the master keys, ...but our loyalty to the Ushiromiya family will not change. `
-`......From now on, we will not enter the parlor without permission. `
-`Rosa-sama, please lock the parlor from the inside." `
-`"...You truly are an admirable person. `
-`When the typhoon passes, ...if the cries of the seagulls return to this island again, `
-`......I wonder if we'll be able to trust each other once more." `
-`"...If you were to grant us your trust once again, there could be no greater pleasure." `
-`"I see. `
-`...We'll definitely be able to understand each other. `
-`...When the seagulls cry." `
-`"......It would probably be best if we left this room as it is until the police come. `
-`Rosa-sama, if you would please lock it. `
-`...We will return to the kitchen. `
-`If you need anything, please command us at any time." `
-`"Thank you. `
-`......If you are a wolf, `
-`how shamelessly you speak. `
-`...And if you are a sheep, `
-`......then I'm sorry for throwing you into the cage of wolves." `
-`"...Furniture entrusts its fate to the family. `
-`...If I could regain your trust by giving up this life of mine, `
-`I would consider it a great honor." `
+`มีอะไรเหรอ แบทเลอร์คุง" `
+`...ผมเผลอแทรกเข้าไปคั่นกลางระหว่างทั้งสองคน `
+`...ไม่สิ ไม่ใช่ `
+`...ผมคุกเข่าลง แล้วโอบกอดศีรษะของมาเรียเอาไว้ `
+`...ผม...กำลังร้องไห้ `
+`"พอเถอะ... พอได้แล้วครับคุณน้าโรซ่า... `
+`...มาเรีย...พูดถูกแล้วล่ะครับ..." `
+`"...พ...พูดเรื่องอะไรกันน่ะ...?" `
+`"......มาเรีย `
+`ที่ฉันสงสัยเธอ `
+`......ขอโทษนะ `
+`......ที่ฉันไม่ยอมเชื่อ `
+`......ฉันขอโทษจริงๆ" `
+`"......แบทเลอร์" `
+`"ทั้งหมดน่ะ... `
+`เป็นฝีมือของแม่มด... `
+`...เป็นฝีมือของ... `
+`แม่มดจริงๆ นั่นแหละ... `
+`...ไอ้เรื่องทริกหรือห้องปิดตายอะไรนั่น มันจะยังไงก็ช่างแล้ว... `
+`......เพียงแค่ เพียงแค่ว่า... `
+`......แม่มดที่ชื่อว่า{f:5:เบียทริเช่}มีตัวตนอยู่จริงๆ `
+`......แล้วเธอก็เป็นแม่มดจริงๆ เท่านั้นเอง... `
+`...และเพราะฉันไม่ยอมเชื่อเรื่องนั้น `
+`......มันถึงได้ทรมานขนาดนี้ `
+`......และเศร้าขนาดนี้......" `
+`"......แบทเลอร์จะ...ยอมเชื่อใน{f:5:เบียทริเช่}แล้วเหรอ...?" `
+`"อืม...! `
+`เชื่อสิ `
+`...{f:5:เบียทริเช่}มีตัวตนอยู่จริง `
+`แล้วก็เป็นแม่มดที่ใช้เวทมนตร์อันน่าอัศจรรย์ด้วย...!" `
+`"แบทเลอร์......" `
+`มาเรียคลายมือของผมออก ...แล้วกลับเป็นฝ่ายโอบศีรษะของผมเอาไว้ `
+`"...แค่นั้นก็ดีแล้วล่ะ แบทเลอร์ `
+`......{f:5:เบียทริเช่}น่ะ "มี" ตัวตนอยู่จริงๆ `
+`...เพราะแบทเลอร์ไม่ยอมเชื่อสักที ก็เลยมองไม่เห็นยังไงล่ะ `
+`......แม่มดน่ะ "มี" อยู่จริงนะ `
+`"มี" อยู่จริง `
+`แล้วอีกเดี๋ยวก็จะ "มา" แล้ว" `
+`"......เพราะแบทเลอร์ยอมเชื่อเบียโตะแล้ว จะต้องได้รับเชิญไปยังดินแดนทองคำอย่างแน่นอน `
+`...อีกเดี๋ยวแล้วนะ `
+`...อีกเดี๋ยวก็ถึงเวลาแล้ว `
+`เพราะฉะนั้นก็ไม่มีอะไรต้องกลัวอีกแล้วล่ะ `
+`......ไม่น่ากลัวแล้วใช่ไหมล่ะ? `
+`จับมือกับมาเรีย...แล้วอยู่ด้วยกันตลอดไปนะ...? `
+`มาคิดปริศนาของจารึกด้วยกันเถอะ `
+`มาคิดคำถามของเบียโตะกันเถอะ `
+`.........เบียโตะพูดมาตั้งแต่แรกแล้วนะ `
+`เธอไม่ได้พูดอย่างอื่นเลยนอกจากชวนมาแก้โจทย์นี้เล่นด้วยกัน" `
+`"อืม...... นั่นสินะ...... `
+`การมัวแต่ตามหาคนร้ายน่ะ มันเสียเวลาเปล่าแท้ๆ... `
+`......พวกเราน่ะ `
+`......เพียงแค่ยอมเชื่อในแม่มด `
+`......ก็คงดีแท้ๆ........." `
+`หลังจากลูบแก้มของผมที่ยังมีน้ำตาไหลรินลงมาไม่หยุดเบาๆ `
+`...มาเรียก็จุมพิตลงบนหน้าผากของผม แผ่วเบาราวกับขนนก `
+`ชั่วพริบตานั้นเท่านั้นเอง... รอยยิ้มของมาเรียที่ผมเคยคิดว่าดูน่าขนลุก กลับดูราวกับนางฟ้า... `
+`"แม้กระผมจะส่งคืนกุญแจมาสเตอร์ไปแล้ว ...แต่ความจงรักภักดีที่มีต่อตระกูลอุชิโรมิยะจะไม่มีวันเปลี่ยนแปลงขอรับ `
+`.........นับจากนี้ไป หากไม่ได้รับอนุญาต พวกกระผมจะไม่ย่างกรายเข้าไปในห้องรับรองอีกขอรับ `
+`ขอความกรุณาคุณโรซ่าช่วยลงกลอนห้องรับแขกจากด้านในด้วยขอรับ" `
+`"......ช่างเป็นคนที่น่านับถือจริงๆ นะ `
+`ถ้าพายุไต้ฝุ่นพัดผ่านไป... และเสียงนกนางนวลหวนคืนสู่เกาะแห่งนี้อีกครั้งล่ะก็ `
+`.........พวกเราจะกลับมาเชื่อใจกันได้อีกครั้งหรือเปล่านะ" `
+`"......หากได้รับความไว้วางใจกลับคืนมาอีกครั้ง ก็ไม่มีสิ่งใดน่ายินดีไปกว่านี้แล้วขอรับ" `
+`"นั่นสินะ `
+`...พวกเราจะต้องเข้าใจกันได้อย่างแน่นอน `
+`...เมื่อถึงยามที่แว่วเสียงนกนางนวล" `
+`".........ห้องนี้ ปล่อยทิ้งไว้แบบนี้จนกว่าตำรวจจะมาจะดีกว่าขอรับ `
+`คุณโรซ่า รบกวนช่วยลงกลอนด้วยขอรับ `
+`...พวกกระผมจะกลับไปที่ห้องครัว `
+`หากต้องการสิ่งใด โปรดเรียกใช้ได้ทุกเมื่อขอรับ" `
+`"ขอบใจนะ `
+`............ถ้าหากเธอเป็นหมาป่า `
+`ก็ช่างกล้าพูดหน้าตาเฉยเสียจริง `
+`...และถ้าหากเธอเป็นแกะ `
+`.........ก็ต้องขอโทษด้วยนะที่โยนเธอเข้าไปในกรงหมาป่า" `
+`"......เครื่องเรือน ย่อมฝากชะตากรรมไว้กับตระกูลขอรับ `
+`...แม้จะต้องสูญเสียชีวิต แต่หากทำให้ได้ความไว้วางใจจากคุณโรซ่ากลับคืนมาได้ `
+`นั่นก็นับเป็นเกียรติอย่างยิ่งแล้วขอรับ" `
 `"............ `
-`I hope you all manage to remain safe until the typhoon passes, if such a thing is possible. `
-`This is all a rhapsody of blowing winds and pouring rain performed by the typhoon. `
-`...When the performance ends...and the curtain closes, `
-`...we will surely be able to grasp hands together again." `
-`"...When the seagulls...cry." `
-`Aunt Rosa nodded in response... `
-`Genji-san turned on his heels. `
-`He left the servant room. `
-`Gohda-san's face was still streaked with tears, `
-`...but maybe he'd managed to sort out his feelings as he listened to Genji-san's words. `
-`...His face had been truly shameful, `
-`...but it had returned to the face of the Gohda-san we knew well. `
-`"......I will also be waiting in the kitchen. `
-`...If you need anything, please command me at any time. `
-`......If you wish for some warm food, I, Gohda, will have the very best prepared for you." `
-`"......Thank you. `
-`I can't wait for your breakfast tomorrow. `
-`...And the boat will probably come by midday tomorrow. `
-`...Thanks for everything up until now. `
-`Your cooking was my only pleasure on Rokkenjima." `
-`"...Certainly. `
-`I, Gohda, will prepare a supreme breakfast. `
-`Please, look forward to tomorrow morning." `
-`"Thank you. `
-`......And Shannon-chan. `
-`Tomorrow morning, ...let's make up and have some delicious coffee." `
+`ถ้าเป็นไปได้ ฉันก็หวังให้พวกเธออยู่รอดปลอดภัยจนกว่าพายุไต้ฝุ่นจะผ่านพ้นไปนะ `
+`นี่คือเพลงคลั่งแห่งพายุและสายฝนกระหน่ำที่พายุไต้ฝุ่นบรรเลงขึ้นมาทั้งหมด `
+`...เมื่อการบรรเลงสิ้นสุดลง ม่านก็จะปิดฉาก `
+`...พวกเราจะต้องกลับมาจับมือกันได้อีกครั้งอย่างแน่นอน" `
+`"...เมื่อถึงยามที่...แว่วเสียงนกนางนวล" `
+`คุณน้าโรซ่าพยักหน้าตอบรับ... `
+`คุณเก็นจิหันหลังกลับ `
+`และเดินออกจากห้องคนรับใช้ไป `
+`ใบหน้าของคุณโกดะยังคงเปรอะเปื้อนไปด้วยคราบน้ำตา `
+`...แต่ระหว่างที่ฟังคำพูดของคุณเก็นจิ เขาอาจจะจัดระเบียบความรู้สึกในใจได้แล้วก็ได้ `
+`...แม้เมื่อครู่จะเป็นสีหน้าที่ดูไม่ได้เอาเสียเลย `
+`...แต่ตอนนี้ก็กลับมาเป็นสีหน้าของคุณโกดะที่พวกเรารู้จักดีแล้ว `
+`".........กระผมเองก็จะไปรอรับใช้อยู่ที่ห้องครัวเช่นกันครับ `
+`...หากต้องการสิ่งใด โปรดเรียกใช้ได้ทุกเมื่อเลยนะครับ `
+`.........หากปรารถนาอาหารอุ่นๆ โกดะผู้นี้พร้อมจะเตรียมอาหารชั้นเลิศที่สุดไว้ให้เสมอครับผม!" `
+`"............ขอบใจนะ `
+`ฉันอยากฝากอาหารเช้าวันพรุ่งนี้ไว้กับเธอนะ `
+`...พรุ่งนี้ก่อนเที่ยงเรือก็คงจะมาถึงแล้ว `
+`...ขอบคุณสำหรับทุกอย่างจนถึงตอนนี้นะ `
+`อาหารของเธอคือความเพลิดเพลินเพียงอย่างเดียวของฉันบนเกาะร็อกเค็นจิมะเลยล่ะ" `
+`"...รับทราบครับผม! `
+`โกดะผู้นี้ จะเตรียมอาหารเช้าที่ดีที่สุดไว้ให้นะครับ `
+`โปรดตั้งตารอเช้าวันพรุ่งนี้ได้เลยครับผม" `
+`"ขอบใจนะ `
+`............ชาน่อนจังเองก็ด้วยนะ `
+`เช้าวันพรุ่งนี้...มาจิบกาแฟอร่อยๆ แล้วคืนดีกันเถอะนะ" `
 `"............" `
 `"...? `
-`George-kun?" `
-`"...I'm...going with them." `
-`"...It's all right, George-sama... `
-`Please, return to the parlor. `
-`There are no more master keys. `
-`So, if you're with Rosa-sama in the parlor, you won't be threatened by anyone." `
-`"You're right. `
-`...That's how things have sorted themselves out, isn't it? `
-`...Objectively speaking, I'd say you'll be safest staying with me in the parlor." `
-`"...But I won't force you to stay with us. `
-`George-kun, you may stay in any place you feel is safe. `
-`......You're already an adult. `
-`It's up to you where and with whom you spend the time until tomorrow morning." `
-`"......Yes. `
-`I will decide... `
-`with whom I'll spend this night." `
-`"...A-Aniki..." `
-`"Battler-kun, stay with Aunt Rosa in the parlor. `
-`I'm sure you'll be safest there. `
-`...Everywhere outside the parlor is dangerous in comparison. `
-`...So, I can't leave her in a place like that alone." `
-`"...It's...not like I suspect Shannon-chan and the other servants `
-`...or anyone at all... `
-`I don't want to suspect anyone... `
-`The inheritance? `
-`The gold? `
-`...That's all nothing... `
-`...There's no way people are killing each other over things like that..." `
-`"Yes. `
-`I know better than anyone how pure your heart is, Battler-kun. `
-`...No one will blame you. `
-`No one." `
-`".........Anikiii..." `
-`"...It's all right. `
-`I'll protect you, Battler. `
-`...If you're with me, even {f:5:Beatrice} won't be able to lay a hand on you. `
-`I may be small, but I'm still a witch." `
-`"Yes. `
-`......Maria-chan, `
-`I'm leaving Battler in your care. `
-`......All right, Shannon. `
-`Let's go." `
-`"Yes... `
-`...Rosa-sama, if you would excuse me. `
-`If you have an order, please call me at any time." `
-`"......I'm sorry for saying something so cruel just now. `
-`......I don't expect you to forgive me until tomorrow morning. `
-`But when tomorrow morning comes, let me apologize again." `
-`"Yes... `
-`......Thank you very much." `
-`George-aniki and Shannon-chan left the servant room together. `
-`......Now, only Maria, Aunt Rosa and I were left in this disgusting, bloodstained room. `
-`Until Genji-san disappeared, until Gohda-san disappeared, until George-aniki and Shannon-chan disappeared, we stood there, shocked... `
-`After their presence and their footsteps had completely disappeared, Aunt Rosa giggled, as though she'd just remembered something pleasant. `
-`"......You can't trust them for a moment. `
-`That damned furniture." `
-`That one sentence... `
-`made me choke. `
-`"...Wh... `
-`Why are you... `
-`...saying... `
-`...something like that...?" `
-`"There are five master keys in all? `
-`Who would believe that? `
-`It's obvious that some duplicate keys exist. `
-`...As if we could trust them just because they pulled keys out of their pockets...!!" `
-`"Y-You don't mean that, right...? `
-`B-By setting down those keys, ...they weren't just letting go of them... `
-`...You've...made all their hard work count for nothing, disgraced it, trampled it, `
-`......and in the end, you made them give up their keys... `
-`What's with that parting line...? `
-`They've shown that they're willing to go this far, and you still can't trust them?! `
-`Too much, ...that's just too much...!" `
-`"It's a Devil's Proof! `
-`There are five master keys in all?! `
-`It's impossible to prove something like that!! `
-`You can show that there are five master keys by placing them here! `
-`But you can't prove that no more than five exist!! `
-`Only a demon or a witch could prove something like that, right?!" `
-`"Uwaaaaaaaaaaaaaaaaaaaaaaaaaaaahh!!! `
-`Stop it already, stop it already...!! `
-`Please, {f:5:Beatrice}, show yourself right now, `
-`and tell Aunt Rosa in red that "there are only five master keys"!! `
-`Please, I'm begging you, this can only be proved by devils, by a witch like you! `
-`Please, Beato, show yourself here and tell Rosa that those are all the master keys, `
-`and that there's no need to suspect anyone anymore...!!!" `
+`จอร์จคุง?" `
+`"......ผมก็จะไปด้วย...กับพวกเธอ" `
+`"...ไม่เป็นไรหรอกค่ะ ท่านจอร์จ... `
+`ได้โปรดกลับไปที่ห้องรับแขกเถอะนะคะ `
+`ไม่มีกุญแจมาสเตอร์อยู่อีกแล้ว `
+`ดังนั้น หากอยู่กับคุณโรซ่าในห้องรับแขก ก็จะไม่มีใครมาคุกคามได้แล้วค่ะ" `
+`"นั่นสินะ `
+`...เรื่องราวมันเป็นไปตามนั้นนี่นะ `
+`...คิดตามหลักความเป็นจริงแล้ว อยู่ในห้องรับแขกกับฉันน่าจะปลอดภัยที่สุดนะ" `
+`"......แต่ฉันก็จะไม่บังคับให้อยู่ด้วยกันหรอก `
+`จอร์จคุงจะอยู่ในที่ที่ตัวเองคิดว่าปลอดภัยก็ได้ `
+`......จอร์จคุงเองก็เป็นผู้ใหญ่แล้วนี่นะ `
+`จะใช้เวลาจนถึงเช้าวันพรุ่งนี้ที่ไหนและกับใคร ก็เป็นอิสระของเธอนี่" `
+`".........นั่นสินะครับ `
+`ผมจะตัดสินใจด้วยตัวเอง `
+`ว่าจะใช้เวลาค่ำคืนนี้ร่วมกับใคร" `
+`"พ...พี่..." `
+`"แบทเลอร์คุง อยู่กับคุณน้าโรซ่าในห้องรับแขกเถอะนะ `
+`แบบนั้นน่ะ ปลอดภัยที่สุดแล้วล่ะ `
+`...ถ้าเทียบกันแล้ว นอกห้องรับแขกคงจะไม่ปลอดภัยเท่าไหร่ `
+`...ถ้าอย่างนั้นแล้ว ผมก็ทิ้งเธอให้อยู่ในที่แบบนั้นตามลำพังไม่ได้หรอก" `
+`"......ฉันน่ะ...ไม่ได้สงสัยชาน่อนจังหรือคนรับใช้คนอื่นเลยนะ `
+`...ไม่สิ ไม่ได้สงสัยใครทั้งนั้นเลยสักคน...... `
+`ฉันไม่อยากสงสัยใครทั้งนั้นแหละ...! `
+`มรดกเหรอ? `
+`ทองคำเหรอ? `
+`...ของพรรค์นั้นมันไร้สาระชะมัด... `
+`...เรื่องที่จะมาฆ่ากันเพราะของแบบนั้นน่ะ...มันจะไปมีได้ยังไงเล่า......" `
+`"อืม `
+`เรื่องที่แบทเลอร์คุงมีจิตใจงดงามน่ะ พี่รู้ดียิ่งกว่าใครเลยล่ะ `
+`...ไม่มีใครโทษนายหรอกนะ `
+`ไม่มีใครเลย" `
+`"............พี่ฮะ..." `
+`"...ไม่เป็นไรนะ `
+`แบทเลอร์น่ะ มาเรียจะปกป้องเอง `
+`...ถ้าอยู่กับมาเรียละก็ ต่อให้เป็น{f:5:เบียทริเช่}ก็ทำอะไรไม่ได้หรอก `
+`ก็เพราะถึงมาเรียจะตัวเล็ก แต่ก็เป็นแม่มดนี่นา" `
+`"อืม `
+`.........มาเรียจัง `
+`ฝากแบทเลอร์คุงด้วยนะ `
+`.........เอาล่ะ ชาน่อน `
+`ไปกันเถอะ" `
+`"ค่ะ...... `
+`...คุณโรซ่าคะ ถ้าเช่นนั้นดิฉันต้องขอตัวก่อนค่ะ `
+`หากมีเรื่องให้รับใช้ โปรดเรียกได้ทุกเมื่อนะคะ" `
+`".........เมื่อกี้ฉันพูดจาใจร้ายไป ต้องขอโทษด้วยนะ `
+`............จนกว่าจะถึงพรุ่งนี้เช้า ยังไม่ต้องยกโทษให้ก็ได้ `
+`แต่พอถึงเช้าวันพรุ่งนี้ ขอให้ฉันได้ขอโทษเธออีกครั้งเถอะนะ" `
+`"ค่ะ... `
+`............ขอบพระคุณมากค่ะ" `
+`พี่จอร์จกับชาน่อนจังเดินออกจากห้องคนรับใช้ไปด้วยกันสองคน `
+`.........ด้วยเหตุนี้ ในห้องเปื้อนเลือดอันน่าขยะแขยงแห่งนี้ จึงเหลือเพียงผม มาเรีย และคุณน้าโรซ่าเท่านั้น `
+`จนกระทั่งคุณเก็นจิลับตาไป คุณโกดะลับตาไป และพี่จอร์จกับชาน่อนจังลับตาไป พวกเราก็ยังคงยืนนิ่งตะลึงงันอยู่อย่างนั้น... `
+`หลังจากที่สัมผัสและเสียงฝีเท้าของพวกเขาเลือนหายไปจนหมดสิ้นแล้ว คุณน้าโรซ่าก็แค่นหัวเราะคิกออกมา ราวกับเพิ่งนึกเรื่องน่าขันอะไรขึ้นมาได้ `
+`".........เชื่อใจอะไรไม่ได้สักอย่างหรอก `
+`ไอ้พวกเครื่องเรือนเอ๊ย" `
+`คำพูดเพียงประโยคนั้น... `
+`......ทำให้ผมแทบสำลักหายใจไม่ออก `
+`"...ทะ... `
+`.........ทำไม... `
+`.........ถึงได้พูด... `
+`...อะไรแบบนั้นล่ะครับ......" `
+`"กุญแจมาสเตอร์มีทั้งหมดแค่ 5 ดอกงั้นเหรอ? `
+`ของพรรค์นั้นใครจะไปเชื่อกันล่ะ? `
+`ยังไงมันก็ต้องมีกุญแจผีอยู่แล้วสิ `
+`...แค่พวกนั้นควักกุญแจออกมาจากอกเสื้อ ใช่ว่าเราจะไว้ใจได้สักหน่อยนี่...!!" `
+`"มะ...ไม่จริงน่าคุณน้า......? `
+`ก...การที่พวกเขาวางกุญแจนั่นลงน่ะ...มันไม่ใช่แค่การปล่อยกุญแจหลุดมือไปหรอกนะ... `
+`...คุณน้ากำลัง...ทำลายความเหนื่อยยากที่พวกเขาทุ่มเทมาตลอด แปดเปื้อนมัน ย่ำยีมัน `
+`.........แล้วผลสุดท้ายก็บีบให้พวกเขายอมส่งกุญแจนั่นให้นะครับ...... `
+`แล้วคำพูดส่งท้ายนั่นมันอะไรกันน่ะ... `
+`ยอมทำให้เห็นถึงขนาดนี้แล้ว......ก็ยัง ยังไม่คิดจะไว้ใจกันอีกงั้นเหรอครับปัดโธ่เอ๊ย?! `
+`เกินไปแล้ว... แบบนั้นมันเกินไปแล้วนะ......!" `
+`"มันเป็นการพิสูจน์ของปีศาจนี่นา! `
+`กุญแจมาสเตอร์มีทั้งหมด 5 ดอกงั้นเหรอ?! `
+`เรื่องแบบนั้นมันพิสูจน์ไม่ได้หรอก!! `
+`การจะแสดงให้เห็นว่ากุญแจมาสเตอร์มีอยู่ 5 ดอกน่ะ แค่วางมันตรงนี้ก็ทำได้! `
+`แต่ไม่มีทางพิสูจน์ได้หรอกว่าไม่มีดอกที่ 6 ดอกที่ 7 อยู่อีกน่ะ!! `
+`เรื่องพรรค์นั้นน่ะ มีแต่ปีศาจหรือไม่ก็แม่มดเท่านั้นแหละที่พิสูจน์ได้จริงไหมล่ะ?!" `
+`"อ๊าาาาาาาาาาาาาาาาาาาาาาาาาาาาาาาาาาาห์!!! `
+`พอได้แล้ว พอทีเถอะขอร้องล่ะ...!! `
+`ขอร้องละ {f:5:เบียทริเช่} จงปรากฏตัวออกมาเดี๋ยวนี้เลย `
+`แล้วช่วยบอกน้าโรซ่าด้วยสีแดงทีว่า "กุญแจมาสเตอร์มีแค่ 5 ดอกเท่านั้น"!! `
+`ขอร้องละ กราบล่ะ มีแต่ปีศาจเท่านั้นที่พิสูจน์ได้ เป็นแม่มดอย่างเธอก็พิสูจน์ได้ไม่ใช่เหรอ! `
+`ขอร้องละ เบียโตะ โผล่หน้ามาที่นี่แล้วบอกน้าโรซ่าทีว่า `
+`กุญแจมาสเตอร์นั่นคือทั้งหมดแล้ว เพราะงั้นเลิกสงสัยทุกคนได้แล้วเถอะนะ...!!!" `
 `" `
-`{p:1:There are only five master keys}. `
-`{p:1:There are only five master keys}." `
-`...*cackle* How's that? `
-`No matter how often I say it, it won't reach Rosa's ears. `
-`After all, it seems there's still someone who denies that I exist, right? `
-`Ushiromiya Battleeeeeeeer???" `
-`"I accept it!! `
-`I accept it, you exist you exist you definitely exist! `
-`So I'm begging you, stop this already!! `
-`Stop it already! Stop it already!! `
-`Aaaaaaaaaaaaaagggghhh!!" `
-`"Words alone are not enough, show it with your actions. `
-`Swear from your heart that you will become my furniture." `
-`"Can you do it? `
-`Take off your clothes, be naked, then put your hands on the ground and crawl. `
-`Clothing is proof of one's humanity. `
-`From now on, you will become furniture, so it's only natural that you will lose that right!!" `
-`"Then kneel, make your tongue crawl on my shoes. `
-`Can you do it? `
-`You can do it, riiiiiiiight?? `
-`When you do, I'll appear and say it in red! `
-`I'll tell Rosa that {p:1:there are only five master keys}!!" `
-`"Oh, but of course, you'll never abandon that lordly pride of yours. `
-`But you've done well, you've done more than enough, and you're starting to get that tingly feeling, aren't you? `
-`For just an instant, you thought maybe licking my shoes wouldn't be so bad, didn't you? `
-`And you immediately denied that and felt ashamed, riiiiight?? `
-`Just looking at your expression feels just heavenly!!" `
-`"That face of yours is so pathetic, so go look in a mirror, `
-`you'll see how low you are, naked and licking my shoes, riiiiiiiiiight? `
-`Can you see it, Ushiromiya Battleeeeeeeeeeeeeeeeeeeeer???" `
+`{p:1:กุญแจมาสเตอร์มีแค่ 5 ดอกเท่านั้น} `
+`{p:1:กุญแจมาสเตอร์มีแค่ 5 ดอกเท่านั้น}" `
+`...คุ-คุ-คุ นี่มันเกิดอะไรขึ้นกันนะ `
+`ต่อให้ข้าเอ่ยปากกี่ครั้งกี่หน ก็ส่งไปไม่ถึงหูของโรซ่าเลย `
+`ดูท่าทาง คงเป็นเพราะยังมีคนปฏิเสธการมีอยู่ของข้าอยู่อีก เสียงเลยส่งไปไม่ถึงสินะะะ? `
+`อุชิโรมิยะ แบทเลอร์รรรร???" `
+`"ยอมรับแล้ว!! `
+`ฉันยอมรับแล้ว เธอมีตัวตนอยู่ มีจริงแท้แน่นอนเลย! `
+`เพราะงั้นขอล่ะ ได้โปรดหยุดเรื่องแบบนี้ทีเถอะ!! `
+`พอทีเถอะ! หยุดทีเถอะ!! `
+`ฮี๊ยยยยยยยยยยยยยยยยยย!!" `
+`"แค่คำพูดมันส่งไปไม่ถึงหรอก จงแสดงด้วยการกระทำสิ `
+`จงสาบานจากก้นบึ้งหัวใจ ว่าเจ้าจะยอมมาเป็นเครื่องเรือนของข้า" `
+`"ทำได้รึเปล่าเล่าาา? `
+`ถอดเสื้อผ้าออก เปลือยกายซะ แล้วจงคว่ำมือทั้งสองลงคลานไปกับพื้น `
+`เสื้อผ้าน่ะเป็นข้อพิสูจน์ที่อนุญาตไว้ให้เฉพาะมนุษย์เท่านั้น `
+`นับแต่นี้ไปเจ้าจะต้องกลายมาเป็นเครื่องเรือน เพราะงั้นการจะสูญเสียสิทธิ์นั้นไป ย่อมเป็นเรื่องธรรมดาไม่ใช่รึไง!!" `
+`"จากนั้นก็จงคุกเข่า แล้วเอาลิ้นของเจ้าเลียคลานไปบนรองเท้าของข้าซะ `
+`ทำได้ไหมล่ะ? `
+`ทำได้อยู่แล้วววใช่ไหมเล่าาา?? `
+`ถ้าทำเช่นนั้นแล้ว ข้าจะปรากฏตัวแล้วพูดด้วยสีแดงให้! `
+`ข้าจะบอกโรซ่าให้ว่า {p:1:กุญแจมาสเตอร์มีแค่ 5 ดอกเท่านั้น} ไงล่ะ!!" `
+`"อา แต่ข้ารู้อยู่แล้วล่ะ ผู้หยิ่งทะนงอย่างเจ้าไม่มีทางละทิ้งศักดิ์ศรีลงได้หรอก `
+`แต่นี่ก็ดีแล้ว เท่านี้ก็เกินพอแล้ว เมื่อกี้เจ้าเกิดหวั่นไหววูบขึ้นมาหน่อยนึงแล้วใช่ไหมล่ะะะ? `
+`ชั่วแวบหนึ่งในใจ เจ้าแอบคิดว่าต่อให้ต้องเลียรองเท้าข้าก็คงไม่เป็นไรใช่ไหมเล่าาา? `
+`แล้วก็รีบปฏิเสธความคิดนั้นจนนึกละอายตัวเองในทันทีเลยล่ะสิ ช่ายยม้ายยย?? `
+`เพียงแค่ได้เห็นสีหน้าแบบนั้นของเจ้า มันช่างให้ความรู้สึกที่สุดดดยอดดดไปเลยโว้ยยย!!" `
+`"สีหน้าดูไม่ได้เลยนะ ลองส่องกระจกดูสิ `
+`มันสะท้อนภาพเจ้าผู้ตกต่ำจนถึงที่สุด กำลังเปลือยกายเพื่อเลียรองเท้าของข้าอยู่ไม่ใช่รึไงงงง? `
+`มองเห็นไหมล่ะ อุชิโรมิยะ แบทเลอร์รรรรรรรรรรรรรรรร???" `

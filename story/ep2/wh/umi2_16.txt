@@ -1,613 +1,613 @@
-`After Genji finished his late meal, he went out to do the nighttime rounds inside the mansion. `
-`He'd eaten some reheated soup that Gohda had made, along with some random leftovers from the refrigerator. `
-`Those were all things Gohda had made himself, and were, of course, delicious. `
-`He had half-heartedly gone to ask Rosa and the others what they would do for dinner, but he'd been yelled at by a voice telling him that the canned food they had would be enough, and the door wasn't even opened for him. `
-`...So, ironically, the servant Genji was able to eat a more delicious meal... `
-`...But why was it that Genji wasn't afraid to do the rounds all by himself, `
-`even though all of those crimes had been committed and many people had already met a brutal end? `
-`...Judging by his appearance as he carried out his usual tasks without a trace of fear, as though everything was normal, `
-`you might think all of the horrible events that day had been no more than a dream or an illusion. `
-`Was he taking a philosophic view, or had he just accepted his fate? `
-`Genji must have considered it a virtue that, when the fate that awaited him was unavoidable, `
-`he carry out his duty systematically until the last moment. `
-`The depths of his heart would probably remain hidden for all eternity, unless he spoke of them himself... `
-`He had returned his master key to Rosa, so the places he could reach were extremely limited. `
-`All he could do was walk around the hallways, checking to make sure all the windows were closed. `
-`That probably made his rounds go a lot faster than usual. `
+`หลังจากเก็นจิทานมื้อค่ำที่ค่อนข้างดึกเสร็จ เขาก็ออกไปเดินตรวจตราตอนกลางคืนภายในคฤหาสน์ `
+`มื้อที่ว่านั้น เขาอุ่นซุปที่โกดะทำค้างไว้ แล้วหาของเหลือในตู้เย็นมากินตามสะดวก `
+`ทุกอย่างล้วนเป็นฝีมือของโกดะ รสชาติจึงยังคงอร่อยสมชื่อ `
+`เขาเคยไปถามพวกโรซ่าดูตามมารยาทว่าจะเอายังไงกับมื้อเย็น แต่ก็โดนตวาดกลับมาว่ากินพวกอาหารกระป๋องก็พอแล้ว แถมยังไม่ยอมเปิดประตูให้อีกต่างหาก `
+`……ผลลัพธ์จึงน่าประชดที่คนรับใช้อย่างเก็นจิกลับได้ลิ้มรสมื้ออาหารที่อร่อยกว่า…… `
+`แต่ทั้งที่เกิดเหตุการณ์ร้ายแรงถึงเพียงนั้น และมีคนต้องจบชีวิตลงอย่างน่าเวทนาไปแล้วตั้งหลายคน `
+`……เหตุใดเก็นจิจึงไม่อินังขังขอบกับการออกมาเดินตรวจตราเพียงลำพัง `
+`…ยามมองท่าทางของเขาที่สะสางหน้าที่ตามปกติได้อย่างเป็นธรรมชาติโดยปราศจากความหวาดกลัวแม้แต่น้อย `
+`คงทำให้ใครต่อใครอดคิดไม่ได้ว่าเรื่องราวอันสยดสยองทั้งหมดในวันนี้เป็นเพียงความฝันหรือภาพลวงตา `
+`นั่นเป็นความปลงตกชนิดหนึ่ง หรือเป็นเพียงการยอมรับชะตากรรมกันแน่ `
+`สำหรับเก็นจิแล้ว หากชะตากรรมที่รอคอยตนอยู่เป็นสิ่งที่ไม่อาจหลีกเลี่ยง `
+`การปฏิบัติหน้าที่อย่างเคร่งครัดเป็นระเบียบจนถึงวินาทีสุดท้ายก็คงถือเป็นคุณธรรมอย่างแน่นอน `
+`การจะหยั่งรู้ถึงก้นบึ้งในหัวใจของเขานั้น ตราบใดที่เจ้าตัวไม่ยอมเอ่ยปาก ก็คงเป็นไปไม่ได้ชั่วนิรันดร์…… `
+`เนื่องจากคืนกุญแจมาสเตอร์ให้โรซ่าไปแล้ว สถานที่ที่เขาจะตรวจตราได้จึงค่อนข้างจำกัด `
+`อย่างมากก็แค่เดินไปตามโถงทางเดิน แล้วคอยตรวจดูว่าหน้าต่างลงกลอนเรียบร้อยดีหรือไม่ `
+`ดังนั้น เขาจึงเดินวนครบรอบได้เร็วกว่าปกติมาก `
 `"............ `
-`...Hmm." `
-`At the sound of a reserved knock, `
-`Aunt Rosa, who had been falling into a doze, jumped and woke up, pointing the barrel of the gun at the door as she yelled. `
-`"Who is it?!" `
-`I was napping on a sofa...and that voice also brought me back to reality. `
-`"...Rosa-sama, `
-`it is I, Genji." `
-`"Do you have some business? `
-`Don't worry about opening the door. `
-`Tell us from there." `
-`"......Yes Ma'am. `
-`In that case, forgive me for speaking in this fashion. `
-`...I have found Doctor Nanjo and Kumasawa's corpses." `
-`"Wh-What did you say...?!!" `
-`"......I see. `
-`Very well, let's go and check them. `
-`...Until I see the corpses, I won't believe anyone." `
+`……อืม" `
+`เมื่อมีเสียงเคาะประตูดังขึ้นอย่างเกรงอกเกรงใจ `
+`น้าโรซ่าที่กำลังสัปหงกอยู่ก็สะดุ้งตื่น แล้วหันปากกระบอกปืนไปทางประตูพลางตะโกน `
+`"ใครน่ะ?!" `
+`เสียงนั้นดึงผมที่เคลิ้มหลับอยู่บนโซฟาให้กลับสู่โลกแห่งความจริงเช่นกัน `
+`"……คุณโรซ่า `
+`กระผมเก็นจิขอรับ" `
+`"มีธุระอะไรเหรอ? `
+`ไม่ต้องเปิดประตูก็ได้นะ `
+`พูดจากตรงนั้นแหละ" `
+`"………ขอรับ `
+`ถ้าเช่นนั้น กระผมต้องขอเสียมารยาทพูดคุยในลักษณะนี้ `
+`…กระผมพบศพของหมอนันโจกับคุมาซาวะแล้วขอรับ" `
+`"ว...ว่าไงนะ...!!" `
+`"…………งั้นเหรอ `
+`เข้าใจแล้ว ไปตรวจดูด้วยกันเถอะ `
+`…ตราบใดที่ยังไม่เห็นศพ ฉันจะไม่เชื่อใครทั้งนั้น" `
 `"........." `
-`"...Uu-. `
-`It's okay, Battler. `
-`If you stay with me, it'll definitely be okay." `
-`Maybe my face seemed to be darkened with anxiety. `
-`...Maria grasped my hand with her small hand and spoke softly, trying to give me courage. `
-`Since it was Aunt Rosa's job to ready the gun and stand guard, it fell to me to remove the barricade of sofas. `
-`When I finished, I took a backwards glance at Aunt Rosa, who was pointing the barrel of the gun over my shoulder, and opened the door. `
-`"Genji-san, where are their corpses...?" `
-`"......In the courtyard. `
-`I shall guide you." `
-`"Battler-kun, wait! `
-`Just in case, let's check the doors and windows of this room. `
-`Wait a second." `
-`Aunt Rosa called me to a halt to prevent me from going on ahead and began to carefully check the locks on each of the windows. `
-`...But those locks had already been checked once. `
-`...It felt kind of unpleasant, as though she suspected that I might've secretly unlocked them when she wasn't looking. `
-`...No, maybe Aunt Rosa was right to be this cautious... `
-`Though it was called a courtyard, it wasn't really a pretty place you could take a walk in, like the rose garden. `
-`On the contrary, since it was surrounded by the mansion on all sides, `
-`it made you feel a little uncomfortable, as though it was telling you that there would be no escape from this mansion no matter where you tried to run. `
-`On the other hand, that meant that even though we could still hear the violent winds, the wind itself was blocked. `
-`Genji-san held out an umbrella, but Aunt Rosa ignored him. `
-`...She was probably hinting that the gun took two hands, and it would be dangerous if she took the umbrella. `
-`We didn't need Genji-san pointing for us to notice. `
-`Right in the center of the courtyard, ...we could see where Doctor Nanjo and Kumasawa-san lay... `
-`Aunt Rosa entered the courtyard without even opening an umbrella. `
-`...So Genji and I also entered the courtyard without opening one. `
-`Only Maria opened hers. `
-`".........Maria, `
-`...is this...you know what?" `
-`"...Uu-. `
-`...It's the seventh and the eighth twilights." `
-`"...I-I see. `
-`Certainly, just as Genji-san and the others said, there are horrible wounds on their necks. `
-`...The cuts are quite sharp. `
-`Almost as though they were sliced with a katana or something..." `
-`Those gaping wounds on their necks definitely made me want to avert my eyes, `
-`but after seeing that Halloween party in the chapel, even though they looked horrible, they were no longer enough to make me feel sick. `
-`More importantly, our gazes fell to their legs. `
-`To Doctor Nanjo's knee. `
-`To Kumasawa-san's ankle. `
-`...Driven into each of them was something like a knife or a stake with a demonic design. `
-`...They must have been the same as the thing that had pierced Jessica's back. `
-`"...What is this? `
-`...It's just like what happened to Jessica-chan. `
-`Is this supposed to be some kind of occult ceremony, I wonder?" `
-`"......I do not know. `
-`The last time I saw their bodies, there was nothing like these. `
-`Maybe it was done after they were carried out of the servant room." `
-`The one stuck into Doctor Nanjo's knee was still standing erect, `
-`but the one that had been thrust into Kumasawa-san's ankle might have been a little shallower. `
-`It had come out and fallen over. `
-`So, by looking at the one that had fallen over, for the first time, I realized that it wasn't a knife, `
-`but something like a stake. `
-`Its full length was probably about 30 centimeters. `
-`It was probably made out of bronze or iron or something of the sort. `
-`Even without touching it, I could tell it had some weight to it. `
-`It was composed of a grip and a cone-shaped part, and it was obviously made to be a piercing weapon. `
-`Maybe it was like a miniature version of those lances western knights used on horseback. `
-`The spiral-shaped ditches in it made it also look like a small drill. `
-`...However, the grip had an occult design modeled off a demon or something, `
-`so instead of a weapon used in war, `
-`it felt like something that would be used in a ceremony to offer up living sacrifices. `
-`"...There's no mistake. `
-`...They're meant to be...sacrifices." `
-`"...On the seventh twilight, gouge the knee and kill. `
-`On the eighth twilight, gouge the leg and kill." `
-`"Wait a sec. `
-`That means they've left out the fourth, fifth, and sixth twilights. `
-`...C-Could it be..." `
-`Of course. `
-`Why is Genji-san alone?! `
-`If something like this has happened, why aren't George-aniki, Gohda-san, and Shannon-chan here?! `
-`Why was Genji-san alone?! `
-`"What's going on? `
-`Where did George-kun and the other two go?!" `
-`"......They said they wanted to search for something in Madam Natsuhi's room, and they left. `
-`They have not returned yet." `
-`"What did you say...? `
-`Umm, you say they left, but when was that?!" `
-`"Two or three hours ago, I believe." `
-`"N-No way...!! `
-`Why didn't you tell us something that...wait, no, ...why didn't you think that was suspicious?!" `
-`"...There must be at least one servant on standby at all times. `
-`It was my duty to wait for orders until they returned." `
-`Was Genji-san really this much of a robot?! `
-`This is bad, this is bad, it's really bad...!! `
-`Doctor Nanjo and Kumasawa-san were {i:killed like this}, which means that three people have already been killed...!! `
-`We ran towards Aunt Natsuhi's room. `
-`......With a touch of anxiety, and just as much resignation. `
-`Before we even saw the inside of Aunt Natsuhi's room, `
-`...we were forced to resign ourselves to a certain fact. `
-`On that door was a bizarre... `
-`scribble... `
-`no, filth...? `
-`Anyway, the room wasn't in an ordinary state, and without even opening the door, we could imagine what we'd find inside. `
-`On the face of the door......how should I say it? `
-`...Handprints, done heavily with the same red paint as the magic circles from before, `
-`...had banged on the door, scratched at it, dirtied it. `
-`...It looked like the aftermath of a kindergartner playing in the mud. `
-`I didn't know what it could mean. `
-`...The bright-red paint that had been slathered on was dripping down, and even though no one said it, it made us think of blood. `
-`"...G-Genji-san, please open it." `
-`Aunt Rosa held her gun up high and ordered Genji-san to open the door. `
-`Genji-san approached it without seeming particularly troubled by that stuff on it...and turned the knob, `
-`but immediately turned around, shaking his head. `
-`It was locked. `
-`At that moment, there was only one person in this mansion who could lock and unlock doors at will, Aunt Rosa. `
-`This time, Genji-san asked Aunt Rosa to unlock the door, instead of the other way around. `
-`After frowning slightly for a second, Aunt Rosa handed me a master key and told me to open the door. `
-`"...Battler-kun, would you open it for me with this?" `
-`"Just trusting Genji-san with something like that wouldn't..." `
-`Aunt Rosa glared at me intensely. `
-`...Getting into a fight here would only make the mood turn even more sour. `
-`Without talking back any more, I approached that creepy door and tried the knob. `
-`...It didn't open. `
-`It was definitely the resistance of the lock. `
-`I stuck the master key into the keyhole. `
-`*clunk* `
-`There was a slight resistance. `
-`Aunt Rosa told me to be on my guard, and I opened the door without really guarding myself in any way. `
-`And then, ......there was a scene laid out before us that didn't betray my expectations at all. `
-`"............! `
-`H-Horrible..." `
+`"……อู- `
+`ไม่เป็นไรหรอกนะ แบทเลอร์ `
+`ถ้าอยู่กับมาเรีย รับรองว่าปลอดภัยแน่นอน" `
+`คงเพราะสีหน้าของผมดูหม่นหมองไปด้วยความกังวลละมั้ง `
+`…มาเรียจึงเอามือน้อยๆ มากุมมือผมไว้ แล้วเอ่ยให้กำลังใจเบาๆ `
+`ในเมื่อน้าโรซ่ารับหน้าที่ถือปืนคอยระวังภัย การยกเครื่องกีดขวางที่เป็นโซฟาออกจึงตกเป็นหน้าที่ของผม `
+`พอยกเสร็จ ผมก็เหลือบมองน้าโรซ่าที่เล็งปากกระบอกปืนข้ามไหล่ผมไปพลางเปิดประตู `
+`"คุณเก็นจิ ศพของสองคนนั้นอยู่ที่ไหนครับ..." `
+`"………ลานกลางแจ้งขอรับ `
+`กระผมจะนำทางให้เอง" `
+`"แบทเลอร์คุง เดี๋ยวก่อน! `
+`เพื่อความแน่ใจ ขอตรวจดูการลงกลอนห้องก่อนนะ `
+`รอก่อนแป๊บหนึ่งจ้ะ" `
+`น้าโรซ่าร้องห้ามไม่ให้ผมล่วงหน้าไปคนเดียว แล้วเริ่มตรวจดูการลงกลอนหน้าต่างแต่ละบานอย่างถี่ถ้วน `
+`……แต่ว่า เรื่องการลงกลอนนั่นก็เพิ่งจะตรวจไปรอบหนึ่งแล้วนี่นา `
+`……ชวนให้รู้สึกอึดอัดชอบกล ราวกับถูกระแวงว่าผมแอบปลดล็อกตอนที่น้าโรซ่าเผลอยังไงยังงั้น `
+`…ไม่สิ บางทีการระแวดระวังถึงขนาดนี้แบบน้าโรซ่าอาจจะถูกต้องแล้วก็ได้… `
+`ถึงจะเรียกว่าลานกลางแจ้ง แต่ก็ไม่ได้เป็นสถานที่สวยงามสำหรับเดินเล่นเหมือนอย่างสวนกุหลาบ `
+`ตรงกันข้าม พอมันถูกคฤหาสน์ล้อมรอบไว้ทั้งสี่ทิศ `
+`จึงชวนให้รู้สึกขนลุกเล็กน้อย ราวกับกำลังบอกว่าต่อให้หนีออกมาข้างนอก ก็ไม่มีทางหนีพ้นไปจากคฤหาสน์หลังนี้ได้อยู่ดี `
+`แต่ก็นับว่าโชคดีที่อย่างน้อยลมพายุอันรุนแรงก็ถูกบดบังไว้ แม้จะได้ยินเสียงพัดกระหน่ำอยู่ก็ตาม `
+`คุณเก็นจิส่งร่มราคาถูกมาให้ แต่น้าโรซ่ากลับเพิกเฉย `
+`…คงอยากจะสื่อว่าเพราะต้องถือปืนสองมือ ถ้าถือร่มแล้วจะยิงปืนไม่ได้จนตกอยู่ในอันตรายกระมัง `
+`แม้คุณเก็นจิจะไม่ชี้นิ้วบอก ก็มองเห็นได้ในทันที `
+`ใจกลางลานแห่งนั้น……เราเห็นหมอนันโจกับคุณคุมาซาวะนอนทอดร่างอยู่… `
+`น้าโรซ่าเดินออกไปยังลานกลางแจ้งโดยไม่กางร่มเลยด้วยซ้ำ `
+`…ด้วยเหตุนั้น ทั้งผมและคุณเก็นจิจึงเดินออกไปโดยไม่กางร่มเช่นกัน `
+`มีเพียงมาเรียคนเดียวที่กางร่มไว้อย่างเรียบร้อย `
+`"………………มาเรีย… `
+`……นี่มัน…ไอ้นั่นสินะ?" `
+`"……อู- `
+`……ราตรีที่เจ็ด กับราตรีที่แปดสินะ" `
+`"ง...งั้นเหรอ `
+`จริงด้วยสิ ที่คอของทั้งสองคนมีแผลฉกรรจ์อย่างที่คุณเก็นจิกับคนอื่นว่าไว้จริงๆ `
+`……คมกริบมากเลย `
+`แผลเรียบกริบราวกับถูกฟันด้วยดาบญี่ปุ่นหรืออะไรทำนองนั้นเลยนะ…" `
+`บาดแผลที่คอซึ่งเปิดอ้าจนเห็นได้ชัดนั้นชวนให้เบือนหน้าหนีอย่างไม่ต้องสงสัย `
+`แต่สำหรับผมที่เคยเห็นปาร์ตี้ฮาโลวีนในโบสถ์น้อยมาแล้ว แม้จะรู้สึกว่าโหดเหี้ยม แต่ก็ไม่ถึงกับทำให้คลื่นไส้อีกต่อไป `
+`ยิ่งไปกว่านั้น สายตาของพวกเรากลับถูกดึงดูดไปที่ช่วงขา `
+`ที่หัวเข่าของหมอนันโจ `
+`ที่ข้อเท้าของคุณคุมาซาวะ `
+`……มีสิ่งคล้ายมีดหรือลิ่มที่สลักลวดลายแบบปีศาจปักคาอยู่ตรงแต่ละจุด `
+`…ไม่ต้องสงสัยเลยว่ามันเป็นแบบเดียวกับสิ่งที่เสียบทะลุแผ่นหลังของเจสสิก้า `
+`"……นี่มันอะไรกัน? `
+`…เหมือนตอนของเจสสิก้าจังเลยนะ `
+`กะจะทำพิธีกรรมทางไสยศาสตร์อะไรหรือไงกันนะ?" `
+`"………กระผมมิอาจทราบได้ขอรับ `
+`ตอนที่เห็นศพของทั้งสองเป็นครั้งสุดท้าย ยังไม่มีของพรรค์นี้อยู่เลย `
+`คงจะถูกทำเช่นนี้หลังจากที่ถูกแบกออกจากห้องคนรับใช้เป็นแน่ขอรับ" `
+`สิ่งที่ปักอยู่บนหัวเข่าของหมอนันโจยังคงตั้งตรงอยู่ `
+`แต่อันที่แทงเข้าที่ข้อเท้าของคุณคุมาซาวะนั้นอาจจะตื้นไปหน่อย `
+`มันจึงหลุดออกมาล้มอยู่กับพื้น `
+`พอได้เห็นอันที่ล้มลงนั้นเอง ผมจึงเพิ่งเข้าใจเป็นครั้งแรกว่ามันไม่ใช่มีด `
+`แต่เป็นของที่มีลักษณะคล้ายลิ่ม `
+`ความยาวทั้งหมดน่าจะราวๆ 30 เซนติเมตรเห็นจะได้ `
+`คงทำขึ้นมาจากพวกสัมฤทธิ์หรือเหล็ก หรืออะไรเทือกนั้น `
+`แม้ไม่ต้องสัมผัสก็รู้ได้ว่ามีน้ำหนักพอตัว `
+`มันประกอบด้วยส่วนด้ามจับกับส่วนทรงกรวย เห็นได้ชัดว่าถูกสร้างขึ้นมาเพื่อเป็นอาวุธสำหรับแทงโดยเฉพาะ `
+`หากจะเปรียบเทียบ มันก็เหมือนกับหอกขี่ม้าของอัศวินตะวันตกที่ย่อส่วนลงมา `
+`ร่องที่สลักเป็นเกลียวนั้น ทำให้มันดูเหมือนสว่านขนาดเล็กอยู่เหมือนกัน `
+`……ทว่า ส่วนด้ามจับกลับมีการลงลวดลายอันน่าลึกลับคล้ายปีศาจเอาไว้ `
+`แทนที่จะเรียกว่าอาวุธสำหรับทำสงคราม `
+`มันจึงให้ความรู้สึกเหมือนของที่ใช้ในพิธีกรรมสังเวยเครื่องบูชายัญเสียมากกว่า `
+`"……ไม่ผิดแน่ `
+`…กะจะให้เป็น…เครื่องสังเวยสินะ" `
+`"………ในราตรีที่เจ็ด จงควักเข่าแล้วฆ่าเสีย `
+`ในราตรีที่แปด จงควักขาแล้วฆ่าเสีย" `
+`"เดี๋ยวสิ `
+`งั้นราตรีที่สี่ ที่ห้า แล้วก็ที่หกก็แหว่งไปสิ `
+`......ย...อย่าบอกนะว่า..." `
+`ใช่แล้ว `
+`ทำไมถึงมีแค่คุณเก็นจิกันเล่า?! `
+`ถ้าเกิดเรื่องแบบนี้ขึ้น ทั้งพี่จอร์จ ทั้งคุณโกดะ ทั้งชาน่อนจัง ก็น่าจะมาด้วยกันไม่ใช่เหรอ! `
+`ทำไมถึงมีแค่คุณเก็นจิคนเดียวล่ะ?! `
+`"หมายความว่ายังไงคะ? `
+`แล้วจอร์จคุงกับอีกสองคนไปไหนกันหมดแล้วล่ะคะ?!" `
+`".........พวกเขาบอกว่าจะไปหาของที่ห้องของคุณผู้หญิงนัตสึฮิ แล้วก็ออกไปขอรับ `
+`ตอนนี้ยังไม่กลับมาเลยขอรับ" `
+`"ว่าไงนะ... `
+`แล้วที่ว่าออกไปนั่น มันตั้งแต่เมื่อไหร่กันล่ะครับ?!" `
+`"น่าจะประมาณสองถึงสามชั่วโมงก่อนขอรับ" `
+`"ม...ไม่จริงน่า...!! `
+`เรื่องสำคัญขนาดนั้น ทำไมถึง— ไม่ใช่สิ...ทำไมถึงไม่เอะใจเลยล่ะครับ?!" `
+`"......ต้องมีคนรับใช้อยู่สแตนด์บายอย่างน้อยหนึ่งคนเสมอขอรับ `
+`การรอรับคำสั่งจนกว่าพวกเขาจะกลับมา เป็นหน้าที่ของกระผมขอรับ" `
+`คุณเก็นจิเป็นคนทำตัวเหมือนหุ่นยนต์ขนาดนี้เลยงั้นเหรอ?! `
+`แย่แล้ว แย่แล้ว แย่จริงๆ ด้วย...!! `
+`การที่พวกหมอนันโจ{i:ถูกฆ่าด้วยวิธีนี้} ก็แปลว่ามีคนถูกฆ่าไปแล้วสามคน...!! `
+`พวกเราวิ่งมุ่งหน้าไปยังห้องของป้านัตสึฮิ `
+`......พร้อมกับความกระวนกระวายใจเล็กๆ และการทำใจยอมรับในระดับที่พอๆ กัน `
+`ยังไม่ทันได้เห็นข้างในห้องของป้านัตสึฮิด้วยซ้ำ `
+`...พวกเราก็ถูกความสิ้นหวังอย่างหนึ่งเข้าเกาะกุม `
+`บนประตูบานนั้น มีรอยประหลาด... `
+`...รอยขีดเขียน `
+`...ไม่สิ รอยเปรอะเปื้อน...? `
+`เอาเป็นว่า มันอยู่ในสภาพที่ไม่ธรรมดาเอาเสียเลย จนพอนึกภาพข้างในห้องออกได้โดยไม่ต้องเปิดดู `
+`ผิวหน้าของประตูนั้น......จะเรียกว่ายังไงดีล่ะ `
+`...เหมือนเอาสีแดงแบบเดียวกับที่ใช้วาดวงเวทมนตร์นั่นมาทาชโลมเต็มฝ่ามือ `
+`...แล้วก็ตบปึงปัง กรีดข่วน ป้ายเปรอะไปทั่ว `
+`...มันเปรอะเปื้อนในแบบที่ชวนให้นึกถึงร่องรอยหลังจากเด็กอนุบาลเล่นโคลนยังไงยังงั้น `
+`มันหมายความว่ายังไงกันแน่ เรื่องนั้นผมไม่รู้หรอก `
+`...สีที่ป้ายไว้จนแดงฉานนั้นหยดย้อยลงมาเป็นจุดๆ ชวนให้นึกถึงเลือดขึ้นมาได้โดยไม่ต้องมีใครเอ่ยปาก `
+`"...ก...เก็นจิซัง ช่วยเปิดหน่อยค่ะ" `
+`น้าโรซ่ายกปืนขึ้นสูงพลางบอกให้คุณเก็นจิเปิดประตู `
+`คุณเก็นจิเดินเข้าไปใกล้โดยไม่ได้แสดงท่าทีรังเกียจสิ่งที่อยู่บนประตูเป็นพิเศษ...แล้วหมุนลูกบิด `
+`แต่แล้วก็หันกลับมาพลางส่ายหน้าทันที `
+`มันล็อกอยู่ `
+`ในตอนนี้ คนคนเดียวในคฤหาสน์หลังนี้ที่สามารถล็อกและปลดล็อกประตูได้ตามใจชอบ มีแค่น้าโรซ่าคนเดียวเท่านั้น `
+`คราวนี้กลับกัน กลายเป็นคุณเก็นจิต้องขอให้น้าโรซ่าช่วยปลดล็อกให้ `
+`น้าโรซ่าทำหน้าไม่สบอารมณ์อยู่แวบหนึ่ง ก่อนจะยื่นกุญแจมาสเตอร์ให้ผม แล้วบอกให้ผมเป็นคนเปิด `
+`"......แบทเลอร์คุง ช่วยใช้เจ้านี่เปิดให้หน่อยได้ไหม?" `
+`"เรื่องแค่นี้ ไว้ใจคุณเก็นจิหน่อยก็ได้นี่ครับ..." `
+`น้าโรซ่าตวัดสายตาดุจ้องเขม็งใส่ผม `
+`......มาเถียงกันตรงนี้ก็รังแต่จะทำให้บรรยากาศแย่ลงไปอีก `
+`ผมไม่เถียงอะไรต่อ เดินเข้าไปใกล้ประตูชวนขนลุกนั่น แล้วลองจับลูกบิดดูเพื่อความแน่ใจ `
+`......ไม่เปิด `
+`มันเป็นสัมผัสของการลงกลอนอยู่อย่างไม่ต้องสงสัย `
+`ผมเสียบกุญแจมาสเตอร์เข้าไปในรูกุญแจ `
+`*คลิก* `
+`มีแรงต้านเบาๆ `
+`ในขณะที่ได้ยินเสียงน้าโรซ่าบอกให้ระวังตัว ผมก็เปิดประตูออกไปโดยไม่ได้ระแวดระวังอะไรเป็นพิเศษ `
+`และแล้ว.........ภาพที่ปรากฏอยู่ตรงนั้น ก็เป็นภาพที่ไม่หักหลังจินตนาการของพวกเราเลยแม้แต่น้อย `
+`".....................! `
+`ฮ...โหดร้ายเกินไปแล้ว......" `
 `"........." `
-`"As I thought, ...it's a reproduction of the fourth, fifth, and sixth twilights." `
-`"......Uu-." `
-`The inside of the room looked as though a robber had just broken in. `
-`Drawers had been flung open, pulled out, and had their contents thrown about all over the place, `
-`leaving the room so cluttered you'd never believe it belonged to the methodical Aunt Natsuhi. `
-`But the very first thing that caught our eyes... `
-`...was Gohda-san's corpse lying facedown right in front of the door... `
-`Right in the center of his chest, almost as though it had been stuck there to finish off a vampire, was one of those demon stakes from before. `
-`...Exactly how far could it have reached after being stuck that deeply into his chest? `
-`...Just imagining it would make anyone's chest hurt. `
-`"...Wasn't gouging the chest...the fifth twilight?" `
-`"......Uu-." `
-`Maria grabbed my hand. `
-`...Her expression looked just like normal, `
-`...but maybe she really was afraid of the aura in this room where three corpses lay. `
-`And, along the wall farthest into the room, George-aniki lay dead. `
-`...This time, one of those stakes had been rammed right into the center of his stomach. `
-`...Wasn't gouging the stomach...the sixth twilight? `
-`Shannon-chan's corpse was face down in front of the dresser, lying in a sea of blood. `
-`Had she seen her own face at the end...in that horribly broken mirror stained with blood? `
-`...Because she was lying that way, I couldn't see her face, but I could guess even without seeing it. `
-`Nearby, in the sea of blood she lay in, a demon's stake had fallen... `
-`...Only the fourth twilight was left. `
-`Gouge the head and kill... `
-`Maybe my heart was totally worn out and dead... `
-`Even though I knew it was wrong, ...I lifted her head...and checked. `
-`...And, I confirmed that my guess had been right on the mark. `
-`There was a gaping hole in Shannon-chan's head, and the insides were dripping out. `
-`Not only that, ...but you could even see...inside her. `
-`After seeing that, I finally realized I was doing something wrong. `
-`I immediately averted my eyes, but by now, it was probably pointless. `
-`"Hey, Battler-kun!! `
-`You mustn't touch anything until the police come!! `
-`What do you think you're doing, touching it?! `
-`What will you do if our precious evidence on the scene gets disturbed?!!" `
-`Aunt Rosa got violently mad at me and even tugged at the back of my collar. `
-`I tottered limply and fell on my butt, ...gazing dimly up at the ceiling... `
-`"...Maria." `
-`"Uu-...?" `
-`"...With this, even the eighth twilight is over. `
-`...What was the ninth twilight again?" `
+`"คิดไว้ไม่มีผิด......เป็นการจำลองราตรีที่สี่ ที่ห้า แล้วก็ที่หกจริงๆ ด้วยสินะ" `
+`".........อู-" `
+`ภายในห้องนั้น ราวกับเพิ่งถูกขโมยบุกเข้ามาค้นกระจุยกระจาย `
+`ลิ้นชักถูกเปิดอ้า ดึงออกมาเทของข้างในทิ้งเรี่ยราดเต็มพื้น `
+`เละเทะจนแทบไม่น่าเชื่อว่าจะเป็นห้องของป้านัตสึฮิผู้เจ้าระเบียบ `
+`แต่ทว่า สิ่งแรกที่สะดุดสายตายิ่งกว่านั้น... `
+`.........คือร่างไร้วิญญาณของคุณโกดะที่นอนคว่ำหน้าอยู่ตรงทางเข้าห้องนั่นเอง... `
+`ตรงใจกลางอกของเขา มีหมุดปีศาจนั่นตอกทะลวงเข้าไป ราวกับจงใจแทงปลิดชีพแวมไพร์ยังไงยังงั้น `
+`......ถ้าถูกเสียบลึกเข้าไปในอกขนาดนั้น มันจะทะลุไปถึงไหนกันนะ `
+`...แค่จินตนาการ อกของตัวเองก็พลอยเจ็บแปลบขึ้นมาแล้ว `
+`"...ควักอกนี่ คือราตรีที่ห้าสินะ" `
+`"............อู-" `
+`มาเรียเอื้อมมือมากุมมือผมไว้ `
+`......ถ้าดูแค่สีหน้าก็เหมือนปกติอยู่หรอก `
+`...แต่เธออาจจะกำลังหวาดกลัวบรรยากาศชวนขนลุกในห้องนี้ที่มีศพเกลื่อนกลาดถึงสามศพอยู่ก็เป็นได้ `
+`และตรงผนังด้านในสุดของห้อง พี่จอร์จก็นอนตายอยู่ตรงนั้น `
+`......ทางนี้ก็ถูกหมุดที่ว่านั่น ตอกทะลวงเข้ากลางท้องพอดี `
+`...ควักท้องนี่ คือราตรีที่หกสินะ `
+`ศพของชาน่อนจังนอนคว่ำหน้า จมอยู่ในกองเลือดตรงหน้าโต๊ะเครื่องแป้ง `
+`เธอคงได้เห็นใบหน้าสุดท้ายของตัวเองในโลกนี้...ผ่านกระจกที่แตกยับเยินและเปรอะเปื้อนไปด้วยคราบเลือดนั่นหรือเปล่านะ `
+`...เพราะนอนคว่ำหน้าอยู่จึงมองไม่เห็นใบหน้าของเธอ แต่ถึงไม่เห็นก็พอนึกภาพออก `
+`ข้างๆ ร่างที่นอนคว่ำในกองเลือด มีหมุดปีศาจตกอยู่เล่มหนึ่ง... `
+`......ที่เหลือก็คือราตรีที่สี่ `
+`จงควักหัวแล้วฆ่าเสีย... `
+`จิตใจของผมคงจะเหนื่อยล้าจนชาด้านไปหมดแล้วกระมัง... `
+`ทั้งที่รู้ว่าไม่ควรทำเรื่องแบบนี้...ผมก็ยังยกหน้าของเธอขึ้น เพื่อดูให้แน่ใจ `
+`......แล้วผมก็ได้เห็นว่า สิ่งที่คิดไว้มันถูกต้องทุกประการ `
+`ตรงหน้าผากของชาน่อนจังมีรูโหว่ขนาดใหญ่ และมีของเหลวข้างในไหลทะลักออกมา `
+`มิหนำซ้ำ...ยังมองเห็น...ของที่อยู่ข้างในนั่นอีกด้วย `
+`พอเห็นแบบนั้นเข้า ผมถึงเพิ่งรู้สึกตัวว่าตัวเองได้ทำเรื่องที่ไม่สมควรทำลงไป `
+`ถึงจะรีบเบือนหน้าหนี แต่ป่านนี้คงไม่มีประโยชน์อะไรแล้ว `
+`"เดี๋ยวเถอะ แบทเลอร์คุง!! `
+`จนกว่าตำรวจจะมา ห้ามไปแตะต้องอะไรเด็ดขาดนะ!! `
+`ไปจับตามใจชอบแบบนั้น คิดอะไรอยู่กันแน่?! `
+`ถ้าหลักฐานสำคัญในที่เกิดเหตุเสียหายขึ้นมาจะทำยังไงกันฮะ!!" `
+`ผมโดนน้าโรซ่าเอ็ดเข้าให้อย่างแรง แถมยังถูกกระชากคอเสื้อด้านหลังอีกด้วย `
+`ผมซวนเซหมดแรงจนล้มก้นจ้ำเบ้า...ได้แต่เหม่อมองเพดานอย่างเลื่อนลอย... `
+`"......มาเรีย" `
+`"อู-......?" `
+`"......แบบนี้ก็จบไปถึงราตรีที่แปดแล้วสินะ `
+`......ราตรีที่เก้านี่ มันว่ายังไงต่อนะ" `
 `"......... `
-`...On the ninth twilight, the witch shall revive, and none shall be left alive." `
-`"I see. `
-`...After this, the Golden Witch {f:5:Beatrice} will be revived. `
-`...What then? `
-`...On the final tenth twilight?" `
-`"...On the tenth twilight, at journey's end, you shall attain to the power of the Golden Land's treasures, once and for the last time. `
-`...Very soon, the door to the Golden Land will be opened. `
-`...Very soon." `
-`"......The witch shall be revived and none shall be left alive, huh? `
-`......We're gonna die now? `
-`Or does this mean the ceremony of sacrifices is over, ...and that now, at journey's end, we'll reach the Golden Land...?" `
+`...ในราตรีที่เก้า แม่มดจะคืนชีพ และจักไม่มีผู้ใดรอดชีวิต" `
+`"งั้นเหรอ `
+`......เท่านี้ แม่มดทองคำ{f:5:เบียทริเช่} ก็จะฟื้นคืนชีพสินะ `
+`……แล้วยังไงต่อล่ะ `
+`…ในราตรีที่สิบสุดท้ายนั่นน่ะ" `
+`"…ในราตรีที่สิบ การเดินทางสิ้นสุดลง และจะไปถึงดินแดนทองคำ `
+`………ประตูสู่ดินแดนทองคำ กำลังจะเปิดออกแล้วนะ `
+`…อีกเดี๋ยวแล้วล่ะ" `
+`"………แม่มดคืนชีพ และไม่มีใครมีชีวิตรอดได้ งั้นเหรอ `
+`………พวกเราจะต้องตายต่อจากนี้งั้นเหรอ? `
+`หรือว่าพิธีกรรมสังเวยจะจบลงแค่นี้… แล้วการเดินทางของพวกเราจะสิ้นสุดลง จนไปถึงดินแดนทองคำได้กันแน่…?!" `
 `"............" `
-`"......Our journey, yeah right. `
-`......We've spent the whole day trying to find the culprit, racking our brains as we tried to break out of this situation, `
-`...and we haven't gotten anywhere. `
-`It's like they say, thinking stupid is no better than sleeping." `
-`"That's right, we've spent the whole day burning ourselves up with hatred and paranoia. `
-`...We were so sure we could only trust the dead... `
-`...that we came all the way here just to confirm these three deaths with our own eyes... `
-`...If we're like this, `
-`...why... `
-`...should we be able to make it to the Golden Land...?" `
-`That's right, ...if we couldn't resolve any of our problems anyway, it would've been so much better if we'd locked ourselves up the whole time without thinking at all. `
-`Grandfather's the wisest of us. `
-`He's been shut up in his room since yesterday, without any contact with anyone. `
-`...That was the right decision. `
-`Grandfather was the most correct of us all... `
-`"...It's okay, Battler. `
-`...If you're with me, you'll be okay. `
-`......The witch is very fickle, and she's a terrifying being who might kill humans partly for fun sometimes." `
-`"...However, if you're with me, you'll be okay. `
-`So don't be afraid." `
-`"......Thank you. `
-`...Even if you're just saying it to console me, I'm glad." `
-`After Aunt Rosa finished investigating their corpses, she announced that she'd seal this room again, `
-`chased the rest of us out, stole back the master key she'd lent me, and locked the door again. `
-`Apparently, George-aniki had been holding the key to Aunt Natsuhi's room. `
-`She also collected that. `
-`......Wait a sec. `
-`She's got all of the master keys on her person. `
-`If Natsuhi's own key was locked up inside this room, `
-`...doesn't that make it another closed room? `
-`So what, is this the fourth closed room...? `
-`Now that the suspicion surrounding those three had been cleared, ...we returned to the parlor once more. `
-`I don't have a clue what's going on anymore. `
-`...If only the dead are innocent, and everyone alive is a wolf, `
-`...that leaves only me, Aunt Rosa, Maria, and Genji-san. `
-`...And, besides us, there's only Grandfather and that 19th person, the guest we've seen no trace of, {f:5:Beatrice}. `
-`13 people have died, and six are left. `
-`...How would a wolves and sheep puzzle with only six people end...? `
-`Even though a puzzle that started with 19 people has been reduced to six, `
-`...I can't think of an answer... `
-`We returned to the parlor. `
-`...I was a bit worried that, while we were gone, `
-`a creepy magic circle or something might've been drawn on the parlor door, `
-`but thankfully, we didn't find anything like that... `
-`"Thank you, Genji-san. `
-`This is far enough. `
-`Please rest for the day." `
-`"...Certainly. `
-`...Then, please excuse me." `
-`"H-Hey, Aunt Rosa, `
-`...are you saying you'll leave Genji-san all alone in a situation like this...?" `
-`"...That's right. `
-`I do think it's quite dangerous. `
-`...But in that case, why is he safe? `
-`After those three headed to Natsuhi nee-san's room, he was alone the whole time. `
-`And yet he's safe." `
-`"...It's a wolves and sheep puzzle. `
-`Why would a sheep be safe if it was all alone, and therefore in its weakest possible position?" `
-`"...P-Probably because, by coincidence, there weren't any wolves around..." `
-`"Wrong. `
-`It's because it wasn't a sheep." `
-`"Are you saying Genji-san's...a wolf...?" `
-`"He said he was alone in the kitchen, but that's impossible to prove. `
-`The only ones who could have carried Doctor Nanjo and Kumasawa-san's corpses, who could have killed George and the rest, ...were him and {f:5:Beatrice}, right?" `
-`"W-Wait, with that argument, anyone-" `
-`"...Battler-sama, `
-`thank you for your concern." `
-`"...I believe trust is won not with a hundred excuses, but with simple faithfulness. `
-`...Even if I am not able to gain your trust, I wish to be faithful until the end." `
-`"............Genji-san..." `
-`"...Then we're decided. `
-`If you truly are innocent, the police will prove that for us when they come tomorrow. `
-`So, until then, we cannot remove you from suspicion." `
-`"......After your long years of service, I find it truly painful to treat you so poorly. `
-`...But please understand about tonight. `
-`...And, when tomorrow comes, please let us make up again." `
-`Genji-san gave his head a small shake. `
-`"...Today and tomorrow, `
-`I will continue to be a servant of the Ushiromiya family. `
-`...If you need anything, please say so at any time. `
-`Then, if you will excuse me." `
-`After hearing all that, there was nothing left to say. `
-`Genji-san bowed deeply and left down the hall... `
-`Then, we entered the room. `
-`...Even though Aunt Rosa still held all of the master keys herself, she thoroughly checked the inside of the parlor again. `
-`She opened the curtains and checked again to make sure the windows were locked. `
-`As I watched...how should I say it, I felt like it didn't really matter anymore. `
-`If I said anything careless, it would turn into another fight. `
-`For a while, I gazed at her from the corridor, figured I'd waited just about long enough, and entered the parlor behind her. `
-`...If she doesn't trust anyone but the dead, why doesn't she just go around killing everyone with the gun she's got in her hand? `
-`And then, in the end, she'll realize that she herself is the wolf. `
-`...Then she can just blast through the head of the final wolf and close the curtain on this insane murder drama... `
-`As I thought that bitterly, I returned to the sofa where I'd been encamped before, `
-`rudely resting both of my feet on the table... `
-`...When I tried to do that, I found something there and stopped moving my feet. `
+`"……การเดินทางของพวกเราบ้าบออะไรกัน `
+`……พวกเราเอาแต่เค้นสมองคิดหาตัวคนร้าย คิดจะคลี่คลายสถานการณ์นี้มาตลอดทั้งวัน `
+`…แต่กลับไปไม่ถึงไหนสักอย่าง `
+`เหมือนที่เขาว่ากันว่า คนโง่คิดไปก็ไม่ต่างจากนอนหลับเปล่าๆ นั่นแหละ" `
+`"ใช่แล้วล่ะ วันนี้ทั้งวันพวกเราเอาแต่แผดเผาตัวเองด้วยความเคียดแค้นและความหวาดระแวง `
+`……บอกว่ามีแต่คนที่ตายไปแล้วเท่านั้นที่ไว้ใจได้… `
+`…ถึงขนาดถ่อมาดูหน้าศพทั้งสามคนถึงที่นี่เลยเชียวนะ… `
+`…พวกเราที่เป็นแบบนี้น่ะ `
+`……ทำไมถึงคิดว่า… `
+`………จะไปถึงดินแดนทองคำอะไรนั่นได้กันเล่า……" `
+`ใช่แล้ว…… หากแก้ปัญหาอะไรไม่ได้เลย การขังตัวเองไว้เฉยๆ โดยไม่ต้องคิดอะไรยังจะดีซะกว่า `
+`ท่านปู่ฉลาดที่สุดแล้ว `
+`ท่านขังตัวเองอยู่ในห้องมาตั้งแต่เมื่อวาน ไม่ติดต่อกับใครเลย `
+`……แบบนั้นแหละถูกต้องแล้ว `
+`ท่านปู่เป็นคนที่ถูกต้องที่สุดแล้ว… `
+`"……ไม่เป็นไรหรอก แบทเลอร์ `
+`……ถ้าอยู่กับมาเรียก็ไม่เป็นไร `
+`………แม่มดน่ะเอาแต่ใจมาก แล้วก็เป็นตัวตนที่น่ากลัวจนบางทีอาจจะฆ่ามนุษย์เล่นเพื่อความสนุกก็เถอะ" `
+`"…แต่ถ้าอยู่กับมาเรียล่ะก็ ไม่เป็นไรอย่างแน่นอน `
+`เพราะงั้น ไม่ต้องกลัวนะ" `
+`"………ขอบใจนะ `
+`……ถึงจะแค่ปลอบใจ…แต่ก็ดีใจว่ะ" `
+`เมื่อน้าโรซ่าตรวจศพทั้งสามคนเสร็จ เธอก็ประกาศว่าจะปิดผนึกห้องนี้อีกครั้ง `
+`แล้วไล่พวกเราออกไปฝ่ายเดียว พร้อมกับชิงเอากุญแจมาสเตอร์ที่เคยฝากผมไว้กลับคืนไป แล้วล็อกห้องอีกหน `
+`ดูเหมือนว่าพี่จอร์จจะเป็นคนถือกุญแจดั้งเดิมของห้องป้านัตสึฮิเอาไว้ `
+`เธอก็ยึดมันไปด้วยเช่นกัน `
+`…………เดี๋ยวก่อนสิ `
+`กุญแจมาสเตอร์ทั้งหมดอยู่ในมือเธอ `
+`แล้วถ้ากุญแจดั้งเดิมถูกขังอยู่ข้างในห้องนี้ `
+`……นี่มันก็เป็นห้องปิดตายอีกแล้วไม่ใช่เหรอ `
+`กลายเป็นห้องปิดตายแห่งที่สี่ไปแล้วงั้นเรอะ…… `
+`พวกเราหลุดพ้นจากความแคลงใจที่มีต่อสามคนนั้น……แล้วเดินกลับไปยังห้องรับแขกอีกครั้ง `
+`ไม่เข้าใจอะไรอีกต่อไปแล้ว `
+`……ถ้าหากมีแต่คนที่ตายไปแล้วเท่านั้นที่บริสุทธิ์ และคนที่ยังมีชีวิตอยู่ล้วนเป็นหมาป่า `
+`……คนที่เหลืออยู่ก็มีแค่ผม น้าโรซ่า มาเรีย แล้วก็คุณเก็นจิ `
+`……นอกจากนี้ ก็มีแค่ท่านปู่ กับ{f:5:เบียทริเช่} แขกคนที่ 19 ที่ไม่แม้แต่จะเผยร่องรอยให้เห็นเท่านั้น `
+`ตายไป 13 คน เหลือรอด 6 คน `
+`……ปริศนาหมาป่ากับแกะที่มีเพียง 6 คน จะมีจุดจบแบบไหนกันนะ… `
+`แม้ปริศนาที่เคยมีถึง 19 คนจะลดลงเหลือเพียงแค่ 6 คนแล้วก็ตาม `
+`……แต่ผมก็มองไม่เห็นคำตอบใดๆ เลย… `
+`พวกเราเดินกลับมาถึงห้องรับแขก `
+`……แอบกังวลอยู่เหมือนกันว่าช่วงที่พวกเราไม่อยู่ `
+`อาจจะมีวงเวทมนตร์น่าขนลุกอะไรถูกวาดไว้บนประตูห้องรับแขกหรือเปล่า `
+`แต่เคราะห์ดีที่ไม่มีอะไรแบบนั้น… `
+`"ขอบคุณนะ เก็นจิซัง `
+`ส่งแค่นี้ก็พอแล้วล่ะ `
+`วันนี้คุณก็ไปพักผ่อนเถอะค่ะ" `
+`"……ขอรับ `
+`…ถ้าเช่นนั้น กระผมขอตัวไปพักผ่อนขอรับ" `
+`"ด…เดี๋ยวสิ น้าโรซ่า… `
+`……จะบอกว่าจะปล่อยให้คุณเก็นจิอยู่คนเดียวในสถานการณ์แบบนี้น่ะเหรอครับ…" `
+`"……นั่นสินะ `
+`ฉันเองก็คิดว่าเป็นเรื่องที่อันตรายมากเหมือนกันจ้ะ `
+`……แต่ถ้าอย่างนั้น ทำไมเขาถึงปลอดภัยล่ะ? `
+`หลังจากสามคนนั้นมุ่งหน้าไปห้องของพี่นัตสึฮิ เขาก็อยู่คนเดียวมาโดยตลอด `
+`แต่กลับปลอดภัยดี" `
+`"……มันคือปริศนาหมาป่ากับแกะนะ `
+`ทำไมแกะที่อยู่อย่างโดดเดี่ยวและตกเป็นฝ่ายเสียเปรียบที่สุด ถึงได้ปลอดภัยอยู่คนเดียวล่ะ?" `
+`"…ก…ก็บังเอิญไม่มีหมาป่าอยู่แถวนั้นไม่ใช่เหรอครับ…" `
+`"ไม่ใช่หรอก `
+`เป็นเพราะนั่นไม่ใช่แกะยังไงล่ะ" `
+`"จะบอกว่าคุณเก็นจิ…เป็นหมาป่างั้นเหรอครับ…" `
+`"เขาบอกว่าอยู่คนเดียวในครัว แต่เรื่องนั้นมันพิสูจน์ไม่ได้นี่นา `
+`คนที่จะขนศพของหมอนันโจกับพวกนั้น หรือฆ่าพวกจอร์จคุงได้…ก็มีแค่เขาหรือไม่ก็{f:5:เบียทริเช่}เท่านั้นไม่ใช่เหรอ?" `
+`"ด…เดี๋ยวสิครับ ถ้าใช้ตรรกะนั้นล่ะก็ ใครๆ ก็—" `
+`"……คุณแบทเลอร์ `
+`ขอบพระคุณที่เป็นห่วงขอรับ" `
+`"…กระผมเชื่อว่า สิ่งที่จะชนะใจจนได้รับความไว้วางใจมาได้นั้น ไม่ใช่ข้อแก้ตัวเป็นร้อยคำ แต่เป็นความซื่อสัตย์เพียงหนึ่งเดียวเสมอขอรับ `
+`……ต่อให้ไม่อาจได้รับความไว้วางใจ กระผมก็ปรารถนาที่จะซื่อสัตย์ไปจนถึงที่สุดขอรับ" `
+`"…………………คุณเก็นจิ…" `
+`"……ถ้าอย่างนั้น ก็ตกลงตามนี้ `
+`……ถ้าคุณเป็นผู้บริสุทธิ์จริงๆ พรุ่งนี้พอตำรวจมาถึงพวกเขาก็จะพิสูจน์ให้เองค่ะ `
+`เพราะงั้น จนกว่าจะถึงตอนนั้น ฉันคงตัดคุณออกจากข้อสงสัยไม่ได้" `
+`"………การต้องมาทำแบบนี้กับคนที่รับใช้ตระกูลอุชิโรมิยะมาอย่างยาวนานอย่างคุณ มันทำให้ฉันรู้สึกลำบากใจจริงๆ นะคะ `
+`…แต่คืนนี้ ขอให้เข้าใจด้วยเถอะค่ะ `
+`……แล้วพอถึงวันพรุ่งนี้ ขอให้พวกเราได้กลับมาคืนดีกันอีกครั้งนะคะ" `
+`คุณเก็นจิส่ายหน้าเบาๆ `
+`"……ไม่ว่าจะวันนี้หรือวันพรุ่งนี้ `
+`กระผมก็ยังคงเป็นคนรับใช้ของตระกูลอุชิโรมิยะขอรับ `
+`……หากมีสิ่งใดให้รับใช้ โปรดเรียกใช้ได้ทุกเมื่อขอรับ `
+`……ถ้าเช่นนั้น กระผมขอตัวก่อนขอรับ" `
+`เมื่อเขาพูดตัดบทมาถึงขนาดนั้น ก็ไม่มีคำใดจะตอบกลับไปได้อีก `
+`คุณเก็นจิก้มศีรษะลงคำนับอย่างลึกซึ้ง แล้วเดินจากไปตามทางเดิน… `
+`แล้วพวกเราก็เข้าไปในห้อง `
+`…แม้ว่าน้าโรซ่าจะเป็นคนถือกุญแจมาสเตอร์ทั้งหมดไว้เอง แต่เธอก็ยังเริ่มตรวจตราภายในห้องรับแขกใหม่อย่างละเอียดถี่ถ้วนอีกรอบ `
+`เธอเปิดผ้าม่านออก และตรวจดูการลงกลอนหน้าต่างซ้ำอีกครั้ง `
+`ผมที่เฝ้ามองภาพนั้นอยู่……จะพูดยังไงดีล่ะ รู้สึกหมดอารมณ์จนยังไงก็ช่างแล้ว `
+`ถ้าพูดอะไรไม่เข้าท่าออกไป ก็คงทะเลาะกันอีก `
+`ผมยืนมองสภาพนั้นอยู่ตรงทางเดินครู่หนึ่ง พอคิดว่าน่าจะพอได้แล้ว จึงเดินผ่านเธอเข้าไปในห้องรับแขกตามใจชอบ `
+`……ถ้าหากบอกว่าไม่เชื่อใจใครนอกจากคนตายแล้วละก็ สู้เอาปืนในมือนั่น ไล่ฆ่าทุกคนให้หมดไปเลยจะไม่ดีกว่าเหรอ `
+`แล้วในตอนท้ายสุด เธอก็จะได้รู้ตัวสักทีว่าตัวเองนั่นแหละที่เป็นหมาป่า `
+`...แล้วก็ยิงทะลุหัวของหมาป่าตัวสุดท้ายด้วยตัวเอง เพื่อปิดม่านละครฆาตกรรมพิลึกนี่ซะก็สิ้นเรื่อง... `
+`ผมคิดค่อนขอดพลางเดินกลับไปยังโซฟาที่ตัวเองเคยยึดไว้ `
+`แล้วยกเท้าทั้งสองข้างพาดบนโต๊ะอย่างไร้มารยาท... `
+`......ตอนที่กำลังจะทำอย่างนั้น ผมก็สังเกตเห็นอะไรบางอย่างเข้า ขาจึงชะงักไป `
 `"............ `
-`......What is...this...?" `
-`Right there, almost as though it had been addressed to me, ...was a Western envelope. `
-`It was that envelope from before, with the seal of the One-Winged Eagle. `
-`...And it was unopened. `
-`...W- `
-`Wait wait wait wait... `
-`...What is...this......? `
-`Who put it in a place like this, and when...? `
-`Until I went with everyone to check the corpses, I was sitting here the whole time. `
-`And there wasn't anything there then. `
-`...And when I returned, `
-`it was... `
-`here. `
-`"...It's okay. `
-`Everything's still locked up securely. `
-`This room is safe." `
-`I heard Rosa muttering that... `
-`...Wait wait wait wait. `
-`...Wait wait wait wait wait wait wait wait. `
-`We made sure this room was safe when we left it. `
-`We checked that the windows were all perfectly locked. `
-`...Then we locked it up, came back, and the windows were still locked. `
-`...Then...wait, who put this letter here, and how...? `
-`I opened the letter. `
-`Two pieces of stationary came out. `
-`The first page...had a magic circle drawn on it with something like blood. `
-`If I asked Maria, she'd probably know what it meant. `
-`And there was writing on the other page. `
-`{e:070:'Have you made progress in solving the epitaph? `
-`In just a short while, your time will be up in a flash. `
-`The ninth twilight will begin quite soon.'} `
-`...There was no mistake. `
-`...It was a letter...from {f:5:Beatrice}... `
-`"...Uu-? `
-`...Battler, `
-`...what is that?" `
-`"Ah, ...aaah, `
-`when we came here just now, `
-`...i-it was sitting right here." `
-`"What happened, Maria? `
-`......Huh?! `
-`Battler-kun, that letter?!" `
-`"W-Wait, err! `
-`It was sitting right here. `
-`Why?! `
-`Even though we checked to make sure this room was locked!! `
-`Why?! `
-`Why?!!" `
+`.........อะไรเนี่ย...นี่มัน..." `
+`ตรงนั้น...มีซองจดหมายแบบตะวันตกวางอยู่ราวกับจ่าหน้าถึงผม `
+`มันคือซองจดหมายนั่น ซองที่มีตราสัญลักษณ์นกอินทรีปีกเดียว `
+`...แถมมันยังไม่ได้ถูกเปิดออก `
+`ด- `
+`.........เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว... `
+`...อะไรกันเนี่ย นี่มัน............ `
+`ใครเอามาวางไว้ตรงนี้ตั้งแต่เมื่อไหร่กันวะ...... `
+`จนถึงตอนที่พวกเราออกไปดูศพกัน ผมนั่งอยู่ตรงนี้มาตลอด `
+`แล้วตอนนั้นมันไม่มีอะไรเลย `
+`...แล้วพอพากันกลับมา `
+`ตรงนี้กลับมีเจ้านี่ `
+`วางอยู่ `
+`"...ไม่เป็นไร `
+`ประตูกับหน้าต่างไม่มีปัญหาอะไร `
+`ห้องนี้ปลอดภัยจ้ะ" `
+`ผมได้ยินเสียงน้าโรซ่าพึมพำเช่นนั้น... `
+`......เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว `
+`...เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว เดี๋ยว `
+`ก่อนออกไปพวกเราก็ตรวจดูจนแน่ใจแล้วว่าห้องนี้ปลอดภัย `
+`ตรวจดูแล้วว่าลงกลอนประตูกับหน้าต่างไว้อย่างสมบูรณ์แบบ `
+`...แล้วเราก็ล็อกห้อง พอเดินกลับมา กลอนทุกอันก็ยังลงไว้อย่างสมบูรณ์แบบ `
+`......ถ้าอย่างนั้น จดหมายฉบับนี้ ใครเป็นคนเอามาวางไว้ แล้วทำได้ยังไงกันเล่า...... `
+`ผมแกะซองจดหมายออก `
+`ข้างในมีกระดาษเขียนจดหมายสองแผ่น `
+`แผ่นแรก...มีวงเวทมนตร์ถูกวาดไว้ด้วยของสีแดงคล้ายเลือด `
+`ถ้าถามมาเรียก็คงรู้ความหมาย `
+`และอีกแผ่นมีตัวหนังสือเขียนไว้ `
+`{e:070:'การไขปริศนาจารึกคืบหน้าไปบ้างหรือไม่? `
+`อีกประเดี๋ยว เวลาของพวกเจ้าก็จะหมดลงอย่างง่ายดาย `
+`ราตรีที่เก้ากำลังจะเริ่มต้นขึ้นในไม่ช้านี้แล้ว'} `
+`......ไม่ผิดแน่ `
+`...นี่คือจดหมาย...จาก{f:5:เบียทริเช่}... `
+`"...อู-? `
+`......แบทเลอร์ `
+`......นั่นอะไรน่ะ?" `
+`"อ๊ะ ......อ่า `
+`พอเดินเข้ามาเมื่อกี้นี้ `
+`...ม-มันก็วางอยู่ตรงนี้น่ะ" `
+`"เป็นอะไรไปเหรอมาเรีย `
+`.........เอ๊ะ?! `
+`แบทเลอร์คุง จดหมายนั่นมัน?!" `
+`"ป-เปล่าครับ คือว่า! `
+`มันวางอยู่ตรงนี้น่ะครับ `
+`ได้ยังไงกัน?! `
+`ทั้งที่ห้องนี้เราก็ลงกลอนไว้อย่างดีแล้วแท้ๆ !! `
+`ได้ยังไงกัน?! `
+`ทำไมกัน!!" `
 `"............... `
-`...Maria, come here." `
-`Aunt Rosa closed her eyes just a little, and after thinking silently for a moment, told Maria to come. `
-`Maria obeyed her mother's words. `
-`As she did, something unbelievable happened. `
-`Aunt Rosa pointed the barrel of that gun at me... `
-`"Battler-kun, I've concluded that you are a wolf." `
-`"Wh......Why?!?!" `
-`"When I came into the room just now, I saw that there was nothing at all on the table. `
-`...And I know that Maria did not approach that table. `
-`...We're talking about a short stretch of time. `
-`But the only one who claims to have approached the table and found the letter...is you." `
-`"How can you... `
-`...wait, th-that's all screwed up!! `
-`Why would I put something like this here?! `
-`Wait, wait, I just found something suspicious and reported it, right?! `
-`Why are you suspecting me?!" `
-`"Because only you could've set that letter there!! `
-`That's right, this is all a charade!! `
-`You pulled an envelope from your pocket, and then acted as though you'd just found it. `
-`To create the illusion that the witch entered a closed room, set down a letter, and left!!" `
-`"......Dumbass, `
-`...a-are you thinking like that again...? `
-`Are you going to suspect me... `
-`...because of something like that?! `
-`Cut it out!! `
-`My dad and everyone else were killed!! `
-`Why would I take part in the culprit's scheme?!!" `
-`"True. `
-`Even if you were offered a large sum of money, I don't want to believe in the existence of the sort of demon who could sell out their own parents." `
-`"Then again, ...maybe such a demon does exist. `
-`No, that's a bad way to say it. `
-`...What if you didn't view Rudolf nii-san and Kyrie-san as your parents?" `
-`"...Wh-Whaaat?!?! `
-`Think about what you're saying!! `
-`Dad is Dad, right?! `
-`Of course, I'm not related to Kyrie-san by blood, but she's like a big sister to me!! `
-`No way in hell I'll let a comment like that slide, you bastard!!" `
-`"Uu-uu-uu-!! `
-`Stoooop iiit!! `
-`Uu-uu-uu-!!" `
-`"Stop saying uu-uu-!! `
-`...I'm sorry, that was a bad way to put it. `
-`True, Ushiromiya Battler-kun may be Rudolf nii-san's child!" `
-`"...But are you really that Battler-kun?!" `
-`"What the hell are you talking about?!! `
-`If I'm not Battler, who else do I look like?!" `
-`"All of us, including Rudolf nii-san, are seeing you for the first time in six years. `
-`No one can prove that you really are Ushiromiya Battler, right?!" `
-`"Maybe you aren't Battler, but someone who's snuck in, making a skillful bid to steal the wealth of the Ushiromiya family!! `
-`Can you clearly prove that you're Ushiromiya Battler?! `
-`Right here, right now?!!!" `
-`"Cut it out, dammit!! `
-`I'm me! `
-`Ushiromiya Battler!! `
-`If we're gonna suspect even things like that, are you really Ushiromiya Rosa?! `
-`I'm myself, no one else!! `
-`Yeah, that's right, it's just as you say, you can't trust anyone but corpses and yourself!!! `
-`If you're gonna go that far, let me make an objection! `
-`George-aniki and the others were found dead, and Aunt Natsuhi's room was locked! `
-`George-aniki had the key to that room, right?! `
-`And by now, the only one with a master key is you, Aunt Rosa, right?! `
-`Aren't you the only one who could've unlocked that room?!?!" `
-`"My theory goes like this. `
-`You're in contact with the real culprit, `
-`and while I wasn't looking, you lent them one of the five master keys!!" `
-`"I didn't do something like that!! `
-`See, there are five of them here, right?!" `
-`"As if that matters!! `
-`You could've had them set it in a pre-arranged spot and collected it, right?!! `
-`And weren't you the one who doubted whether there really were five master keys?!" `
-`"So, how do you suggest that someone other than yourself placed that letter there?!! `
-`{i:Until you find proof someone else did it}, you're a wolf!!" `
-`"Shut uuuuuup!! `
-`Then why don't you show me some proof? `
-`How do you claim the culprit killed George-aniki and the rest in that closed room?! `
-`How did they lock it?!!" `
-`"That's exactly right! `
-`{p:1:Natsuhi's room was exactly the same, just like usual}! `
-`{p:1:The door and the windows were locked from the inside}." `
-`"{p:1:There were no frauds or tricks, no means of secret passage nor places in which to hide}! `
-`{p:1:Natsuhi's own key was in George's pocket, and locked inside the room}. `
-`{p:1:That leaves only the five master keys, and "Rosa" was holding all of them}!" `
-`"{p:1:And while I'm at it, the parlor is the same}. `
-`{p:1:The key to the parlor itself is sealed away in the servant room}. `
-`{p:1:So unlocking it with anything but a master key is impossible}! {p:1:The locked‐room definition of the room is the same as always} `" `
-`"Come on, now there's only one suspeeeeect, `
-`or are you still playing innocent, Ushiromiya Battleeeeeeeeeeeeeeeeer?!" `
-`"Shut uuuuuuup!! `
-`You shut up tooooooooooooooooooooo!!!" `
-`"You're the one who should shut up! How do you claim the letter was placed here by anyone other than you?! `
-`Unless you can prove such a thing happened, you're a wolf!!" `
-`"If we can suspect me, then we can suspect you too, so try showing me some proof yourself, `
-`and anyway, weren't you the first person to enter this room and start checking the windows, Aunt Rosa?!" `
-`"Then, you guessed that I'd go back to where I'd been sitting and secretly put the letter there. `
-`It's possible for us to suspect that this is a trap of yours, right?!" `
-`"Why would I use a trap like that?!! `
-`If I was a wolf, I'd shoot you with this gun without question!!" `
-`"That proves nothing!! `
-`Maybe you chose the roundabout way of setting a clever trap because you couldn't commit murder in front of Maria!!" `
-`"All the master keys are in your hands! `
-`So what happened, both here and in the last room, was all your doing, right?!! `
-`If you think you can talk your way out of this, then let's hear your excuses!!" `
-`"That's right, you've been suspicious from the start, Aunt Rosa! `
-`Why is it that even though six adults in the family conference were killed, you were the only exception? `
-`Why were you the only one not in that chapel?!" `
-`"There can only be one reason. You invited Dad and the rest there and killed them!! `
-`Damn it, damn it, `
-`that explains everything, doesn't it, don't fuck with me don't fuck with me, `
-`stop saying things that don't make seeeeeeeeeeeeeeeeeeeeeeeeeense!!" `
-`"Uuuuu----!! `
-`Stoooooop iiiiiiiiit!! `
-`You mustn't fiiiight!! `
-`Mama too, Battler too, stop iiiiiiiiiiit, stop iiiiiiiiiiiiit!!! `
-`It's no one's fault! `
-`It's not Battler's or Mama's fault!! `
-`The witch did all of this! `
-`It was done with magic!! `
-`It's no one's faaaaaaaaaault!! `
-`Uu-uuuu---!!" `
-`Maria thrust herself in between Aunt Rosa and me as the blood started rising to our heads. `
-`I was taken aback by Maria's crying voice and returned to my senses. `
-`...I had acted shamefully just now. `
-`My eyes filled with tears. `
-`"......That's right... `
-`......It's all... `
-`...the witch's fault, isn't it...?!! `
-`All this about keys and tricks and alibis... `
-`all of it, all of it was stupid!! `
-`Even though it's the work of the witch, we weren't even able to trust each other as humans...!! `
-`Right, Aunt Rosa? From the beginning, there wasn't a Human culprit, it was all the work of the witch." `
-`"So there's no way you're the culprit, `
-`and there's no way Maria, Genji-san or I am either!! `
-`Why has it come to this?!! `
-`Why am I screaming at Aunt Rosa...who I loved?! `
-`Why am I having this fight... `
-`with the kind aunt I loved so much?!" `
-`"Why, why does everyone have to suspect each other?!?! `
-`I'm not gonna suspect my aunt, I'm not gonna suspect anyone, `
-`it's all the work of the witch, it's all the work of {f:5:Beatrice}, `
-`it's all...all a crime that {f:5:Beatrice} committed with magic!!" `
-`"{f:5:Beatriiiiiiiice}, please, show yourself here, `
-`and confess to us that you did everything, `
-`I'm sorry already, I'm sorry we've been suspecting each other like this!!" `
-`"So forgive us, `
-`release us, `
-`release us from this hell of suspecting each other until we see each other die!! `
-`Give me my kind relatives and cousins back!! `
-`I hate it, I hate it, I hate it all!! `
-`You definitely exist, it's your victory!!" `
-`"Show yourself, ooooooooooooooooooohhh, {f:5:Beatriiiiiiiiiiiiiiiiiiiiiiice}! `
-`{f:5:Beatriiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiceeeeeeeeee}!!!" `
-`"......Am I......still...alive?" `
-`Apparently, some time ago, Kinzo had fallen into a doze. `
-`He searched for his spectacles and looked at the clock. `
-`...It was 10:00 P.M. `
-`"...That person's ceremony...let's see, how far has it progressed? `
-`......It must have come quite far by this time." `
-`Kinzo lifted his heavy body from the chair...and approached the portrait of the witch that he had gazed at every day. `
-`"......{f:5:Beatrice}, `
-`very soon, ...I will have a chance to be reunited with your smile. `
-`......I care not if I die! `
-`If I can just see your smile one more time, I will not regret this life! `
-`So, `
-`...for heaven's sake, let me... `
-`meet with you one more tiiiiiiiiiiiiiiiiime... `
-`Then, let me swear my love to you, let me apologize for my crimes, uuuoooooooooooohh... `
-`"......But I won't let you escape!! `
-`You are mine!! `
-`From your hair to your toenails, to the dirt under your toenails, you are mine!! `
-`Every fragment of your flesh is mine, even the broth of your corpse is mine!! `
-`I won't let you escape, this time you won't slip from my hands!! `
-`I'll make you mine for all eternity!!! `
-`I will never let you escape a second time, `
-`I will never let you escape a second time!!" `
-`Kinzo howled in rage, then suddenly fell to his knees...as he shook and scraped at the wall... `
-`...In an instant, he had started sobbing. `
-`"............uuuuuu, hic..., `
-`That's wrong, `
-`I didn't want to say something like thiiiiis, {f:5:Beatriiiiiiiiice}... `
-`Please, `
-`...let me see you one more time... `
-`Even if you only let me apologize... `
-`Aaaaaaahh, {f:5:Beatriiiiiiiiiice}, `
-`...hic, ...hic...! Uwaaaaaaaaaaaaaaaaaagggggghhh...!!" `
-`"You are beloved, yearned for...! I was mistaken...! `
-`If you would just smile, I wouldn't need anything else... `
-`I made a mistake, I made a mistake back then, `
-`...I did something that cannot be taken back...!" `
-`"In atonement, I have offered the whole remainder of my life...!! `
-`In order to apologize to you, in order to atone for my sins, `
-`......I offered... `
-`everything...... `
-`...Please, even if it must happen as I die... `
-`......At least... `
-`...let me... `
-`apologize... `
-`just once, `
-`{f:5:Beatriiiiiiiiice}... `
-`Aaaaagghh, hic, aaaaaaaah, aaaaaaaagggghghhh!" `
-`...As Kinzo shook and cried, a butterfly appeared out of nowhere behind his small back like a flake of gold leaf...and softly descended... `
-`...You fool, Kinzo. `
-`Did you think any woman out there would fall for a man's tears......? `
-`Well, ...even if it wouldn't make a Human woman fall for you, ...it might do the trick for a woman who is not Human. `
-`Kinzo, `
-`do you remember...? `
-`That game of chess you played with me, which is still ongoing...? `
-`Kinzo, as though he had suddenly remembered something, approached the chess set. `
-`It was as it had been during the game he'd played with Nanjo until yesterday. `
-`...After knocking all the pieces off the chessboard, he began to line them up again one by one. `
-`...It was a setup for an ongoing game. `
-`"......That's right. Like this. `
-`......I advanced my queen. `
-`...That was quite a spectacular move. `
-`Perhaps it was a little too intense for you. `
-`......I worried whether you'd abandon your piece or not, `
-`...worried for so long......" `
-`Kinzo waited, with the opposite seat empty. `
-`...Surely, very soon, his opponent would appear there, `
-`...and he would be able to restart this game again... `
-`...You fool, Kinzo. `
-`You want to apologize? `
-`You want to see my face again? `
-`You want to make my smile an eternal thing? `
-`Why can't you say a much, much simpler word? `
-`Even though that is the sole element of this world......? `
-`At that time, Kinzo muttered. `
-`...Was it a prayer? `
-`An entreaty? `
-`......It was probably best to just call it muttering. `
-`"...I......love you, `
-`...{f:5:Beatrice}......" `
-`They were pure words, like something an innocent child would say, without any evil intent... `
-`...You really are a fool, Kinzo. `
-`If you ever have the chance to do your life over again... `
-`Know that those words will never cause a woman to fall for you. `
-`That's right, ...not unless a miracle happens. `
-`That's what makes this...... `
-`At that moment, `
-`......Kinzo definitely heard a small knock, one with a tempo that differed from those of the servants...... `
-`"......Who is it?" `
-`The woman beyond the door...didn't answer. `
-`"...I'm asking who you are!! `
-`Will you not answer?!!" `
-`The woman beyond the door... `
-`...didn't answer. `
-`"Could it be... `
-`...oooooh, `
-`...could it be... `
-`...B- `
-`{f:5:Beatrice}? `
-`......{f:5:Beatrice}, `
-`......{f:5:Beatriiiiiiiiiiiiiiiice}!!" `
-`The woman beyond the door...answered. `
-`On the ninth twilight, the witch shall revive, and none shall be left alive. `
+`......มาเรีย มานี่สิ" `
+`น้าโรซ่าหลับตาลงเล็กน้อย หลังจากใคร่ครวญอะไรบางอย่างเงียบๆ ครู่หนึ่ง จึงบอกให้มาเรียเดินไปหา `
+`มาเรียทำตามคำสั่งของแม่ `
+`ทันใดนั้น เรื่องที่ยากจะเชื่อก็เกิดขึ้น `
+`เพราะน้าโรซ่าหันปากกระบอกปืนกระบอกนั้นมาทางผม... `
+`"แบทเลอร์คุง ฉันขอฟันธงว่าเธอคือ "หมาป่า"" `
+`"ท......ทำไมกันล่ะครับ?!?!" `
+`"ฉันเพิ่งกลับเข้ามาในห้องนี้เมื่อครู่นี้ และฉันก็เห็นอยู่ว่าบนโต๊ะตัวนั้นไม่มีอะไรวางอยู่เลยสักนิด `
+`...แล้วฉันก็รู้ด้วยว่ามาเรียไม่ได้เฉียดเข้าไปใกล้โต๊ะตัวนั้นเลย `
+`...มันเป็นแค่ช่วงเวลาสั้นๆ `
+`แต่คนที่เดินเข้าไปใกล้โต๊ะ แล้วอ้างว่าพบจดหมายน่ะ...มีแค่เธอคนเดียวเท่านั้นนะ" `
+`"เรื่องแบบนั้นมัน... `
+`............ไม่สิ ม-มั่วซั่วไปหมดแล้วครับ!! `
+`ทำไมผมต้องเอาของแบบนี้มาวางด้วยเล่า?! `
+`เดี๋ยวก่อนสิครับ ผมแค่เจอของน่าสงสัยแล้วก็บอกให้รู้เท่านั้นเองไม่ใช่เหรอ?! `
+`ทำไมผมถึงกลายเป็นคนโดนสงสัยไปได้ล่ะครับ?!" `
+`"ก็เพราะมีแค่เธอคนเดียวที่สามารถเอาซองจดหมายนั้นไปวางไว้ตรงนั้นได้ยังไงล่ะ!! `
+`ใช่แล้ว ทั้งหมดนี้มันคือการจัดฉากเองเล่นเอง!! `
+`เธอหยิบซองจดหมายออกมาจากอกเสื้อ แล้วทำทีราวกับเพิ่งเจอมันเมื่อกี้ `
+`เพื่อสร้างภาพลวงตาว่ามีแม่มดแอบเข้ามาในห้องปิดตายนี้ แล้ววางจดหมายทิ้งไว้ยังไงล่ะ!!" `
+`".........บ้าไปแล้ว... `
+`ย...ยังจะคิดแบบนั้นอีกเหรอครับ...? `
+`เรื่องแค่นั้นเนี่ยนะ `
+`......ถึงกับต้องสงสัยผมด้วยเหรอครับ?! `
+`พอได้แล้วครับ!! `
+`พวกรุ่นพ่อผมโดนฆ่าไปแล้วนะ!! `
+`แล้วคนอย่างผม จะต้องไปช่วยคนร้ายก่อแผนการบ้าๆ แบบนั้นทำไมกันเล่า!!" `
+`"นั่นสินะ `
+`ต่อให้จะได้เงินมหาศาลขนาดไหน ฉันก็ไม่อยากจะเชื่อหรอกว่าจะมีปีศาจที่ยอมขายชีวิตพ่อแม่ตัวเองเพื่อเรื่องพรรค์นั้นอยู่จริง" `
+`"แต่ก็นะ...อาจจะมีอยู่ก็ได้ `
+`ไม่สิ พูดแบบนี้คงไม่ถูก `
+`...ถ้าหากสำหรับแบทเลอร์คุงแล้ว พี่รูดอล์ฟกับพวกไม่ใช่พ่อแม่ล่ะ?" `
+`"...ห-......หาาา?!?! `
+`คิดว่าตัวเองพูดเรื่องอะไรออกมากันครับเนี่ย!! `
+`พ่อก็คือพ่อสิวะ!! `
+`จริงอยู่ที่ฉันไม่ได้มีสายเลือดเดียวกับคุณคิริเอะ แต่ท่านก็เป็นเหมือนพี่สาวแท้ๆ ของฉันนะเว้ย!! `
+`มีแต่เรื่องนี้นี่แหละที่ฉันจะไม่มีวันยอมปล่อยให้พูดพล่อยๆ เด็ดขาดนะเว้ย!!" `
+`"อู-อู-อู-!! `
+`หยุดนะ-ะ!! `
+`อู-อู-อู-!!" `
+`"หยุดส่งเสียงอู-อู-เดี๋ยวนี้นะ!! `
+`......ขอโทษทีจ้ะ ฉันคงพูดไม่เคลียร์เอง `
+`จริงอยู่ที่อุชิโรมิยะ แบทเลอร์คุง อาจจะเป็นลูกของพี่รูดอล์ฟจริงๆ ก็ได้!" `
+`"...แต่ว่า เธอน่ะ คือแบทเลอร์คุงลูกชายของพี่รูดอล์ฟจริงๆ งั้นเหรอ?!" `
+`"พูดจาไม่รู้เรื่องอะไรของน้ากันวะเนี่ย!! `
+`ถ้าฉันไม่ใช่แบทเลอร์ แล้วจะมองเป็นใครไปได้อีกเล่า?!" `
+`"พวกเราทุกคนรวมถึงพี่รูดอล์ฟเพิ่งจะได้กลับมาเจอเธออีกครั้งในรอบหกปีนะ `
+`ไม่มีใครพิสูจน์ได้สักคนเลยนี่นา ว่าเธอคืออุชิโรมิยะ แบทเลอร์ตัวจริงน่ะ?!" `
+`"เธออาจจะไม่ใช่แบทเลอร์จริงๆ แต่เป็นใครบางคนที่แอบแฝงตัวเข้ามา เพื่อหวังจะฮุบเอาทรัพย์สมบัติของตระกูลอุชิโรมิยะไปก็ได้!! `
+`เธอพิสูจน์ให้ชัดเจนได้ไหมล่ะว่าตัวเองคืออุชิโรมิยะ แบทเลอร์?! `
+`เดี๋ยวนี้ตรงนี้เลยน่ะ!!!" `
+`"เลิกบ้าสักทีสิวะ!!! `
+`ฉันก็คือฉันสิ! `
+`อุชิโรมิยะ แบทเลอร์ ไงเล่า!! `
+`ถ้าจะเริ่มระแวงกันถึงขนาดนั้นแล้ว น้าเองก็ใช่อุชิโรมิยะ โรซ่า จริงๆ หรือเปล่าล่ะ?! `
+`ตัวฉันก็คือตัวฉัน ไม่ใช่คนอื่นคนไกลที่ไหนทั้งนั้นโว้ย!! `
+`เออ นั่นสินะ ก็อย่างที่น้าว่านั่นแหละ นอกจากศพแล้ว คนที่เชื่อใจได้ก็มีแค่ตัวเองเท่านั้นสินะวะ!!! `
+`ถ้าพูดถึงขนาดนั้น ฉันก็ขอเถียงกลับบ้างล่ะ! `
+`ห้องของป้านัตสึฮิที่พวกพี่จอร์จตายน่ะ มันลงกลอนเอาไว้นะ! `
+`กุญแจห้องนั้นพี่จอร์จเป็นคนถืออยู่ไม่ใช่เหรอไง?! `
+`แล้วคนที่ถือกุญแจมาสเตอร์ตอนนี้ ก็มีแค่น้าโรซ่าคนเดียวไม่ใช่เรอะ?! `
+`คนที่ล็อกห้องนั้นได้ มันก็มีแค่น้าคนเดียวไม่ใช่หรือไงกันเล่า?!?" `
+`"ข้อสันนิษฐานของฉันมันเป็นแบบนี้ `
+`น้าสมรู้ร่วมคิดกับคนร้ายตัวจริง `
+`แล้วแอบเอากุญแจมาสเตอร์ 1 ใน 5 ดอกนั้นให้มันยืมไปตอนพวกเราเผลอยังไงล่ะ!!" `
+`"ฉันไม่ได้ทำเรื่องแบบนั้นสักหน่อย!! `
+`ดูสิ ตรงนี้ก็มีครบทั้ง 5 ดอกไม่ใช่หรือไง?!" `
+`"ของแบบนั้นมันเชื่อได้ที่ไหนเล่า!! `
+`น้าอาจจะให้นัดวางไว้ในที่ที่ตกลงกันไว้ แล้วค่อยไปเก็บคืนมาก็ได้ไม่ใช่เหรอวะ!! `
+`อีกอย่าง คนที่บอกว่าสงสัยว่ากุญแจมาสเตอร์จะมี 5 ดอกจริงหรือเปล่านั่นมันก็น้าเองไม่ใช่เรอะ?!" `
+`"งั้นเธอจะบอกว่าซองจดหมายนั่น มีใครคนอื่นนอกจากเธอเอามาวางไว้ได้ยังไงกันล่ะ!! `
+`{i:ตราบใดที่ยังพิสูจน์เรื่องนั้นไม่ได้} เธอนั่นแหละคือหมาป่า!!" `
+`"หนวกหูโว้ยยย!! `
+`ถ้างั้นน้าเองก็พิสูจน์มาสิ `
+`คนร้ายจะไปฆ่าพวกพี่จอร์จในห้องปิดตายแบบนั้นได้ยังไงกันเล่า! `
+`แล้วมันลงกลอนห้องได้ยังไงกันล่ะวะ!!" `
+`"ถูกต้องเป็นที่สุดเลยล่ะ! `
+`{p:1:ห้องของนัตสึฮิก็เหมือนกันทุกประการ ดั่งเช่นเคย}! `
+`{p:1:ทั้งประตูและหน้าต่างต่างถูกลงกลอนไว้จากด้านใน}" `
+`"{p:1:ปราศจากการกลโกงหรือกลไกใดๆ ทั้งสิ้น และไม่มีทั้งเส้นทางสัญจรที่ซ่อนอยู่หรือที่ให้หลบซ่อนตัว}! `
+`{p:1:กุญแจประจำห้องของนัตสึฮิเองอยู่ในกระเป๋าของจอร์จ และถูกขังอยู่ภายในห้อง} `
+`{p:1:ที่เหลือก็มีเพียงกุญแจมาสเตอร์ทั้ง 5 ดอก ซึ่งทั้งหมดนั้นล้วนอยู่ในมือของ "โรซ่า"}!" `
+`"{p:1:จะแถมให้อีกอย่าง ห้องรับแขกนั่นก็เช่นเดียวกัน} `
+`{p:1:กุญแจแท้จริงของห้องรับแขกถูกผนึกไว้ในห้องคนรับใช้} `
+`{p:1:ดังนั้นนอกจากกุญแจมาสเตอร์แล้วจึงไม่อาจปลดล็อกได้}! {p:1:นิยามห้องปิดตายของห้องนั้นก็เหมือนเช่นเคยทุกประการ}!" `
+`"เฮ่ยเฮ้ย ผู้ต้องสงสัยมันก็เหลือแค่คนเดียวแล้วมิใช่รึไงเล่าาา `
+`ถึงอย่างนั้นก็ยังจะแสร้งทำเป็นไร้เดียงสาอยู่อีกเรอะ อุชิโรมิยะ แบทเลอร์รรรรรร?!" `
+`"หนวกหูโว้ยยยย!! `
+`แกเองก็หุบปากไปซะด้วยยยยยยยยยยยยยย!!!" `
+`"คนที่ควรหุบปากคือเธอต่างหากเล่า! นอกจากเธอแล้วใครมันจะเอามาวางไว้ได้กันเล่า?! `
+`ตราบใดที่ยังพิสูจน์เรื่องนั้นไม่ได้ เธอก็คือหมาป่า!!" `
+`"ถ้าฉันน่าสงสัย น้าเองก็น่าสงสัยเหมือนกันนั่นแหละ น้านั่นแหละลองพิสูจน์ดูบ้างสิ `
+`คนที่เข้าไปในห้องก่อนใครแล้วเริ่มตรวจดูพวกหน้าต่างประตูนั่นมันก็น้าโรซ่าไม่ใช่หรือไงเล่า?!" `
+`"แล้วน้าก็คาดการณ์ไว้ว่าฉันจะต้องกลับไปนั่งที่เดิม เลยแอบวางจดหมายนั่นเอาไว้ `
+`จะสงสัยว่านี่เป็นกับดักของน้าก็ยังได้เลยนี่หว่า?!" `
+`"ทำไมฉันต้องวางกับดักแบบนั้นด้วยเล่า!! `
+`ถ้าฉันเป็นหมาป่าจริงล่ะก็ ฉันคงเอาปืนนี้ยิงเธอทิ้งไปโดยไม่ต้องพูดพร่ำทำเพลงแล้วสิ!!" `
+`"ของแค่นั้นมันฟังไม่ขึ้นหรอกโว้ย!! `
+`เพราะน้าลงมือฆ่าคนต่อหน้ามาเรียไม่ได้ ก็เลยต้องใช้วิธีอ้อมค้อมเพื่อหลอกล่อให้ติดกับดักแทน อาจจะเป็นแบบนั้นก็ได้นี่หว่า!!" `
+`"กุญแจมาสเตอร์ทั้งหมดอยู่ในมือน้า! `
+`ถ้าอย่างนั้น ทั้งเรื่องที่นี่แล้วก็เรื่องเมื่อกี้ มันก็เป็นฝีมือน้าทั้งหมดไม่ใช่เรอะไงเล่า!! `
+`ถ้าคิดว่าจะแก้ตัวได้ ก็ลองบอกข้อแก้ตัวมาให้ฟังหน่อยสิวะ!!" `
+`"ใช่แล้ว น้าโรซ่าน่ะน่าสงสัยมาตั้งแต่แรกแล้ว! `
+`ทั้งที่พวกผู้ใหญ่ในการประชุมเครือญาติตั้ง 6 คนถูกฆ่าตายแท้ๆ แต่ทำไมน้าโรซ่าถึงเป็นข้อยกเว้นอยู่คนเดียวล่ะ? `
+`ทำไมถึงมีแค่น้าโรซ่าคนเดียวที่ไม่ได้อยู่ในโบสถ์น้อยนั่นเล่า?!" `
+`"เหตุผลมันมีแค่อย่างเดียวเท่านั้นแหละ น้าโรซ่าเป็นคนล่อพวกพ่อไปที่นั่นแล้วฆ่าทิ้งยังไงล่ะ!! `
+`โธ่เว้ย โธ่เว้ย `
+`แค่นี้มันก็อธิบายได้หมดทุกอย่างแล้วไม่ใช่เรอะ อย่ามาล้อเล่นนะ อย่ามาล้อเล่นกันนะ `
+`เลิกพูดจาไม่รู้เรื่องรู้ราวสักทีสิวะ ว้ากกกกกกกกกกกกกกกกกกกกกกก!!" `
+`"อู~~~~!! `
+`หยู~~~~ดนะ~~~~!! `
+`ห้ามทะเลาะกันนะะะ!! `
+`ทั้งหม่าม๊าทั้งแบทเลอร์หยุดเถอะนะะะ หยุดได้แล้ววววว!!! `
+`ไม่มีใครผิดเลยสักคนนะ! `
+`ทั้งแบทเลอร์ทั้งหม่าม๊าไม่ได้ผิดสักหน่อย!! `
+`นี่มันเป็นฝีมือของแม่มดทั้งหมดเลยนะ! `
+`ใช้เวทมนตร์ทำขึ้นมาต่างหากเล่า!! `
+`ไม่มีใครผิดทั้งนั้นแหละ~~~~!! `
+`อู-อู~~~~!!" `
+`มาเรียแทรกตัวเข้ามาคั่นกลางระหว่างผมกับน้าโรซ่าที่กำลังเลือดขึ้นหน้าเต็มที่ `
+`เสียงร้องไห้ของมาเรียทำให้ผมพลันได้สติกลับคืนมา `
+`...ในพริบตานั้น ความรู้สึกสมเพชตัวเองก็ประดังเข้ามา `
+`น้ำตาเอ่อล้นออกมาจนท่วมท้น `
+`"......นั่นสินะ... `
+`......ทั้งหมด... `
+`.........มันเป็นความผิดของแม่มดไม่ใช่หรือไงกันเล่า......!! `
+`เรื่องกุญแจบ้าบออะไรนั่น หรือทั้งทริก ทั้งที่อยู่ตอนเกิดเหตุ...... `
+`ทั้งหมดนั่นมันงี่เง่าทั้งเพเลยไม่ใช่เรอะ!! `
+`ทั้งที่เป็นฝีมือของแม่มดแท้ๆ แต่พวกเรามนุษย์ด้วยกันกลับไม่สามารถเชื่อใจกันได้เนี่ยนะ...!! `
+`จริงไหม น้าโรซ่า คนร้ายที่เป็นมนุษย์มันไม่มีมาตั้งแต่แรกแล้ว ทั้งหมดเป็นฝีมือของแม่มดต่างหาก" `
+`"เพราะฉะนั้น น้าโรซ่าไม่มีทางเป็นคนร้ายหรอก `
+`ทั้งตัวฉัน ทั้งมาเรีย แล้วก็ทั้งคุณเก็นจิ ทั้งคนอื่นๆ ด้วย ไม่มีทางเป็นคนร้ายไปได้หรอกโว้ยยย!! `
+`ทำไมเรื่องมันถึงได้กลายเป็นแบบนี้ไปได้วะ!! `
+`แล้วทำไมตัวฉัน......ถึงต้องมาตะโกนใส่หน้าน้าโรซ่าที่ตัวเองรักขนาดนี้ด้วยล่ะ?! `
+`กับคุณน้าที่ทั้งใจดีและรักมากขนาดนั้น... `
+`......ทำไมถึงต้องมาด่าทอกันแบบนี้ด้วยเล่า?!" `
+`"ทำไม ทำไมพวกเราทุกคนจะต้องมาระแวงกันเองด้วยวะ?!?! `
+`ฉันไม่ได้สงสัยคุณน้าเลยสักนิด ไม่ได้สงสัยใครเลยแม้แต่คนเดียว `
+`ทั้งหมดมันเป็นฝีมือของแม่มด เป็นฝีมือของ{f:5:เบียทริเช่} `
+`ทั้งหมด ทั้งหมดมันเป็นคดีที่{f:5:เบียทริเช่}ใช้เวทมนตร์ก่อขึ้นทั้งนั้นแหละโว้ย!!" `
+`"{f:5:เบียทริเช่} ขอร้องล่ะ ปรากฏตัวออกมาตรงนี้ทีเถอะ `
+`แล้วช่วยสารภาพกับพวกเราทีว่าแกเป็นคนทำเรื่องทั้งหมดนั่นน่ะ!! `
+`พอทีเถอะ จะให้มาระแวงกันเองแบบนี้ ฉันไม่เอาอีกแล้วโว้ย!!" `
+`"เพราะงั้นยกโทษให้พวกเราเถอะ `
+`ช่วยปลดปล่อยพวกเราทีเถอะ `
+`ปลดปล่อยพวกเราจากนรกที่ต้องมาระแวงกันเองจนกว่าจะได้เห็นความตายของกันและกันนี่ที!! `
+`คืนพวกญาติๆ ที่แสนดี คืนพวกพี่น้องลูกพี่ลูกน้องกลับมาให้ฉันทีเถอะ!! `
+`ไม่เอาแล้ว ไม่เอาแล้วโว้ย ไม่อยากได้อะไรทั้งนั้นแล้ว!! `
+`แกมีตัวตนอยู่จริงๆ แกชนะแล้ว!!" `
+`"เผยตัวออกมาสิวะ โอ๊ยยยยยยยยยยย {f:5:เบียทริเช่~~~~~}! `
+`{f:5:เบียทริเช่~~~~~~~~~~~~~}!!!" `
+`".........ข้ายัง............ยังมี...ชีวิตอยู่อย่างนั้นรึ" `
+`ดูเหมือนว่าคินโซจะเผลอผล็อยหลับไปตั้งแต่เมื่อไหร่ก็ไม่รู้ `
+`เขาคลำหาแว่นสายตายาว แล้วมองดูนาฬิกา `
+`......เวลาล่วงเลยมาถึงสี่ทุ่มแล้ว `
+`"...พิธีกรรมของเจ้านั่นดำเนินไปถึงไหนแล้วกันนะ `
+`.........หากดูจากเวลา ป่านนี้ก็คงคืบหน้าไปมากแล้ว" `
+`คินโซยันกายอันหนักอึ้งขึ้นจากเก้าอี้...แล้วเดินเข้าไปใกล้ภาพเหมือนของแม่มดที่ตนเฝ้ามองอยู่ทุกวัน `
+`".........{f:5:เบียทริเช่} `
+`อีกประเดี๋ยว...ข้าก็จะได้พบกับรอยยิ้มของเจ้าอีกครั้ง `
+`............ถึงต้องตายก็ไม่เป็นไร! `
+`หากได้เห็นรอยยิ้มของเจ้าอีกสักครั้ง ชีวิตนี้ข้าก็ไม่เสียดายแล้ว! `
+`เพราะฉะนั้น `
+`...ขอร้องล่ะ ให้ข้าได้... `
+`ได้พบกับเจ้าอีกสักครั้~~~~ง... `
+`แล้วให้ข้าได้สาบานรักกับเจ้า ให้ข้าได้ขอโทษสำหรับบาปของข้า อู๊ววววววววว... `
+`"......แต่ข้าจะไม่ยอมให้เจ้าหนีไปเด็ดขาด!! `
+`เจ้าเป็นของข้า!! `
+`ตั้งแต่เส้นผมสักเส้นจรดปลายเล็บ กระทั่งขี้เล็บก็ยังเป็นของข้า!! `
+`เนื้อทุกเศษเสี้ยวของเจ้าล้วนเป็นของข้า กระทั่งน้ำต้มศพของเจ้าก็เป็นของข้า!! `
+`ข้าไม่ยอมให้หนี คราวนี้จะไม่ยอมให้หลุดลอยไปจากมือนี้เด็ดขาด!! `
+`ข้าจะทำให้เจ้าเป็นของข้าชั่วกัลปาวสาน!!! `
+`ไม่มีทางยอมให้หนีไปได้เป็นครั้งที่สอง `
+`ไม่มีทางยอมให้หนีไปได้เป็นครั้งที่สองหรอก!!" `
+`คินโซที่กำลังคำรามลั่น จู่ๆ ตัวก็สั่นเทา...แล้วทรุดเข่าลงพลางข่วนตะกุยฝาผนัง... `
+`...จนกลายเป็นการสะอึกสะอื้นไปตั้งแต่เมื่อไหร่ก็ไม่รู้ `
+`"............ฮึก... อึก... `
+`ไม่ใช่ `
+`สิ่งที่ข้าอยากจะพูดไม่ใช่เรื่องพรรค์นี้เลยยย {f:5:เบียทริเช่}... `
+`ได้โปรดเถิด `
+`...ให้ข้าได้พบเจ้าอีกสักครั้ง... `
+`เพียงแค่ยอมให้ข้าได้ขอโทษก็พอแล้ว...... `
+`อู๊วววว {f:5:เบียทริเช่} `
+`...ฮึก ...อึก...! อุหวาาาาาาาาาาาาาาาาาาาาา...!!" `
+`"เจ้านั้นเป็นที่รัก เป็นที่โหยหา...! ข้าทำผิดไปแล้ว...! `
+`ขอเพียงแค่เจ้ายิ้มให้ ข้าก็ไม่ต้องการสิ่งอื่นใดอีกแล้ว... `
+`ข้าผิดพลาดไปเอง ข้าเข้าใจผิดเรื่องนั้นไปเอง `
+`...จนทำเรื่องที่ไม่อาจย้อนคืนลงไป...!" `
+`"เพื่อชดใช้ ข้าจึงยอมอุทิศชีวิตที่เหลือทั้งหมดให้ไปแล้ว...!! `
+`เพื่อที่จะขอโทษต่อเจ้า เพื่อที่จะไถ่บาปของข้า `
+`......ข้าก็ได้อุทิศ... `
+`ทุกสิ่งทุกอย่างไปหมดแล้ว......... `
+`...ได้โปรด แม้จะเป็นตอนที่ข้าใกล้จะตายก็ยังดี... `
+`............อย่างน้อยก็ `
+`............ให้ข้าได้ `
+`เอ่ยคำขอโทษ... `
+`สักคำเถิด... `
+`{f:5:เบียทริเช่}......... `
+`อู๊ววว ฮึก อือออ อู๊ววววววว!" `
+`...บนแผ่นหลังอันค่อมเล็กของคินโซที่กำลังร้องไห้ตัวสั่น ผีเสื้อตัวหนึ่งประหนึ่งแผ่นทองคำเปลวก็ปรากฏขึ้นจากความว่างเปล่า แล้วร่อนลงมาอย่างแผ่วเบา... `
+`...ช่างโง่เง่านัก คินโซ `
+`คิดว่าจะมีผู้หญิงคนไหนยอมจำนนให้กับน้ำตาลูกผู้ชายงั้นหรือ.........? `
+`เอาเถอะ... ถึงมันจะทำให้ผู้หญิงที่เป็นมนุษย์ยอมจำนนไม่ได้... แต่กับผู้หญิงที่ไม่ใช่มนุษย์ก็อาจจะได้ผลก็ได้ `
+`คินโซ `
+`เจ้ายังจำได้หรือไม่...? `
+`กระดานหมากรุกที่เล่นค้างไว้กับข้าตอนนั้นน่ะ...... `
+`คินโซเดินเข้าไปใกล้ชุดหมากรุกราวกับเพิ่งนึกเรื่องบางอย่างขึ้นมาได้กะทันหัน `
+`บนนั้นยังมีหมากรุกที่เล่นกับนันโจค้างไว้เมื่อวานหลงเหลืออยู่ `
+`...หลังจากปัดกวาดตัวหมากเหล่านั้นออกจากกระดาน เขาก็เริ่มหยิบตัวหมากมาเรียงใหม่อีกครั้ง `
+`...มันคือรูปกระดานของเกมที่เล่นค้างอยู่ `
+`".........ใช่แล้ว แบบนี้ `
+`............ข้าเดินควีนไปตรงนี้ `
+`...นั่นเป็นตาเดินที่ยอดเยี่ยมมากทีเดียว `
+`สำหรับเจ้าแล้วอาจจะเป็นตาเดินที่ตึงมือเกินไปสักหน่อย `
+`.........เจ้าคิดหนักว่าจะยอมสละตัวหมากหรือว่าไม่ยอม `
+`...คิดหนักอยู่นานเหลือเกิน............" `
+`คินโซเว้นที่นั่งฝั่งตรงข้ามให้ว่างไว้แล้วรอคอย `
+`...คู่ต่อสู้จะต้องกลับมานั่งตรงนั้นในอีกไม่ช้านี้อย่างแน่นอน `
+`...แล้วจะได้เริ่มเกมนี้ต่ออีกครั้งหนึ่ง... `
+`...ช่างโง่เง่านัก คินโซ `
+`อยากขอโทษงั้นหรือ? `
+`อยากเห็นหน้าอีกสักครั้งงั้นหรือ? `
+`อยากทำให้รอยยิ้มนั้นคงอยู่ชั่วนิรันดร์งั้นหรือ? `
+`ไฉนจึงไม่ยอมเอ่ยคำพูดที่แสนเรียบง่ายกว่านั้นออกมาเล่า `
+`ทั้งๆ ที่สิ่งนั้นคือปฐมธาตุหนึ่งเดียวของโลกใบนี้แท้ๆ......... `
+`ในตอนนั้นเอง คินโซก็พึมพำออกมา `
+`...มันคือคำอธิษฐานงั้นหรือ? `
+`หรือคำวิงวอน? `
+`.........คงอธิบายได้ดีที่สุดเพียงแค่ว่าเป็นการพึมพำเท่านั้น `
+`"...ข้า.........รักเจ้านะ `
+`...{f:5:เบียทริเช่}............" `
+`มันเป็นถ้อยคำอันบริสุทธิ์ ไร้ซึ่งจิตอกุศลใดๆ ราวกับคำพูดที่เด็กไร้เดียงสาเอื้อนเอ่ยออกมา... `
+`...ช่างโง่เง่าเหลือเกิน คินโซ `
+`หากมีโอกาสได้เริ่มต้นชีวิตใหม่อีกสักครั้งล่ะก็ `
+`จงจำเอาไว้เสียเถิดว่าคำพูดพรรค์นั้นไม่มีทางเอาชนะใจผู้หญิงได้หรอก `
+`ใช่แล้ว... เว้นเสียแต่ว่าจะมีปาฏิหาริย์เกิดขึ้น `
+`เพราะฉะนั้น สิ่งนี้จึงเป็น......... `
+`ในวินาทีนั้นเอง `
+`.........คินโซได้ยินเสียงเคาะประตูเบาๆ ซึ่งมีจังหวะต่างไปจากพวกคนรับใช้อย่างชัดเจน......... `
+`".........ใครน่ะ" `
+`หญิงสาวที่อยู่อีกฟากของประตู...ไม่ตอบ `
+`"...ข้าถามว่าใครกัน!! `
+`ทำไมไม่ขานรับ!!" `
+`หญิงสาวที่อยู่อีกฟากของประตู `
+`...ไม่ตอบ `
+`"หรือว่า... `
+`............โอ้... `
+`......หรือว่า...... `
+`...บ- `
+`{f:5:เบียทริเช่}งั้นหรือ? `
+`.........{f:5:เบียทริเช่} `
+`.........{f:5:เบียทริเช่~~~~}!!" `
+`ผู้หญิงอีกฟากของประตู...ตอบกลับมา `
+`ในราตรีที่เก้า แม่มดจะฟื้นคืนชีพ และจะไม่มีผู้ใดรอดชีวิต `

@@ -1,436 +1,436 @@
-`"Where are you, {f:5:Beatrice}?!! `
-`Show yourself!! `
-`{f:5:Beatriiiiiice}!!" `
-`Rosa finally arrived at the chapel. `
-`She pointed her gun around her, screaming the witch's name, but there was no way she would receive an answer. `
-`After grimacing slightly, she noisily approached the table where her siblings' corpses still lay exposed...and stretched out her arm towards a gold ingot. `
-`It was very heavy, but Rosa didn't mind. `
-`She wrapped that one up in a blanket and threw it over her shoulder. `
-`"At least...just this one... `
-`This alone should be worth over 10 million..." `
-`Without letting go of her gun, Rosa picked up the gold as well. `
-`...Her shoulders were screaming. but Rosa didn't mind. `
-`"...Kihihihihihihihihihihihihihihihihi. `
-`It will happen very soon. `
-`...Very soon, the door to the Golden Land...will open." `
-`"Stop laughing with that creepy voice!! `
-`Where is {f:5:Beatrice}?! `
-`Yeah, I know, she's around here somewhere, right?! `
-`You know where, right?! `
-`Where is she?!" `
-`"Kihihihihihihihihihihihi. `
-`I don't know. `
-`Even if you don't search for her, you'll be able to see her in the Golden Land. `
-`...Kihihihihihihihihihihihihihihihihi, `
-`ouch." `
-`"Stop laughing like that!! `
-`...Aaah, it almost makes me want to laugh!! `
-`That's right, that was definitely a witch, definitely a witch!! `
-`I didn't understand, I thought she was a human calling herself a witch, but I was wrong!!!" `
-`"...That really was a witch!! `
-`I won't be fooled by something like that!! `
-`You're there, right?! `
-`Come out, show yourself!! `
-`{f:5:Beatriiiiiiiiiiiiiiiiiiiiiiiice}!!!" `
-`"I told you, she'll appear very soon. `
-`The door to the Golden Land will be opened. `
-`...Kihihihihihihihihihihihi..." `
-`"......That's right. `
-`Isn't that splendid! `
-`I care not, I abandon that rook! `
-`You, woman, are a king that cannot be reached without the resolve to lose everything one has. `
-`I'll corner you, {f:5:Beatriiiiice}. `
-`Hihahahahahahahahahaha!" `
-`"At least call me a queen. `
-`Hoh, what a brilliant move. `
-`So your blood...no, the Ushiromiya blood is bad at giving up." `
-`"...How pleasant! `
-`What an truly elegant night. `
-`Hehahahahahahaha...!!" `
-`"......Master, {f:5:Beatrice}-sama. `
-`It will soon be time for the banquet." `
-`"Already? `
-`...That was fast. `
-`Every night I pass with you goes by swiftly, `
-`the moon falls like an apple, and the sun leaps out of the river like a small fish." `
-`"It is time, so let us go. `
-`...Rise, Battler. `
-`The banquet to celebrate my revival will now begin." `
-`"I'll introduce you as my new furniture...no, as my toy. `
-`To the dignitaries among witches." `
-`The witch was relaxing elegantly, her feet thrown out from the sofa and resting on top of a footrest. `
-`...However, the footrest wasn't a part of the sofa, ...but a Human. `
-`A Human down on all fours... `
-`"...{f:5:Beatrice}-sama, your silk dress." `
-`"You are the guest of honor, but I am the host. `
-`I will go out first. `
-`It would have been nice if Shannon were here to help dress you, but, unfortunately, it seems she no longer remains." `
-`"...She's never around when I want to use her. `
-`An entirely useless person. `
-`......However, you did well to remain here. `
-`...I'm happy, my friend." `
-`"...I am grateful for your words." `
-`"Good. `
-`Wait downstairs, you two. `
-`Genji, good work, set the dress down over there." `
-`"...Certainly. `
-`......Well then, Master." `
-`"We will go first. `
-`...{f:5:Beatrice}, I will see you later." `
-`"Indeed." `
-`Kinzo and Genji left the study. `
-`After that, the witch and the dress and the furniture remained. `
-`"......Do you know why I am not embarrassed to show myself to you naked...?" `
+`"อยู่ที่ไหนน่ะ {f:5:เบียทริเช่}?!! `
+`เผยตัวออกมาสิ!! `
+`{f:5:เบียทริเช่~~~~}!!" `
+`ในที่สุดโรซ่าก็มาถึงโบสถ์น้อย `
+`เธอเล็งปืนไปรอบตัวพลางตะโกนเรียกชื่อแม่มด ทว่าไม่มีทางที่จะมีคำตอบรับกลับมา `
+`หลังจากสีหน้าบิดเบี้ยวไปเพียงครู่ เธอก็ก้าวย่ำส้นเท้าเข้าหาโต๊ะที่ซากศพของพวกพี่น้องยังคงนอนทอดร่างอยู่... แล้วเอื้อมมือไปยังทองคำแท่ง `
+`มันหนักอึ้งเหลือเกิน แต่โรซ่าไม่ได้ใส่ใจ `
+`เธอห่อแท่งหนึ่งเอาไว้ด้วยผ้าห่มแล้วแบกขึ้นบ่า `
+`"อย่างน้อย... แค่แท่งนี้แท่งเดียวก็ยังดี... `
+`แค่แท่งนี้แท่งเดียว ก็น่าจะมีมูลค่ามากกว่า 10 ล้านแล้ว..." `
+`โรซ่าไม่ยอมปล่อยปืนออกจากมือ ซ้ำยังหอบหิ้วทองคำเอาไว้อีกด้วย `
+`...หัวไหล่ของเธอส่งเสียงกรีดร้อง แต่โรซ่าก็หาได้สนใจไม่ `
+`"...คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`ใกล้แล้วสินะ `
+`...อีกเดี๋ยวประตูสู่ดินแดนทองคำ... ก็จะเปิดออกแล้ว" `
+`"หยุดหัวเราะด้วยน้ำเสียงน่าขนลุกนั่นเดี๋ยวนี้นะ!! `
+`{f:5:เบียทริเช่}อยู่ที่ไหนกันแน่?! `
+`ใช่ ฉันรู้ อยู่แถวๆ นี้นั่นแหละใช่ไหมล่ะ?! `
+`แกรู้ใช่ไหมว่าอยู่ที่ไหน?! `
+`ที่ไหนกันหืม?!" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`ม่ายรู้หรอก `
+`ถึงไม่ตามหา เดี๋ยวก็ได้เจอในดินแดนทองคำอยู่ดี `
+`...คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`โอ๊ย" `
+`"หยุดหัวเราะแบบนั้นเดี๋ยวนี้นะ!! `
+`...อา ให้ตายสิ ฉันเองก็แทบอยากจะหัวเราะอยู่เหมือนกันแหละ!! `
+`นั่นสินะ ยัยนั่นเป็นแม่มดไม่ผิดแน่ เป็นแม่มดอย่างแน่นอนที่สุด!! `
+`ที่ผ่านมาฉันไม่เข้าใจเลย หลงเชื่อว่าเป็นแค่มนุษย์ที่แอบอ้างชื่อแม่มด ไม่ใช่เลยสักนิด!!!" `
+`"...ยัยนั่นน่ะ เป็นแม่มดจริงๆ!! `
+`ฉันไม่ยอมให้เรื่องพรรค์นั้นมาตบตาหรอกนะ!! `
+`อยู่ที่นั่นใช่ไหมล่ะ?! `
+`ออกมาสิ ปรากฏตัวออกมาเดี๋ยวนี้!! `
+`{f:5:เบียทริเช่~~~~~~~~~~~~~~~~}!!!" `
+`"ก็บอกแล้วไงว่าอีกเดี๋ยวก็จะปรากฏตัวออกมา `
+`ประตูสู่ดินแดนทองคำกำลังจะถูกเปิดออกแล้ว `
+`...คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ..." `
+`"............อย่างนั้นแหละ `
+`แบบนั้นน่ะดีแล้ว! `
+`ข้าไม่สน ข้าจะสละเรือตัวนั้นทิ้งเสีย! `
+`หากไร้ซึ่งการเตรียมใจที่จะสูญเสียทุกสิ่งที่ครอบครอง ย่อมไม่อาจเอื้อมไปถึงคิง... และคิงที่ว่าก็คือหญิงอย่างเจ้านั่นเอง `
+`ข้าจะต้อนเจ้าให้จนมุม {f:5:เบียทริเช่~~~~} `
+`ฮิฮ่าๆๆๆๆๆๆๆๆๆๆ!" `
+`"อย่างน้อยก็เรียกว่าควีนเสียสิ `
+`โฮ่ ช่างเป็นการเดินหมากที่ชาญฉลาดไม่เบา `
+`ความดื้อด้านไม่ยอมแพ้นี่คือสายเลือดของเจ้า... ไม่สิ เป็นสายเลือดของอุชิโรมิยะงั้นรึ" `
+`"...ช่างรื่นรมย์ยิ่งนัก! `
+`ค่ำคืนนี้ช่างงดงามและสง่างามอย่างแท้จริง `
+`คุฮะฮ่าๆๆๆๆๆๆๆ...!!" `
+`".........ท่านเจ้าบ้าน ท่าน{f:5:เบียทริเช่} `
+`ใกล้จะได้เวลาของงานเลี้ยงแล้วขอรับ" `
+`"ถึงแล้วรึ `
+`...เร็วจริง `
+`ค่ำคืนที่ได้อยู่ร่วมกับเจ้านั้นมักจะผ่านไปอย่างรวดเร็วเสมอ `
+`ดวงจันทร์ร่วงหล่นราวกับผลแอปเปิล และดวงอาทิตย์ก็โผล่ขึ้นมาดั่งฝูงปลาตัวน้อยที่กระโดดขึ้นจากผิวน้ำ" `
+`"ไปกันเถิด ได้เวลาแล้ว `
+`...ลุกขึ้น แบทเลอร์ `
+`งานเลี้ยงฉลองการคืนชีพของข้าได้เริ่มต้นขึ้นแล้ว" `
+`"ข้าจะแนะนำเจ้าในฐานะเครื่องเรือนชิ้นใหม่... ไม่สิ ในฐานะของเล่นชิ้นใหม่ของข้า `
+`ต่อหน้าบรรดาแม่มดผู้สูงศักดิ์ทั้งหลาย" `
+`แม่มดกำลังผ่อนคลายอย่างสง่างาม โดยพาดขาจากโซฟาลงบนเก้าอี้วางเท้า `
+`...ทว่าเก้าอี้วางเท้านั้นหาได้เป็นส่วนหนึ่งของโซฟาไม่ ...แต่เป็นมนุษย์ `
+`มนุษย์ที่กำลังหมอบคลานด้วยเข่าและศอกทั้งสี่... `
+`"...ท่าน{f:5:เบียทริเช่} ชุดเดรสสำหรับเปลี่ยนขอรับ" `
+`"แขกผู้มีเกียรติสูงสุดคือเจ้า แต่เจ้าภาพคือข้า `
+`ข้าจะออกไปรอข้างหน้าก่อน `
+`หากมีใครอย่างชาน่อนอยู่คอยช่วยแต่งตัวให้เจ้าก็คงจะดี ทว่าน่าเสียดายที่ดูเหมือนนางจะไม่ได้อยู่รอดมาจนถึงตอนนี้เสียแล้ว" `
+`"...พอจะเรียกใช้ทีไรเป็นไม่อยู่ทุกที `
+`ช่างเป็นคนที่ไร้ประโยชน์โดยแท้ `
+`.........ทว่า เจ้านั้นยังอยู่เคียงข้างข้าได้ดีเยี่ยม `
+`...ข้าดีใจเหลือเกิน สหายข้า" `
+`"...เป็นพระคุณยิ่งสำหรับคำพูดนั้นขอรับ" `
+`"ดี `
+`พวกเจ้าทั้งสองคนจงลงไปรอข้างล่างก่อน `
+`เก็นจิ ขอบใจที่เหนื่อย วางชุดเดรสไว้ตรงนั้นแล้วออกไปได้" `
+`"...รับทราบขอรับ `
+`.........ถ้าเช่นนั้น ท่านเจ้าบ้าน" `
+`"พวกเราล่วงหน้าไปก่อนเถิด `
+`...{f:5:เบียทริเช่} แล้วเจอกันทีหลังนะ" `
+`"อืม" `
+`คินโซกับเก็นจิเดินออกจากห้องหนังสือไป `
+`เบื้องหลังนั้น หลงเหลือเพียงแม่มด ชุดเดรส และเครื่องเรือน `
+`".........เจ้ารู้หรือไม่ ว่าเหตุใดข้าจึงไม่รู้สึกอับอายเลยสักนิดที่ต้องเผยเรือนร่างให้เจ้าเห็น...?" `
 `"............" `
-`"It's because you're furniture. `
-`Fuuurniture. `
-`Understand? `
-`Furniture, just fuuurniture! `
-`Who would feel shame at exposing their body to furniture? `
-`So there's no reason for me to feel shame in front of you. `
-`...*cackle*cackle*cackle*cackle*cackle*!" `
-`The witch rose and her jacket slipped off, just from her shoulders. `
-`...After that, the jacket fell to the ground with a thump. `
-`When the furniture respectfully approached to pick up those clothes, the witch gave it a small kick, and it fell over. `
-`...The furniture was afraid of what misconduct it might have shown... `
-`"Do you, as furniture, plan to force me to unbutton myself? `
-`...Stand. `
-`And undo the buttons. `
-`...One by one, with care. `
-`Quickly. `
-`Gracefully. `
-`With no mistakes. `
-`The guests are being kept waiting, so change my clothes quickly." `
-`".........Yes..." `
-`"*cackle*cackle*cackle*cackle*cackle*, kakakaka, hahahahahahaha!! `
-`Undo them with care. `
-`Those buttons are each worth more than one of your eyeballs. `
-`...If you make a mistake and break them, I'll sow your eyeballs in instead... `
-`*cackle*cackle*cackle*cackle*cackle*cackle*cackle*cackle*cackle*!!" `
-`The entrance hall was bustling with a crowd of shadowy people. `
-`And it sparkled gold with the gold butterflies flying about. `
-`The gentlemen in suits and tuxedos and the ladies in dresses looked like they were having a great number of friendly chats. `
-`At a glance, it might have looked like a fabulous medieval ball. `
-`But they all had one thing in common, and that thing was exceedingly bizarre. `
-`...Because all of them...had goat heads. `
-`Was it a goat mask masquerade, `
-`......or did they really have goat heads? `
-`...It probably couldn't be the latter, but in this bizarre world, I really didn't know which was true... `
-`Kinzo was amongst those goat nobles, greeting them. `
-`Kinzo's greetings were more respectful than would have been expected, as though these were all honored guests. `
-`At that time, Genji's voice rang out through the hall. `
-`It was a voice calling for silence. `
-`That voice stopped the idle chatter, and everyone turned to face Genji. `
-`"......Tonight, we celebrate the appearance of our Golden Witch, who has achieved her revival, `
-`the Lady {f:5:Beatrice}. `
-`Everyone, please welcome her with your applause." `
-`When Genji began to applaud, it quickly spread through the guests and became a roaring ovation. `
-`Then, ......the Golden Witch appeared from the top of the large staircase... `
-`As she gracefully waved her hand, ...followed by a piece of furniture she was fond of, she slowly descended the staircase... `
-`The goat nobles offered unanimous words of celebration in some long-forgotten language. `
-`And those who were deeply intimate embraced, filled with joy at their reunion. `
-`As the witch offered greetings of reunion, ...the witch's furniture followed behind her the whole time. `
-`......There was a chain around its neck. `
-`The other end was gripped in the witch's hand, like it was a trained dog. `
-`It wasn't there to restrain him. `
-`...Those chains were a restraining device whose only purpose was to wound the furniture's dignity... `
-`He wasn't permitted to wear anything else on his body. `
-`One of the young women goats mixed in with the goat nobles... `
-`quietly removed her goat mask as the furniture passed in front of her, and she spoke with eyes that had no light in them. `
-`That face...seemed to belong to a long-haired young girl... `
-`"......How pitiful." `
-`"Ooh, Lady {f:5:Bernkastel}. `
-`Welcome. `
-`Do you like my furniture?" `
-`"......That's a nice hobby." `
-`After saying only that, the witch called {f:5:Bernkastel} once again put on her goat mask... `
-`and was swallowed up by the shadows of the other tall goats... `
-`"Ahahahahahahaha... `
-`Sore loser. `
-`She's ticked off, isn't she?" `
-`"You're not wrong. `
-`*cackle*cackle*cackle*cackle*cackle*cackle* *cackle*cackle*cackle*cackle*!" `
-`The young women goats giggled, and the witch once again let out a high-pitched laugh. `
-`"Thank you for gathering here for my sake!! `
-`Why don't we enjoy to the fullest this "banquet of the witch", where old friends have gathered from past and present, east and west...!" `
-`"Come, we will eat all night, `
-`drink all night, `
-`slurp all night, `
-`and chew to bits all night as we enjoy ourselves!! `
-`Look at the clock as it marks when the ending hour and the beginning hour melt together, ...come!! `
-`Let us begin the banquet of the witch!!!" `
-`When the witch announced the beginning of the banquet, the large clock pointed to 24:00, and the sound of a bell began to ring out... `
-`"Come, ...now is the time!! `
-`Open the golden door......!!!" `
-`All at once, the butterflies leafed in gold flew all around the inside of the room. `
-`Amidst the golden storm and the brilliant gold-colored light, the barrier between this world and another...was cut open... `
-`Surrounded by the goats' delighted voices, the mansion of the human world and the mansion of those not human overlapped, `
-`...and the members of the household who praised the resurrection of the Golden Witch scattered into gold butterflies... `
-`and poured out of the depths of hell... `
-`It was...a golden...tornado. `
-`...A rondo of golden demons. `
-`Come, tonight we will put aside rank. `
-`Throw open the wine cellar, `
-`drop the snake's head into the liquor pot, `
-`throw cows and chickens into the furnace alive, `
-`drink and eat and sing and dance, `
-`sneer and kill and desecrate and degrade!! `
-`"Aaaaaahh, {f:5:Beatrice}!! `
-`Take me to the Golden Land now! `
-`To the Golden Laaaaaaaaaaaaaand!!! `
-`Ooooooohhhhhhhhh, aaaaaaaaaaaaaaaaahhh!!!" `
-`The goat nobles were suddenly crushing in around Kinzo. `
-`...Almost like they were kids demanding the signature of some famous movie star. `
-`There were only two differences. `
-`First, these were witches, not kids. `
-`And second, what these witches demanded was not a signature. `
-`The sea of goat nobles began to drown Kinzo. `
-`Only Kinzo's laughing voice echoed throughout the area. `
-`It was a grand mixture of laughter and his death throes. `
-`And Kinzo became wine and meat and bread. `
-`An aroma if slurped, a rich taste if gnawed, and pleasant to tear to bits! `
-`The sound of his death throes lingered on sweetly, `
-`and if adorned with melted chocolate and golden argent, it would make a wonderful dessert! `
-`If you took the bones home, you could also use them in a soup, `
-`and the remains could even become toys for the children to play with, `
-`and they could also become splendid tools for fortune-telling that always brought misfortune! `
-`That entire scene...was watched by the furniture. `
-`It was all fantastical. `
-`...It was all demonic. `
-`...Was the quaking of its supposedly paralyzed heart...proof that it could still feel fear? `
-`At that time, its knees buckled, and the furniture's body fell down in the middle of the carpet. `
-`After all, the witch had kicked those knees from behind. `
-`"Kneel and show your respect. `
-`Rub your forehead against the carpet and show how vulgar you are. `
-`Put your hands behind your back and swear that you will offer all your flesh and blood to me." `
-`".........Nngg, ......ah......" `
-`The furniture let out a painful voice. `
-`...Fear is the most basic emotion Humans have. `
-`...Was that emotion reviving his sense of self, which should already have been slain? `
-`"......Hmph. `
-`So, you are still far from suitable for my furniture. `
-`Very well! `
-`I will carefully finish you, making you into the kind of furniture I like, the kind fitting only for me. `
-`...As you are now, I doubt you can offer more than entertainment for our guests!" `
-`The goat nobles were surrounding the crouching furniture... `
-`It seemed their blazing, blood-red eyes couldn't hide their ecstasy at this new young food they'd been given. `
-`And from the ugly teeth that stuck out of countless mouths, saliva, `
-`...or maybe the traces of meat and wine that they had just eaten, ...dribbled down... `
-`"......Eee......eeeeeeeeeeeeeeeeeeeeeeeeeek!!" `
-`As the furniture let out a wild scream, it retreated, still sitting on its backside. `
-`...But the circle of goat nobles was closing in... `
-`Then, the furniture looked at the witch's face. `
-`...It had surrendered to the witch, so, believing that the witch would show some compassion, it stared at her face in the end. `
-`But there was nothing but scorn on the witch's face, and she wasn't even facing the furniture anymore. `
-`The witch went off to greet an honored guest with whom she had crossed gazes... `
-`The goat nobles looked down upon the furniture. `
-`Actually, they had been waiting. `
-`Just like how one must remove the cork in order to drink champagne, `
-`they had to wait for one thing before partaking of the offering served at this banquet. `
-`Of course, the furniture didn't know about this thing. `
-`...But it came out of his mouth all by itself. `
-`Just like the unavoidable pop of a cork, it inevitably came out of his mouth. `
-`"...G... `
-`...yaa, `
-`...ahiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii!!!" `
-`—It was a scream. `
-`It was a sign that marked the beginning...of the modest banquet at which he was to be served. `
-`"Gyaaaaaaaaaaaaaa `
-`gebukikyakyakaku `
-`oooogaageoe `
-`ooooaaaaaaaaaaaaaaaaaaaaaaaaa `
-`aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa `
-`aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah...!!!" `
-`Gabubogyagukigukiboryu. `
-`By now, the garden was one of both roses and gold. `
-`A gold-colored garden where gold butterflies, gold fairies, and gold lizards rampaged and flew about wildly. `
-`"Maria, quickly!! `
-`Run!! `
-`Quickly quickly quickly quickly!!" `
-`Rosa grasped her gun and the blanket wrapped around the ingot... `
-`and ran at a speed Maria couldn't match, sometimes pausing to call out at Maria to run faster. `
-`So she saw it every time. `
-`...She saw the golden pursuers chasing them from the mansion! `
-`The mass of gold butterflies was chasing after them like a massive crawling hand!! `
-`And strange-looking shadows with goat heads were chasing after them...!! `
-`There was no need for her to strain her eyes. `
-`Because those blazing pupils told her what would happen if she was captured. `
-`"......Mama, wait, `
-`Mama, wait, `
-`...uu-uu-, `
-`...ow!!" `
-`Maria fell down. `
-`For just an instant, Rosa was ashamed by thoughts of abandoning her daughter and running away, and at the instant her feet touched ground, she ran back. `
-`The goat head that had sprinted over to get the first bite... `
-`grabbed hold of the back of Rosa's own child's hair and pulled...!! `
-`"Mamaaaaaaaaaaaaaaaaaaaa, `
-`noooooooooooooooooooooooooooo!!" `
-`Rosa rammed into the goat head with her shoulder, `
-`spun, `
-`bashed the back of her elbow into the goat's jaw, `
-`and buried her knee into its protruding chest!! `
-`And she thrust the barrel of the gun inside the goat head's mouth as it doubled over from the pain in its gut! `
-`"...Just try laying one finger on Maria in front of me. `
-`I'll show you just how lukewarm the hell you came from is." `
-`The blast from the Winchester's 45 caliber Long Colt bullet exploded inside the goat head's throat... `
-`and its medulla oblongata was instantly pulverized. `
-`The goat head hadn't understood. `
-`It had thought women were like pre-opened wine bottles! `
-`It had thought that turning them upside down would immediately make their deep-red contents come out! `
-`"Mama!! `
-`Mamaaaaaa!!" `
-`Maria, who had been released, hugged Rosa. `
-`But the pursuers were still coming! `
-`They could see the giant goat heads, who had given up pretending to be Human, running towards them from across the rose bushes. `
-`Rosa spilled several extra bullets, which had been in the pocket of her coat, all over the place, and told Maria to pick them up. `
-`"Y-Yes...! `
-`Pick up, pick up...!!" `
-`"Maria, `
-`if Mama falls down, `
-`run. `
-`Go to the shore. `
-`And swim, and swim, and swim! `
-`There's nowhere for us to survive on this island!!" `
-`"N-No!! `
-`I'll stay with Mama!! `
-`Uuu--!!" `
-`Rosa's gun roared four times. `
-`But even though four shots really did hit the massive, approaching goats in the chest, they didn't even flinch!! `
-`The goats ran with a violent vigor, as though they planned to crush Rosa and Maria with those massive bodies!! `
-`"Put the bullet in!! `
-`Quickly!!" `
-`"U-Uu-!!" `
-`Rosa grasped the blanket with the ingot in both hands, `
-`and she herself sprinted, pulling it along!! `
-`Without even an ounce of fear of those strange-looking giants!! `
-`If it's to protect my daughter, I'll overcome even hell!! `
-`"I'll show you... `
-`this golden dreeeeeeeeeeam!!!" `
-`Rosa roared. `
-`The goat heads roared. `
-`That terribly heavy ingot, after picking up a fearsome centrifugal force and speed, slammed into the head of the goat head. `
-`Rosa pulled a fountain pen from her pocket. `
-`But she held it crooked. `
-`She placed it in her palm, `
-`in the gap between her middle finger and her ring finger so that it stuck out when she made a fist, almost like a stinger was growing out of it. `
-`That stinger sliced into the left eye of the goat head as it fell over. `
-`Was the goat head's roar a scream? `
-`But Rosa's roar was different. `
-`She pulled back her fist and slammed it into the fountain pen that was still sticking into the goat head's eye. `
-`The pointed tip was gouged into the depths of its head...! `
-`"Mama, the bullet went in!!" `
-`"Good job!!" `
-`As I grabbed the gun Maria had thrown, I finally heard the thunderous crash of the giant tumbling to earth. `
-`However, at the same time, I saw the goat head pursuers on the other side of the rose bushes increase in number. `
-`I've gained enough distance for now! `
-`I held onto the blanket wrapped around the ingot and the gun...and once again ran with Maria. `
-`...Why am I running with a gun in my right hand and the gold in my left? `
-`Why don't I let go with one hand and grasp Maria's hand...?!! `
-`I can't let go of the gun that protects my body. `
-`I can't let go of the gold that protects my future. `
-`But even so, I've let go of the hand of my daughter, the one who is my future...?! `
-`Run. `
-`Run. Run. `
-`She got out of the rose garden and began to run down a staircase through a grove of trees. `
-`But Rosa knew. `
-`This path through the grove turned and twisted many times, and only seemed to be long. `
-`She tore straight through it! `
-`She had played here often since her childhood years. `
-`So she knew! `
-`To the beach. To the beach. `
-`To the sea, to the sea, to the sea. `
-`And after reaching the sea? `
-`Nothing to do but swim, swim, swim, and if Maria can't swim, I'll carry her as I swim!! `
-`There's nothing but death on this island! `
-`"Kya!!!" `
-`"Mamaaaa?!" `
-`As she raced down the stairs, she took a bad step. `
-`A violent pain ran up her left ankle, and her mind went completely blank. `
-`Rosa fell down several stairs, shocked by her ankle, which was bent at an odd angle. `
-`...And the blanket with the ingot wasn't there. `
-`She had let go of it the instant she fell, and it had disappeared somewhere into the darkness. `
-`Only the gun was left. `
-`Tremors in the earth were getting closer. `
-`It was only a matter of time before the goat heads flooded in. `
-`She didn't want to imagine how many there would be, or how strange they would look. `
-`The lightly dancing gold pursuers arrived. `
-`The gold butterflies surrounded Rosa and Maria, waving and clamoring as though saying "the prize is here, the prize is here". `
-`Rosa couldn't even try to get up. `
-`The violent pain from her broken ankle was so great that she couldn't ignore it, even in her last moments. `
-`Aaaaaaaaaaaaah, what am I doing... `
-`I had the gold, which would've been worth several million yen. `
-`I might've been able to start over with that!! `
-`And yet I fell, lost it, and now my own life is in danger, and Maria's too?! `
-`...What has my life been?!!! `
-`I was born into an incomprehensible family! `
-`With irritating older siblings since the day I was born!! `
-`What did I do?! `
-`No matter what I did or didn't do, I was always in trouble and bullied and made fun of!! `
-`What has my life been?!?! `
-`"Mama, ...Mama, Mama...!!" `
+`"นั่นก็เพราะว่าเจ้าเป็นเครื่องเรือนอย่างไรล่ะ `
+`เครื่องเรือนนน `
+`เข้าใจหรือยัง? `
+`เป็นแค่เครื่องเรือน เครื่องเรือนนนยังไงเล่า! `
+`จะมีใครที่ไหนอับอายเมื่อต้องเปลือยกายต่อหน้าเครื่องเรือนกันเล่า? `
+`ฉะนั้นข้าจึงไม่มีความจำเป็นต้องรู้สึกอับอายต่อหน้าเจ้า `
+`...คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ!" `
+`เมื่อแม่มดลุกขึ้นยืน เสื้อตัวนอกก็เลื่อนหลุดลงมาจากเพียงช่วงไหล่ `
+`......จากนั้นเสื้อตัวนอกก็ทิ้งตัวร่วงลงข้างหลังดังตุบ `
+`ครั้นเมื่อเครื่องเรือนนอบน้อมคลานเข้าไปเก็บเสื้อผ้าตัวนั้น แม่มดก็เตะมันเบาๆ จนกลิ้งล้มคว่ำ `
+`...เครื่องเรือนหวาดกลัวว่าตนเองได้ทำสิ่งใดไม่สมควรลงไป... `
+`"เจ้าคิดจะให้ข้าต้องปลดกระดุมด้วยตัวเอง ทั้งที่เป็นเพียงแค่เครื่องเรือนเช่นนั้นหรือ `
+`...ลุกขึ้นมา `
+`แล้วปลดกระดุมนี่ซะ `
+`...ทีละเม็ด อย่างประณีต `
+`เร็วเข้า `
+`ให้งดงามด้วยเล่า `
+`อย่าให้พลาดเชียวเล่า `
+`เดี๋ยวจะทำให้พวกแขกต้องรอ รีบเปลี่ยนชุดให้ข้าเร็วเข้า" `
+`"..................ครับ..." `
+`"คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ, คากากาก้า, ฮ่าๆๆๆๆๆๆๆๆ!! `
+`ปลดออกอย่างประณีตเล่า `
+`กระดุมเหล่านั้นมีค่ายิ่งกว่าลูกตาของเจ้าข้างหนึ่งเสียอีกนะ `
+`...หากเจ้าเผลอทำขาดล่ะก็ ข้าจะเอาลูกตาของเจ้ามาเย็บติดแทนเสีย... `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ!!" `
+`ห้องโถงทางเข้าคลาคล่ำไปด้วยเงาร่างของผู้คนมากมาย `
+`และส่องประกายสีทองด้วยเหล่าผีเสื้อทองคำที่บินว่อนไปมา `
+`ดูเหมือนเหล่าสุภาพบุรุษในชุดสูทกับทักซิโด้ และสุภาพสตรีในชุดราตรีจำนวนมากกำลังยืนสนทนากันอย่างออกรส `
+`หากมองเพียงผิวเผิน อาจดูเหมือนงานเต้นรำยุคกลางอันแสนโอ่อ่าตระการตา `
+`ทว่า พวกเขาทุกคนล้วนมีจุดร่วมเดียวกันอยู่อย่างหนึ่ง และจุดนั้นก็พิกลพิการเกินบรรยาย `
+`......นั่นก็เพราะพวกเขาทั้งหมด...มีหัวเป็นแพะ `
+`นี่คืองานเต้นรำสวมหน้ากากหัวแพะ `
+`.........หรือว่ามีหัวเป็นแพะจริงๆ กันแน่ ก็ไม่อาจรู้ได้ `
+`...คงไม่มีทางเป็นอย่างหลังไปได้หรอก แต่ในโลกอันวิปลาสนี้ กลับอดคิดจริงๆ ไม่ได้ว่าจะเป็นแบบไหนกันแน่... `
+`ท่ามกลางขุนนางหัวแพะเหล่านั้น คินโซกำลังกล่าวทักทายอยู่ `
+`ดูเหมือนทุกคนจะเป็นแขกผู้มีเกียรติทั้งสิ้น เขาจึงทักทายอย่างนอบน้อมถ่อมตน ชนิดที่จินตนาการจากคินโซในยามปกติไม่ได้เลย `
+`ในตอนนั้นเอง เสียงของเก็นจิก็ดังกังวานไปทั่วทั้งโถง `
+`เป็นเสียงที่สั่งให้ทุกคนอยู่ในความสงบ `
+`สิ้นเสียงนั้น เสียงสรวลเสเฮฮาก็เงียบลง และทุกคนต่างหันไปมองทางเก็นจิ `
+`".........ค่ำคืนนี้ ขอเชิญทุกท่านพบกับการปรากฏกายของแม่มดทองคำผู้ฟื้นคืนชีพขึ้นมา `
+`ท่าน{f:5:เบียทริเช่}ขอรับ `
+`ขอทุกท่านโปรดปรบมือต้อนรับด้วยเถิดขอรับ" `
+`เมื่อเก็นจิเริ่มปรบมือ เสียงนั้นก็ลุกลามไปยังเหล่าแขกเหรื่ออย่างรวดเร็ว จนกลายเป็นเสียงปรบมือดังกึกก้องประหนึ่งฟ้าร้อง `
+`และแล้ว.........บนบันไดใหญ่ แม่มดทองคำก็ปรากฏกายขึ้น... `
+`นางโบกมืออย่างสง่างาม ...พร้อมกับเยื้องย่างลงบันไดมาอย่างช้าๆ โดยมีเครื่องเรือนชิ้นโปรดคอยติดตามรับใช้... `
+`เหล่าขุนนางหัวแพะต่างกล่าวคำอวยพรด้วยภาษาโบราณที่สาบสูญไปนานแล้ว `
+`ส่วนผู้ที่มีความสนิทสนมกันอย่างลึกซึ้ง ต่างก็สวมกอดและยินดีที่ได้พบกันอีกครา `
+`ท่ามกลางการทักทายการหวนคืนของแม่มดนั้น ...เครื่องเรือนของแม่มดก็คอยติดตามรับใช้นางอยู่ตลอดเวลา `
+`.........ที่ลำคอมีโซ่ล่ามอยู่ `
+`และถูกกุมไว้ในมือของแม่มด ราวกับเป็นสุนัขเลี้ยง `
+`มันไม่ได้มีไว้เพื่อพันธนาการ `
+`...เป็นเครื่องพันธนาการที่มีไว้เพียงเพื่อเหยียบย่ำศักดิ์ศรีเท่านั้น... `
+`นอกจากโซ่นั่นแล้ว บนร่างกายก็ไม่ได้รับอนุญาตให้สวมใส่สิ่งใดเลย `
+`คุณหนูหัวแพะตนหนึ่งที่ปะปนอยู่ในหมู่ขุนนางหัวแพะ... `
+`ถอดหน้ากากหัวแพะออกอย่างแผ่วเบาในจังหวะที่เครื่องเรือนเดินผ่านหน้าตนไป แล้วเอ่ยขึ้นด้วยแววตาไร้ประกาย `
+`ใบหน้าที่ปรากฏอยู่นั้น... ดูราวกับเป็นเด็กสาวตัวน้อยผมยาว... `
+`"............น่าสมเพชจังนะ" `
+`"โอ้ ท่าน{f:5:เบิร์นคัสเทล} `
+`ยินดีต้อนรับยิ่ง `
+`ถูกใจเครื่องเรือนของข้าหรือ?" `
+`".........รสนิยมดีนี่" `
+`แม่มดผู้ถูกเรียกว่า{f:5:เบิร์นคัสเทล}ทิ้งท้ายไว้เพียงเท่านั้น แล้วจึงสวมหน้ากากหัวแพะกลับเข้าไปอีกครั้ง... `
+`ก่อนจะถูกเงาของพวกแพะตนอื่นๆ ที่ร่างสูงใหญ่กลืนหายไป... `
+`"อ้ะฮ่าๆๆๆๆๆๆๆๆ... `
+`พาลเพราะแพ้แท้ๆ เชียว `
+`กำลังเจ็บใจอยู่ล่ะสิท่า" `
+`"คงงั้นสินะ `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ!" `
+`เมื่อคุณหนูหัวแพะตนอื่นๆ หัวเราะคิกคัก แม่มดก็ระเบิดเสียงหัวเราะแหลมสูงขึ้นมาอีกครั้ง `
+`"ขอบใจพวกเจ้ามากที่อุตส่าห์มารวมตัวกันเพื่อข้าในค่ำคืนนี้!! `
+`เรามาเพลิดเพลินกับ "งานเลี้ยงของแม่มด" ที่เหล่าสหายเก่าทั้งอดีต ปัจจุบัน ตะวันออก และตะวันตก ได้มารวมตัวกันในรอบกาลนานนี้ให้เต็มคราบกันเถิด...!" `
+`"มาเถิด คืนนี้เราจะกินกันให้สว่างคาตา `
+`ดื่มกันให้สว่างคาตา `
+`ซดกันให้สว่างคาตา `
+`และฉีกทึบกินกันให้สว่างคาตา รื่นเริงกันให้ถึงที่สุดไปเลย!! `
+`จงดูนาฬิกานั่นสิ มันชี้บอกเวลาที่จุดจบและจุดเริ่มต้นหลอมละลายเข้าด้วยกันแล้ว ...มาเถิด!! `
+`เรามาเริ่มงานเลี้ยงของแม่มดกันเถิด!!!" `
+`เมื่อแม่มดประกาศเริ่มงานเลี้ยง นาฬิกาเรือนใหญ่ก็ชี้บอกเวลา 24:00 น. และเริ่มตีระฆังดังกังวานขึ้นมา... `
+`"มาเถิด... บัดนี้แหละ!! `
+`จงเปิดประตูทองคำออกเสีย............!!!" `
+`เหล่าผีเสื้อทองคำที่ย้อมทั่วทั้งห้องให้กลายเป็นสีทองคำเปลวต่างโบยบินว่อนขึ้นพร้อมกัน `
+`ท่ามกลางพายุสีทองและแสงประกายสีทองอันเจิดจ้า รอยต่อระหว่างโลกนี้กับโลกที่มิใช่ของโลกนี้...ก็ถูกสะบั้นเปิดออก...... `
+`ท่ามกลางเสียงโห่ร้องยินดีของพวกแพะ คฤหาสน์แห่งแดนมนุษย์กับคฤหาสน์ของสิ่งที่ไม่ใช่มนุษย์ก็ซ้อนทับกัน `
+`......เหล่าบริวารผู้สรรเสริญการฟื้นคืนชีพของแม่มดทองคำจึงอาศัยร่างของผีเสื้อทองคำ... `
+`......ทะลักล้นออกมาจากก้นบึ้งของขุมนรก... `
+`มันคือทอร์นาโด...สีทองคำ `
+`...ระบำรอนโดของเหล่าปีศาจสีทอง `
+`มาเถิด คืนนี้ไม่มีชนชั้นวรรณะ `
+`จงเปิดโรงเก็บเหล้าให้กว้าง `
+`ตัดหัวงูแล้วโยนลงไปในไหน้ำเมา `
+`โยนทั้งวัวทั้งไก่ลงเตาไฟไปทั้งเป็น `
+`ดื่มเข้าไป กินเข้าไป ร้องเพลงเข้าไป เต้นระบำเข้าไป `
+`เย้ยหยันเข้าไป ฆ่าฟันเข้าไป ย่ำยีเข้าไป ฉุดให้ร่วงหล่นลงมาซะ!! `
+`"อ๊าาาาา {f:5:เบียทริเช่}!! `
+`พาข้าไปยังดินแดนทองคำเดี๋ยวนี้! `
+`สู่ดินแดนทองคำมมมมมมมมมมมมม!!! `
+`โอ้โฮฮฮฮฮฮฮฮฮฮฮฮ อ๊าาาาาาาาาาาาาาาาาาาาาาาส์!!!" `
+`ไม่ทันรู้ตัว เหล่าขุนนางหัวแพะก็รุมทึ้งคินโซจนนัวเนียไปหมด `
+`...ราวกับพวกเด็กๆ ที่กำลังรุมขอลายเซ็นจากดาราภาพยนตร์ชื่อดัง `
+`จุดที่ต่างกันมีเพียงสองข้อ `
+`ข้อแรก พวกเขาไม่ใช่เด็กๆ แต่เป็นแม่มด `
+`และข้อสอง สิ่งที่เหล่าแม่มดเค้นขอนั้น มิใช่ลายเซ็น `
+`คินโซกำลังจมดิ่งลงสู่ทะเลแห่งขุนนางหัวแพะ `
+`มีเพียงเสียงหัวเราะของคินโซเท่านั้นที่ก้องสะท้อนไปทั่ว `
+`มันช่างน่าสะพรึงกลัว เพราะเป็นเสียงหัวเราะที่ปะปนไปกับเสียงกรีดร้องขาดใจ `
+`แล้วคินโซก็กลายเป็นเหล้าองุ่น เป็นเนื้อ และเป็นขนมปัง `
+`หากซดก็หอมกรุ่น หากกัดแทะก็เข้มข้นกลมกล่อม หากฉีกทึ้งก็ช่างแสนสำราญ! `
+`เสียงครวญครางขาดใจนั้นทอดยาวอย่างหวานล้ำ `
+`หากประดับด้วยช็อกโกแลตละลายกับเกล็ดน้ำตาลสีเงิน ก็จะได้ของหวานชั้นเลิศ! `
+`กระดูกนั้นหากเอากลับบ้านไปก็ยังใช้ต้มน้ำซุปได้ `
+`ส่วนที่เหลือก็ยังกลายเป็นของเล่นให้พวกเด็กๆ เล่นได้ `
+`แถมยังกลายเป็นอุปกรณ์ทำนายชั้นยอดที่นำมาซึ่งลางร้ายล้วนๆ ได้อีกด้วย! `
+`ภาพเหตุการณ์ทั้งหมดนั้น... เครื่องเรือนเฝ้ามองดูอยู่ `
+`ทุกสิ่งล้วนเหมือนภาพมายา `
+`...ทุกสิ่งล้วนชั่วร้ายประหนึ่งปีศาจ `
+`...การที่หัวใจซึ่งควรจะด้านชาไปแล้วกลับสั่นระริกขึ้นมานั้น... เป็นหลักฐานว่ายังหลงเหลือความรู้สึกที่จะหวาดกลัวได้อยู่อีกงั้นหรือ `
+`ในตอนนั้นเอง หัวเข่าก็พลันทรุดฮวบ ร่างของเครื่องเรือนล้มกลิ้งลงไปกลางพรม `
+`เพราะแม่มดเตะเข้าที่ข้อพับเข่านั้นจากด้านหลัง `
+`"คุกเข่าแล้วแสดงความเคารพเสีย `
+`เอาหน้าผากแนบพรมแล้วแสดงความต่ำต้อยของเจ้าออกมา `
+`เอามือไพล่หลัง แล้วสาบานว่าจะอุทิศเลือดเนื้อทั้งหมดให้แก่ข้า" `
+`".........อึ่ก ......อ้ะ......" `
+`เครื่องเรือนเล็ดลอดเสียงอันทรมานออกมา `
+`...ความกลัวคืออารมณ์พื้นฐานดั้งเดิมที่สุดของมนุษย์ `
+`...อารมณ์นั้นกำลังจะปลุกตัวตนของเขาที่ควรจะถูกฆ่าไปแล้วให้ฟื้นกลับมางั้นหรือ `
+`"......หึ `
+`ยังห่างไกลจากความคู่ควรที่จะเป็นเครื่องเรือนของข้าอยู่อีกรึ `
+`ดี! `
+`ข้าจะค่อยๆ ขัดเกลาเจ้า ให้กลายเป็นเครื่องเรือนตามใจชอบของข้า และคู่ควรแก่ข้าแต่เพียงผู้เดียว `
+`...ในสภาพเจ้าตอนนี้ อย่างมากก็คงทำได้แค่สร้างความบันเทิงให้แขกเหรื่อเท่านั้นสินะ!" `
+`เหล่าขุนนางหัวแพะต่างเข้ามารุมล้อมเครื่องเรือนที่กำลังคุดคู้อยู่... `
+`ดวงตาสีแดงฉานที่ส่องประกายวาวโรจน์ ดูไม่อาจซ่อนความปรีดาที่มีต่ออาหารสดใหม่วัยเยาว์ที่มอบให้ตรงหน้านี้ได้ `
+`และริมฝีปากที่เผยให้เห็นฟันอันน่าเกลียดน่ากลัวหลายซี่นั้น ต่างมีน้ำลายไหลเยิ้ม `
+`...หรือบางทีอาจเป็นเศษเนื้อและไวน์ที่เพิ่งสวาปามไปเมื่อครู่...หยดย้อยลงมา... `
+`".........อี๊......อี๊~~~~~~~~~~~~~~ก!!" `
+`เครื่องเรือนส่งเสียงกรีดร้องอย่างน่าสมเพชพลางถอยก่น ทั้งที่ยังนั่งก้นจ้ำเบ้าอยู่ `
+`...แต่วงล้อมของเหล่าขุนนางหัวแพะกลับยิ่งบีบแคบเข้ามา... `
+`แล้วเครื่องเรือนก็มองไปยังใบหน้าของแม่มด `
+`...เพราะตนยอมจำนนต่อแม่มดแล้ว จึงเชื่อว่าแม่มดจะมีความเมตตาอยู่บ้าง และมองหน้าแม่มดเป็นครั้งสุดท้าย `
+`ทว่าสิ่งที่อยู่บนใบหน้าของแม่มดมีเพียงการเย้ยหยัน และนางไม่ได้หันมามองทางนี้อีกแล้วด้วยซ้ำ `
+`แม่มดผละจากไปเพื่อทักทายแขกผู้มีเกียรติที่สบตากัน... `
+`เหล่าขุนนางหัวแพะก้มมองเครื่องเรือน `
+`ความจริงพวกมันกำลังรออยู่ `
+`ราวกับต้องเปิดจุกคอร์กเสียก่อนจึงจะดื่มแชมเปญได้ `
+`ก่อนที่จะได้ลิ้มรสเครื่องสังเวยที่นำมาเสิร์ฟในงานเลี้ยง พวกมันกำลังรอสิ่งนั้นเพียงสิ่งเดียว `
+`แน่นอนว่าเครื่องเรือนย่อมไม่รู้ถึงสิ่งนั้น `
+`...แต่มันกลับหลุดออกจากปากมาเอง `
+`ราวกับเสียงป็อปที่ต้องดังขึ้นเมื่อดึงจุกคอร์กออก เขาก็ต้องเปล่งสิ่งนั้นออกมาอย่างไม่อาจเลี่ยง `
+`"...ก... `
+`...ยา... `
+`...อาฮี๊~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~!!!" `
+`—เสียงกรีดร้อง `
+`นั่นคือสัญญาณเริ่มต้น...ของงานเลี้ยงอันเรียบง่ายที่เขาเป็นผู้ถูกเสิร์ฟ `
+`"ก๊า~~~~~~~~~~~~~~~~ `
+`เกะบุคิเคียเคียแคะกุ `
+`โอ๊อกาเกะโอะเอะโอะ `
+`โอ้โออา~~~~~~~~~~~~~~~~~~~~ `
+`อา~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ `
+`อา~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...!!!" `
+`กั๊บโปะกิกุกิกุโบะริว `
+`บัดนี้สวนกุหลาบได้กลายเป็นสวนแห่งกุหลาบและทองคำ `
+`สวนสีทองอร่ามที่เหล่าผีเสื้อทองคำ เหล่าภูตทองคำ และเหล่ากิ้งก่าทองคำต่างอาละวาดบินว่อนไปทั่ว `
+`"มาเรีย เร็วเข้า!! `
+`วิ่งสิ!! `
+`เร็วเข้า เร็วเข้า เร็วเข้า เร็วเข้า!!" `
+`โรซ่ากอดปืนและผ้าห่มที่ห่อทองคำแท่งเอาไว้... `
+`แล้ววิ่งด้วยความเร็วที่มาเรียไม่อาจตามทัน พลางหยุดหันไปตะโกนบอกให้มาเรียวิ่งให้เร็วกว่านี้เป็นระยะ `
+`เธอจึงต้องมองเห็นมันอยู่ทุกครั้ง `
+`...มองเห็นผู้ไล่ล่าสีทองที่วิ่งกวดตามมาจากคฤหาสน์! `
+`ฝูงผีเสื้อทองคำไล่ตามมา ราวกับฝ่ามือยักษ์ที่คืบคลานเข้ามา!! `
+`และเงาร่างประหลาดอันน่าสะพรึงกลัวที่มีหัวแพะก็กำลังไล่ตามมา...!! `
+`ไม่มีความจำเป็นต้องเพ่งมองมันเลย `
+`เพราะนัยน์ตาที่ส่องประกายวาวโรจน์ของพวกมัน ได้บอกหมดแล้วว่าจะเกิดอะไรขึ้นหากถูกจับได้ `
+`"......หม่าม๊า รอด้วย `
+`หม่าม๊า รอด้วย...... `
+`...อู-อู- `
+`......โอ๊ย!!" `
+`มาเรียหกล้ม `
+`โรซ่าละอายใจชั่ววูบที่คิดจะทอดทิ้งลูกสาวแล้วหนีไปคนเดียว จึงถีบพื้นหันหลังกลับไปวิ่งย้อนศรทันที `
+`หัวแพะที่พุ่งทะยานเข้ามาเพื่อหวังจะได้กัดกินคำแรก... `
+`คว้าหมับเข้าที่ผมด้านหลังของลูกสาวที่กำลังพยายามลุกขึ้น แล้วกระชากขึ้นมา...!! `
+`"หม่าม๊า~~~~~~~~~~~~~~~~ `
+`ม่าย~~~~~~~~~~~~~~~~~~~~~~!!" `
+`โรซ่าเอาไหล่พุ่งชนหัวแพะอย่างจัง `
+`หมุนตัว `
+`ฟาดศอกกลับเสยเข้าคางของหัวแพะ `
+`แล้วแทงเข่าอัดเข้าหน้าท้องที่ยื่นออกมาเต็มแรง!! `
+`และยัดปากกระบอกปืนเข้าไปในปากของหัวแพะที่กำลังงอตัวด้วยความเจ็บปวดไส้แทบขาด! `
+`"...ลองแตะต้องมาเรียแม้แต่ปลายนิ้วต่อหน้าฉันดูสิ `
+`ฉันจะสอนให้รู้เองว่านรกที่แกจากมาน่ะมันยังปรานีแค่ไหน" `
+`เปลวเพลิงระเบิดจากกระสุน .45 ลองโคลต์ แผดลั่นอยู่ภายในลำคอ... `
+`และก้านสมองของหัวแพะก็แหลกละเอียดในพริบตา `
+`หัวแพะไม่อาจเข้าใจได้เลย `
+`มันคิดว่าผู้หญิงก็เป็นแค่ขวดไวน์ที่เปิดจุกแล้วแท้ๆ! `
+`คิดว่าเป็นขวดไวน์ที่พอคว่ำลง ของข้างในสีแดงฉานก็จะไหลทะลักออกมาทันทีแท้ๆ! `
+`"หม่าม๊า!! `
+`หม่าม๊า~~~~!!" `
+`มาเรียที่หลุดพ้นออกมาโผเข้ากอดโรซ่า `
+`แต่ผู้ไล่ล่าก็ยังคงตามมา! `
+`มองเห็นเหล่าหัวแพะร่างยักษ์ที่เบื่อจะแสร้งทำเป็นมนุษย์ กำลังวิ่งกวดมาจากอีกฟากของพุ่มกุหลาบ `
+`โรซ่าทำกระสุนสำรองที่อยู่ในกระเป๋าเสื้อโค้ตหล่นเกลื่อนกลาดไปหลายนัด จึงสั่งให้มาเรียช่วยเก็บ `
+`"อ-อื้อ...! `
+`เก็บแล้ว เก็บแล้ว...!!" `
+`"มาเรีย `
+`ถ้าหม่าม๊าล้มลงไปล่ะก็ `
+`หนูต้องวิ่งนะ `
+`ไปที่ชายฝั่ง `
+`แล้วว่ายน้ำ ว่ายน้ำ แล้วก็ว่ายไปเรื่อยๆ เลยนะ! `
+`บนเกาะนี้ไม่มีที่ไหนให้พวกเรารอดชีวิตได้อีกแล้ว!!" `
+`"ม-ไม่เอา!! `
+`หนูจะอยู่กับหม่าม๊า!! `
+`อู~~~~!!" `
+`ปืนของโรซ่าแผดคำรามขึ้นสี่ครั้ง `
+`ทว่าแม้กระสุนสี่นัดจะเข้าเป้าที่แผงอกของพวกแพะร่างยักษ์ที่ประชิดเข้ามาอย่างแม่นยำ แต่อีกฝ่ายกลับไม่สะทกสะท้านเลยแม้แต่น้อย!! `
+`พวกมันวิ่งเข้ามาด้วยความบ้าคลั่ง ราวกับกะจะใช้ร่างมหึมานั้นบดขยี้ให้แหลกคามือ!! `
+`"ใส่กระสุนเข้ามา!! `
+`เร็วเข้า!!" `
+`"อู- อู-!!" `
+`โรซ่าใช้สองมือคว้าผ้าห่มที่ห่อทองคำแท่งไว้ `
+`แล้วลากมันพร้อมกับพุ่งทะยานออกไปด้วยตัวเอง!! `
+`โดยไม่หวั่นเกรงเจ้ายักษ์รูปร่างประหลาดนั่นแม้แต่น้อย!! `
+`ถ้าเพื่อปกป้องลูกสาว ต่อให้นรกฉันก็จะก้าวข้ามไปให้ดู!! `
+`"จะให้ดู... `
+`ไอ้ความฝันสีทองพรรค์นี้น่ะะะะะะะะะะะะะะะะะะะะะะะะะ!!!" `
+`เสียงคำรามของโรซ่า `
+`เสียงคำรามของพวกหัวแพะ `
+`ทองคำแท่งอันหนักอึ้งเหวี่ยงเข้าใส่ศีรษะของเจ้าหัวแพะด้วยแรงเหวี่ยงและพละกำลังมหาศาล `
+`โรซ่าชักปากกาหมึกซึมออกมาจากอกเสื้อ `
+`แต่ท่าจับของเธอกลับดูแปลกประหลาด `
+`เธอกดมันไว้ในฝ่ามือ `
+`โดยให้มันโผล่ออกมาระหว่างนิ้วกลางกับนิ้วนางของกำปั้นราวกับเหล็กในพิษที่งอกออกมาจากมือ `
+`เหล็กในพิษนั้นแทงทะลุเข้าที่ตาซ้ายของเจ้าหัวแพะที่กำลังเซถลา `
+`เสียงคำรามของเจ้าหัวแพะนั้นคือเสียงกรีดร้องกระนั้นหรือ? `
+`แต่เสียงคำรามของโรซ่านั้นต่างออกไป `
+`ฝ่ามือที่ฟาดตามมาซัดเข้าใส่ปากกาหมึกซึมที่ยังคงปักคาอยู่ที่ดวงตาของมันอย่างจัง `
+`ปลายแหลมคมของมันคว้านทำลายลึกเข้าไปถึงก้นบึ้งของศีรษะมันอย่างแน่นอน...! `
+`"หม่าม๊า ใส่กระสุนได้แล้ว!!" `
+`"เยี่ยมมาก!!" `
+`ตอนที่ฉันรับปืนที่มาเรียโยนมาให้ ในที่สุดก็ได้ยินเสียงร่างยักษ์ล้มฟาดพื้นดังสนั่น `
+`แต่ในขณะเดียวกัน ฉันก็เห็นพวกหัวแพะที่ไล่ล่าตามมาเริ่มมีจำนวนเพิ่มขึ้นอีกจากฟากโน้นของพุ่มกุหลาบ `
+`ทิ้งระยะห่างได้แล้ว เท่านี้ก็พอแล้ว! `
+`ฉันกอดผ้าห่มที่ห่อทองคำแท่งกับปืนเอาไว้ แล้วออกวิ่งไปพร้อมกับมาเรียอีกครั้ง `
+`...ทำไมฉันถึงถือปืนไว้ในมือขวา ถือทองคำไว้ในมือซ้ายแล้ววิ่งกันนะ `
+`ทำไมฉันถึงไม่ปล่อยมือข้างหนึ่งให้ว่างแล้วไปจับมือมาเรียเอาไว้เล่า...!! `
+`ปืนที่ใช้ปกป้องตัวเองก็ปล่อยมือไม่ได้ `
+`ทองคำที่จะปกป้องอนาคตก็ปล่อยมือไม่ได้ `
+`แต่ถึงอย่างนั้น ฉันกลับปล่อยมือของลูกสาว ผู้ที่เป็นอนาคตของฉันเองงั้นเหรอ...! `
+`วิ่งไป `
+`วิ่งไป วิ่งไป `
+`เธอหนีพ้นจากสวนกุหลาบ และวิ่งลงบันไดที่ลัดเลาะผ่านดงไม้ไป `
+`แต่โรซ่ารู้ดี `
+`เส้นทางในดงไม้นี้ แค่ทำคดเคี้ยวไปมาเพื่อให้รู้สึกว่าไกลเท่านั้นเอง `
+`ต้องวิ่งตัดตรงไปเลย! `
+`เธอเล่นที่นี่มาตั้งแต่ยังเด็ก `
+`เพราะงั้นถึงได้รู้ดี! `
+`ไปที่ชายหาด ไปที่ชายหาด `
+`ไปที่ทะเล ไปที่ทะเล ไปที่ทะเล `
+`แล้วพอถึงทะเลจะทำยังไงต่อล่ะ? `
+`ก็มีแต่ต้องว่ายน้ำเท่านั้นสิ ว่ายไป ว่ายไป ถ้ามาเรียว่ายน้ำไม่เป็น ต่อให้ต้องแบกขึ้นหลังฉันก็จะว่ายไปให้ดู!! `
+`บนเกาะนี้น่ะ มีแต่ความตายเท่านั้นแหละ! `
+`"กรี๊ดดด!!!" `
+`"หม่าม๊าาาา?!" `
+`เธอสะดุดพลาดขณะที่กำลังวิ่งลงบันได `
+`ความเจ็บปวดแล่นพล่านขึ้นมาจากข้อเท้าซ้ายจนสติขาวโพลนไปหมด `
+`โรซ่ากลิ้งตกบันไดไปหลายขั้น เธอตื่นตระหนกกับข้อเท้าที่บิดผิดรูปอย่างผิดธรรมชาติ `
+`...แล้วผ้าห่มที่ห่อทองคำแท่งก็หายไป `
+`จังหวะที่ล้มลง เธอเผลอปล่อยมือจนมันหลุดหายไปในความมืดที่ไหนสักแห่ง `
+`เหลือเพียงแค่ปืนเท่านั้น `
+`เสียงแผ่นดินสะเทือนใกล้เข้ามาเรื่อยๆ `
+`อีกไม่นานพวกหัวแพะก็คงจะกรูกันเข้ามาถึง `
+`เธอไม่อยากจะจินตนาการเลยว่าพวกมันจะมีกี่ตัว และจะมีรูปร่างพิลึกพิลั่นเพียงใด `
+`ผู้ไล่ล่าสีทองที่ร่ายรำอย่างพลิ้วไหวเริ่มตามมาถึงแล้ว `
+`เหล่าผีเสื้อทองคำบินวนล้อมพวกโรซ่าเอาไว้ พลางส่องประกายระยิบระยับส่งเสียงอื้ออึงราวกับจะบอกว่า "เหยื่ออยู่นี่แล้ว อยู่นี่แล้ว" `
+`โรซ่าไม่สามารถแม้แต่จะพยายามลุกขึ้นยืน `
+`ความเจ็บปวดอย่างรุนแรงจากข้อเท้าที่หักนั้นสาหัสเกินกว่าที่จะมองข้ามไปได้ แม้จะอยู่ในช่วงหน้าสิ่วหน้าขวานเช่นนี้ก็ตาม `
+`อาาาาาา นี่ฉันกำลังทำอะไรอยู่เนี่ย... `
+`ทั้งที่ได้ทองคำมาแล้วแท้ๆ ถ้าตีเป็นเงินก็คงได้ตั้งหลายสิบล้านเยน `
+`ด้วยเงินนั่น ฉันอาจจะเริ่มต้นชีวิตใหม่ได้แท้ๆ!! `
+`แต่กลับสะดุดล้มจนทำมันหายไป มิหนำซ้ำชีวิตตัวเองก็ตกอยู่ในอันตราย แม้แต่ชีวิตของมาเรียก็พลอยตกอยู่ในอันตรายไปด้วยเนี่ยนะ?! `
+`......ชีวิตของฉันมันคืออะไรกันแน่เนี่ย?!!! `
+`เกิดมาในตระกูลที่เข้าใจยาก! `
+`มีพี่ชายกับพี่สาวที่น่าหงุดหงิดตั้งแต่เกิดมา!! `
+`ฉันทำอะไรผิดงั้นเหรอ?! `
+`ไม่ว่าจะทำหรือไม่ทำอะไร ฉันก็มักจะถูกดุ ถูกรังแก ถูกดูถูกอยู่เสมอเลยไม่ใช่เหรอ!! `
+`ชีวิตของฉันมันคืออะไรกันแน่เนี่ย?!?! `
+`"หม่าม๊า... หม่าม๊า หม่าม๊า...!!" `
 `"........." `
-`The roar inside Rosa's heart shriveled away and disappeared. `
-`...It disappeared when she heard Maria's crying voice, as she sobbed and clung to Rosa. `
-`"......Maria, `
-`Mama remembered something she's got to do. `
-`Please go on ahead." `
-`"No, no no no no!! `
-`I wanna stay with Mama!! `
-`I don't want Mama to die!!" `
-`"Maria, `
-`...even though I'm such a bad Mama, `
-`...you still say you want to stay with me?" `
-`"Yeah...! `
-`...I wanna stay with you, `
-`...wanna stay with Mama...!" `
-`"...I made it look like I was putting you first, `
-`...but I was always putting you off. `
-`I went to your athletic meet, `
-`I went to Parent's Day, `
-`...but I was always thinking about how I appeared to the world, and you were never in my eyes. `
-`...Are you saying...that you want to stay with that kind of mother...? `
-`Even though, `
-`...I've been such a bad mother......?!!" `
-`"Hey, Mama. `
-`...Did you know? `
-`You're my only Mama in this world. `
-`There's no good Mama or bad Mama. `
-`...There's just one Mama. `
-`So I don't need any other Mama in this world. `
-`And I wanna be your one and only Maria." `
-`"......The Maria you wanna spoil when you're in a good mood...and the Maria who's a nuisance and you don't want to be around...aren't different people. `
-`There's only one Maria. `
-`...So the scary Mama and the nice Mama are the same. `
-`......To me, `
-`...they're my one and only... `
-`Mama..." `
-`"...............I was... `
-`...such... `
-`...an idiot... `
-`......I didn't need gold. `
-`If only I had just pulled you by the hand... `
-`...I was such... `
-`...a stupid Mama...!!" `
-`The shadows of the goats covered the sky even more thoroughly than the trees of the forest. `
-`Their roars blotted out the world with fear. `
-`Rosa, still hugging Maria, readied her gun with one hand. `
-`"Maria, let's go together. `
-`I'll never leave you. `
-`...Let's always stay together so that Mama never gets lost again...!" `
-`"Yeah...!! `
-`We'll be able to see each other soon. `
-`We'll be together forever...!! `
-`...We'll be able to see each other...in the Golden Land...!! `
-`And then we'll play together! `
-`Play with the "Wolves and Sheep Puzzle"!! `
-`Mama hasn't solved more than one of the puzzles, but I've solved them all. `
-`So I'll be the riddle-giver!!" `
-`She had bought it as a birthday present...and then hadn't played it with Maria after that first night. `
-`"Yes, we'll play together!!! `
-`I promise!!!" `
-`"Mamaaaaaaaaaaaaaaaaaaaa!!" `
-`Those eyes, sparkling like red-hot lava, looked just like a group of fireflies. `
-`They danced, closed in, and attacked. `
-`"Aaaaaaaaaahhh, come ooooooon!! `
-`Let whoever wants to eat the bullet Maria chambered for me step forwaaaaaaard, `
-`aaaaaaaaaaaaaaaaaaahhhhhhhhh!!!" `
+`เสียงกู่ร้องในใจของโรซ่าค่อยๆ หดหายไปจนหมดสิ้น `
+`...มันเลือนหายไปเมื่อได้ยินเสียงสะอื้นไห้ของมาเรียที่กำลังกอดเธอไว้แน่น `
+`".........มาเรีย `
+`หม่าม๊านึกขึ้นได้ว่ามีธุระต้องทำน่ะจ๊ะ `
+`ลูกไปก่อนเลยนะ" `
+`"ไม่เอา ไม่เอาๆๆๆ!! `
+`จะอยู่กับหม่าม๊า!! `
+`ไม่เอาให้หม่าม๊าตายนะ!!" `
+`"มาเรีย `
+`...ทั้งที่หม่าม๊าเป็นแม่ที่ไม่ดีขนาดนี้ `
+`......หนูก็ยังบอกว่าอยากอยู่กับหม่าม๊าเหรอจ๊ะ?" `
+`"อื้อ...! `
+`......อยากอยู่กับหม่าม๊า... `
+`อยากอยู่กับหม่าม๊านะ...!" `
+`"...ทั้งที่ทำเป็นเหมือนว่าให้ความสำคัญกับหนูเป็นอันดับแรก `
+`...แต่หม่าม๊าก็เอาหนูไปไว้ทีหลังตลอดเลย `
+`ทั้งงานกีฬาสีที่หม่าม๊าไป `
+`ทั้งวันเปิดชั้นเรียนที่หม่าม๊าไป `
+`...แต่หม่าม๊าก็คอยแต่ห่วงสายตาคนอื่นมาตลอด โดยที่ในสายตาไม่เคยมองเห็นหนูเลย `
+`......กับแม่แบบนี้... หนูก็ยังบอกว่าอยากอยู่ด้วยกันอีกเหรอ......? `
+`ทั้งที่แม่... `
+`......เป็นแม่ที่แย่ขนาดนี้แท้ๆ............!!" `
+`"นี่ หม่าม๊า `
+`...รู้มั้ย? `
+`ในโลกนี้น่ะมีหม่าม๊าแค่คนเดียวนะ `
+`ไม่มีทั้งหม่าม๊าที่ดี หรือหม่าม๊าที่ไม่ดีหรอก `
+`...ก็แค่มีหม่าม๊าอยู่คนเดียวเท่านั้นเอง `
+`เพราะงั้น สำหรับมาเรียแล้ว ขอแค่มีหม่าม๊าคนเดียวในโลกก็พอแล้ว `
+`แล้วก็ สำหรับหม่าม๊าแล้ว มาเรียก็อยากเป็นมาเรียเพียงคนเดียวเหมือนกัน" `
+`".........มาเรียตอนที่หม่าม๊าอารมณ์ดีแล้วอยากจะโอ๋ กับมาเรียที่เป็นตัวเกะกะจนไม่อยากให้อยู่ด้วย ไม่ใช่คนละคนกันสักหน่อย `
+`มาเรียก็คือมาเรียเพียงคนเดียวเท่านั้นนะ `
+`……เพราะงั้น ไม่ว่าหม่าม๊าที่น่ากลัวหรือหม่าม๊าที่ใจดีก็เหมือนกัน `
+`……สำหรับมาเรียแล้ว `
+`…ก็คือหม่าม๊าเพียงคนเดียว… `
+`……เท่านั้นนะ……" `
+`"……………แม่นี่มัน… `
+`……ช่าง… `
+`…………โง่เง่าเหลือเกิน… `
+`………ทองคำพรรค์นั้นไม่ได้ต้องการเลยสักนิด `
+`ขอแค่ได้กุมมือลูกไว้เพียงคนเดียวก็พอแล้ว… `
+`……แม่นี่ช่างเป็น… `
+`……หม่าม๊าที่โง่เง่าเหลือเกิน…!!" `
+`เงาของเหล่าแพะบดบังผืนฟ้ามิดชิดยิ่งกว่าแมกไม้ในป่า `
+`เสียงคำรามทาทับโลกทั้งใบด้วยความหวาดกลัว `
+`โรซ่ายังคงกอดมาเรียไว้แน่น ขณะยกปืนเล็งด้วยมือข้างเดียว `
+`"มาเรีย ไปด้วยกันเถอะนะ `
+`จะอยู่ด้วยกันตลอดไป `
+`…อยู่ด้วยกันตลอดไป เพื่อไม่ให้หม่าม๊าต้องหลงทางอีก…!" `
+`"อื้อ…!! `
+`จะได้เจอกันในไม่ช้าแล้วนะ `
+`จะอยู่ด้วยกันตลอดไปเลย…!! `
+`…จะได้ไปพบกัน…ที่ดินแดนทองคำนะ…!! `
+`ถ้าถึงตอนนั้นแล้วมาเล่นด้วยกันนะ! `
+`เล่น "ปริศนาหมาป่ากับแกะ" กันนะ!! `
+`หม่าม๊ายังแก้ได้แค่ข้อเดียวเอง แต่มาเรียแก้ได้หมดทุกข้อแล้วนะ `
+`เพราะงั้นมาเรียจะเป็นคนตั้งโจทย์ให้เอง!!" `
+`ของที่ซื้อให้เป็นของขวัญวันเกิด... แล้วก็ได้เล่นด้วยกันแค่ในคืนนั้นเพียงคืนเดียว `
+`"อื้ม เล่นด้วยกันนะ เล่นด้วยกันแน่นอน!!! `
+`แม่สัญญาเลย!!!" `
+`"หม่าม๊าาาาาาาาาาาาาา!!" `
+`ดวงตาที่เปล่งประกายดั่งลาวาร้อนระอุ ดูราวกับฝูงหิ่งห้อย `
+`พวกมันเริงระบำ บีบกระชั้น และถาโถมเข้าใส่ `
+`"โอษฐ์เอ๊ยยยย เข้ามาเลยสิโว้ยยยย!! `
+`ใครที่อยากแดกลูกกระสุนที่มาเรียบรรจุให้ฉัน ก็ก้าวออกมาข้างหน้าเลยยยยยย `
+`ว้ากกกกกกกกกกกกกกกกกกกกกกกกก!!!" `

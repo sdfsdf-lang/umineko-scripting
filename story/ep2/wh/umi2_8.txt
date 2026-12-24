@@ -1,594 +1,594 @@
-`...Hideyoshi's claim that advertising doubled the taste was apparently right. `
-`After being chased out to the guesthouse, the kids and Nanjo had gathered in the cousins' room and were `
-`eating the cake that Kumasawa had brought for dessert. `
-`It was both wonderful and high-class, topped with lavish amounts of cream and decorated deliciously with fruits, `
-`but delicious as it was, it didn't taste quite as good for some reason... `
-`"Haha, without Gohda-san selling it, it isn't nearly as good." `
-`"And if we asked Kumasawa-san to sell it, she'd just say it's made of mackerel." `
-`"Uu-?! `
-`Really?! `
-`You can make cake from mackerel?!" `
-`"Hohohohoh. `
-`Absolutely, and as you can see with this very cake, if you mix the squeezed juice of mackerel with flour and eggs before cooking, it comes out all fluffy. `
-`Hohohohoh." `
-`"That'd be incredible if true. `
-`Maybe mackerel cake will show up on the new menu at one of Father's restaurants." `
-`"Wahahaha! `
-`After all, mackerel's full of nutrients and sounds healthy. `
-`It might get really popular with women and the elderly! `
-`But I'm not gonna get anywhere near it!" `
-`"Girls won't eat something that weird." `
-`"Even the elderly would wish to decline." `
-`"Hohohohoh! `
-`But it's delicious, you know?" `
-`Kumasawa was really cheering up the mood with her classic mackerel jokes. `
-`...But the sound of the downpouring rain kept turning their attention towards the mystery guest. `
-`In the end, they showered Maria with questions again, since she was the only person here to have met {f:5:Beatrice}. `
-`"......I can't believe...she was actually telling the truth." `
-`"You make it sound like, though you never believed it, this "Maria meets a witch" business isn't news to you." `
-`"...Yeah. `
-`I thought it was just one of those fairy tales you'd expect from a dreamy kid that age." `
-`"She exists!! `
-`{f:5:Beatrice} "exists"! `
-`Every year, when we come to the family conference, I meet her and we play together!" `
-`"That's right. `
-`Although {f:5:Beatrice}-sama doesn't usually show herself, `
-`I hear she sometimes unexpectedly appears before honest people with clean hearts. `
-`Hohohoh." `
-`"{f:5:Beatrice}" referred to that character in the fairy tale about the Rokkenjima witch. `
-`To keep Kinzo in a good mood, the family and servants acted as though they believed in the witch of his delusions. `
-`That's how Rokkenjima's fairy tale...or maybe ghost story...had come into being... `
-`To the family members who knew that backstory, the fairy tale of the Golden Witch wasn't something to be taken too seriously. `
-`...However, they were never able to say that out loud in front of Kinzo. `
-`Because of that, the Legend of the Witch carried a lot more weight to someone like young Maria, `
-`...who didn't know the story of how it had come into being. `
-`That's why Maria believed in the Legend of the Witch. `
-`She accepted it entirely. `
-`...That was only natural for an imaginative girl who believed in witches. `
-`So people had avoided saying things that would betray her dream. `
-`...On the contrary, they had worked together to say and do things that would help liven up her dreams without her knowing. `
-`"...So when Maria-chan was showing us that candy that supposedly came from {f:5:Beatrice}, `
-`...I figured someone subtly slipped it into her handbag." `
-`"...I have done similar things a few times in the past, `
-`secretly placing sweets somewhere. `
-`...I imagine even Kumasawa-san...or rather, all of the servants and everyone in the Ushiromiya family has done it once or twice." `
-`"...So, if it'll make a small, innocent kid happy, you might place a sweet somewhere and have everyone join in on keeping the secret alive for her. `
-`...Come to think of it, I'll bet you do that kind of thing all the time, George-aniki." `
-`"......Who knows." `
-`It'd probably be boorish to admit to such a thing out loud. `
-`George admitted it while being extremely wary that Maria didn't find out. `
-`"In other words, ...it's kinda like Santa Claus. `
-`To protect a kid's dreams, the parents plot together and lie, setting presents at the bedside of a child fast asleep." `
-`"......After all, you wanna protect a kid's dreams, right? `
-`...Obviously, I've known Santa doesn't exist for a long time now, `
-`...but if there's no reason to wake up from a dream like that, I wish I could've believed it all my life." `
-`"...Because adults know that the world is filled with terrible things, `
-`...they all want to at least protect the pure dreams of a child. `
-`"Uu-!! `
-`{f:5:Beatrice} exists! `
-`"Exiiiists"!!!" `
-`"Yes, she does. `
-`{f:5:Beatrice}-sama does exist, right? `
-`Some time ago, when I was drying mackerel to make some black tea, suddenly..." `
-`"......Well, it basically goes something like that. `
-`...Supposedly, at least." `
-`"So, simply put, `
-`...this was supposed to be a witch that no one but Maria believed in." `
-`"I wouldn't phrase it quite like that. `
-`...The point isn't that we didn't believe. `
-`We were all trying to give her a chance to believe." `
-`So, this is about not betraying a child's innocence. `
-`But Santa doesn't exist in reality. `
-`If you don't want kids to be all disappointed when they learn the truth, you'd be better off not showing them that dream in the first place. `
-`...Is the fact that I think like this proof that I'm still a long way from becoming a full adult? `
-`The true nature of the Rokkenjima witch was finally starting taking shape in Battler's mind. `
-`...However, their current situation overrode this understanding, `
-`and in fact, it completely overturned its very premise... `
-`"...So, we thought we knew what was going on, but now {f:5:Beatrice}-sama the witch has actually appeared in reality. `
-`Is that it?" `
-`"And, judging by how freaked our parents were, it looks like she wasn't an invited guest. `
-`...Now it's starting to get interesting." `
-`"There's no reason for us to simply assume that a woman called {f:5:Beatrice} doesn't exist. `
-`...It's what Uncle Rudolf called a Devil's Proof. `
-`......None of us knew that a woman calling herself {f:5:Beatrice} existed." `
-`"...But that's not the same as proving that {f:5:Beatrice} doesn't exist." `
-`"...Doctor Nanjo, you've been friends with Grandfather for a long time, right?" `
+`...ทฤษฎีประจำตัวของฮิเดโยชิที่ว่า การโม้สรรพคุณช่วยเพิ่มรสชาติได้เป็นเท่าตัวนั้น ดูเหมือนจะจริงแท้ทีเดียว `
+`หลังจากถูกไล่มายังเกสต์เฮาส์ พวกเด็กๆ กับนันโจก็มารวมตัวกันที่ห้องลูกพี่ลูกน้อง `
+`และกำลังกินเค้กของหวานที่คุมาซาวะยกมาให้ `
+`มันเป็นของชั้นเลิศที่ยอดเยี่ยม เต็มไปด้วยครีมพูนๆ และประดับด้วยผลไม้อย่างงดงาม `
+`แต่ทั้งที่อร่อยแท้ๆ กลับรู้สึกเหมือนรสชาติขาดอะไรไปอย่างหนึ่งอย่างน่าประหลาด... `
+`"ฮะฮะ พอไม่มีการโม้สรรพคุณของคุณโกดะ รสชาติก็ดร็อปลงไปเยอะเลยนะ" `
+`"ถึงอยากจะให้โม้ก็เถอะ แต่ถ้าไปถามยายคุมาซาวะล่ะก็ วัตถุดิบทำเค้กนี่คงกลายเป็นปลาซาบะไปแหงๆ เลยว่ะ" `
+`"อู-?! `
+`จริงเหรอ?! `
+`เอาปลาซาบะมาทำเค้กได้ด้วยเหรอ?!" `
+`"โฮ่ะโฮ่ะโฮ่ะโฮ่ะ `
+`จริงสิเจ้าคะ เค้กนี่น่ะ ถ้าเอาน้ำคั้นจากปลาซาบะมาผสมกับแป้งสาลีและไข่แล้วอบ มันก็จะฟูฟ่องน่าทานเลยล่ะเจ้าค่ะ `
+`โฮ่ะโฮ่ะโฮ่ะโฮ่ะ" `
+`"ถ้าจริงล่ะก็สุดยอดเลยนะ `
+`บางทีเมนูใหม่ในร้านของคุณพ่อ อาจมีเค้กปลาซาบะโผล่มาก็ได้นะ" `
+`"วะฮ่าฮ่าฮ่า! `
+`ปลาซาบะมันสารอาหารเพียบ ฟังดูเพื่อสุขภาพดีด้วยนี่หว่า `
+`อาจจะฮิตในหมู่สาวๆ หรือคนแก่ขึ้นมาก็ได้นะ! `
+`แต่ฉันไม่ขอกินด้วยคนละกันเว้ย!" `
+`"ผู้หญิงไม่กินของพิลึกแบบนั้นหรอกน่า" `
+`"คนแก่อย่างฉันก็ขอผ่านเหมือนกันครับ" `
+`"โฮ่ะโฮ่ะโฮ่ะโฮ่ะ! `
+`แต่อร่อยจริงๆ นะเจ้าคะ?" `
+`คุมาซาวะช่วยสร้างบรรยากาศให้ครึกครื้นได้ดีด้วยมุกปลาซาบะไม้ตายก้นหีบของเธอ `
+`...แต่เสียงฝนที่เทกระหน่ำลงมา ก็ดึงความสนใจของพวกเขากลับไปที่แขกปริศนาอยู่ดี `
+`สุดท้ายแล้ว มาเรียซึ่งเป็นเพียงคนเดียวในที่นี้ที่บอกว่าได้พบ{f:5:เบียทริเช่} จึงโดนระดมยิงคำถามใส่อีกครั้ง `
+`"......ไม่คิดเลยนะว่า...เรื่องนั้นจะเป็นความจริงขึ้นมาได้" `
+`"พูดจาแบบนั้น แสดงว่าเรื่องที่มาเรียไปเจอแม่มดเนี่ย ถึงพี่จะไม่เชื่อ แต่ก็ไม่ใช่ว่าเพิ่งเคยได้ยินสินะ" `
+`"...อืม `
+`ฉันคิดว่าเป็นแค่นิทานเพ้อฝันทั่วๆ ไปของเด็กวัยช่างฝันน่ะสิ" `
+`"มีอยู่จริงนะ!! `
+`{f:5:เบียทริเช่}น่ะ "มี" ตัวตนจริงๆ นะ! `
+`ทุกปีเวลามาการประชุมเครือญาติ มาเรียจะได้เจอ แล้วก็เล่นด้วยกันตลอดเลย!" `
+`"นั่นสินะคะ `
+`ปกติท่าน{f:5:เบียทริเช่}จะไม่ปรากฏกายให้เห็นหรอกเจ้าค่ะ แต่ว่า `
+`ได้ยินมาว่าสำหรับคนที่มีจิตใจบริสุทธิ์และใสซื่อ ท่านก็อาจจะแวบมาแกล้งเล่นให้ตกใจอยู่บ้างเหมือนกันนะคะ `
+`โฮ่ะโฮ่ะโฮ่ะ" `
+`"{f:5:เบียทริเช่} คือชื่อที่สื่อถึงตัวตนในนิทานที่เรียกว่าแม่มดแห่งเกาะร็อกเค็นจิมะ `
+`ภาพลักษณ์แม่มดที่คินโซเฝ้าเพ้อฝันมาตลอดนั้น คนในบ้านและพวกคนรับใช้ต่างเออออและช่วยกันป่าวประกาศเพื่อเอาใจคินโซ `
+`จนก่อตัวกลายเป็นนิทาน หรือจะเรียกว่าเรื่องผีแห่งเกาะร็อกเค็นจิมะก็ว่าได้... `
+`สำหรับคนในครอบครัวที่รู้ความเป็นมาเหล่านี้ นิทานเรื่องแม่มดทองคำจึงไม่ได้มีน้ำหนักอะไรเลย `
+`...ทว่า เมื่ออยู่ต่อหน้าคินโซ พวกเขาก็พูดเรื่องนั้นออกมาไม่ได้ `
+`ดังนั้น สำหรับคนที่ไม่รู้ความเป็นมา `
+`...อย่างเช่นเด็กน้อยอย่างมาเรีย มันจึงไม่ใช่เรื่องไร้น้ำหนักอย่างแน่นอน... แต่มันคือตำนานแม่มดของจริง `
+`ด้วยเหตุนี้ มาเรียจึงเชื่อในตำนานแม่มด `
+`เธอปักใจเชื่ออย่างสนิทใจ `
+`...นั่นเป็นเรื่องธรรมดามากสำหรับเด็กหญิงช่างฝันที่เชื่อในแม่มด `
+`ทุกคนจึงไม่มีใครพูดอะไรที่เป็นการทำลายความฝันของเธอ `
+`...ตรงกันข้าม กลับช่วยกันเตี๊ยมคำพูดเพื่อช่วยเสริมความฝันของเธอเสียด้วยซ้ำ `
+`"...เพราะงั้น เวลาที่มาเรียจังเอาขนมที่อ้างว่าได้มาจาก{f:5:เบียทริเช่}มาอวดพวกเรา `
+`...ผมก็เลยคิดว่า คงมีใครบางคนแอบหย่อนลูกกวาดใส่กระเป๋าถือของมาเรียจัง แล้วทำเป็นอ้างแบบนั้นแน่ๆ" `
+`"............เมื่อก่อนฉันเองก็เคยแกล้งทำแบบนั้น `
+`แอบวางขนมไว้ให้อยู่สองสามหนเหมือนกันครับ `
+`...คงไม่ใช่แค่คุณคุมาซาวะ แต่คนรับใช้ทุกคน หรือแม้แต่คนในตระกูลอุชิโรมิยะเอง ก็น่าจะเคยทำกันคนละครั้งสองครั้งใช่ไหมล่ะครับ" `
+`"......ถ้าเด็กไร้เดียงสาตัวน้อยๆ จะมีความสุขล่ะก็ การเตี๊ยมกันแอบวางขนมทิ้งไว้มันก็มีกันได้สินะ `
+`......ถ้าอย่างนั้น พี่จอร์จเองก็น่าจะทำแบบนั้นอยู่บ่อยๆ เลยล่ะสิ?" `
+`"............ก็ทำนองนั้นแหละนะ" `
+`การยอมรับออกมาตรงๆ คงเป็นเรื่องที่ไม่น่าดูนัก `
+`จอร์จยอมรับเรื่องนั้นโดยระวังอย่างยิ่งไม่ให้มาเรียสังเกตเห็น `
+`"สรุปก็คือ......คล้ายๆ ซานตาคลอสสินะ `
+`เพื่อปกป้องความฝันของเด็ก พ่อแม่ก็เลยร่วมมือกันโกหก แล้วเอาของขวัญไปวางไว้ข้างหมอนตอนที่ลูกหลับสนิท" `
+`"......ก็ความฝันของเด็กน่ะ ใครๆ ก็อยากปกป้องไว้ทั้งนั้นนี่ `
+`...แน่นอนว่าฉันรู้ตั้งนานแล้วล่ะว่าซานตงซานต้าน่ะไม่มีจริงหรอก `
+`......แต่ถ้าเป็นความฝันที่ไม่ต้องตื่นขึ้นมาได้ ฉันก็อยากจะเชื่อไปตลอดชีวิตเหมือนกันนะ" `
+`"...เพราะพอรู้ว่าโลกใบนี้มันมีแต่เรื่องโหดร้ายแล้งน้ำใจนั่นแหละครับ `
+`...ผู้ใหญ่ทุกคนถึงอยากจะปกป้องความฝันอันงดงามของเด็กๆ เอาไว้ `
+`"อู-!! `
+`{f:5:เบียทริเช่}มีอยู่จริงนะ! `
+`"มี" อยู่จริงๆ นะอู-!!!" `
+`"ใช่แล้วค่ะ มีอยู่จริงสิเจ้าคะ `
+`ท่าน{f:5:เบียทริเช่}มีตัวตนอยู่จริงๆ นะเจ้าคะ? `
+`เมื่อวันก่อนก็เหมือนกัน ตอนที่ป้ากำลังตากปลาซาบะเพื่อจะเอาไปต้มน้ำชงชา อยู่ๆ ตรงนั้นก็..." `
+`"......เอาเถอะ สรุปก็คือมันเป็นอะไรทำนองนี้แหละ `
+`...แต่เดิมมันควรจะเป็นอย่างนั้นน่ะนะ" `
+`"แปลว่า `
+`......นอกจากมาเรียแล้ว จริงๆ มันคือแม่มดที่ไม่น่าจะมีใครเชื่อเลยสักคนสินะ" `
+`"พูดแบบนั้นอาจจะไม่ถูกซะทีเดียวนะ `
+`......ไม่ใช่ว่าพวกเราไม่เชื่อหรอก `
+`...แต่พวกเราพยายามทำให้เธอได้เชื่อต่างหาก" `
+`หมายความว่า ไม่อาจทรยศต่อความไร้เดียงสาของเด็กได้ สินะ `
+`แต่ในความเป็นจริง ซานตาคลอสไม่มีอยู่จริง `
+`หากไม่อยากให้ผิดหวังเมื่อได้รู้ความจริงล่ะก็ สู้ไม่ต้องให้เห็นความฝันแบบนั้นตั้งแต่แรกเสียยังจะดีกว่า `
+`...การที่ฉันคิดแบบนี้ เป็นเพราะตัวเองยังไม่เติบโตเป็นผู้ใหญ่พออย่างนั้นหรือเปล่านะ `
+`ในที่สุดแบทเลอร์ก็พอจะเข้าใจตัวตนที่แท้จริงของแม่มดแห่งเกาะร็อกเค็นจิมะได้ในระดับหนึ่ง `
+`.........ทว่า สถานการณ์ในปัจจุบันกลับอยู่เหนือความเข้าใจนั้นไปอีกขั้น `
+`ยิ่งไปกว่านั้น มันยังพลิกคว่ำข้อสันนิษฐานทั้งหมดนั้นลงโดยสิ้นเชิง... `
+`"...ทั้งที่น่าจะเข้าใจกันไปแบบนั้นแล้วแท้ๆ แต่ท่าน{f:5:เบียทริเช่}ที่เป็นแม่มด ดันโผล่มาตัวเป็นๆ ซะงั้น `
+`เรื่องมันเป็นงี้ใช่ไหมล่ะ" `
+`"แถมดูจากท่าทางเอะอะโวยวายของพวกลุงๆ แล้ว ดูท่าจะไม่ใช่แขกที่เชิญมาซะด้วย `
+`......ชักจะน่าสนุกขึ้นมาแล้วสิ" `
+`"ข้อสันนิษฐานที่ว่าผู้หญิงที่ชื่อ{f:5:เบียทริเช่}ไม่มีตัวตนอยู่จริงน่ะ ความจริงแล้วมันไม่ได้มีอยู่แต่แรกหรอกนะ `
+`......มันก็เหมือนกับที่น้ารูดอล์ฟพูดถึงการพิสูจน์ของปีศาจนั่นแหละ `
+`......พวกเราไม่มีใครรู้เลยว่ามีผู้หญิงที่เรียกตัวเองว่า{f:5:เบียทริเช่}อยู่" `
+`"...แต่นั่นก็ไม่ได้หมายความว่า จะสามารถปฏิเสธความเป็นไปได้ที่{f:5:เบียทริเช่}จะมีตัวตนอยู่จริงได้นี่นา" `
+`"...หมอนันโจสนิทกับท่านปู่มานานแล้วใช่ไหมคะ?" `
 `"............ `
-`...At one point during the family conference, I was questioned quite thoroughly by Krauss-san and the others. `
-`...They wanted to know if, long ago, Kinzo-san might have had a mistress called {f:5:Beatrice} and an illegitimate child with her." `
-`"I get it. `
-`Our parents have their heads full with the inheritance problem. `
-`So of course, if the daughter of a mistress like that showed up, it'd be troublesome for them." `
-`"Krauss-san and the rest probably asked Genji-san about it first. `
-`However, Genji-san is an aide who's sworn loyalty to Kinzo-san...and is probably a friend more trusted by Kinzo-san than myself. `
-`...I doubt he told them anything. `
-`...So next, they went to ask me, as an old friend of his..." `
-`"And? `
-`......When all is said and done, Doctor Nanjo, `
-`...Did Grandfather have a lover called {f:5:Beatrice}?" `
-`"......He did. `
-`...No, I have never met her. `
-`...However, I have heard from Kinzo-san that he had a relationship with a woman like that. `
-`......He said she passed away a very long time ago." `
-`"...She's dead. `
-`...So, did the two of them have a kid?" `
-`"That, I do not know. `
-`...But Kinzo-san always says that reviving {f:5:Beatrice} is the goal of his research. `
-`...Usually, if one loses a mistress but has a child left behind to remember them by, they pour all of their love onto that child. `
-`...Therefore, we naturally assumed that there was no such child between Kinzo-san and {f:5:Beatrice}..." `
-`".........Hmm? `
-`...So, that leaves us with another Devil's Proof." `
-`"...Yeah. `
-`...It's impossible to prove that a child between him and a mistress "didn't exist". `
-`...So, now that this child has actually appeared, we have to assume she "did exist" after all." `
-`"That's a bit of a rushed argument. `
-`...It's more realistic that someone caught wind of the trouble with the Ushiromiya family inheritance, `
-`knew about Grandfather's relationship with a mistress long ago, `
-`and impersonated her, trying to take a slice of the inheritance for themselves." `
-`"...Sure, that is realistic. `
-`...But we can't deny the possibility that she really is an illegitimate child, `
-`one who lived in isolation, forgotten by Grandfather, and who's returned for revenge, right...?" `
-`"Revenge?! `
-`What do you mean?!" `
-`"Aaah, sorry, sorry... `
-`Guys just like to dramatize stuff to make it sound interesting. `
-`I've seen too many weird dramas. `
-`Ihihihi!" `
-`Normally, that might have come off as a light joke. `
-`...But the joke had landed after an uninvited mystery guest calling herself {f:5:Beatrice}... `
-`had marched in on the day of the family conference, where the bloody argument that the inheritance had become took center stage. `
-`......There was no way Battler's joke would be welcomed with laughter. `
-`So, it was a really big help when Nanjo laughed brightly to calm everyone down. `
-`"Hahahaha... `
-`I see, I see, that does sound quite intriguing. `
-`I would love to read a novel with a plot like that." `
-`"Well, I don't think it could actually work. `
-`...After all, right now, on this island, there's one, two, three...a full 18 people, right? `
-`If anyone tries to do something weird, they'll immediately get caught. `
-`And thanks to the typhoon, they can't even leave the island. `
-`In other words, if you tried to commit some crazy crime, you'd be screwed." `
-`"...I agree. `
-`In a dead end, without any way to escape, and in a situation where everyone's really suspicious of her, `
-`I seriously doubt she could pull off a terrifying revenge drama like that." `
-`"Probably not. `
-`...In that case, it would be more realistic if she had come in secret, without making her presence known. `
-`I simply cannot imagine someone appearing openly to take revenge outside of some historical drama." `
-`"Well, who knows, right? `
-`Revenge is based on emotion, not logic. `
-`If you've got someone willing to go down along with their opponent, they might not be afraid of anything, not even the police or large numbers of people." `
-`"It's okay, Jessica-chan. `
-`None of the disturbing things we're imagining will happen." `
-`"Ihihi! `
-`Like the battle royale between our parents over the inheritance isn't disturbing." `
-`"...That's right. `
-`...Dad and Uncle Rudolf are pretty tough, and Aunt Eva's even trained in the martial arts. `
-`...We'll be fine. `
-`Yeah..." `
-`Jessica didn't say it out loud, but she'd vaguely noticed that her own father stood in opposition to all the other siblings on the inheritance issue. `
-`They usually played nice in front of the children, but when that pretense was lifted away, like it had been at dinner, the result would be a tumultuous uproar. `
-`After realizing this, it was only natural for Jessica to be frightened at the thought... `
-`that her parents might get caught up in some kind of trouble... `
-`and become human sacrifices for something terrifying... `
-`"Seriously. `
-`George-aniki's right. `
-`...Nothing's gonna happen. `
-`Even if she pretends she's a witch, `
-`what can a single {i:human woman} who can't even use magic do?" `
-`"Kihihihihihihihihihihihihihihihihihihi..." `
-`The sudden, creepy laugh made all of them jump. `
-`...And when they realized the strange laugh was coming from Maria, they were shocked again. `
-`"......I see. `
-`...So that's how you see it, Battler." `
-`"...Wh-What is? `
-`Don't laugh all creepy like that." `
-`"You accept {f:5:Beatrice}'s existence for now. `
-`At least you accept her as the 19th person and a guest. `
-`......But that's all, right? `
-`...You don't accept that the 19th person, {f:5:Beatrice}, is a witch, right...?" `
-`"Huh, of all the crazy things to say... `
-`...Of course that's what I think. `
-`{i:Witches couldn't possibly exist}. `
-`The only possibility is that she's a human woman claiming to be a witch." `
-`"...Kihihihihihihihihihihihihihihi. `
-`Hmmm...? `
-`Isn't that odd, Battler? `
-`...That's a Devil's Proof, isn't it? `
-`...Of course witches don't exist? `
-`But just because you've never met a witch, `
-`that doesn't mean you've proven that witches don't exist, right...?" `
+`...เรื่องนี้อยู่ช่วงหนึ่งเคยโดนคุณเคราส์กับพวกซักถามอย่างละเอียดในการประชุมเครือญาติน่ะครับ `
+`......เป็นเรื่องที่ว่าในอดีต คุณคินโซเคยมีภรรยาน้อยที่ชื่อ{f:5:เบียทริเช่} แล้วมีลูกนอกสมรสด้วยกันหรือเปล่าน่ะครับ" `
+`"อย่างนี้นี่เอง `
+`พวกพ่อๆ กำลังคิดแต่เรื่องแบ่งมรดกกันจนหัวแทบระเบิด `
+`ถ้าจู่ๆ มีลูกสาวของภรรยาน้อยโผล่มาล่ะก็ ชัดเจนยิ่งกว่าเห็นไฟอยู่ตรงหน้าเลยว่าจะต้องเกิดเรื่องยุ่งยากขึ้นแน่ๆ สินะ" `
+`"พวกคุณเคราส์เอง ตอนแรกก็คงไปถามคุณเก็นจิกระมังครับ `
+`แต่คุณเก็นจิเป็นคนสนิทที่สาบานว่าจะจงรักภักดีต่อคุณคินโซ... และคงเป็นเพื่อนสนิทที่คุณคินโซเปิดใจให้มากกว่าผมเสียอีก `
+`......คุณเก็นจิก็คงไม่ได้พูดอะไรออกไปหรอกครับ `
+`......ด้วยเหตุนี้ ต่อมาพวกเขาก็เลยคิดจะมาถามผมที่เป็นเพื่อนเก่าแทนสินะครับ..." `
+`"แล้ว `
+`......สรุปแล้วนะ หมอนันโจ `
+`...ท่านปู่มีคนรักที่ชื่อ{f:5:เบียทริเช่}อยู่จริงหรือเปล่าครับ" `
+`".........มีอยู่ครับ `
+`...ไม่สิ ผมไม่เคยพบเธอหรอกนะครับ `
+`...แต่ก็เคยได้ยินจากคุณคินโซว่าเคยคบหากับผู้หญิงแบบนั้นอยู่ `
+`......เห็นว่าเสียชีวิตไปนานมากแล้วน่ะครับ" `
+`"...ตายไปแล้ว `
+`...แล้วระหว่างสองคนนั้นมีลูกด้วยกันหรือเปล่าครับ?" `
+`"เรื่องนั้นผมไม่ทราบครับ `
+`......เพียงแต่คุณคินโซมักพูดอยู่เสมอว่า วิจัยไปเพื่อชุบชีวิต{f:5:เบียทริเช่}ขึ้นมา `
+`ตามปกติแล้ว หากสูญเสียคนรักไปแล้วมีสายเลือดที่ทิ้งไว้ให้ดูต่างหน้า คนเราก็ย่อมทุ่มเทความรักส่วนนั้นให้กับเด็กคนนั้นไปแล้ว `
+`......พวกเราจึงคิดกันไปเองโดยธรรมชาติว่า ระหว่างคุณคินโซกับ{f:5:เบียทริเช่}คงไม่มีลูกด้วยกันหรอกน่ะครับ..." `
+`".........หืม? `
+`...ถ้าอย่างนั้น เรื่องนั้นก็กลายเป็นการพิสูจน์ของปีศาจไปด้วยสิเนี่ย" `
+`"...ก็ใช่น่ะสิ `
+`...การจะพิสูจน์ว่า "ไม่มี" ลูกกับคนรักน่ะ มันเป็นไปไม่ได้อยู่แล้ว `
+`...ในเมื่อโผล่มาให้เห็นตัวเป็นๆ แบบนี้ ก็เลยกลายเป็นว่า "มีอยู่จริง" ไปโดยปริยายงั้นสิ" `
+`"นั่นเป็นทฤษฎีที่ออกจะรวบรัดไปหน่อยนะ `
+`......การที่ใครบางคนได้ยินเรื่องปัญหาการแย่งมรดกของตระกูลอุชิโรมิยะ `
+`แล้วล่วงรู้เรื่องความสัมพันธ์กับคนรักในอดีตของท่านปู่ `
+`จึงแอบอ้างเป็นคนคนนั้นเพื่อหวังจะเข้ามามีเอี่ยวกับเรื่องมรดก แบบนี้น่าจะดูสมจริงกว่าเยอะเลยนะ" `
+`"...มันก็ดูสมจริงอยู่หรอก `
+`...แต่เราก็ปฏิเสธความเป็นไปได้ที่ว่า ยัยนั่นเป็นลูกนอกสมรสตัวจริง `
+`แถมยังถูกท่านปู่ทอดทิ้งจนต้องใช้ชีวิตอย่างโดดเดี่ยว แล้วกลับมาเพื่อล้างแค้น ไม่ได้เหมือนกันไม่ใช่เรอะ...?" `
+`"ล้างแค้นเรอะ?! `
+`อะไรของนายเนี่ย!" `
+`"อ่า โทษทีๆ... `
+`พอเป็นผู้ชาย มันก็เผลอปรุงแต่งให้ไปทางเรื่องน่าตื่นเต้นเข้าจนได้น่ะสิ `
+`สงสัยจะดูละครแปลกๆ มากไปหน่อย `
+`อิฮิฮิฮิ!" `
+`ตามปกติแล้ว นั่นคงเป็นแค่มุกตลกไร้สาระ `
+`......ทว่า แขกปริศนาที่ไม่มีใครเชิญมากลับอ้างตนว่าคือ{f:5:เบียทริเช่} `
+`แล้วบุกเข้ามาในวันที่มีการประชุมเครือญาติ ซึ่งกำลังหารือเรื่องการแบ่งมรดกอันพร้อมจะนองเลือดแม้แต่ในหมู่ญาติมิตรด้วยกัน `
+`.........มุกตลกของแบทเลอร์จึงไม่มีทางได้รับการต้อนรับด้วยเสียงหัวเราะอยู่แล้ว `
+`ดังนั้น การที่นันโจช่วยหัวเราะออกมาอย่างร่าเริงเพื่อคลี่คลายบรรยากาศ จึงช่วยได้มากทีเดียว `
+`"ฮ่าๆๆๆ... `
+`จริงด้วยสิครับ ฟังดูน่าสนใจไม่น้อยเลยทีเดียว `
+`นิยายที่มีเค้าโครงเรื่องแบบนั้น ผมเองก็อยากลองอ่านดูสักครั้งเหมือนกันนะ" `
+`"เอาเถอะ ในความเป็นจริงคงทำเรื่องพรรค์นั้นไม่ได้หรอก `
+`...ยังไงซะ ตอนนี้บนเกาะนี้ก็มี หนึ่ง สอง สาม... ตั้ง 18 คนเชียวนะ? `
+`ขืนทำอะไรแปลกๆ ก็คงโดนตะครุบตัวได้ทันควันอยู่แล้ว `
+`แถมพายุไต้ฝุ่นยังทำให้หนีออกไปจากเกาะไม่ได้อีกต่างหาก `
+`สรุปคือ ต่อให้คิดจะก่อคดีสะเทือนขวัญขึ้นมา ก็จนปัญญารอดไปได้อยู่ดีล่ะนะ" `
+`"...พี่ก็เห็นด้วยนะ `
+`ในทางตันที่เส้นทางหลบหนีถูกตัดขาด ซ้ำยังอยู่ในสภาพการณ์ที่ถูกจับตามองอย่างเคลือบแคลงขนาดนั้น `
+`พี่ไม่คิดหรอกนะว่าจะสามารถลงมือทำเรื่องล้างแค้นที่น่ากลัวขนาดนั้นได้น่ะ" `
+`"คงเป็นเช่นนั้นกระมังครับ `
+`...ถ้าเช่นนั้น การลอบเคลื่อนไหวในเงามืดโดยไม่เผยตัวเพื่อล้างแค้น คงดูสมจริงกว่ามาก `
+`การปรากฏตัวออกมาอย่างผ่าเผยเพื่อสะสางความแค้นเนี่ย มีแต่ในละครย้อนยุคเท่านั้นแหละครับ" `
+`"ก็ไม่แน่หรอกนะ? `
+`การล้างแค้นน่ะมันทำด้วยอารมณ์ ไม่ใช่ด้วยเหตุผลสักหน่อย `
+`ถ้าถึงขั้นคิดจะยอมตายตกไปตามกันล่ะก็ ต่อให้ไม่มีทางหนี ต่อให้มีตำรวจหรือคนเยอะแค่ไหน ก็อาจจะไม่กลัวอะไรเลยก็ได้นะเว้ย" `
+`"ไม่เป็นไรหรอกนะ เจสสิก้าจัง `
+`เรื่องไม่น่าไว้วางใจแบบที่พวกเราจินตนาการกันน่ะ ไม่เกิดขึ้นหรอก" `
+`"อิฮิฮิ! `
+`ถ้าแบทเทิลรอยัลแย่งมรดกของพวกคุณลุงไม่นับว่าเป็นเรื่องไม่น่าไว้วางใจล่ะก็นะ-" `
+`"...นั่นสินะ `
+`...ทั้งพ่อทั้งน้ารูดอล์ฟก็รูปร่างกำยำ ส่วนป้าเอวาก็เห็นว่าเรียนศิลปะการต่อสู้มาด้วยนี่นา `
+`...คงไม่เป็นไรหรอกเนอะ `
+`อืม..." `
+`แม้เจสสิก้าจะไม่ได้เอ่ยปาก แต่เธอก็พอจะสังเกตเห็นลางๆ แล้วว่า พ่อของเธอต้องเผชิญหน้าขัดแย้งกับพี่น้องคนอื่นๆ ทั้งหมดเรื่องมรดก `
+`ต่อหน้าเด็กๆ พวกเขามักจะแสร้งทำเป็นรักใคร่กลมเกลียว แต่พอเผยจุดอ่อนออกมาครั้งหนึ่ง ก็กลายเป็นเรื่องวิวาทโต้เถียงกันวุ่นวายเหมือนตอนมื้อค่ำเมื่อครู่ `
+`สำหรับเจสสิก้าที่สัมผัสได้ถึงเรื่องนั้นแล้ว `
+`การที่เธอจะหวาดกลัวว่าพ่อกับแม่อาจต้องเข้าไปพัวพันกับปัญหาบางอย่าง... `
+`...แล้วกลายเป็นเหยื่อสังเวยให้กับเรื่องน่าสยดสยอง จึงไม่ใช่เรื่องแปลกเลย... `
+`"จริงด้วย `
+`อย่างที่พี่จอร์จพูดนั่นแหละ `
+`...ไม่มีอะไรเกิดขึ้นหรอกน่า `
+`ต่อให้จะแอบอ้างชื่อท่านแม่มดก็เถอะ `
+`ลำพังแค่{i:ผู้หญิงธรรมดา}ที่ใช้เวทมนตร์ไม่ได้ตัวคนเดียว จะไปทำอะไรได้กันเล่า" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ..." `
+`เสียงหัวเราะชวนขนลุกที่ดังขึ้นมาอย่างกะทันหัน ทำให้ทุกคนสะดุ้งโหยง `
+`......และเมื่อรู้ว่าเสียงหัวเราะประหลาดนั้นดังมาจากมาเรีย ทุกคนก็ตกใจซ้ำเป็นสองเท่า `
+`".........อย่างนี้นี่เอง `
+`...นั่นคือสิ่งที่แบทเลอร์คิดสินะ" `
+`"อะ.........อะไรของเธอเล่า `
+`อย่าหัวเราะด้วยเสียงน่าขยะแขยงแบบนั้นสิฟะ" `
+`"แบทเลอร์ยอมรับการมีอยู่ของ{f:5:เบียทริเช่}ไว้ก่อนในตอนนี้ `
+`อย่างน้อยก็ยอมรับในระดับที่เป็นแขก บุคคลที่ 19 `
+`............แต่ก็แค่ตรงนั้นสินะ? `
+`...ไม่ได้ยอมรับว่า{f:5:เบียทริเช่}ที่เป็นบุคคลที่ 19 เป็นแม่มดสินะ...?" `
+`"จู่ๆ ก็นึกว่าจะพูดอะไรขึ้นมา `
+`...มันก็แน่อยู่แล้วสิ `
+`{i:แม่มดพรรค์นั้นจะมีอยู่จริงได้ยังไง} `
+`มันจะเป็นอะไรไปได้นอกจากผู้หญิงธรรมดาที่แอบอ้างชื่อกันเล่า" `
+`"...คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`เอ๋...? `
+`แปลกจังเลยนะ แบทเลอร์ `
+`......นั่นน่ะ เป็นการพิสูจน์ของปีศาจไม่ใช่เหรอ? `
+`......แม่มดพรรค์นั้นจะมีอยู่จริงได้ยังไง? `
+`แต่นั่นมันก็แค่เพราะแบทเลอร์ไม่เคยเจอแม่มดมาก่อนเท่านั้นเอง `
+`ไม่ได้แปลว่าจะปฏิเสธการมีอยู่ของแม่มดได้สักหน่อยไม่ใช่เหรอ...?" `
 `"......... `
-`......That's right. `
-`...You're not wrong there. `
-`I can't prove that witches don't exist. `
-`......However, even if I can't prove it, I can claim it. `
-`I claim that witches don't exist." `
-`"Why...? `
-`How can you claim that witches don't exist, even though you can't prove it...?" `
-`"Because things like that don't exist." `
-`"Kihihihihihihihihihihihihihihihi! `
-`So, that's QED? `
-`You've finished your proof, without any evidence or basis? `
-`Now there's a typical case of the ignorant willfully ignoring the shallowness of their own knowledge. `
-`A reckless suspension of thought. `
-`Kihihihihihihihi...!" `
-`"Then there's only one way to resolve this, Maria. `
-`......The witch's side needs to show some proof themselves. `
-`It's a Devil's Proof again. `
-`...If you bring me a devil, we can end this right now." `
-`"...In this case, we can just get this woman calling herself {f:5:Beatrice} `
-`to display some wonderful, magnificent magic like the twinkling stars. `
-`All she has to do is show us something {i:that's impossible for {y:0:Human}{n:0:human}s} `
-`, right?" `
-`"...Come now, you two. `
-`Please settle down..." `
-`Kumasawa noticed that the atmosphere between them was getting worse and tried to calm them. `
-`...It seemed as though Battler quickly realized that he wasn't acting like an adult. `
-`But Maria's expression didn't loosen. `
-`...As she laughed creepily, she kept staring at Battler... `
-`"You quit it too, Maria. `
-`...Let's get back in a good mood, okay?" `
-`"Kihihihihihihihihihihi, kihihihihihihihihihihihihi." `
+`.........นั่นสินะ `
+`...จริงอย่างว่า `
+`การจะพิสูจน์ว่าไม่มีแม่มดอยู่จริงน่ะ มันทำไม่ได้นี่หว่า `
+`......แต่ถึงจะพิสูจน์ไม่ได้ ก็อ้างได้นี่หว่า `
+`ฉันจะยืนกรานว่าแม่มดไม่มีจริงนี่แหละ" `
+`"ทำไมล่ะ...? `
+`ทำไมถึงกล้ายืนกรานว่าแม่มดไม่มีจริง ทั้งที่พิสูจน์ไม่ได้ล่ะ...?" `
+`"ก็ของพรรค์นั้นมันไม่มีจริงยังไงล่ะ" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ! `
+`แค่นั้นก็ Q.E.D. แล้วเหรอ? `
+`จบการพิสูจน์โดยไม่มีทั้งหลักฐานทั้งเหตุผลเนี่ยนะ? `
+`ตัวอย่างคลาสสิกของคนโง่เขลาที่เอาความไม่รู้ของตัวเองซุกไว้ใต้พรมแท้ๆ `
+`หยุดคิดเอาดื้อๆ แบบไร้เหตุผลชัดๆ `
+`คิฮิฮิฮิฮิฮิฮิ...!" `
+`"ถ้าอย่างนั้นคำตอบมันก็มีแค่อย่างเดียว มาเรีย `
+`......ก็มีแต่ทางฝั่งแม่มดต้องเป็นคนโต้แย้งพิสูจน์เองไม่ใช่เรอะ `
+`มันก็เข้าการพิสูจน์ของปีศาจอีกนั่นแหละ `
+`......ถ้าพาปีศาจมาให้เห็น เรื่องมันก็จบง่ายนิดเดียว" `
+`"...ในกรณีนี้ ก็แค่ให้สุภาพสตรีที่อ้างตัวว่าเป็น{f:5:เบียทริเช่} `
+`โชว์เวทมนตร์วิเศษสุดอลังการแบบมีดาวระยิบระยับโปรยปรายด้วยไม้เท้าให้ดู `
+`แล้วแสดง{i:เรื่องที่เป็นไปไม่ได้สำหรับ{y:0:มนุษย์}{n:0:มนุษย์}} `
+`ให้เห็นก็พอแล้วไม่ใช่เหรอ?" `
+`"...เอาน่า ทั้งสองคน `
+`ใจเย็นๆ กันก่อนนะคะ..." `
+`เมื่อสังเกตเห็นว่าบรรยากาศระหว่างทั้งสองเริ่มไม่ค่อยดี คุมาซาวะจึงเข้ามาช่วยไกล่เกลี่ย `
+`...ดูเหมือนแบทเลอร์เองก็รู้ตัวแทบจะทันทีว่าตนทำตัวไม่สมกับเป็นผู้ใหญ่ `
+`ทว่า สีหน้าของมาเรียกลับไม่ได้คลายลงเลย `
+`......เธอยังคงจ้องเขม็งไปที่แบทเลอร์ พร้อมกับหัวเราะอย่างน่าขนลุก... `
+`"มาเรียก็พอก่อนเถอะน่า `
+`...กลับมาอารมณ์ดีกันได้แล้ว เนอะ?" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิ คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ" `
 `"............" `
-`"...If that's what you want, {f:5:Beatrice} will definitely show you. `
-`{i:Something impossible for Humans}. `
-`When she does, you'll believe too, okay? `
-`You'll believe in {f:5:Beatrice}." `
-`".........Sure. `
-`...If she lets me have a look, I'll believe." `
-`"It's a chess debate between the witch and you, Battler. `
-`......If you get checkmated, you'll believe in the witch." `
-`"Ooh, I like the way you put that. `
-`...The witch shows her magic. `
-`My king is put into check. `
-`I quibble, saying it'd be possible to reproduce her feat using measures even a human could take, and my king escapes. `
-`...Failing to do that would be checkmate, so that's a pretty good analogy." `
-`"Battler, `
-`...in chess, you and your opponent have pieces that move in the same way. `
-`So you can predict your opponent's moves. `
-`......But you know what? `
-`What you aren't expecting...is that your opponent's pieces might be able to move in ways far stranger than yours. `
-`You've simply assumed that, since witches must not exist, the movements of {f:5:Beatrice}'s pieces will obviously be the same as your own." `
+`"...ถ้าต้องการแบบนั้น {f:5:เบียทริเช่}ต้องแสดงให้ดูแน่ `
+`{i:สิ่งที่เป็นไปไม่ได้สำหรับมนุษย์} `
+`พอถึงตอนนั้น แบทเลอร์ก็ต้องเชื่อใช่ไหมล่ะ? `
+`เชื่อเรื่องของ{f:5:เบียทริเช่}" `
+`".........เออ `
+`......ถ้าได้เห็นสิ่งนั้นเป็นบุญตา ฉันจะยอมเชื่อให้ก็ได้" `
+`"นี่คือหมากรุกแห่งการโต้วาทีระหว่างแม่มดกับแบทเลอร์สินะ `
+`.........ถ้าโดนเช็คเมต แบทเลอร์ก็จะเชื่อเรื่องแม่มด" `
+`"โห เปรียบเปรยได้เก๋ดีนี่หว่า `
+`......แม่มดแสดงเวทมนตร์ `
+`รุกคิงของฉัน `
+`ฉันก็หาเรื่องแถว่ามนุษย์สามารถทำซ้ำแบบเดียวกันได้ไม่ว่าจะด้วยวิธีใดก็ตาม แล้วพาคิงหนีรอดไป `
+`...ถ้าทำไม่ได้ก็คือโดนเช็คเมต เป็นการเปรียบเปรยที่ดีจริงๆ นั่นแหละ" `
+`"แบทเลอร์ `
+`...ในหมากรุก ทั้งฝ่ายตรงข้ามและตัวเราจะมีหมากที่เดินได้แบบเดียวกัน `
+`เพราะงั้นถึงได้อ่านตาเดินของอีกฝ่ายออก `
+`............แต่รู้ไหม? `
+`สิ่งที่แบทเลอร์ไม่ได้นึกถึงในตอนนี้...คือหมากของฝ่ายตรงข้ามอาจจะเดินได้พิสดารยิ่งกว่าหมากของแบทเลอร์ `
+`เพราะคิดไปเองว่าไม่มีทางเป็นแม่มด ก็เลยทึกทักเอาว่าตาเดินของหมากที่{f:5:เบียทริเช่}เดินนั้น ยังไงก็ต้องเหมือนกับตัวเองแน่ๆ" `
 `".................." `
-`"...But you know what? `
-`......Sorry, Battler, but your chess partner isn't Human. `
-`She's a witch. `
-`...She can move her pieces in ways that Humans can't. `
-`......Right now, your understanding is flawed. `
-`...Battler, you like Aunt Kyrie's chessboard thinking, right?" `
-`"......Yeah. `
-`I like that style of thinking, where you stand in your opponent's shoes." `
-`"And that's why you'll get stuck. `
-`Even though your opponent is a witch, you won't accept it. `
-`......So you can't understand the moves a witch might make, and your chessboard thinking won't work. `
-`Your knowledge of your opponent is mistaken. `
-`The very first premise of chessboard thinking is broken down." `
-`"............Ah, `
-`...so that's your game." `
-`"{i:{ruby:sonata:You} cannot win in chess against a witch}...! `
-`Kihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihihi!" `
-`"...I don't know what happened after that. `
-`We servants were strictly ordered not to approach the dining room..." `
-`"......I see. `
-`So, Shannon, have you ever met this person called {f:5:Beatrice} before?" `
+`"......แต่รู้ไหม? `
+`.........ขอโทษทีนะแบทเลอร์ แต่คู่เล่นหมากรุกของแบทเลอร์ไม่ใช่มนุษย์ `
+`แต่เป็นแม่มด `
+`......เธอสามารถเดินหมากในแบบที่มนุษย์ไม่มีวันทำได้ `
+`.........ตอนนี้แบทเลอร์เข้าใจจุดนั้นผิดไปแล้ว `
+`...แบทเลอร์ชอบการคิดพลิกกระดานหมากรุกของน้าคิริเอะใช่ไหมล่ะ?" `
+`".........อา `
+`ฉันถูกใจวิธีคิดแบบเอาตัวเองไปยืนในมุมของฝ่ายตรงข้ามนั่นน่ะสิ" `
+`"เพราะงั้นถึงได้ไปไม่รอดไงล่ะ `
+`ทั้งที่ฝ่ายตรงข้ามคือแม่มด แต่แบทเลอร์กลับไม่ยอมรับ `
+`.........ก็เลยไม่เข้าใจตาเดินที่แม่มดสามารถใช้ได้ ทำให้การคิดพลิกกระดานหมากรุกใช้ไม่ได้ผล `
+`แบทเลอร์มองฝ่ายตรงข้ามผิดไปตั้งแต่แรก `
+`สมมติฐานแรกสุดของการคิดพลิกกระดานหมากรุกมันพังทลายไปหมดแล้ว" `
+`"……………………โห `
+`...มาไม้นี้งั้นเรอะ" `
+`"{i:{ruby:โซนาตะ:เจ้า}ไม่มีทางชนะหมากรุกกับแม่มดได้หรอก}...! `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ!" `
+`"...หลังจากนั้นเกิดอะไรขึ้นบ้าง ดิฉันก็ไม่ทราบค่ะ `
+`พวกเราที่เป็นคนรับใช้ได้รับคำสั่งเด็ดขาดว่าห้ามเข้าใกล้ห้องรับประทานอาหาร..." `
+`".........อย่างนี้นี่เอง `
+`แล้วชาน่อนเคยพบกับบุคคลที่ชื่อว่า{f:5:เบียทริเช่}คนนั้นมาก่อนหรือเปล่า?" `
 `"............ `
-`...I don't know." `
-`That was a slightly odd way to say it. `
-`It didn't quite sound as if she was saying her memory was hazy. `
-`"...For us servants, {f:5:Beatrice}-sama is a second master of this mansion. `
-`...Some people say we've spread that rumor because of the Master's influence, `
-`...but even when I'd just started working here, the story of {f:5:Beatrice}-sama was already being whispered of." `
-`"I've heard about it before. `
-`...If you don't show her respect, you'll get cursed, and at least one servant actually did meet with an accident, right?" `
-`"Yes, `
-`.........but it's true that some people believed more than others. `
-`...I, umm, ...believe respect for that sort of thing shouldn't be forgotten, so I have never doubted that she exists. `
-`......I vaguely believed that a... `
-`umm...shadowy being called the Golden Witch existed." `
-`"...And then that witch, whose existence was so shadowy and obscure, actually showed herself and entered openly through the entrance hall... Is that what happened?" `
-`"......I don't know. `
-`.........I don't know...anything." `
+`......ไม่ทราบค่ะ" `
+`นั่นเป็นวิธีพูดที่ฟังดูแปลกอยู่สักหน่อย `
+`รู้สึกเหมือนจะต่างจากการบอกว่าความทรงจำเลือนรางอยู่เล็กน้อย `
+`"...สำหรับพวกเราคนรับใช้แล้ว ท่าน{f:5:เบียทริเช่}เปรียบเหมือนนายอีกคนหนึ่งของคฤหาสน์หลังนี้ค่ะ `
+`...แม้จะมีบางท่านกล่าวว่า พวกเราพูดป่าวประกาศเรื่องนี้ไปเพราะได้รับอิทธิพลมาจากท่านเจ้าบ้านก็เถอะค่ะ... `
+`...แต่ตั้งแต่ตอนที่ดิฉันเริ่มเข้ามาทำงานที่นี่ เรื่องเล่าของท่าน{f:5:เบียทริเช่}ก็ถูกกระซิบกระซาบกันอยู่แล้วค่ะ" `
+`"ผมเคยได้ยินมาก่อนอยู่นะ `
+`...ถ้าไม่แสดงความเคารพก็จะโดนสาป แล้วก็เคยมีคนรับใช้ที่ประสบอุบัติเหตุจริงๆ ด้วยใช่ไหมล่ะ" `
+`"ค่ะ... `
+`......แต่ก็จริงอยู่ที่ว่า เรื่องจะเชื่อหรือไม่นั้นขึ้นอยู่กับแต่ละบุคคลค่ะ `
+`...สำหรับดิฉันคือ...ยึดถือคติว่าจะต้องไม่ลืมที่จะแสดงความเคารพต่อสิ่งเหล่านั้น จึงไม่เคยสงสัยในการมีอยู่ของท่านเลยค่ะ `
+`......ดิฉันเคยเชื่ออย่างเลือนรางว่า `
+`...ตัวตนที่คลุมเครือ...ที่เรียกว่าแม่มดทองคำนั้น จะต้องมีอยู่จริงแน่ๆ ค่ะ" `
+`"...แล้วแม่มดซึ่งเป็นตัวตนอันคลุมเครือนั้น ก็ปรากฏกายขึ้นมาจริงๆ แล้วเดินผ่านประตูหน้าเข้ามาอย่างผ่าเผย... หมายความว่าอย่างนั้นสินะ" `
+`".........ไม่ทราบค่ะ `
+`............ดิฉัน...ไม่รู้อะไรเลยจริงๆ ค่ะ" `
 `"......... `
-`...When you brought her dinner, did you talk about anything?" `
+`...ตอนที่ชาน่อนยกอาหารเย็นไปให้ ได้พูดคุยอะไรกันบ้างไหม?" `
 `"............... `
-`...No, nothing." `
-`"I see. `
-`...Still, a witch that eats food somehow doesn't sound so realistic. `
-`Maybe, after all, it's just someone who knows about the witch legend on this island, someone who's taking on {f:5:Beatrice}'s name." `
-`"......I think you've probably come to respect {f:5:Beatrice} and think of her as something like a guardian god of the mansion. `
-`So when a person appeared actually going by that name, maybe you were a little disturbed." `
+`......เปล่าค่ะ ไม่ได้คุยเลยค่ะ" `
+`"งั้นเหรอ `
+`...แต่ว่านะ แม่มดที่กินข้าวเนี่ย ฟังดูไม่ค่อยสมจริงเอาซะเลยแฮะ `
+`คงเป็นใครบางคนที่รู้เรื่องตำนานแม่มดของเกาะนี้ แล้วเอาชื่อของ{f:5:เบียทริเช่}มาแอบอ้างมากกว่าละมั้ง" `
+`".........ผมคิดว่า ชาน่อนจังคงให้ความเคารพ{f:5:เบียทริเช่}เหมือนเป็นเทพผู้พิทักษ์คฤหาสน์มาตลอด `
+`พอมีคนที่ใช้ชื่อนั้นปรากฏตัวขึ้นมาจริงๆ ก็เลยอาจจะรู้สึกหวั่นไหวไปบ้างใช่ไหมล่ะ" `
 `"......... `
-`......That's right. `
-`I guess that must be the case." `
-`George was slightly at a loss at what to do about Shannon's downcast appearance. `
-`...Maybe not just Genji, `
-`but even the young servants had been ruthlessly questioned as to whether they knew anything about this {f:5:Beatrice} person... `
-`Thinking that, he tried to cheer her up somehow. `
-`Surely, just like Maria and Jessica, `
-`Shannon was unable to fully hide the agitation caused by the sudden visit of this person calling herself the Golden Witch. `
-`He'd been so sure that was the case. `
-`...But George probably had no way of looking into Shannon's heart. `
-`Shannon was bitter and sad. `
-`...The door to the Golden Land...would be opened. `
-`...The witch had definitely told her that. `
-`That meant...the demise of everything. `
-`.........Even if she accepted the ring from George, `
-`......they would never be married now. `
-`No, in the first place... `
-`...Did furniture like her...even have the right to be married? `
-`Even if the witch hadn't come to signal their demise, ...wasn't their relationship fated to fail sooner or later? `
-`Had she turned her gaze to focus solely on those fun days spent with George, ...while purposefully closing her eyes to the sad reality? `
-`".........What's wrong? `
-`...You really haven't looked well for a while now." `
-`"George-san, `
-`......what does it mean...to be engaged?" `
-`"Huh?! `
-`Ah, ...err! `
-`It means making a promise to marry. `
-`...But I think in that sense, it means the same thing as marriage. `
-`......To be honest, I want to take you home as my wife right away. `
-`...But right now, I'm in the middle of training, and I'm still a long way from having the capacity to create my own castle. `
-`That's why I want to take you home with me with my head held high, only after I've become a full adult." `
-`"I'm not talking about the distant future. `
-`I just want you to wait a short three years. `
-`...But that doesn't mean I want to lie about my feelings for another three years." `
-`"So, ...I decided to give you an engagement ring. `
-`...That might be a shameful reason as a man. `
-`Maybe it's shameful to get engaged because I want you to wait, since I can't support my work and a wife at the same time yet. `
-`...But I will definitely-" `
-`"......Thank you very much. `
-`...I understand that to you, George-san, an engagement ring means something different than one of many presents you'd give to a lover." `
-`"O-Of course it's different. `
-`An engagement ring isn't a simple accessory. `
-`It's an oath between lovers, a noble promise left in the form of a ring." `
-`"......*giggle* `
-`...So, if we were to get married right away, it'd be completely meaningless, right?" `
-`"Th-Then it wouldn't be an engagement ring. `
-`I'd give it to you as a wedding ring. `
-`...Either way, I'd still be giving you a ring." `
-`"So it's a "Sold" sign, like saying "This woman is mine, nobody touch her"." `
-`"Nn......no, umm, ......that's not what I...... `
-`......*cough*." `
-`George knew that he was weak by nature. `
-`When he'd been captivated by Shannon and had sworn to become an excellent man, he had also sworn to throw away that weak part of himself. `
-`...So, even if he had to be blunt about it, he chose to answer a little roughly. `
-`...He was sure that doing so would bolster and reassure Shannon. `
-`".........No, ...that may be true. `
-`.........Sayo, `
-`I'll make you my wife. `
-`...I won't give you to anyone else. `
-`I'll make you mine alone. `
-`...So no one will lay a hand on you. `
-`...That's what this ring is. `
-`...Without a doubt." `
-`"Thank you very much, George-san. `
-`.........I'm truly...happy." `
-`Then, George-san. `
-`...If it was decided by fate that this engagement ring...that this promise could never be fulfilled, ...would you still give it to me...? `
-`...Shannon tried to ask that, ...but she swallowed her words. `
-`Because George had already spoken the answer. `
-`...George had said it. `
-`He had said that to him, an engagement ring was infinitely similar to a wedding ring. `
-`Therefore, accepting George's ring had a significance far more sacred than a promise to marry. `
-`"So, `
-`...I'll stop calling this an engagement ring. `
-`From now on, this isn't an engagement. `
-`It's a wedding ring." `
-`"I-Is that really okay...? `
-`Is it okay to...umm, just proclaim that we're married without even God's blessing...?" `
-`"Yeah. `
-`It's enough to tell God, Father, and Mother about it afterwards. `
-`We'll tell them all that we've been married. `
-`.........No one will be able to undo it." `
-`"......George-san..." `
-`"I'm not saying this because of a momentary emotion. `
-`I'm not just looking at how you are now. `
-`......I'm looking at the you of tomorrow, of the next day. `
-`...I'm even gazing at you as you'll be in old age, in the future, as I say this." `
-`"...You're always talking about that, George-san. `
-`...About how you want to enjoy your old age slowly, surrounded by healthy children and grandchildren." `
-`"Yeah. `
-`At that time, an older you will be beside me. `
-`That is what I expect...no, what I foresee. `
-`...Yes. `
-`Because that day will surely come." `
-`"...............Will it... `
-`surely come? `
-`{e:070:......Is it OK......for me to believe?}{e:100:"} `
-`"Yes. `
-`Surely. `
-`Definitely. `
-`...And this ring proves it without words." `
-`"............Please, `
-`......show me." `
-`"Huh? `
-`Ah, `
-`ah, `
-`ah, `
-`.........h‐he‐here it is...!" `
-`George, thinking he was being told to show her the ring, hurriedly took out the ring box. `
-`...Even though he had practiced so much, he hadn't been able to do it cool. `
-`But Shannon wasn't looking at that. `
-`......In her straight and direct gaze were vague tears and a smile. `
-`.........She focused her eyes on George's eyes...no, on something she could see beyond his eyes... `
-`"......Show me... `
-`......show me... `
-`......that future." `
-`"......Y-Yeah. `
-`...I'll show you. `
-`Surely. `
-`...I promise it. `
-`......And not just until old age. `
-`...After we die too. `
-`...Even when we become spirits, we'll always, always be together." `
-`Shannon wiped away her tears and took the ring box. `
-`Inside was a diamond ring worthy of blessing the two of them. `
-`George said the line that he'd practiced over and over again inside his head. `
-`"...I-I want you to put this ring on...whatever finger you like...and have that be your answer. `
-`Umm, so, by tomorrow morning..." `
-`"...*giggle*." `
-`Shannon smiled, took the ring, `
-`...and with a completely natural movement, put it on the ring finger of her left hand. `
-`It really had looked...like such a natural, ordinary movement, `
-`and for a while, George was stunned... `
-`"This...is my answer, `
-`George-san." `
-`"Shannon... `
-`no, `
-`......Sayo........." `
-`"......Even if we become spirits, `
-`......we'll always... `
-`......always... `
-`be together, `
-`......George-san." `
-`There was no blessing from God, no pastor to witness, nothing. `
-`But the two who were married...proclaimed it. `
-`...Two souls were joined here today...... `
-`".........Nee-san, .........you're a fool." `
-`"...Is that so?" `
-`"Even though you're furniture... `
-`...Even though...you're furniture...!" `
-`"I'm not furniture. `
-`Not anymore." `
-`"...Liar!! `
-`Why are you fooling yourself?! `
-`Even though you know you can never become human! `
-`Even though you know you can't become human unless you go to the Golden Land!! `
-`...Knowing that, why did you abandon the promise that would let you go there...?!!" `
-`"Oh, right. `
-`By accepting the ring, ...that promise with {f:5:Beatrice}-sama comes to nothing, doesn't it? `
-`...*giggle* I'm sorry." `
-`"......From now on, I, you, George-sama, the Master, and everyone else...are under the same conditions. `
-`13 people will be sacrificed. `
-`Only five people will be invited to the Golden Land. `
-`...And you... `
-`...rejected one of those places yourself..." `
-`"That's odd. `
-`...It looks like you're the one with regrets, Kanon-kun." `
-`"You're the one with regrets, aren't you, Nee-san?! `
-`You got engaged, right?! `
-`Even though you knew it was a fate that would never be fulfilled!!" `
-`"Yes. `
-`I promised that we would always, always be together, for eternity. `
-`...So you know what? `
-`...In that instant, our eternity was completed. `
-`Even if we become sacrifices, it's already completed. `
-`So, it's okay." `
-`"......Kanon, you're the one who actually has regrets. `
-`...We're furniture, right? `
-`We'll be freed no matter the result. `
-`...So, it doesn't matter whether we go to Golden Land or not. `
-`...And yet you're set on going there. `
-`......You want to become human no matter what, right? `
-`...Why?" `
-`"Because I want to become human!! `
-`I've had enough of being furniture!!" `
-`"Why?" `
-`"I...wanted to fall in love too...!!!" `
-`Tears were coming from Kanon's eyes. `
-`...And he howled. `
-`"...I...liked Milady...!! `
-`And after seeing Milady that day, I started liking her even more...! `
-`And when I heard that Milady also liked me, I was really happy...!! `
-`But I'm furniture, ...and I can't accept Milady's feelings!!" `
-`"...You're wrong. `
-`......We may be furniture. `
-`We may be less than human. `
-`...But that doesn't mean that we aren't qualified to love." `
-`"I thought that...if these feelings wouldn't ever come to anything, I'd be better off not having them!! `
-`I just decided that eventually, I'd disappear, and that it'd definitely hurt her. ......No, that's wrong!! `
-`I was just frightened!! `
-`I...was just afraid, thinking that any love that couldn't be eternal was best avoided!!" `
-`"...Even though their lives last only a few weeks, cicadas fall in love and then vanish. `
-`......But you'll never find a cicada that refused to fall in love simply because it'd end in a few weeks." `
-`"Aaaaaaaaaaaaagggghhh!! `
-`Aaaaaaaaaaaaaaaaaggghhh!!" `
-`It seemed that Kanon was still muttering his regrets, but by now, it was all jumbled up with his sobs... `
-`"...That witch is detestable...!! `
-`...Why did she plant these feelings in me...?! `
-`If only...if only she hadn't pulled that bizarre prank, I wouldn't have paid Milady any notice...!!!" `
-`".........{f:5:Beatrice}-sama is detestable. `
-`...To make you cry bitter tears, she played games with your fate. `
-`......But I don't think things went as the witch expected. `
-`...After all-" `
-`Knowing love isn't a regret that ties you to life. `
-`It is the destination we're supposed to reach in our journey through life... `
-`Well now, Kanon. `
-`That promise you worked so hard for has now come to nothing. `
-`*cackle*cackle*cackle*cackle*cackle*! `
-`Very well then. `
-`With this, the conditions for all of the pieces are the same. `
-`There are 18 pieces! 13 will be offered as sacrifices! `
-`Who will the five survivors be? `
-`......Or else... `
-`Will someone destroy this ceremony? `
-`Who?!! How?! `
-`Fuhahahahahahahahahahahahahahahahahaha!! `
-`This isn't a chess problem. `
-`It's a game on an equal footing. `
-`I won't be cornering you one-sidedly. `
-`You'll be able to frantically escape my advances and force a tie, an invalid match. `
-`At any rate, I doubt you can manage more than repeating that over and over. `
-`And it probably won't be that difficult for you. `
-`However, this invalid match will continue forever...until it eventually wears down your mind and kills it. `
-`That is when you'll accept your defeat and surrender to me!! `
-`There's a reason I said it was a game on an equal footing. `
-`...That's because rules for my loss have also been established. `
-`There's nothing as boring as a game you can't lose, right? `
-`As for how to defeat me... `
-`That would be...the epitaph that stands as an offering to my portrait. `
-`It's both the way to open the door to the Golden Land...and the key to destroying my ceremony. `
-`I'll try to complete the ceremony in accordance with the epitaph. `
-`You'll try to solve the riddle of the epitaph, destroy the ceremony and overthrow me...! `
-`Solve the riddle hidden in the epitaph, and expose the location of the vast sum of gold I gave Kinzo!! `
-`What result will this game show us?! `
-`I'm expecting a good fight, okay? `
-`Entertain me, Ushiromiya Battleeeeeeeeeeeeeer!! `
+`.........คงจะอย่างนั้นมั้งคะ `
+`ดิฉันคิดว่าคงเป็นอย่างนั้นแน่ๆ ค่ะ" `
+`จอร์จรู้สึกทำตัวไม่ถูกอยู่บ้างเมื่อเห็นท่าทางซึมกะทือของชาน่อน `
+`......บางที `
+`อาจมีใครไปคาดคั้นว่าพอจะนึกออกไหมว่าคนที่ชื่อ{f:5:เบียทริเช่}คนนี้คือใคร... `
+`จนไม่ใช่แค่เก็นจิ แต่พวกคนรับใช้รุ่นเยาว์อย่างชาน่อนเองก็คงโดนซักไล่ต้อนอย่างหนักไปด้วยเป็นแน่... `
+`เมื่อคิดเช่นนั้น เขาจึงพยายามให้กำลังใจเธอทุกวิถีทาง `
+`คงเหมือนกับมาเรียและเจสสิก้า ที่ชาน่อนเองก็คงไม่อาจซ่อนความหวั่นไหวจากการมาเยือนอย่างกะทันหันของผู้ที่อ้างตัวว่าเป็นแม่มดทองคำไว้ได้ `
+`เขาปักใจเชื่ออย่างนั้นอย่างแน่นอน `
+`...แต่จอร์จคงไม่มีทางล่วงรู้สิ่งที่อยู่ในใจของชาน่อนได้เลย `
+`ชาน่อนทั้งเจ็บใจ และเศร้าเหลือเกิน `
+`......ประตูดินแดนทองคำกำลังจะถูกเปิดออก `
+`......แม่มดบอกไว้เช่นนั้นจริงๆ `
+`สิ่งที่นั่นหมายถึง ก็คือจุดจบของทุกสิ่ง `
+`.........ต่อให้ได้รับแหวนหมั้นจากจอร์จมาก็ตาม `
+`............แต่ก็หมายความว่า ทั้งสองจะไม่มีวันได้ครองคู่กันอีกแล้ว `
+`ไม่สิ .........ตั้งแต่แรกแล้ว `
+`...เครื่องเรือนอย่างตน ......มีสิทธิ์ที่จะได้ครองคู่กับใครด้วยหรือ `
+`ต่อให้แม่มดไม่ได้มาเยือนเพื่อแจ้งจุดจบ ......มันก็คงเป็นโชคชะตาที่จะต้องพังทลายลงสักวันอยู่แล้วไม่ใช่หรือ `
+`เป็นความจริงอันน่าเศร้าที่ตนแสร้งทำเป็นหลับตาลงข้างหนึ่ง ...แล้วหันไปมองเพียงคืนวันอันแสนสุขกับจอร์จเท่านั้นไม่ใช่หรือ `
+`".........เป็นอะไรไปน่ะ `
+`...ดูท่าทางไม่ค่อยดีมาตั้งแต่เมื่อกี้แล้วนะ" `
+`"คุณจอร์จคะ `
+`......การหมั้นหมายเนี่ย ...หมายถึงอะไรหรือคะ" `
+`"เอ๊ะ?! `
+`อะ ......เอ่อ! `
+`หมายถึงการสัญญาว่าจะแต่งงานกันน่ะ `
+`...แต่ในแง่นั้น ผมคิดว่ามันก็มีความหมายเหมือนการแต่งงานเลยนะ `
+`......ถ้าทำได้จริงๆ ผมก็อยากจะขอเธอแต่งงานแล้วพาเข้าบ้านเสียเดี๋ยวนี้เลย `
+`......แต่ตอนนี้ ผมยังอยู่ในช่วงฝึกงาน ยังไม่มีกำลังพอที่จะสร้างปราสาทของตัวเองได้เลย `
+`เพราะฉะนั้น พอถึงวันที่เป็นผู้ใหญ่เต็มตัว ผมถึงอยากจะยืดอกพาเธอเข้าบ้านอย่างภาคภูมิใจน่ะ" `
+`"มันไม่ใช่เรื่องในอนาคตอันไกลโพ้นหรอกนะ `
+`ผมแค่อยากจะขอให้เธอรอเพียงสัก 3 ปีเท่านั้นเอง `
+`......แต่ถึงอย่างนั้น ผมก็ไม่อยากหลอกความรู้สึกของตัวเองไปตลอด 3 ปีหรอกนะ" `
+`"ผมก็เลย ......ตัดสินใจมอบแหวนหมั้นให้ไงล่ะ `
+`......นั่นอาจจะเป็นเหตุผลที่ดูน่าสมเพชในฐานะลูกผู้ชายคนหนึ่งก็ได้ `
+`การหมั้นเพราะอยากให้รอ ด้วยเหตุผลที่ยังรับผิดชอบทั้งภรรยาและงานไปพร้อมกันไม่ได้ มันอาจจะดูน่าสมเพชจริงๆ `
+`......แต่ผมไม่มีทางที่จะ—" `
+`".........ขอบคุณมากนะคะ `
+`...ฉันเข้าใจแล้วค่ะว่าสำหรับคุณจอร์จแล้ว แหวนหมั้นไม่ใช่แค่หนึ่งในของขวัญที่มอบให้คนรักทั่วไป" `
+`"ก ก็แน่นอนสิ `
+`แหวนหมั้นไม่ใช่แค่เครื่องประดับธรรมดาๆ นะ `
+`มันคือคำปฏิญาณระหว่างคู่รัก เป็นคำมั่นสัญญาอันสูงส่งที่คงอยู่ในรูปของแหวนต่างหาก" `
+`".........คิก `
+`...ถ้าอย่างนั้น หากแต่งงานกันทันที มันก็กลายเป็นของไม่จำเป็นไปเลยสิคะ?" `
+`"ถ ถึงตอนนั้นก็ไม่ใช่แหวนหมั้นแล้วล่ะ `
+`ผมจะมอบให้ในฐานะแหวนแต่งงานแทน `
+`......ไม่ว่าจะแบบไหน เรื่องที่ผมจะมอบแหวนให้เธอมันก็ไม่เปลี่ยนไปหรอกนะ" `
+`"ก็เหมือนกับป้ายตีตราจองว่า 'ผู้หญิงคนนี้เป็นของฉัน ห้ามใครมายุ่ง' สินะคะ" `
+`"อื้ม...... ม ไม่ใช่สิ คือว่า...... ไม่ได้หมายความแบบนั้น...... `
+`............แค่กๆ" `
+`จอร์จรู้ดีถึงนิสัยที่ไม่ได้ความของตัวเอง `
+`ยามที่หลงเสน่ห์ชาน่อนและสาบานว่าจะเป็นลูกผู้ชายที่พึ่งพาได้ เขาก็ได้สาบานว่าจะบอกลาตัวตนอันน่าสมเพชเช่นนั้นด้วย `
+`......ดังนั้น เขาจึงจงใจเลือกคำตอบที่กระโชกโฮกฮากไปสักนิด `
+`...ด้วยเชื่อว่า นั่นจะช่วยเพิ่มความมั่นใจและเป็นที่พึ่งพิงให้แก่ชาน่อนได้ `
+`".........ไม่สิ ...อาจจะเป็นอย่างนั้นก็ได้ `
+`.........ซาโย `
+`ผมจะแต่งงานกับเธอ `
+`...ผมจะไม่ยกเธอให้ใครหน้าไหนทั้งนั้น `
+`ผมจะทำให้เธอเป็นของผมคนเดียว `
+`...เพราะฉะนั้น ใครก็อย่ามายุ่ง `
+`......แหวนวงนี้มีความหมายแบบนั้นแหละ `
+`...ไม่ผิดแน่" `
+`"ขอบคุณมากนะคะ คุณจอร์จ `
+`.........ฉันดีใจ...จริงๆ ค่ะ" `
+`ถ้าอย่างนั้น คุณจอร์จคะ `
+`......หากแหวนหมั้นวงนี้ ......ต่อให้ถูกกำหนดโชคชะตาไว้ว่าจะไม่มีวันทำตามสัญญานั้นได้ ......คุณก็จะยังมอบให้ฉันอยู่ไหมคะ...? `
+`...ชาน่อนคิดจะเอ่ยถามเช่นนั้น ...แต่ก็กลืนคำพูดกลับลงไป `
+`เพราะว่า จอร์จได้ตอบคำถามข้อนั้นออกมาแล้ว `
+`......จอร์จได้บอกไว้แล้ว `
+`เขาบอกไว้ว่าสำหรับเขา แหวนหมั้นนั้นแทบไม่ต่างอะไรจากแหวนแต่งงานเลย `
+`ดังนั้น การรับแหวนของจอร์จไว้ จึงมีความหมายอันศักดิ์สิทธิ์ยิ่งกว่าคำมั่นสัญญาว่าจะแต่งงานกันเสียอีก `
+`"เพราะฉะนั้น `
+`......ผมขอเลิกเรียกสิ่งนี้ว่าแหวนหมั้นนะ `
+`นับจากนี้ไป นี่ไม่ใช่การหมั้นแล้ว `
+`แต่มันคือแหวนแต่งงาน" `
+`"จ จะดีหรือคะ...? `
+`การที่เรา...เอ่อ มาประกาศฝ่ายเดียวว่าได้ครองคู่กันแล้ว ทั้งที่ยังไม่ได้รับพรอันประเสริฐจากพระผู้เป็นเจ้าแบบนี้...จะดีหรือคะ......?" `
+`"อื้ม `
+`ทั้งพระผู้เป็นเจ้า ทั้งพ่อและแม่ เอาไว้ค่อยบอกทีหลังก็พอแล้วล่ะ `
+`พวกเราแค่ประกาศฝ่ายเดียวว่าเราทั้งสองได้ครองคู่กันแล้ว `
+`.........และจะไม่มีใครลบล้างสิ่งนั้นได้" `
+`".........คุณจอร์จ......" `
+`"ผมไม่ได้พูดออกไปด้วยอารมณ์ชั่ววูบหรอกนะ `
+`ผมไม่ได้มองเพียงแค่เธอในตอนนี้เท่านั้น `
+`.........ผมมองไปถึงเธอในวันพรุ่งนี้ และในวันมะรืน `
+`...ผมพูดโดยมองไปไกลถึงเธอในอนาคต ยามแก่เฒ่าเลยด้วยซ้ำ" `
+`"...เรื่องที่คุณจอร์จชอบพูดถึงอยู่เสมอสินะคะ `
+`...เรื่องที่อยากจะใช้ชีวิตวัยชราอย่างสงบสุข ท่ามกลางลูกหลานที่แข็งแรงสดใสน่ะค่ะ" `
+`"อื้ม `
+`ในตอนนั้น ข้างกายผมก็จะมีเธอที่แก่เฒ่าอยู่ด้วย `
+`สิ่งนั้นคือสิ่งที่ผมบอกล่วงหน้า ไม่สิ ผมขอทำนายไว้เลย `
+`...อื้ม `
+`เพราะวันนั้นจะต้องมาถึงอย่างแน่นอน" `
+`"...............จะมาถึง `
+`...อย่างแน่นอนหรือคะ `
+`{e:070:......ฉันเชื่อได้......จริงหรือคะ?}{e:100:"} `
+`"อื้ม `
+`แน่นอน `
+`อย่างแน่นอนที่สุด `
+`......และสิ่งที่ยืนยันเรื่องนั้นโดยไม่ต้องใช้คำพูดใดๆ ก็คือแหวนวงนี้ไงล่ะ" `
+`".............ขอดู `
+`......หน่อยได้ไหมคะ" `
+`"เอ๊ะ? `
+`อะ `
+`อ๊ะ `
+`อ๊ะ `
+`.........น น นี่ไงล่ะ...!" `
+`จอร์จนึกว่าเธอขอดูแหวน จึงรีบควักกล่องแหวนออกมาอย่างลนลาน `
+`...ทั้งที่ฝึกซ้อมมาขนาดนั้นแท้ๆ แต่กลับทำออกมาได้ไม่เท่เอาเสียเลย `
+`ทว่า ชาน่อนไม่ได้มองสิ่งนั้นอยู่เลย `
+`……สายตาตรงแน่วนั้น มีหยาดน้ำตาบางเบาและรอยยิ้มปรากฏอยู่ `
+`.........เธอจ้องมองเข้าไปในดวงตาของจอร์จ... ไม่สิ เพ่งสายตาไปยังสิ่งที่มองเห็นอยู่หลังดวงตาคู่นั้น... `
+`"......ช่วยแสดง... `
+`......ช่วยแสดงอนาคตนั้น... `
+`......ให้ฉันเห็นด้วยเถอะค่ะ" `
+`"......อ-อืม `
+`...ผมจะทำให้เห็นนะ `
+`แน่นอน `
+`...ผมสัญญา `
+`......ไม่ใช่แค่จนแก่เฒ่าหรอก `
+`...แม้กระทั่งหลังจากที่เราตายไปด้วย `
+`...ถึงเราจะกลายเป็นวิญญาณแล้ว พวกเราก็จะอยู่ด้วยกันตลอดไป" `
+`ชาน่อนปาดน้ำตา แล้วรับกล่องแหวนมาถือไว้ `
+`ข้างในนั้น มีแหวนเพชรอันคู่ควรยิ่งกับการอวยพรให้แก่คนทั้งสองบรรจุอยู่ `
+`จอร์จเอ่ยคำพูดที่ซ้อมซ้ำแล้วซ้ำเล่าในหัวออกมา `
+`"...ช-ช่วยสวมแหวนวงนั้น... เข้ากับนิ้วที่เธอชอบ... แล้วให้มันเป็นคำตอบของเธอทีนะ `
+`เอ่อ คือว่า ภายในเช้าวันพรุ่งนี้..." `
+`"...คิก" `
+`ชาน่อนยิ้ม แล้วหยิบแหวนวงนั้นขึ้นมา `
+`...แล้วสวมมันเข้ากับนิ้วนางข้างซ้าย ด้วยท่าทีที่เป็นธรรมชาติอย่างยิ่ง `
+`มันดูเป็นท่วงท่าที่... แสนจะเป็นธรรมชาติและธรรมดาดายเหลือเกิน `
+`จนจอร์จถึงกับยืนตะลึงงันไปชั่วครู่... `
+`"นี่คือ... คำตอบของฉันค่ะ `
+`...คุณจอร์จ" `
+`"ชาน่อน... `
+`ไม่สิ `
+`......ซาโย........." `
+`"......ต่อให้กลายเป็นวิญญาณ `
+`......เราก็จะอยู่... `
+`......ด้วยกันตลอดไป... `
+`นะคะ `
+`......คุณจอร์จ" `
+`ไม่มีทั้งพรจากพระผู้เป็นเจ้า ทั้งบาทหลวงมาเป็นพยาน ไม่มีอะไรเลยสักอย่าง `
+`ทว่า คนทั้งสองผู้ครองคู่กัน ได้ประกาศเอาไว้แล้ว `
+`...ดวงวิญญาณของทั้งสองได้ผูกประสานกัน ณ ที่แห่งนี้ในวันนี้แล้ว......... `
+`".........พี่.........บ้าไปแล้ว" `
+`"...งั้นเหรอ" `
+`"ทั้งที่เป็นเครื่องเรือนแท้ๆ... `
+`...ทั้งที่เป็นแค่... เครื่องเรือนแท้ๆ...!" `
+`"ฉันไม่ใช่เครื่องเรือนหรอกนะ `
+`ไม่ใช่แล้วล่ะ" `
+`"...โกหก!! `
+`ทำไมถึงหลอกตัวเองกันล่ะ! `
+`ทั้งที่ก็รู้อยู่แก่ใจ ว่าไม่มีทางเป็นมนุษย์ได้เด็ดขาด! `
+`ทั้งที่ก็รู้อยู่แก่ใจ ว่าถ้าไม่ไปยังดินแดนทองคำก็เป็นมนุษย์ไม่ได้แท้ๆ!! `
+`...ทั้งที่รู้อย่างนั้น แล้วทำไมถึงโยนคำสัญญาที่จะได้ไปยังดินแดนทองคำทิ้งไปด้วยตัวเองกันล่ะ...!!" `
+`"นั่นสินะ `
+`ถ้าฉันรับแหวนมา... สัญญากับท่าน{f:5:เบียทริเช่}ก็ถือเป็นอันยกเลิกไปสินะ `
+`...คิก ขอโทษทีนะ" `
+`"......หลังจากนี้ ทั้งผม ทั้งพี่ ทั้งท่านจอร์จ ทั้งท่านเจ้าบ้าน ทุกๆ คนก็ตกอยู่ในเงื่อนไขเดียวกันหมด `
+`ต้องมี 13 คนเป็นเครื่องสังเวย `
+`มีเพียง 5 คนเท่านั้นที่จะได้รับเชิญสู่ดินแดนทองคำ `
+`...แล้วพี่... `
+`...กลับเขี่ยที่นั่งตรงนั้นทิ้งไปด้วยตัวเองเนี่ยนะ......" `
+`"แปลกจังนะ `
+`...ดูเหมือนคนที่อาลัยอาวรณ์ จะเป็นคาน่อนคุงมากกว่านะ" `
+`"คนที่อาลัยอาวรณ์น่ะมันพี่ไม่ใช่เหรอ! `
+`หมั้นหมายกันไปแล้วไม่ใช่หรือไง?! `
+`ทั้งที่รู้ว่ามันเป็นโชคชะตาที่ไม่มีวันสมหวังแท้ๆ!!" `
+`"อืม `
+`...พี่สัญญาไปแล้วว่าจะอยู่ด้วยกันตลอดไป ชั่วนิรันดร์น่ะ `
+`...เพราะงั้นรู้ไหม? `
+`ในชั่วพริบตานั้น... นิรันดร์ของพวกเรา ได้สมบูรณ์ลงแล้วล่ะ `
+`ต่อให้พวกเราจะต้องกลายเป็นเครื่องสังเวย แต่มันก็สมบูรณ์ไปแล้ว `
+`เพราะงั้น ไม่เป็นไรหรอกนะ" `
+`".........คนที่ยังอาลัยอาวรณ์น่ะ คาน่อนคุงต่างหากล่ะ `
+`...พวกเราเป็นเครื่องเรือนไม่ใช่เหรอ? `
+`ไม่ว่าผลลัพธ์จะเป็นยังไง พวกเราก็จะได้รับการปลดปล่อยอยู่ดี `
+`...ถ้าอย่างนั้น จะได้ไปดินแดนทองคำหรือไม่ มันก็ไม่ใช่เรื่องสำคัญอะไรเลยนี่นา `
+`...แต่คาน่อนคุงกลับยึดติดกับการไปดินแดนทองคำเหลือเกิน `
+`.........อยากเป็นมนุษย์ให้ได้ ไม่ว่าจะอย่างไรก็ตามใช่ไหมล่ะ? `
+`...ทำไมเหรอ?" `
+`"ก็เพราะอยากเป็นมนุษย์น่ะสิ!! `
+`ไม่อยากเป็นเครื่องเรือนอีกแล้ว!!" `
+`"ทำไมล่ะ?" `
+`"ผมเอง... ก็อยากมีความรักบ้างเหมือนกัน...!!!" `
+`หยาดน้ำตาไหลรินออกจากตาทั้งสองข้างของคาน่อน `
+`...แล้วเขาก็กู่ร้อง `
+`"...ผมชอบ... คุณหนูมาตลอด...!! `
+`แล้วพอยิ่งเห็นภาพของคุณหนูในวันนั้น ผมก็ยิ่งชอบมากขึ้นไปอีก...! `
+`แล้วพอรู้ว่าคุณหนูเองก็ชอบผมเหมือนกัน ผมก็ดีใจมากเหลือเกิน...!! `
+`แต่ผมมันเป็นเครื่องเรือน... ไม่มีทางรับความรู้สึกของคุณหนูเอาไว้ได้หรอก!!" `
+`"...นั่นคิดไปเองต่างหากล่ะ `
+`.........พวกเราอาจจะเป็นเครื่องเรือนจริง `
+`อาจจะด้อยยิ่งกว่ามนุษย์จริง `
+`...แต่นั่นไม่ได้แปลว่าพวกเราไม่มีสิทธิ์ที่จะรักสักหน่อย" `
+`"ถ้าเป็นความรู้สึกที่ไม่อาจอยู่ร่วมกันได้ ผมคิดว่าไม่มีเลยยังจะดีกว่าเสียอีก!! `
+`ผมคิดทึกทักไปเองว่าสักวันหนึ่ง ตัวผมจะต้องสลายหายไป และนั่นคงจะทำร้ายคุณหนูแน่ๆ .........ไม่ใช่หรอก!! `
+`ผมแค่ขลาดกลัวไปเองต่างหาก!! `
+`ผมแค่กลัว... คิดเอาเองว่าถ้าเป็นความรักที่ไม่อาจเป็นนิรันดร์ได้ สู้ไม่รักเสียยังจะดีกว่าเท่านั้นเอง!!" `
+`"...ได้ยินมาว่าตลอดชีวิตของจักจั่นนั้น มันมีความรักแล้วก็ดับสูญไปในช่วงเวลาสั้นๆ ไม่ถึงไม่กี่สัปดาห์ด้วยซ้ำ `
+`.........แต่คงไม่มีจักจั่นตัวไหนที่ไม่ยอมมีความรัก เพียงเพราะมันเป็นรักที่จะจบลงในไม่กี่สัปดาห์หรอกนะ" `
+`"ฮู~~~~~~!! `
+`ฮึก ฮู~~~~~~~~!!" `
+`ดูเหมือนคาน่อนจะยังคงพร่ำเพ้อถึงความอาลัยอาวรณ์อยู่ ทว่าบัดนี้มันกลับปนเปไปกับเสียงสะอื้นไห้จนหมดสิ้นแล้ว... `
+`"...ผมเกลียดแม่มดคนนั้นนัก...!! `
+`...ทำไมถึงต้องมาปลูกฝังความรู้สึกแบบนี้ให้ผมด้วย...! `
+`ถ้ายัยนั่น... ถ้ายัยนั่นไม่เล่นพิเรนทร์บ้าๆ แบบนั้นล่ะก็ ผมก็คงไม่ต้องมารู้สึกอะไรกับคุณหนูแท้ๆ...!!!" `
+`".........ท่าน{f:5:เบียทริเช่}ใจร้ายจังเลยนะ `
+`...เพื่อที่จะทำให้คาน่อนคุงต้องมาร้องไห้ด้วยความเจ็บใจแบบนี้ ถึงได้กลั่นแกล้งโชคชะตาเข้า `
+`......แต่แผนการของแม่มดน่ะ ดูเหมือนจะผิดคาดไปหน่อยแล้วล่ะ `
+`...ก็เพราะว่า—" `
+`การได้รู้จักความรักมิใช่ความอาลัยอาวรณ์ต่อชีวิต `
+`ทว่าสิ่งนั้นคือจุดหมายปลายทางที่พวกเราควรไปให้ถึงในการเดินทางของชีวิตต่างหากเล่า... `
+`เรื่องมันก็เป็นเช่นนี้แล คาน่อน `
+`คำสัญญาที่อุตส่าห์ได้มา บัดนี้ก็มลายสิ้นเป็นฟองคลื่นแล้วสินะ `
+`คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ! `
+`เอาละ `
+`ด้วยเหตุนี้ เงื่อนไขของหมากทุกตัวจึงเท่าเทียมกันแล้ว `
+`หมากมีอยู่ 18 ตัว! 13 คนจะต้องถูกสังเวยเป็นเครื่องบูชายัญ! `
+`ผู้รอดชีวิตทั้ง 5 คนจะเป็นผู้ใดกันเล่า? `
+`............หรือว่า `
+`จะมีใครหน้าไหนทำลายพิธีกรรมนี้ให้ดูได้งั้นหรือ? `
+`ใครกันเล่า!! แล้วจะทำอย่างไร?! `
+`ฟุฮะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!! `
+`นี่ไม่ใช่โจทย์ปัญหาหมากรุก `
+`แต่เป็นเกมที่เท่าเทียมกัน `
+`ใช่ว่าข้าจะเป็นฝ่ายไล่ต้อนอยู่ฝ่ายเดียว `
+`เจ้าสามารถดิ้นรนหนีการรุกจนของข้าอย่างสุดกำลัง เพื่อพาเข้าสู่ผลเสมอและทำให้เกมไม่มีผลได้ `
+`ก็นะ อย่างดีที่สุดเจ้าก็ทำได้แค่ทำซ้ำเช่นนั้นไปเรื่อยๆ จนสุดความสามารถเท่านั้นแหละ `
+`และนั่นคงไม่ใช่เรื่องยากเย็นอะไรสำหรับเจ้าเท่าใดนัก `
+`ทว่า ในเกมอันไร้ผลที่ดำเนินไปชั่วกัปชั่วกัลป์ จิตใจของเจ้าก็จะค่อยๆ สึกกร่อน และดับสูญไปในที่สุด `
+`เมื่อถึงยามนั้น เจ้าก็ต้องยอมรับความพ่ายแพ้แล้วสยบต่อข้าแต่โดยดี!! `
+`เหตุผลที่ข้ากล่าวว่าเป็นเกมที่เท่าเทียมกัน `
+`...นั่นก็เพราะข้าเองก็กำหนดเงื่อนไขความพ่ายแพ้เอาไว้เช่นกัน `
+`ไม่มีสิ่งใดจะน่าเบื่อไปกว่าเกมที่ไม่มีวันแพ้อีกแล้วไม่ใช่รึ? `
+`วิธีที่จะเอาชนะข้าได้ `
+`นั่นก็คือจารึกที่ถวายแด่ภาพเหมือนของข้าอย่างไรเล่า `
+`สิ่งนั้นคือหนทางเปิดประตูสู่ดินแดนทองคำ ทั้งยังเป็นกุญแจสำหรับทำลายพิธีกรรมไปพร้อมกัน `
+`ข้าจะทำพิธีกรรมให้สำเร็จสมบูรณ์ตามจารึก `
+`ส่วนเจ้าก็จงไขปริศนาแห่งจารึก ทำลายพิธีกรรม แล้วโค่นล้มข้าเสียสิ...! `
+`จงไขปริศนาที่ซ่อนอยู่ในจารึก แล้วเปิดเผยที่ซ่อนของทองคำมหาศาลที่ข้ามอบให้คินโซออกมาให้ดูจงได้!! `
+`เกมในครานี้จะแสดงตอนจบแบบใดให้เราเห็นกันนะ?! `
+`ข้าจะรอดูการต่อสู้ที่ดีแล้วกันนะ? `
+`ทำให้ข้าสนุกทีเถิด อุชิโรมิยะ แบทเลอร์~~~~~!! `
 `".................." `
-`".........I have no objections. `
-`...Natsuhi and I acknowledge it." `
-`"......Ggh... `
-`...I can't believe it, ...and I don't want to, `
-`...but this is...the truth, isn't it..." `
-`"...Natsuhi, `
-`choose your words more carefully. `
-`......She's this family's most honored guest." `
-`"......I-I also acknowledge it. `
-`...Can't argue back." `
-`"Yes. `
-`...I acknowledge it. `
-`......I have absolutely no complaints. `
-`I can't believe you actually... `
-`......You have my honest respect." `
-`"Me too... `
-`......Incredible. `
-`I genuinely respect you. `
-`...So I have to acknowledge it." `
-`"I acknowledge it too... `
-`......I still can't believe it. `
-`...Still, ......what can I do? `
-`{i:You've proven devils}! `
-`It's your victory...!" `
-`"*cackle*cackle*cackle*...! `
-`The Devil's Proof was a convenient excuse you liked using to handle unprovable matters, ...but now it's become your mortal enemy, has it not?" `
-`"...Don't torture me, mighty witch. `
-`......I've already acknowledged you. `
-`I resign." `
+`".........ฉันไม่มีข้อโต้แย้ง `
+`...ฉันกับนัตสึฮิขอยอมรับ" `
+`"......อึก... `
+`...ไม่อยากจะเชื่อ ...และก็ไม่อยากเชื่อด้วยค่ะ... `
+`...แต่นี่มัน...คือความจริงสินะคะ..." `
+`"...นัตสึฮิ `
+`เลือกคำพูดหน่อย `
+`.........เธอเป็นแขกผู้ทรงเกียรติสูงสุดของบ้านเรานะ" `
+`"......พ-พวกเราเองก็ยอมรับ `
+`...เถียงไม่ออกเลยจริงๆ" `
+`"ใช่ `
+`...ฉันยอมรับย่ะ `
+`.........ไม่มีข้อกังขาแม้แต่น้อย `
+`ไม่นึกเลยว่าจะจริงๆ...... `
+`.........ฉันรู้สึกนับถือเธอจากใจจริงเลยละ" `
+`"ฉันเองก็ด้วย... `
+`............สุดยอดไปเลย `
+`นับถือจากใจจริงเลยละ `
+`......เพราะงั้นถึงต้องยอมรับไงล่ะ" `
+`"ฉันก็ยอมรับเหมือนกัน... `
+`.........จนถึงตอนนี้ก็ยังไม่อยากจะเชื่อ `
+`...แต่ว่านะ .........จะให้ทำยังไงได้ `
+`{i:ดันพิสูจน์ปีศาจได้ซะแล้วนี่}! `
+`เธอเป็นฝ่ายชนะแล้วล่ะ...!" `
+`"คุ-คุ-คุ-คุ-คุ...! `
+`การพิสูจน์ของปีศาจเป็นข้ออ้างแสนสะดวกที่เจ้าชอบนำมาใช้กับเรื่องที่พิสูจน์ไม่ได้ แต่ดูท่า......ตอนนี้มันจะย้อนกลับมาเล่นงานตัวเองเสียแล้วสิ?" `
+`"...อย่าแกล้งกันนักสิ ท่านแม่มด `
+`.........ฉันก็ยอมรับเธอไปแล้วนี่ไง `
+`ยอมแพ้แล้วล่ะ" `
 `".................." `
-`"...Kyrie, `
-`do you still have objections...? `
-`I must have everyone in agreement. `
-`If you alone will not acknowledge my existence..." `
-`As the witch laughed boldly, the siblings started getting frantic. `
-`...They were afraid of displeasing the witch. `
-`Kyrie lightly closed her eyes, ...and after keeping silent for a while, opened her mouth. `
-`"...My apologies. `
-`...I resign." `
-`Only Kyrie had faced the witch with stern eyes until the end. `
-`...However, this had only resulted in her refusing to accept the truth for a short time. `
-`The truth...the being...that was before her eyes...couldn't be denied. `
-`{i:Devils had already been proven}...! `
-`"......I also...acknowledge it. `
-`...You are {f:5:Beatrice}. `
-`The Ushiromiya family alchemist. `
-`...And a user of great magic. `
-`......I must acknowledge the fact that you are a witch...!" `
+`".........คิริเอะ `
+`เจ้ายังจะมีข้อโต้แย้งอีกหรือไม่...? `
+`ข้าพึงใจเฉพาะมติที่เป็นเอกฉันท์เท่านั้น `
+`หากมีเจ้าเพียงคนเดียวที่ไม่ยอมรับการมีอยู่ของข้า..." `
+`เมื่อแม่มดยิ้มเยาะอย่างไม่เกรงกลัว เหล่าพี่น้องก็เริ่มกระวนกระวาย `
+`...พวกเขาต่างหวาดกลัวที่จะทำให้แม่มดไม่พอใจ `
+`คิริเอะค่อยๆ หลับตาลง ...และหลังจากนิ่งเงียบอยู่ครู่หนึ่ง จึงเปิดปากพูด `
+`"...ขอโทษด้วยนะ `
+`......ฉันยอมแพ้แล้วล่ะ" `
+`มีเพียงคิริเอะเท่านั้นที่จับจ้องแม่มดด้วยสายตาเฉียบกร้าวมาจนถึงที่สุด `
+`...ทว่า นั่นก็เป็นเพียงการปฏิเสธที่จะยอมรับความจริงได้เพียงชั่วครู่ชั่วยามเท่านั้น `
+`ความจริงตรงหน้า ตัวตนตรงหน้า ไม่อาจมีสิ่งใดปฏิเสธได้เลย `
+`{i:ปีศาจถูกพิสูจน์ได้เรียบร้อยแล้ว}...! `
+`"......ฉันเอง...ก็ขอยอมรับ `
+`...เธอคือ{f:5:เบียทริเช่} `
+`นักเล่นแร่แปรธาตุที่ปรึกษาแห่งตระกูลอุชิโรมิยะ `
+`...และเป็นผู้ใช้เวทมนตร์อันยิ่งใหญ่ `
+`............คงต้องยอมรับความจริงแล้วว่าเธอคือแม่มด...!" `

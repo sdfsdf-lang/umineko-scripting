@@ -1,396 +1,396 @@
 `"................................." `
-`Rosa awoke from her doze. `
-`...It must have been a very deep sleep. `
-`Her mind was hazy, and she wasn't thinking clearly. `
-`Where is this...? `
-`It felt like some mansion, but it didn't seem to be the Ushiromiya mansion. `
-`She could see a room that looked like a parlor. `
-`...And there was some tea that had been prepared. `
-`It had probably been made for her. `
-`Around the room, some glitter that looked like gold leaf drifted about, making the scene look quite fantastical. `
-`...When she eventually realized that they were gold butterflies, it further strengthened that impression. `
-`There was someone across from her. `
-`...A woman. `
-`...A lady. `
-`......It was the portrait's... `
-`witch. `
-`She seemed to be having a one-sided conversation. `
-`She was probably talking to Rosa, `
-`but Rosa, whose mind was clouded up by a deep fog, didn't have a clue what was being said... `
-`"...Choose whatever you please. `
-`If there is anything you want, I'll give it all to you. `
-`You can think of it as a reward for your good luck, or else as proper compensation for how you've answered to my demands." `
-`"It may have been a truly trivial matter from your perspective. `
-`However, the deal was important enough to me to be deserving of this reward." `
-`......What is she...talking about? `
-`...I don't know, `
-`...I don't know. `
-`"It's just that...I am very much a witch. `
-`Perhaps you'd best ask for something only a witch can give you." `
-`"What a rare chance this is. `
-`To actually receive the favor of {f:5:Beatrice} the Golden, me. `
-`*cackle*cackle*!" `
-`".........Nng......" `
-`Finally, Rosa started to feel the blood flowing through her body. `
-`...Her movements were still sluggish, and she couldn't even voice the words she was thinking. `
-`"I am commonly called the Golden Witch. `
-`Bestowing a mountain of gold, like the one I gave Kinzo, is trivial to me. `
-`...After all, you can measure all the pleasures of the human world with money. `
-`Therefore, gold is no more or less than the manifestation of the human world's pleasures." `
-`"Can you imagine it? `
-`A mountain of gold that you couldn't use up as long as you lived." `
-`As the witch blew on her pipe, multi-colored smoke enshrouded their surroundings. `
-`As she did this, the inside of the parlor...was suddenly filled with stacks of gold ingots. `
-`It looked like a shining gold-colored wall. `
-`...If each ingot was worth several ten million yen, `
-`how much would all of this be worth? `
-`It seemed sinful to even think of such a number. `
-`"...However, the human world is difficult. `
-`I know there are some things that cannot be settled, no matter how high into the sky you pile up gold. `
-`I know there are cracks that cannot be filled. `
-`I won't make light of that, which is why this is a gift that only a witch such as I can give." `
-`"...Why don't I fill those cracks in for you? `
-`Yes, how about this. `
-`It's something only I can give. `
-`You should be very happy." `
-`"...No need to thank me out loud. `
-`I can tell right away. It's written on your face and in the corners of your heart, *cackle*cackle*!" `
-`Rosa felt a touch of discomfort at this witch, `
-`who kept on talking even though Rosa hadn't uttered a single word, `
-`but since she still couldn't manage to speak...and was so helpless that it was difficult to even move a finger, `
-`she couldn't do anything but listen. `
-`"How far must the deep wounds in your heart recede before they can be healed? `
-`......This is... `
-`......deep... `
-`quite deep indeed. `
-`...Sometimes, wounds close up while a fragment of foreign matter remains inside. `
-`...Even when such wounds appear to have healed, they continue to throb for all eternity. `
-`Sometimes, you have to open the wound once more in order to heal it completely." `
-`As the witch spoke, she stared deep into Rosa's eyes. `
-`...What in the world...was she peering at? `
-`Rosa felt uncomfortable, but she couldn't look away. `
-`"......So, your pain was already fated by the time of your birth. `
-`...How heart-breaking. `
-`...You don't have to say it. `
-`I understand. `
-`...I understand..." `
-`Rosa was gradually being sucked into the witch's eyes. `
-`Then, the world grew dark, spinning round and round as she was sucked in... `
-`Rosa, Rosa. `
-`Why are you such an idiot? `
-`Oh, that's Krauss nii-san's voice. `
-`Krauss nii-san is a real adult, so he's very smart. `
-`So he hated the stupid kid, Rosa. `
-`He was a very scary person. I was often hit, and my toys were taken from me and broken. `
-`I was apparently being punished for something bad I'd done, but I never really understood what it was, or why I was being punished. `
-`I was always punished suddenly and then later told what the punishment was for, in a forced manner, `
-`but it was always something I didn't remember doing. `
-`...So I really hated Krauss nii-san. `
-`Rosa, Rosa. `
-`Why are you such an idiot? `
-`Oh, that's Eva nee-san's voice. `
-`Eva nee-san is a real adult, so she's very smart. `
-`So she hated the stupid kid, Rosa. `
-`She was always a very sly person, and she often lied to me, tricked me, bullied me all the time. `
-`Apparently I was stupid, and she said it was only natural for stupid people to be swindled by those smarter than them. `
-`So I wanted to become a wise person like Eva nee-san, and listened to what she said, but when I obeyed her, for some reason, someone always got really mad at me. `
-`...So I really hated Eva nee-san. `
-`Rosa, Rosa. `
-`Why are you such an idiot? `
-`Oh, that's Rudolf nii-san's voice. `
-`Rudolf nii-san really knows how to get things done. `
-`So he hated the stupid kid, Rosa. `
-`When Krauss nii-san was around, he would be friendly with Krauss nii-san. `
-`When Eva nee-san was around, he would be friendly with Eva nee-san. `
-`...And when Krauss nii-san wasn't around, he would be violent like Krauss nii-san, `
-`and when Eva nee-san wasn't around, he would play dirty like Eva nee-san. `
-`And even though he was also bullied most of the time, `
-`when Krauss nii-san and Eva nee-san weren't around, he gave me two people's worth of bullying. `
-`...So I really hated Rudolf nii-san. `
-`...Oh, but these were my memories from when I was a kid. `
-`It's common for unfair things to happen between kids. `
-`And you mustn't hold onto grudges for such things forever. `
-`With time, those memories get buried away, and forgetting them bit by bit is supposed to be part of growing up and becoming an adult. `
-`So becoming an adult is the same as separating yourself from all those memories. `
-`And because of that. `
-`No matter how much time passed, Rosa couldn't become an adult. `
-`...Even though she had been blessed with a daughter called Maria and was called a mother, `
-`...she didn't at all feel like she had become an adult. `
-`The witch pitied her for that. `
-`And she smiled, saying that she could heal that pain herself. `
-`"...How can I heal you? `
-`It's possible, but not easy. `
-`...I might rewind time, and giving you a world where you have no older siblings." `
-`"But that way, your "memories of being hurt by your older siblings" wouldn't remain, `
-`and in that sense, while you might call it a gift, you wouldn't be able to accept it." `
-`"A person is only satisfied when their starvation is healed. `
-`But if you make it so they never starved in the first place, none of them will thank you. `
-`Just like how there are no young people who give thanks for their daily gluttony. `
-`...Understand?" `
-`I think she's telling me something really complicated. `
-`...In short, even if she makes it so I never had older siblings, that wouldn't remove my pain... `
-`Maybe that's what she's saying. `
-`Strictly speaking, that's not quite right. `
-`Healing isn't the same thing as removing pain. `
-`It's the pleasure we earn as compensation for withstanding pain. `
-`Therefore, removing the pain isn't healing. `
-`To know the joy of healing, you have to know the pain. `
-`"Which means...you must know joy, in order to compensate you for your pain. `
-`You should be proud of your past sufferings. `
-`After all, they are what make it possible for you to know pleasure that those without pain will never experience. `
-`...Those who experience this pleasure...cannot help but pass on the same joy to others... `
-`*cackle*cackle*..." `
-`When the witch snapped her fingers, even though the room was still filled with a mountain of gold and had already lost all semblance of reality, `
-`a fabulous tablecloth appeared on top of the table... `
-`and a wonderful meal was laid out, almost as though it was the opening of a banquet in a castle from some fairy tale. `
-`For an instant, Rosa truly did feel a pleasurable surprise at how fabulous it was, `
-`...but at the same time, she felt a bit of anticlimax. `
-`After all, she didn't think being bullied by her siblings `
-`could be wiped away by just one meal, no matter how delicious. `
-`"Food is the source of many human pleasures. `
-`You simply must eat like a pig as long as you live." `
-`"If one meal isn't enough, then have as many as you want. `
-`Until the pain of your heart is healed, why not continue this gourmet banquet? `
-`...Begin it, furniture." `
-`As the witch clapped twice, `
-`there were suddenly two goat head servants there, and they began to prepare the meal. `
-`From the beautiful dishes adorning the table, they efficiently took some food and began to pile it up on Rosa's plate. `
-`It really did look delicious, but Rosa's body still felt as heavy as lead, `
-`and there was no way she'd be able to eat. `
-`Maybe they also understood that. `
-`The goat head servants tied a napkin around Rosa's collar... `
-`and gallantly brought a glass of before-dinner alcohol to her mouth, tilting it for her. `
-`She remembered an old servant who had once carried rice porridge to her mouth when she was laid up with a high fever. `
-`She couldn't drink it well, and it dripped down from her mouth, but she felt the fragrant sweetness spread throughout her mouth. `
-`"It's a sweet aperitif of noble rot German-made wine. `
-`A wine cocktail of white wine mixed with a crimson golden drop." `
-`"If I had to give it a name, I'd call it a Bloody Krauss. `
-`Soaked with just a golden drop of your brother's blood that was squeezed out of a compressor." `
-`"Bghk......?! *cough*, *cough*......!!" `
-`Rosa coughed violently. `
-`And the bright red that stained her face made it look as though she had coughed up blood. `
-`"You know a lot about black tea, so you should know what it means, right? `
-`"Golden drop" refers to the last drop in a drink. `
-`It is called the most precious drop in black tea." `
-`"......So a golden drop of blood is the same. `
-`The last and most precious drop of blood squeezed out of a human. `
-`We squeeze it using that." `
-`As the witch snapped her fingers, a bright red veil that had been set up before something large was removed. `
-`...The solemn and massive machine there was just like... `
-`a coffin for a large-sized person, with many large bulb-like things stuck to it, `
-`and it looked like a sinister torture device. `
-`By its unnerving shape, `
-`she could tell that with a human's strength, it could be used to tighten and compress something. `
-`...And it seemed that there were still some squeezed dregs remaining, `
-`...because of the bright red remains that stained it. `
-`"But you can't take more than one golden drop at once. `
-`No matter what kind of human you take it from, you can't get more than one drop. `
-`But I am a witch. `
-`Reviving a person is easy for me." `
-`When the witch snapped her fingers, the human compressor suddenly began to shake. `
-`...No, she could also hear a groan. `
-`...It looked almost as though...someone sleeping in that man-sized coffin... `
-`had woken up, and was now struggling to get out. `
-`But that was wrong. `
-`What was inside definitely had been {i:squeezed dregs}. `
-`Using her magic, the witch had once again revived the squeezed dregs to how they'd been before they were squeezed. `
-`Three goat head servants with muscular physiques approached the compressor...and forcefully started tightening the large bulb. `
-`...As they did, an unearthly moan came from inside the coffin. `
-`...Rosa thought she knew the owner of that voice. `
-`"It is fitting for cooking to be done in the kitchen. `
-`Enough, stand back." `
-`"...Do you understand how precious a golden drop is? `
-`To have it stained this crimson requires that {i:several dozen people's worth} be squeezed." `
-`The witch definitely said that only one golden drop could be taken from a single human. `
-`And yet, she had dozens of people's worth of golden drops from a single human. `
-`...Only a witch could do this. `
-`The Golden Witch {f:5:Beatrice} could kill a single human "endlessly". `
-`...In other words, before {f:5:Beatrice}, even death did not mean freedom. `
-`"Do you need me to put it a different way? `
-`Have you forgotten the day this man hit you, when you swallowed the blood that ran into your mouth?" `
-`"That's right, remember that taste. `
-`Remember the taste of the tears that you spilled until you were dry. `
-`I believe this aperitif will be sufficient to heal that regrettable memory. `
-`*cackle*cackle*!!" `
-`Once again, the goat head servants tilted a deep red glass against her mouth. `
-`...Rosa tried resisting by closing her lips, `
-`but the deep red liquid was relentlessly poured into her mouth, which hung open with shock, `
-`and the inside of her mouth was filled with a ghastly sweetness... `
-`It definitely was a fragrant sweetness. `
-`The living blood of her brother, who had given her such hateful thoughts and made her soak her pillow so many times, `
-`had been collected from his death, repeated dozens of times. How could the crimson-stained wine not be sweet? `
-`But Rosa tried to spit it out. `
-`Because of that, the deep red wine that spilled out of Rosa's mouth looked just like a bloodstain. `
-`...Now that she knew that this ghastly substance wasn't a simple aperitif, `
-`Rosa couldn't help but feel uncomfortable about what would happen if this banquet continued. `
-`"That is a double-tongued salad made from vegetables in season. `
-`...On your 9th birthday, you made a wish that you'd someday get to chew this to bits, this salad made from Eva's tongue." `
-`"............!!!" `
-`When Rosa heard the true nature of the pink-colored meat piled up in the salad, `
-`she had a sudden impulse to vomit her guts out. `
-`...Furthermore, the goat servants stuck a fork in it...and carried it to Rosa's mouth. `
-`"How does your double-tongued sister taste? `
-`It must be quite soft and enchanting, right? `
-`*cackle*cackle*!" `
-`It probably would be quite sweet, soft and enchanting in her mouth. `
-`After all, Eva's lies were always sweet, and young Rosa had always listened to them. `
-`...And, you might say the stimulating pepper seasoning expressed the truth behind those lies well. `
-`"......mnnnnnnnnnnn!! `
-`Nggggnnnnnnnnnnnnnn!!" `
-`As the tongue salad that kept being pushed into Rosa's mouth was covered with saliva, she spat it out. `
-`But the goat head servants carefully returned it to the plate and carried it to Rosa's mouth over and over again. `
-`"It goes without saying, but I made this salad liberally using five of Eva's tongues. `
-`You can't get more than one tongue out of a person. `
-`But I can get them over and over. `
-`*cackle*cackle*!!" `
-`"......Nnnnnnnnnnnnnnn!! `
-`Nnnnnnnnnnnnnnnnnnnnn!!" `
-`As Rosa's tears dripped down, she resisted frantically. `
-`However, the only way she could resist was by refusing to swallow. `
-`Even if she didn't swallow it, `
-`the taste of the french dressing increasingly permeated Rosa's mouth... `
-`"Does it not please you...? `
-`There's lots more. `
-`Sea bass pie wrapped in the skin of Rudolf's face. `
-`Soup with boiled brains, liver pate. `
-`And look forward to dessert, *cackle*cackle*!! `
-`It's not just your siblings, see? `
-`I have lavishly assembled all of those whom you have trusted and yet by whom you were betrayed. `
-`Why don't we continue this banquet for all eternity, until your heart is satisfied? `
-`For all eternity. `
-`...You're happy, right, Ushiromiya Rosaaaa? `
-`Don't pretend you hate it, I know that you're actually happy, 'kay? `
-`If you want to laugh, then do so, `
-`and if you won't feel better until you've heard a raw performance of your annoying older siblings' screams, I'll let you hear them as much as you like. `
-`Fear not, your reluctance doesn't trouble me. `
-`That's just your personality, right? `
-`On the inside, you're actually so happy that your skin is crawling all over. `
-`And yet, on the outside, you're merely pretending that all this causes you pain, yes? `
-`It's all right. Here, there is no need to worry about honor or your public image or anything, `
-`so laugh as much as you want and chew it to bits. `
-`Isn't this the beeest banquet, Ushiromiya Rosaaaaaaaaaaaaaaaaaaaaaaaaaaa???" `
-`".........st... `
-`...please, `
-`...stop... `
-`...*cough*, *hack*!! `
-`Uugggghh..." `
-`"Oh, I'm sorry, I wanted to leave dessert as a surprise, but let me reveal it now anyways. `
-`Maybe that will be enough incentive for you to eat up the full course." `
-`"Your dessert is that beloved daughter that you had to keep pretending to love, `
-`oven-baked Maria with apples. `
-`Doesn't that sound yummy?" `
-`"Once you eat this, you will be released from everything. `
-`Freedom, you see, freedom! `
-`Finally, Rosa will gain freedom as an individual person, aren't you happyyyyyyyyyyyyyyyyy? `
-`You should be happy, drool is hanging from your mouth, just try looking in a mirroooooooooooooooooor, hyahahaaahaahaahaha!!" `
-`Suddenly, a muscular goat cook was holding Maria under his arm. `
-`And Maria gazed at Rosa with a face that was only slightly sad. `
-`"......Mama... `
-`...Was I...a burden...?" `
-`"...Nnnnnnn! `
-`You aren't a burden!! `
-`Nnnnnnnnnnnnnnnnnn!!" `
-`As Rosa spat out the food that was continually being carried to her mouth, `
-`as she was covered with filth and saliva and blood, she resisted filthily and screamed. `
-`"...If you... `
-`think I'm a burden, `
-`...I don't mind if you eat me." `
-`"......After all, I'm always doing horrible things to you. `
-`Even when you bring a man over, I can't stay quiet. `
-`When you spend the night out with a man, I get lonely and unruly and make a mess of my room. `
-`When I go to search by myself, I get lost, the police pick me up, and you're shamed. `
-`When you don't come home for several days and I cry and have to be consoled by the neighbors, you're shamed." `
-`"Because I'm like this, I'm a burden to Mama. `
-`Sorry for being born. `
-`So, I'll become delicious oven-baked apples for Mama's sake." `
-`"And then, maybe Mama will be happy I exist for the first time. `
-`Maybe she'll eat me and think I'm delicious. `
-`Isn't it delicioooooooooooooooous? `
-`Be choked up with tears of gratitude, your daughter is saying this much for you, riiiiiiiiiiiight? `
-`Oven-baked apples and your beloved daughter make for the best dessert! `
-`You've managed to raise such delicious ingredients, `
-`aren't you the best mother, Ushiromiya Rosaaaaaaaaaaaaaaaaaa???" `
-`"......Mama, thanks for everything. `
-`Bye bye." `
-`"Wait!! `
-`Wait, Maria, that's wrong!! `
-`Stop it already, stop it already, `
-`nooooooooooooooooooooooo!! `
-`I didn't want something like this! `
-`Please stop, please forgive me!! `
-`No, `
-`stop it already, `
-`don't put it...in my mouth... `
-`uuuuulg, `
-`geeeeeeeeeeee!!" `
-`"Have you been satisfied with my hospitality...? `
-`Then I'll have you accept it. `
-`That I am a witch. `
-`Proclaim it. `
-`"Ushiromiya Rosa accepts that {f:5:Beatrice} is a witch"!!" `
-`"......I accept it!! `
-`U-Ushiromiya Rosa...... `
-`accepts that...... `
-`{f:5:Beatrice} is a witch!! `
-`So give Maria back!! `
-`Release meeeeeeeeeeeeee!!" `
-`"*cackle*cackle*, hahahahahahahahahahahahaha!! `
-`I finally made you acknowledge it!! `
-`That crafty Battler has already surrendered, and I made Rosa, the fool who denied me even after being invited to the Golden Land, accept it!! `
-`Perfect!! `
-`<It's perfect!!>" `
-`"I've accomplished my perfect victory!! `
-`Hehahahahahahahahakya-HAH-HAH-HAH-HAH-HAH-HA!! `
-`Come, bring Maria, prepare a delicious oven roast for Rosa!!" `
-`"Nooooooooooooooooooooooo, Mariaaaaa{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}aaaaaa!!" `
-`"Looks delicious. `
-`Slice up your cow tits and make me a sandwich." `
-`"Wha, ...th-that voice!! `
-`Ooof?!" `
-`An arm grabbed the back of the witch's head and smashed her face into the table. `
-`As it did, the witch broke to pieces, turned into a cloud of gold butterflies, and reformed into her body a short distance away. `
-`"...B-Battler?!?! `
-`...Y-You bastard, `
-`...I thought you'd surrendered so far that even your soul was furniture!!" `
-`"Me too, `
-`...but while I was listening to that gross recipe, I started to get a little hungry." `
-`"Now I feel like eating a whole roast witch!!" `
-`"And Maria. `
-`It's ten years too early for you to talk about having someone eat you up. `
-`But in ten years, you'd better say that to me. Promise." `
-`"...Uu-. `
-`Promise." `
-`"B-Battler-kun...!" `
-`"Sorry to keep you waiting, Aunt Rosa. `
-`I'd forgotten. `
-`This is a one-on-one fight between me and this woman. `
-`It's totally wrong for me to give in. `
-`...Thanks to you hanging in there, I've gotten my will to fight back!!" `
-`...Th-This person, he gave up down to the depths of his soul and surrendered to me, didn't he...? `
-`...I see, he doesn't know when to give up, just what I'd expect from Ushiromiya Kinzo's grandchild...! `
-`So the chick of a phoenix is a phoenix after all...! `
-`"Heh, hehahahahahahahahaha, how dashing, how amusing! `
-`I wouldn't have it any other way!! `
-`I wouldn't have you any other way, Battler!! `
-`Try to deny me, I'll completely and thoroughly smash you to bits! `
-`Let me make you surrender over and over again. I'll teach you, one who has licked my shoes, the taste of defeat over and over again!!" `
-`"No problem, I'll teach you that I, Ushiromiya Battler, am a man who can stand back up even after crawling through the mud!! `
-`I've never been invincible in a fight. `
-`I've lost loads of times. `
-`But I'll definitely crawl through the mud and stand up again. `
-`And then I'll finish this!! `
-`In a man's fight, you don't lose until you accept defeat, no matter how much you get beat up!!" `
-`"Don't think I'm out just because you took a shot at me. `
-`I'll give you a good show, {f:5:Beatriiiiiiiiiiiiiiiiiiiiiiiice}!!" `
-`"I'll accept your challenge, Ushiromiya Battler!! `
-`Furniture, begin preparations for the next game!!" `
-`"While we're waiting, why don't you tell me all about it? `
-`There were a lot of closed rooms in this game. `
-`Using red, I've smashed to bits most of the methods by which you tried to talk yourself out of them. `
-`What other evasive quibbles will you show me now?!! `
-`The lock to the chapel, the lock to Jessica's room, the lock to the servant room, the lock to Natsuhi's room, the lock to the parlor!! `
-`Use your bizarre specialty, `
-`those delusions, rantings, daydreams, and bluffs, `
-`all slanted with ridiculous, incredible turns of events, and show how you can thoroughly deny meeeeeeeeeeeeeeeeeeeeee!!" `
-`"Aaah, it's useless, `
-`it's all useleeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeess!!!" `
+`โรซ่าลืมตาตื่นจากภวังค์หลับใหล `
+`...คงเป็นการหลับที่ลึกมากทีเดียวสินะ `
+`สมองยังเลื่อนลอย ความคิดก็ไม่กระจ่างชัด `
+`ที่นี่ที่ไหนกันนะ... `
+`รู้สึกเหมือนเป็นคฤหาสน์ที่ไหนสักแห่ง แต่อย่างน้อยก็ดูไม่น่าจะใช่คฤหาสน์ของตระกูลอุชิโรมิยะ `
+`ที่นั่นดูเหมือนจะเป็นห้องรับแขก `
+`...และที่ตรงนั้นมีน้ำชาเตรียมไว้ `
+`คงเตรียมไว้สำหรับตนเองอย่างไม่ต้องสงสัย `
+`ประกายระยิบระยับคล้ายแผ่นทองคำเปลวโปรยปรายอยู่ภายในห้อง ช่างชวนให้เคลิบเคลิ้มราวกับภาพฝัน `
+`...เมื่อรู้ในที่สุดว่าสิ่งนั้นคือเหล่าผีเสื้อทองคำ ก็ยิ่งขับเน้นความรู้สึกนั้นให้เด่นชัดขึ้นไปอีก `
+`ตรงข้ามกับตน มีใครบางคนอยู่ `
+`...ผู้หญิง `
+`...สตรี `
+`............ในภาพเหมือนนั้น `
+`...แม่มด `
+`ดูเหมือนหล่อนกำลังพูดพร่ำอะไรบางอย่างอยู่ฝ่ายเดียว `
+`คงกำลังพูดกับโรซ่าอยู่กระมัง `
+`แต่ด้วยสติที่ถูกหมอกหนาทึบบดบัง จึงไม่เข้าใจเลยสักนิดว่ากำลังพูดอะไรอยู่... `
+`"...อะไรก็ได้ทั้งนั้น `
+`หากมีสิ่งใดที่เจ้าปรารถนา ข้าจะมอบให้ทั้งหมด `
+`จะคิดว่าเป็นรางวัลแก่โชคอันล้นเหลือของเจ้า หรือจะคิดว่าเป็นค่าตอบแทนอันสมควรต่อข้อเรียกร้องของข้าก็ย่อมได้" `
+`"สำหรับเจ้าแล้วมันอาจไม่ใช่เรื่องใหญ่อะไรเลย `
+`แต่สำหรับข้า มันคือข้อตกลงที่มีความหมายถึงเพียงนั้นเชียวล่ะ" `
+`......กำลังพูดเรื่องอะไรกันอยู่ `
+`...ไม่เข้าใจเลย `
+`...ไม่เข้าใจสักนิด `
+`"เพียงแต่ว่า...ในเมื่ออุตส่าห์มีข้าเป็นแม่มดทั้งที `
+`ข้าคิดว่าขอสิ่งที่แม่มดเท่านั้นจะทำให้เป็นจริงได้ น่าจะฉลาดกว่านะ" `
+`"อุตส่าห์มีโอกาสอันหาได้ยากไม่ใช่หรือไร `
+`การจะได้รับความโปรดปรานจาก{f:5:เบียทริเช่}แห่งทองคำผู้นี้น่ะ `
+`คุ-คุ-คุ!" `
+`".........อึก......" `
+`ในที่สุดโรซ่าก็เริ่มรู้สึกว่าเลือดลมกลับมาไหลเวียนทั่วร่าง `
+`...การเคลื่อนไหวของร่างกายยังเชื่องช้า แม้แต่คำพูดที่คิดไว้ก็ยังเอ่ยปากออกมาไม่ได้ `
+`"สมญานามของข้าคือแม่มดทองคำ `
+`การมอบภูเขาทองคำให้ดั่งที่เคยมอบให้คินโซ เป็นเรื่องง่ายดายยิ่งนัก `
+`...เพราะอย่างไรเสีย ความสุขสมทั้งมวลในโลกมนุษย์ก็ล้วนตีค่าเป็นเงินตราได้ทั้งสิ้น `
+`กล่าวคือ ทองคำนั่นเองที่เป็นตัวตนของความสุขสมในโลกมนุษย์" `
+`"เจ้าจินตนาการออกหรือไม่เล่า `
+`ภูเขาทองคำที่ใช้ทั้งชั่วชีวิตก็ไม่มีวันหมดน่ะ" `
+`เมื่อแม่มดพ่นควันจากกล้องยาสูบ ควันเจ็ดสีก็เข้าปกคลุมไปทั่วบริเวณ `
+`ทันใดนั้น ภายในห้องรับแขก...ก็เต็มไปด้วยทองคำแท่งที่กองสุมไว้ตั้งแต่เมื่อไรก็มิอาจรู้ `
+`มันดูราวกับเป็นกำแพงสีทองอร่ามตา `
+`...หากทองคำแท่งแท่งหนึ่งมีมูลค่าหลายสิบล้านเยน `
+`แล้วทั้งหมดที่มีอยู่นี่จะมากมายมหาศาลสักเท่าใดกัน `
+`เพียงแค่คิดจะรู้ตัวเลขนั้น ก็รู้สึกราวกับเป็นบาปหนาแล้ว `
+`"...ทว่า โลกมนุษย์นั้นช่างยุ่งยาก `
+`ข้ารู้ดีว่ามีบางสิ่งที่ไม่ว่าทองคำจะกองสูงเสียดฟ้าเพียงใด ก็ไม่อาจเติมเต็มได้ `
+`ข้ารู้ว่ามีช่องว่างที่ไม่อาจถมให้เต็มอยู่ `
+`ข้าไม่ละเลยเรื่องพรรค์นั้นหรอก และนั่นแหละคือรางวัลที่มีเพียงแม่มดอย่างข้าเท่านั้นที่จะมอบให้ได้" `
+`"...ให้ข้าช่วยถมช่องว่างนั้นของเจ้าให้เป็นอย่างไรเล่า `
+`จริงสิ แบบนี้เข้าทีดีแท้ `
+`เป็นสิ่งที่ข้าเท่านั้นจะมอบให้ได้ `
+`เจ้าเองก็คงจะยินดียิ่งเป็นแน่" `
+`"...ไม่ต้องเอ่ยปากหรอก `
+`ช่องว่างในใจของเจ้าน่ะ มันเขียนอยู่บนหน้าจนข้าดูออกทันทีเลยล่ะ คุ-คุ-คุ!" `
+`โรซ่ารู้สึกไม่สบายใจอยู่บ้างกับแม่มด `
+`ที่เอาแต่พูดไปเองฝ่ายเดียวทั้งที่ตนยังไม่ได้เอ่ยออกมาสักคำ `
+`แต่ในสภาพที่แม้แต่จะพูดจาให้รู้เรื่องยังทำไม่ได้ หรือแค่จะขยับนิ้วสักนิ้วก็ยังยากลำบาก จึงทำอะไรไม่ได้เลย `
+`ได้แต่นอนเงี่ยหูฟังอยู่เช่นนั้น `
+`"บาดแผลลึกในใจของเจ้า ต้องย้อนกลับไปไกลเพียงใดกันหนอจึงจะเยียวยาได้ `
+`......นี่มัน... `
+`...ลึก... `
+`ลึกยิ่งนัก `
+`...บางครา บาดแผลก็ปิดสนิทไปทั้งที่ยังมีเศษชิ้นส่วนแปลกปลอมฝังอยู่ข้างใน `
+`...แผลเช่นนั้นแม้ภายนอกจะดูเหมือนหายดีแล้ว ทว่ามันจะยังคงส่งความปวดร้าวอยู่ชั่วกัลปาวสาน `
+`เพื่อจะรักษาให้หายขาด จึงจำต้องเปิดปากแผลขึ้นมาใหม่อีกสักครั้ง" `
+`แม่มดกล่าวพลางจ้องลึกเข้าไปในดวงตาของโรซ่า `
+`...หล่อนกำลังมองดูอะไรอยู่กันแน่ `
+`โรซ่ารู้สึกหวาดหวั่น แต่ก็ไม่อาจละสายตาหนีได้ `
+`"............ความเจ็บปวดของเจ้านั้น เป็นสิ่งที่ถูกลิขิตมาตั้งแต่กำเนิดเลยงั้นหรือ `
+`...ช่างเป็นเรื่องที่ทรมานยิ่งนัก `
+`...ไม่ต้องพูดหรอก `
+`ข้าเข้าใจดี `
+`......เข้าใจดี......" `
+`ทีละน้อย โรซ่าเองก็ถูกดูดกลืนเข้าไปในดวงตาของแม่มดเช่นกัน `
+`แล้วโลกก็ค่อยๆ มืดดับลง หมุนคว้างวนไปพลางถูกกลืนกินเข้าไป... `
+`โรซ่า โรซ่า `
+`ทำไมแกถึงได้โง่เง่าขนาดนี้นะ `
+`อา นี่คือเสียงของพี่เคราส์ `
+`พี่เคราส์เป็นผู้ใหญ่มาก ก็เลยฉลาดมาก `
+`ดังนั้นจึงเกลียดโรซ่าที่เป็นเด็กโง่เง่าเอามากๆ `
+`แล้วก็เป็นคนที่น่ากลัวมาก มักจะทุบตีฉัน แย่งของเล่นไปพังทิ้งอยู่บ่อยๆ `
+`ดูเหมือนนั่นจะเป็นการลงโทษเพราะฉันทำอะไรไม่ดีสักอย่าง แต่ฉันไม่เข้าใจเลยว่าทำผิดอะไร แล้วทำไมถึงต้องถูกลงโทษ `
+`ฉันมักจะถูกลงโทษกะทันหันเสมอ แล้วหลังจากนั้นค่อยมาหาเรื่องอ้างใส่ไคล้ว่าเป็นบทลงโทษของเรื่องโน้นเรื่องนี้ `
+`แต่มันก็เป็นเรื่องที่ฉันจำไม่ได้ว่าเคยทำเลยสักนิด `
+`...ฉันก็เลยเกลียดพี่เคราส์มากๆ `
+`โรซ่า โรซ่า `
+`ทำไมแกถึงได้โง่เง่าขนาดนี้นะ `
+`อา นี่คือเสียงของพี่เอวา `
+`พี่เอวาเป็นผู้ใหญ่มาก ก็เลยฉลาดมาก `
+`ดังนั้นจึงเกลียดโรซ่าที่เป็นเด็กโง่เง่าเอามากๆ `
+`แล้วก็เป็นคนที่เจ้าเล่ห์เพทุบายมาก มักจะโกหก หลอกลวง และกลั่นแกล้งฉันสารพัด `
+`ดูเหมือนจะเป็นเพราะฉันมันหัวทึบ หล่อนถึงบอกว่าคนหัวทึบย่อมเป็นธรรมดาที่จะต้องถูกคนที่ฉลาดกว่าตักตวงเอา `
+`และเพราะฉันอยากเป็นคนฉลาดแบบพี่เอวา ก็เลยยอมฟังที่หล่อนพูด แต่พอทำตามทีไร ไม่รู้ทำไมถึงมักจะถูกใครสักคนโกรธใส่เอาอย่างหนักทุกที `
+`...ฉันก็เลยเกลียดพี่เอวามากๆ เหมือนกัน `
+`โรซ่า โรซ่า `
+`ทำไมแกถึงได้โง่เง่าขนาดนี้นะ `
+`อา นี่คือเสียงของพี่รูดอล์ฟ `
+`พี่รูดอล์ฟเป็นคนที่เอาตัวรอดเก่งมาก `
+`พี่เขาก็เลยเกลียดโรซ่าที่เป็นเด็กโง่เง่าเอามากๆ `
+`เวลาพี่เคราส์อยู่ พี่เขาก็จะสนิทสนมกับพี่เคราส์ `
+`เวลาพี่เอวาอยู่ พี่เขาก็จะสนิทสนมกับพี่เอวา `
+`...แล้วพอพี่เคราส์ไม่อยู่ พี่เขาก็จะใช้กำลังเหมือนกับพี่เคราส์ `
+`และพอพี่เอวาไม่อยู่ พี่เขาก็จะเล่นสกปรกเหมือนกับพี่เอวา `
+`ทั้งที่ปกติแล้วตัวเองก็โดนรังแกเหมือนกันแท้ๆ `
+`แต่ถ้าพี่เคราส์กับพี่เอวาไม่ได้อยู่กันพร้อมหน้า พี่เขาก็จะรังแกฉันเหมือนรวมพลังของสองคนเข้าด้วยกัน `
+`......ฉันก็เลยเกลียดพี่รูดอล์ฟเอามากๆ เหมือนกัน `
+`......อา แต่ว่านี่ควรจะเป็นแค่ความทรงจำในวัยเด็กสิ `
+`ในวัยเด็กย่อมมีเรื่องไม่สมเหตุสมผลเกิดขึ้นบ้างเป็นธรรมดา `
+`และคนเราไม่ควรเก็บเรื่องพวกนั้นมาฝังใจไปตลอด `
+`การฝังมันไว้ในหลืบของความทรงจำตามกาลเวลา และค่อยๆ ลืมเลือนมันไปทีละนิด นั่นสิถึงจะเรียกว่าการเติบโตและการเป็นผู้ใหญ่ `
+`ดังนั้นการเป็นผู้ใหญ่ จึงเท่ากับการตัดขาดจากความทรงจำเหล่านั้นทั้งหมด `
+`เพราะฉะนั้น `
+`ไม่ว่าจะผ่านไปนานเท่าไร โรซ่าก็ไม่อาจเป็นผู้ใหญ่ได้เลย `
+`......แม้จะได้ให้กำเนิดลูกสาวนามว่ามาเรีย และถูกเรียกว่าเป็นแม่คนแล้วก็ตาม `
+`...แต่เธอกลับไม่รู้สึกเลยสักนิดว่าตัวเองได้กลายเป็นผู้ใหญ่แล้ว `
+`แม่มดรู้สึกเวทนาในเรื่องนั้น `
+`แล้วจึงแย้มยิ้มพลางกล่าวว่า ความเจ็บปวดนั้นตนสามารถเยียวยาให้ได้ `
+`"...จะเยียวยาอย่างไรน่ะหรือ `
+`เป็นไปได้อยู่หรอก แต่มิใช่เรื่องง่าย `
+`...ข้าอาจย้อนเวลากลับไป แล้วมอบโลกที่เจ้าไม่มีพี่ชายและพี่สาวให้ก็ย่อมได้" `
+`"แต่หากทำเช่นนั้น ความทรงจำที่ว่า 'เคยถูกพี่ชายพี่สาวทำให้เจ็บปวด' ก็จะไม่หลงเหลืออยู่ในตัวเจ้า `
+`ดังนั้น แม้จะบอกว่าสิ่งนั้นคือรางวัล เจ้าก็คงไม่อาจยอมรับมันได้หรอก" `
+`"ความหิวกระหาย ต่อเมื่อได้รับการเยียวยาจึงจะอิ่มเอม `
+`หากทำให้เหมือนว่าความหิวกระหายไม่เคยมีอยู่แต่แรก ก็คงไม่มีผู้ใดรู้สึกขอบคุณ `
+`เฉกเช่นเดียวกับที่ไม่มีคนหนุ่มสาวคนใดซาบซึ้งกับอาหารอันอุดมสมบูรณ์ในแต่ละวันนั่นแหละ `
+`...เข้าใจหรือไม่?" `
+`ฉันคิดว่าสิ่งที่เธอพูดออกจะซับซ้อนอยู่มาก `
+`...สรุปความง่ายๆ ก็คือ ต่อให้ทำเหมือนว่าไม่เคยมีพี่ชายกับพี่สาวอยู่ ความเจ็บปวดก็ไม่ได้ถูกขจัดออกไป `
+`เธออาจจะหมายความเช่นนั้นกระมัง `
+`หากว่ากันอย่างเคร่งครัดแล้ว มันไม่ถูกเสียทีเดียว `
+`การเยียวยามิใช่การกำจัดความเจ็บปวดให้หมดไป `
+`แต่มันคือความสุขสมอันเป็นสิ่งตอบแทนที่จ่ายให้แก่การอดทนต่อความเจ็บปวดต่างหาก `
+`ดังนั้น หากไร้ซึ่งความเจ็บปวด ย่อมไร้ซึ่งการเยียวยา `
+`การจะล่วงรู้ถึงความปีติของการเยียวยา จำต้องรู้จักความเจ็บปวดเสียก่อน `
+`"หากเป็นเช่นนั้น...ย่อมต้องมีความปีติยินดีอันสาสมกับความเจ็บปวดของเจ้า `
+`เจ้าจงภาคภูมิใจในอดีตอันขมขื่นของเจ้าเถิด `
+`เพราะนั่นทำให้เจ้ามีสิทธิ์ได้สัมผัสความสุขสมที่ผู้ไม่เคยผ่านความทุกข์ยากไม่มีวันได้ลิ้มลอง `
+`...ผู้ที่ล่วงรู้ถึงความสุขสมนี้ ย่อมอดไม่ได้ที่จะมอบความปีติแบบเดียวกันให้แก่ผู้อื่น... `
+`คุ-คุ-คุ..." `
+`เมื่อแม่มดดีดนิ้ว แม้ห้องนี้จะยังคงรายล้อมด้วยทองคำกองพะเนินจนแทบสูญสิ้นสัมผัสแห่งความเป็นจริง `
+`แต่บนโต๊ะกลับปรากฏผ้าปูโต๊ะอันหรูหราขึ้นมา... `
+`และมีอาหารเลิศรสเรียงราย ราวกับงานเลี้ยงที่จัดขึ้นในปราสาทจากเทพนิยาย `
+`ความหรูหรานั้นทำให้โรซ่ารู้สึกประหลาดใจระคนยินดีขึ้นมาแวบหนึ่งอย่างแน่นอน `
+`...แต่ขณะเดียวกัน เธอก็รู้สึกกร่อยลงไปบ้าง `
+`เพราะสำหรับตัวเธอแล้ว การถูกพี่น้องรังแกมาตลอดนั้น `
+`ไม่ใช่สิ่งที่จะลบล้างออกไปได้ด้วยอาหารเลิศรสเพียงแค่มื้อเดียว ไม่ว่าอาหารนั้นจะวิเศษเพียงใดก็ตาม `
+`"การกินนับเป็นส่วนใหญ่ในความสุขสมของมนุษย์ `
+`ตราบใดที่ยังมีชีวิตอยู่ ชั่วชีวิตนี้ก็ต้องสวาปามเยี่ยงสุกรต่อไปไม่หยุดหย่อน" `
+`"หากมื้อเดียวยังไม่พอ จะกินสักกี่มื้อก็ตามแต่ใจ `
+`จนกว่าความเจ็บปวดในใจดวงนั้นจะได้รับการเยียวยา เรามาดำเนินงานเลี้ยงรสเลิศนี้ต่อไปกันมิใช่หรือ `
+`......เริ่มได้แล้ว เหล่าเครื่องเรือน" `
+`เมื่อแม่มดปรบมือดังแปะแปะ `
+`รอบกายก็มีเหล่าคนรับใช้หัวแพะปรากฏตัวขึ้นตั้งแต่เมื่อใดไม่ทราบ และเริ่มเตรียมอาหาร `
+`พวกเขาตักอาหารจากจานอันงดงามที่ประดับอยู่บนโต๊ะอย่างคล่องแคล่ว แล้วนำมาพูนใส่จานของโรซ่า `
+`มันดูน่าอร่อยอย่างแน่นอน แต่ร่างกายของโรซ่ายังคงหนักอึ้งราวกับตะกั่ว `
+`จนไม่พร้อมจะกินอาหารเอาเสียเลย `
+`เรื่องนั้นพวกเขาก็คงจะเข้าใจดี `
+`คนรับใช้หัวแพะผูกผ้าเช็ดปากเข้าที่คอเสื้อของโรซ่า... `
+`และคอยปรนนิบัติอย่างเอาอกเอาใจ นำแก้วเหล้าก่อนอาหารมาจรดที่ริมฝีปากพลางเอียงแก้วป้อนให้ `
+`ทำให้เธอนึกถึงภาพคนรับใช้เก่าแก่ที่เคยยกข้าวต้มมาป้อนถึงปาก ยามที่เธอล้มป่วยด้วยพิษไข้สูง `
+`เธอดื่มได้ไม่ดีนักจนหกเลอะริมฝีปาก แต่ก็สัมผัสได้ถึงความหวานหอมอบอวลที่แผ่ซ่านไปทั่วทั้งปาก `
+`"มันคือเครื่องดื่มเรียกน้ำย่อยรสหวาน เลียนแบบไวน์ชั้นเลิศจากผลองุ่นติดเชื้อราขาวของเยอรมนี `
+`เป็นค็อกเทลไวน์ขาวที่แต่งแต้มด้วยหยดสุวรรณสีชาด" `
+`"หากจะให้ตั้งชื่อ คงต้องเรียกว่า บลัดดี้เคราส์ ละมั้ง `
+`เพราะมันถูกแต่งแต้มด้วยหยดสุวรรณแห่งเลือดที่คั้นออกมาจากพี่ชายของเจ้าด้วยเครื่องบดอัดเท่านั้น" `
+`"อุ้ก......?! แค่ก แค่ก......!!" `
+`โรซ่าสำลักแล้วไออย่างรุนแรง `
+`และสีแดงชาดที่เปรอะเปื้อนอยู่รอบปากของเธอนั้น ดูราวกับว่าเธอกำลังกระอักเลือดออกมาก็มิปาน `
+`"เจ้าผู้เชี่ยวชาญเรื่องชาฝรั่งคงเข้าใจความหมายดีใช่หรือไม่? `
+`"'หยดสุวรรณ' นั้นหมายถึงหยดสุดท้ายในเครื่องดื่ม `
+`ที่ว่ากันว่าเป็นหยดอันล้ำค่าที่สุดของชาฝรั่ง" `
+`".........และหยดสุวรรณแห่งเลือดก็เฉกเช่นเดียวกัน `
+`หยดสุดท้ายอันล้ำค่าแห่งโลหิตที่คั้นออกมาจากมนุษย์ `
+`คั้นออกมาด้วยสิ่งนั้นอย่างไรเล่า" `
+`เมื่อแม่มดดีดนิ้ว ผ้าคลุมสีแดงสดที่คลุมสิ่งของขนาดใหญ่ซึ่งถูกเตรียมไว้ตั้งแต่เมื่อใดไม่ทราบก็ถูกดึงออก `
+`......เครื่องจักรขนาดมหึมาดูน่าเกรงขามที่อยู่ตรงนั้น ราวกับ... `
+`โลงศพรูปทรงมนุษย์ขนาดใหญ่ที่มีวาล์วขนาดใหญ่หลายตัวติดอยู่ `
+`และดูน่าสะพรึงกลัวดั่งเครื่องทรมาน `
+`ด้วยรูปทรงอันชวนขนลุกนั้น `
+`ทำให้รู้ได้ทันทีว่ามันถูกสร้างขึ้นมาเพื่อใช้แรงคนขันบีบอัดสิ่งใดสิ่งหนึ่ง `
+`...และดูเหมือนว่าภายในนั้นจะยังมีกากเดนที่ถูกคั้นหลงเหลืออยู่ `
+`สังเกตได้จากคราบซากสีแดงฉานที่เปรอะเปื้อนอยู่ `
+`"ทว่าหยดสุวรรณนั้น ในคราวหนึ่งย่อมได้เพียงหยดเดียว `
+`ไม่ว่าจะเป็นมนุษย์คนใด ก็ไม่อาจคั้นออกมาได้เกินกว่าหนึ่งหยด `
+`แต่ข้าคือแม่มด `
+`การชุบชีวิตมนุษย์ขึ้นมาใหม่นั้นง่ายดายยิ่งนัก" `
+`เมื่อแม่มดดีดนิ้ว ทันใดนั้นเครื่องบดอัดมนุษย์ก็เริ่มสั่นสะเทือน `
+`...ไม่สิ ยังได้ยินเสียงครางครวญอีกด้วย `
+`......มันดูราวกับว่า มีใครบางคนกำลังหลับใหลอยู่ในโลงศพรูปทรงมนุษย์นั้น `
+`แล้วตื่นขึ้นมาพลางดิ้นรนหาทางออกอย่างไรอย่างนั้น `
+`แต่นั่นไม่ใช่เลย `
+`สิ่งที่อยู่ข้างในนั้นย่อมเป็น{i:กากเดนที่ถูกคั้น}อย่างแน่นอน `
+`แม่มดได้ใช้เวทมนตร์ ชุบชีวิตกากเดนที่ถูกคั้นให้กลับคืนสู่สภาพเดิมก่อนจะถูกคั้นขึ้นมาอีกครั้งต่างหาก `
+`คนรับใช้หัวแพะร่างกำยำสามตนเดินเข้าไปใกล้เครื่องบดอัดนั้น...แล้วออกแรงขันวาล์วขนาดใหญ่จนแน่นเข้าเรื่อยๆ `
+`...ทันใดนั้น เสียงครวญครางอันไม่น่าใช่เสียงของสิ่งมีชีวิตบนโลกใบนี้ก็ดังออกมาจากภายในโลงศพ `
+`...โรซ่ารู้สึกคุ้นเคยราวกับรู้จักเจ้าของเสียงนั้น `
+`"การปรุงอาหารย่อมเหมาะจะทำในครัวมากกว่า `
+`พอได้แล้ว ถอยไป" `
+`"……พอจะเข้าใจหรือยังเล่า ว่าหยาดทองคำนั้นล้ำค่าเพียงใด? `
+`การจะรวบรวมมันมาย้อมให้แดงฉานได้ถึงเพียงนี้ ต้องคั้นจาก{i:คนตั้งกี่สิบคน}กันเล่า" `
+`แม่มดกล่าวไว้อย่างชัดเจนว่า หยาดทองคำที่คั้นได้จากมนุษย์หนึ่งคน มีเพียงหยดเดียว `
+`แต่กลับมีหยาดทองคำของมนุษย์คนเดียวอยู่ถึงหลายสิบคน `
+`……ผู้ที่ทำเรื่องพรรค์นี้ได้ มีเพียงแม่มดเท่านั้น `
+`แม่มดทองคำ {f:5:เบียทริเช่} สามารถฆ่ามนุษย์คนหนึ่งได้ซ้ำแล้วซ้ำเล่าอย่าง "ไร้ที่สิ้นสุด" `
+`……นั่นหมายความว่า ต่อหน้า{f:5:เบียทริเช่} ความตายหาได้หมายถึงการปลดปล่อยไม่ `
+`"ไม่อยากดื่มอึกที่สองหรอกหรือ? `
+`ลืมวันที่ถูกชายผู้นี้ชก จนต้องกลืนเลือดที่ซึมกบปากไปแล้วหรืออย่างไร?" `
+`"ใช่แล้ว จงนึกถึงรสชาตินั้นให้ออก `
+`จงนึกถึงรสน้ำตาที่เจ้าหลั่งรินจนเหือดแห้งให้ออก `
+`ข้าเชื่อว่าเครื่องดื่มเรียกน้ำย่อยนี้ จะช่วยเยียวยาความทรงจำอันน่าเจ็บใจนั้นได้มากพอทีเดียว `
+`คุ-คุ-คุ-คุ!!" `
+`คนรับใช้หัวแพะเอียงแก้วสีแดงฉานมาจ่อที่ปากของเธออีกครั้ง `
+`…โรซ่าพยายามขัดขืนด้วยการหุบปากให้แน่น `
+`แต่ของเหลวสีแดงฉานกลับถูกกรอกเข้าไปในปากที่อ้าค้างด้วยความตกตะลึงอย่างไม่ปรานี `
+`แล้วรสหวานอันน่าสะพรึงกลัวก็เอ่อล้นไปทั่วทั้งปาก… `
+`มันเป็นรสหวานที่มีกลิ่นหอมอย่างไม่ต้องสงสัย `
+`เลือดสดๆ ของพี่ชายที่เธอชิงชังจนต้องนอนร้องไห้เปียกหมอนนับครั้งไม่ถ้วน `
+`ไวน์ที่ย้อมด้วยสีแดงจากการตายซ้ำแล้วซ้ำเล่านับสิบครั้ง จะไม่หอมหวานได้อย่างไร `
+`แต่โรซ่าก็พยายามจะบ้วนมันทิ้ง `
+`ไวน์สีแดงสดที่ล้นทะลักออกจากปาก จึงทำให้เธอดูราวกับเปรอะเปื้อนไปด้วยคราบเลือด `
+`……ในเมื่อสิ่งที่น่าสะพรึงกลัวขนาดนี้เป็นเพียงแค่เครื่องดื่มเรียกน้ำย่อย `
+`โรซ่าจึงไม่อาจห้ามความหวาดหวั่นต่อสิ่งที่จะตามมาในงานเลี้ยงนี้ได้เลย `
+`"นี่คือสลัดลิ้นสองแฉกกับผักตามฤดูกาล `
+`…สลัดลิ้นของเอวาที่เจ้าเคยวอนขอในวันเกิดวัย 9 ขวบ ว่าอยากจะกัดเคี้ยวให้แหลกคายังสักวันหนึ่ง" `
+`"……………………!!" `
+`พอได้ยินว่าเนื้อสีชมพูที่พูนอยู่บนจานสลัดคืออะไร `
+`โรซ่าก็เกิดความรู้สึกอยากจะขยอกเครื่องในทั้งหมดออกจากปากเสียเดี๋ยวนั้น `
+`…ยิ่งไปกว่านั้น คนรับใช้หัวแพะยังเอาส้อมจิ้มมันขึ้นมา…แล้วป้อนมาที่ริมฝีปากของโรซ่า `
+`"รสชาติลิ้นสองแฉกของพี่สาวเจ้าเป็นอย่างไรบ้างเล่า? `
+`คงจะนุ่มละมุนลิ้นแทบละลายเลยสินะ? `
+`คุ-คุ-คุ-คุ!" `
+`มันคงจะหอมหวานนุ่มละมุนจนละลายในปากอย่างแน่นอน `
+`ก็เพราะคำโกหกของเอวาช่างหอมหวานเสมอ และโรซ่าในวัยเยาว์ก็หลงเชื่อมาตลอด `
+`…รสชาติที่ปรุงรสอย่างจัดจ้านเผ็ดร้อนด้วยพริกไทยนี้ จึงอาจกล่าวได้ว่าสะท้อนจุดจบของคำลวงเหล่านั้นออกมาเป็นรสชาติได้อย่างดีเยี่ยม `
+`"……อื้ออออออ!! `
+`อื้อออออออออออ!!" `
+`โรซ่าคายสลัดลิ้นที่ถูกยัดเข้ามาในปากไม่หยุดหย่อนออกมาจนเปรอะเปื้อนไปด้วยน้ำลาย `
+`แต่คนรับใช้หัวแพะกลับเก็บมันลงจานอย่างประณีต แล้วป้อนเข้าปากโรซ่าซ้ำแล้วซ้ำเล่า `
+`"ไม่ต้องบอกก็คงรู้ สลัดจานนั้นน่ะข้าใช้ลิ้นของเอวาตั้งห้าลิ้นอย่างไม่เสียดายเลยเทียว `
+`คนหนึ่งคนมีลิ้นให้ช่วงชิงได้เพียงหนึ่งลิ้น `
+`แต่สำหรับข้า จะช่วงชิงสักกี่ครั้งก็ย่อมได้ `
+`คุ-คุ-คุ-คุ!!" `
+`"………อื้อออออออ!! `
+`อื้อออออออออออออ!!" `
+`โรซ่าหลั่งน้ำตารินไหล พลางขัดขืนอย่างบ้าคลั่ง `
+`ทว่า การขัดขืนเพียงอย่างเดียวที่เธอทำได้ มีเพียงแค่การปฏิเสธที่จะไม่กลืนมันลงไปเท่านั้น `
+`ต่อให้เธอไม่กลืนมันลงไปก็ตาม `
+`รสชาติของน้ำสลัดฝรั่งเศสก็ยิ่งแผ่ซ่านลุกลามไปทั่วทั้งปากของโรซ่า… `
+`"ไม่ถูกปากหรือ…? `
+`อาหารยังคงมีอีกเพียบ `
+`พายปลากะพงห่อด้วยหนังหน้าของรูดอล์ฟ `
+`ซุปสมองต้ม ฟัวกราส์จากตับ `
+`แล้วตั้งตารอของหวานให้ดีเล่า คุ-คุ-คุ-คุ!! `
+`ไม่ได้มีแค่พี่น้องของเจ้าหรอกนะ? `
+`ข้าได้นำเหล่ามนุษย์ที่เจ้าเคยไว้วางใจแต่กลับทรยศหักหลังเจ้า มาปรุงอาหารอย่างเหลือเฟือ `
+`มาต่อเวลาของงานเลี้ยงนี้ไปชั่วกัลปาวสาน จนกว่าใจเจ้าจะพึงพอใจกันเถิด `
+`ไปชั่วกัลปาวสาน `
+`……มีความสุขอุระเปรมปรีดิ์ใช่ไหมล่ะ อุชิโรมิยะ โรซ่าาาา? `
+`อย่ามาทำเป็นรังเกียจหน่อยเลย ข้ารู้น่าว่าแท้จริงแล้วเจ้าดีใจจนเนื้อเต้นใช่ไหมล่ะ? `
+`อยากหัวเราะก็หัวเราะออกมาสิ `
+`ถ้าไม่ได้รับฟังเสียงหวีดร้องสดๆ ของพี่ชายพี่สาวน่ารำคาญพวกนั้นแล้วจะอารมณ์ดีไม่ได้ล่ะก็ ข้าจะเปิดให้ฟังเท่าที่ต้องการเลย `
+`จะทำท่ารังเกียจก็ไม่ว่าหรอก `
+`นั่นมันสันดานของเจ้าอยู่แล้วไม่ใช่หรือ? `
+`แท้จริงแล้วเจ้าดีใจจนขนลุกซู่ไปทั้งตัวแล้วแท้ๆ `
+`แต่ภายนอกกลับแสร้งทำเป็นทุกข์ทรมานไปอย่างนั้นเองใช่ไหมล่ะ? `
+`ไม่เป็นไรหรอก ที่นี่ไม่มีทั้งสายตาคนอื่นหรือหน้าตาทางสังคมที่เจ้าต้องแคร์อะไรทั้งนั้น `
+`หัวเราะร่าให้เต็มคราบแล้วเขมือบให้เละเทะไปเลยสิ `
+`เป็นงานเลี้ยงที่สุดยอดดดไปเลยใช่ไหมล่ะ อุชิโรมิยะ โรซ่าาาาาาาาาาาาาาา???" `
+`"………ย… `
+`………พอที `
+`……หยุด…ที…… `
+`…แค่ก อ่อก!! `
+`อุแหวะ…" `
+`"โทษทีๆ ของหวานน่ะกะจะเก็บไว้เซอร์ไพรส์เสียหน่อย แต่เปิดเผยเลยแล้วกัน `
+`ถ้าบอกให้รู้ ก็น่าจะมีแรงใจกินฟูลคอร์สให้หมดได้สินะ" `
+`"ของหวานของเจ้า ก็คือลูกสาวสุดที่รักที่เจ้าต้องคอยแสร้งทำเป็นรักอยู่เสมอ `
+`มาเรียกับแอปเปิลอบเตาอย่างไรล่ะ `
+`น่าอร่อยใช่ไหมล่าาา?" `
+`"พอกินเจ้านี่เข้าไป เจ้าก็จะได้รับการปลดปล่อยจากทุกสิ่ง `
+`อิสรภาพอย่างไรล่ะ อิสรภาพ! `
+`ในที่สุดก็จะได้อิสรภาพในฐานะมนุษย์คนหนึ่งที่ชื่อโรซ่าแล้ว ดีใจใช่ไหมเล่าาาาา? `
+`ต้องดีใจอยู่แล้วสิ ดูสิน้ำลายไหลย้อยเชียว ลองส่องกระจกดูสิเจ้าาาาา ฮิฮะฮาฮาฮ่าฮ่าฮ่า!!" `
+`ไม่รู้ตั้งแต่เมื่อไหร่ ที่พ่อครัวหัวแพะร่างกำยำได้หนีบตัวมาเรียไว้ใต้แขน `
+`แล้วมาเรียก็จ้องมองโรซ่าด้วยสีหน้าที่ดูเศร้าเพียงเล็กน้อย `
+`"…………หม่าม๊า… `
+`……มาเรีย……เกะกะเหรอ……?" `
+`"…อื้อออ!! `
+`ไม่ได้เกะกะสักหน่อย!! `
+`อื้อออออออออ!!" `
+`โรซ่าบ้วนอาหารที่ถูกป้อนเข้าปากไม่หยุดหย่อนทิ้ง `
+`พลางขัดขืนอย่างน่าเวทนาและกรีดร้องออกมา ทั้งที่เนื้อตัวเปรอะเปื้อนไปด้วยสิ่งปฏิกูล น้ำลาย และเลือด `
+`"……ถ้าหม่าม๊า `
+`…คิดว่ามาเรียเกะกะละก็ `
+`……มาเรียโดนกินก็ไม่เป็นไรหรอกนะ" `
+`"………ก็มาเรียคอยทำเรื่องแย่ๆ ใส่หม่าม๊าตลอดเลยนี่นา `
+`เวลาที่หม่าม๊าพาผู้ชายมา มาเรียก็อยู่อย่างเงียบๆ ไม่ได้ `
+`เวลาที่หม่าม๊าไปค้างคืนกับผู้ชาย มาเรียก็เหงาจนอาละวาดทำห้องพังเละเทะ `
+`พอออกไปตามหาเองตามใจชอบก็หลงทาง จนต้องรบกวนตำรวจให้หม่าม๊าต้องอับอาย `
+`พอหม่าม๊าไม่กลับบ้านตั้งหลายวัน หนูก็ร้องไห้จนคนแถวบ้านต้องมาคอยปลอบ ทำให้หม่าม๊าต้องขายหน้า" `
+`"เพราะมาเรียเป็นแบบนี้ ก็เลยเป็นภาระให้หม่าม๊า `
+`ขอโทษนะที่เกิดมา `
+`เพราะงั้น มาเรียจะยอมเป็นแอปเปิลอบเตาแสนอร่อยเพื่อหม่าม๊านะ" `
+`"ถ้าทำแบบนั้น หม่าม๊าอาจจะดีใจที่มีมาเรียอยู่เป็นครั้งแรกก็ได้นะ `
+`พอได้กินมาเรียแล้ว หม่าม๊าอาจจะคิดว่าอร่อยจังก็ได้นะ `
+`น่าอร่อยใช่ไหมเล่าาาา? `
+`จงสำลักน้ำตาแห่งความซาบซึ้งซะสิ ลูกสาวอุตส่าห์พูดให้ถึงเพียงนี้แล้วนี่จริงไหมมมม? `
+`ลูกสาวสุดที่รักกับแอปเปิลอบเตาเนี่ย เป็นของหวานชั้นเลิศจริงเชียว! `
+`อุตส่าห์เลี้ยงดูจนกลายเป็นวัตถุดิบที่แสนอร่อยได้ขนาดนี้ `
+`หล่อนนี่เป็นสุดยอดแม่เลยนี่นา อุชิโรมิยะ โรซ่าาาาาาาาาา???" `
+`".........หม่าม๊า ขอบคุณสำหรับทุกอย่างจนถึงวันนี้นะ `
+`บ๊ายบาย" `
+`"เดี๋ยวสิ!! `
+`เดี๋ยวก่อน มาเรีย ไม่ใช่นะ!! `
+`หยุดเดี๋ยวนี้นะ หยุดได้แล้ว `
+`แบบนี้ไม่เอาแล้ววววววว!! `
+`ฉันไม่ได้ต้องการเรื่องแบบนี้สักหน่อย! `
+`พอที ยกโทษให้ฉันเถอะ!! `
+`ไม่ `
+`พอทีเถอะ `
+`อย่าเอา...ใส่ปากฉันนะ... `
+`อุ...อึก `
+`แหวะะะะะะะ!!" `
+`"พึงพอใจกับการต้อนรับของข้าหรือไม่เล่า...? `
+`เช่นนั้นก็จงยอมรับเสียเถิด `
+`ว่าข้าคือแม่มด `
+`จงประกาศออกมา `
+`จงประกาศว่า "อุชิโรมิยะ โรซ่ายอมรับว่า {f:5:เบียทริเช่} คือแม่มด" เสียสิ!!" `
+`"......ยอมรับแล้วค่ะ!! `
+`อ-อุชิโรมิยะ โรซ่า...... `
+`ยอมรับว่า...... `
+`{f:5:เบียทริเช่}เป็นแม่มดค่ะ!! `
+`เพราะงั้นคืนมาเรียมานะ!! `
+`ปล่อยฉันไปเถอะ~~~~!!" `
+`"คุ-คุ, ฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!! `
+`ในที่สุดก็ทำให้เจ้ายอมรับจนได้!! `
+`ทั้งแบทเลอร์ที่อวดฉลาดก็ยอมจำนนไปแล้ว แถมยังทำให้โรซ่า คนเขลาที่ปฏิเสธข้าแม้จะถูกเชิญมายังดินแดนทองคำยอมรับได้อีกด้วย!! `
+`สมบูรณ์แบบ!! `
+`<อิตส์เพอร์เฟกต์!!>" `
+`"ข้าคว้าชัยชนะอันสมบูรณ์แบบมาได้แล้ว!! `
+`คุฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าเคียฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!! `
+`เอาล่ะ พาตัวมาเรียไป ปรุงเนื้ออบแสนโอชะมาเลี้ยงโรซ่าเสียสิ!!" `
+`"ไม่นะ~~~~ มาเรีย~~~~{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย{-}ย!!" `
+`"ดูน่าอร่อยดีนี่ `
+`งั้นก็แล่นมวัวของแกมาทำแซนด์วิชให้ฉันสักชิ้นสิ" `
+`"อะ...ส-เสียงนั่นมัน!! `
+`อุ้ก?!" `
+`แขนข้างหนึ่งคว้าท้ายทอยของแม่มด แล้วฟาดใบหน้าของหล่อนกระแทกลงกับโต๊ะ `
+`ทันใดนั้น ร่างของแม่มดก็แหลกสลายกลายเป็นฝูงผีเสื้อทองคำ แล้วไปก่อร่างขึ้นใหม่อีกครั้งตรงจุดที่ห่างออกไป `
+`"บ.........แบทเลอร์?!?! `
+`ง...แกนะแก `
+`...ทั้งที่กลายเป็นเครื่องเรือนและยอมจำนนไปถึงก้นบึ้งของวิญญาณแล้วแท้ๆ!!" `
+`"ฉันก็ตั้งใจไว้อย่างนั้นแหละ `
+`...แต่พอนั่งฟังสูตรอาหารรสนิยมแย่ๆ ของแกแล้ว มันชักเริ่มหิวขึ้นมาว่ะ" `
+`"ตอนนี้เลยอยากกินแม่มดย่างทั้งตัวขึ้นมาแล้วสิเว้ย!!" `
+`"แล้วก็มาเรีย `
+`บทพูดอย่างกินหนูเลยเนี่ย มันยังเร็วไปสิบปีเว้ย `
+`แต่พอผ่านไปสิบปีแล้ว ต้องมาพูดคำนี้กับฉันนะ สัญญาล่ะ" `
+`"...อู- `
+`สัญญา" `
+`"บ...แบทเลอร์คุง...!" `
+`"ให้รอนานนะครับ น้าโรซ่า `
+`ผมลืมไปซะสนิทเลย `
+`ว่านี่มันเป็นการดวลตัวต่อตัวระหว่างผมกับยัยนี่ `
+`ผมไม่มีทางยอมจำนนเด็ดขาด `
+`...ต้องขอบคุณน้าโรซ่าที่สู้ยิบตา ทำให้ผมดึงใจสู้กลับมาได้อีกครั้งแล้วล่ะครับ!!" `
+`...ม...หมอนี่ ยอมจำนนไปถึงก้นบึ้งของวิญญาณและยอมสยบแทบเท้าข้าแล้วแท้ๆ... `
+`...อย่างนี้นี่เอง ความไม่ยอมถอดใจง่ายๆ นี้ สมกับเป็นหลานของอุชิโรมิยะ คินโซจริงเชียว...! `
+`ลูกนกฟีนิกซ์ก็ยังคงเป็นนกฟีนิกซ์สินะ...! `
+`"หึ หะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า ฮึกเหิมดีนี่ ถูกใจข้ายิ่งนัก! `
+`มันต้องอย่างนี้สิ!! `
+`อุชิโรมิยะ แบทเลอร์ ที่ข้าคาดหวังไว้ มันต้องแบบนี้สิ!! `
+`จงปฏิเสธตัวข้าดูสิ แล้วข้าจะบดขยี้มันให้แหลกละเอียดไม่เหลือชิ้นดี! `
+`ข้าจะทำให้เจ้าศิโรราบอีกกี่ครั้งก็ได้ ในเมื่อเจ้าเคยเลียรองเท้าข้ามาแล้วครั้งหนึ่ง ข้าก็จะสั่งสอนให้รู้ซึ้งถึงรสชาติความพ่ายแพ้อีกกี่ครั้งก็ได้ทั้งนั้น!!" `
+`"ก็สวยเซ่! ฉันคนนี้ อุชิโรมิยะ แบทเลอร์ จะสั่งสอนเธอให้รู้เอง ว่าฉันเป็นผู้ชายประเภทที่ต่อให้ต้องคลุกฝุ่นกลืนโคลนก็ยังลุกขึ้นมาได้!! `
+`เวลาต่อยตี ฉันไม่เคยไร้เทียมทานหรอก `
+`ก็มีแพ้อยู่บ้างหลายหน `
+`แต่ว่านะ ฉันจะต้องคลุกฝุ่นกลืนโคลนแล้วลุกขึ้นมาเสมอ `
+`แล้วจะต้องสะสางให้จบสิ้นให้ได้!! `
+`การต่อสู้ของลูกผู้ชายมันวัดกันตรงนี้เว้ย ตราบใดที่ยังไม่ยอมรับความพ่ายแพ้ ต่อให้โดนอัดจนเละแค่ไหน มันก็ยังไม่ถือว่าแพ้โว้ย!!" `
+`"อย่าคิดว่าฉันจะยอมแพ้แค่เพราะโดนเล่นงานไปทีเดียวนะเว้ย `
+`ฉันจะจัดให้เธอได้เพลิดเพลินเต็มคราบเลยละ {f:5:เบียทริเช่}~~~~!!" `
+`"ข้ารับคำท้า อุชิโรมิยะ แบทเลอร์!! `
+`เหล่าเครื่องเรือน จงเริ่มตระเตรียมเกมถัดไปได้!!" `
+`"ระหว่างนั้น ข้าจะได้ยินคำแก้ต่างอันน่าฟังจากเจ้าอย่างจุใจไม่ใช่หรือ `
+`ในเกมคราวนี้มีห้องปิดตายตั้งมากมายเลยนี่ `
+`ข้ออ้างหลบเลี่ยงส่วนใหญ่ของเจ้า ข้าก็ได้ใช้สีแดงบดขยี้แหลกไปหมดแล้ว `
+`หลังจากนั้นแล้ว เจ้าจะงัดเอาตรรกะข้างๆ คูๆ แบบไหนมาแถเอาตัวรอดอีกกันเล่า?!! `
+`กุญแจโบสถ์น้อย! กุญแจห้องของเจสสิก้า! กุญแจห้องคนรับใช้! กุญแจห้องของนัตสึฮิ! กุญแจห้องรับแขก!! `
+`จงใช้ความพิลึกพิลั่นถนัดปากของพวกเจ้า `
+`ทั้งความเพ้อเจ้อ วาจาพล่อยๆ ความเพ้อฝัน และการบลัฟ `
+`ที่หลุดโลกหักมุมแบบเหนือความคาดหมายเหล่านั้น มาปฏิเสธข้าให้ถึงที่สุดให้ดูหน่อยเซ่~~~~!!" `
+`"อา เปล่าประโยชน์ว่ะ `
+`ไม่ได้เรื่องเลยสักนิด อ๊าก~~~!!!" `

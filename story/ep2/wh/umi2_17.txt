@@ -1,210 +1,210 @@
-`Battler's figure was in the dining hall. `
-`He didn't feel like going back to the guesthouse in the middle of all this rain... `
-`and wandered halfheartedly around the mansion in search for any place where he could sit, ...before setting up camp in the dining hall. `
-`He didn't even lock the door. `
-`He thought the shapeless murderer, or maybe the Golden Witch, might come to kill him now that he was isolated, `
-`but he no longer had any desire to resist. `
-`He didn't even feel like using a locked door to hold off the culprit. `
-`He wanted that person to come at him openly, from the front. `
-`...If it was the killer, he wanted to ask them about some of those wonderful closed room tricks as a parting gift. `
-`If it was the witch, he hoped she'd at least take his life with some spectacular magic. `
-`...However, ironically, neither of these two came to meet him... `
-`Battler opened the liquor cabinet on his own and enjoyed the liquor to his heart's content. `
-`No longer was there anyone to scold him for drinking alcohol. `
-`He boldly rested his legs on the extravagant tablecloth and savored the high-quality liquor, which probably had a mind-boggling price, drinking it down straight from the bottle... `
-`Then, ...someone knocked. `
-`Battler realized that someone had finally come to greet him... `
-`"Hey, it's not locked. `
-`Whoever you are, please come in. `
-`And go ahead and introduce yourself. `
-`If you're human, please gimme your name. `
-`If you're {f:5:Beatrice}, please tell me your bust size." `
-`"I may not look it, but I'm well known as a breast-sommelier, you see? ...Hic." `
-`"......It is Genji, Battler-sama." `
-`"...Genji-san, huh? `
-`...Sorry, but I've got no interest in your bust size. `
-`Please, come in. It's unlocked." `
-`"......Excuse me." `
-`Genji-san opened the door and bowed. `
-`......So, is Genji-san the criminal after all, ...or maybe an accomplice? `
-`...That theory would probably explain most of the tricks... `
-`"Did you come to give me my last rites?" `
-`"......Nothing of the sort. `
-`...I apologize if I am disturbing you." `
-`"...Hey, hey, saying I'm sorry without even telling me what you want is actually pretty creepy. `
-`...What do you want? `
-`...Are you gonna tell me that drinking alcohol is forbidden for minors? I'll just die anyway.` ...Please, let me do what I want, now that it's all about to end." `
-`"......Battler-sama, do you love alcohol so much... `
-`that you would spend the little time you have left drinking?" `
-`Those words...pierced me... `
-`...That wasn't true. `
+`ร่างของแบทเลอร์อยู่ที่ห้องอาหาร `
+`ท่ามกลางสายฝนนี้ เขาไม่คิดอยากกลับไปที่เกสต์เฮาส์ `
+`และร่อนเร่ไปทั่วคฤหาสน์เพื่อหาที่นั่งเหมาะๆ ...ก่อนจะใช้ห้องอาหารเป็นฐานที่มั่น `
+`ไม่ได้ล็อกประตูไว้ด้วยซ้ำ `
+`เขาคิดว่าฆาตกรไร้เงา หรือไม่ก็แม่มดทองคำ อาจจะมาฆ่าตนที่อยู่ตัวคนเดียวก็ได้ `
+`แต่ก็ไม่คิดจะขัดขืนอีกต่อไปแล้ว `
+`ยิ่งไปกว่านั้น ไม่มีความคิดที่จะใช้ประตูปฏิเสธเลยสักนิด `
+`อยากให้เข้ามาทางด้านหน้าอย่างผ่าเผยด้วยซ้ำ `
+`...ถ้าเป็นฆาตกร ก็กะว่าจะขอฟังกลเม็ดห้องปิดตายอันยอดเยี่ยมเหล่านั้นไว้เป็นของฝากสู่ยมโลก `
+`และถ้าเป็นแม่มด อย่างน้อยเขาก็อยากให้หล่อนพรากชีวิตเขาด้วยเวทมนตร์อันน่าตื่นตา `
+`......แต่ก็น่าขัน ที่ทั้งสองฝ่ายต่างไม่มารับตัวแบทเลอร์เลย... `
+`แบทเลอร์เปิดตู้เหล้าตามใจชอบ แล้วดื่มด่ำกับการร่ำสุราอย่างเต็มคราบ `
+`บัดนี้ ไม่มีใครอยู่ที่ไหนมาคอยตำหนิเรื่องที่เขาดื่มเหล้าอีกแล้ว `
+`เขาวางสองเท้าลงบนผ้าปูโต๊ะหรูหราอย่างไม่เกรงใจ แล้วกระดกเหล้าชั้นดีจากขวดซึ่งคงมีมูลค่ามหาศาลจนหน้ามืด... `
+`ในตอนนั้นเอง ......มีเสียงเคาะประตูดังขึ้น `
+`แบทเลอร์รู้ได้ทันทีว่าในที่สุดก็มีคนมารับตนแล้ว... `
+`"โอ้~ ไม่ได้ล็อกไว้เว้ย `
+`ใครก็ได้ เข้ามาเลย `
+`แล้วก็ช่วยแนะนำตัวด้วยล่ะ `
+`ถ้าเป็นมนุษย์ก็บอกชื่อมา `
+`ถ้าบอกว่าเป็น{f:5:เบียทริเช่}ล่ะก็ ช่วยบอกสัดส่วนมาทีนะ" `
+`"เห็นแบบนี้ฉันก็เป็นซอมเมอลิเยร์เรื่องหน้าอกที่มีชื่อเสียงพอตัวเชียวน้า~? ...เอิ๊ก" `
+`".........เก็นจิขอรับ คุณแบทเลอร์" `
+`"...คุณเก็นจิหรอกเหรอ `
+`......โทษที แต่ฉันไม่สนใจขนาดหน้าอกคุณหรอกนะ `
+`เข้ามาสิ เปิดอยู่" `
+`".........ขออนุญาตขอรับ" `
+`คุณเก็นจิเปิดประตูแล้วค้อมศีรษะลง `
+`.........ตกลงว่าคุณเก็นจิเป็นคนร้าย ...หรือไม่ก็เป็นผู้สมรู้ร่วมคิดจริงๆ สินะ `
+`......สมมติฐานนั้น คงจะอธิบายกลเม็ดแทบทั้งหมดได้แน่ๆ ... `
+`"คุณมาส่งฉันลงนรกงั้นเหรอ" `
+`".........มิได้มีเรื่องเช่นนั้นขอรับ `
+`......หากเป็นการรบกวน กระผมต้องขออภัยด้วยขอรับ" `
+`"...เฮ้ยๆ ไม่ยอมบอกธุระแล้วทำท่าจะไปเนี่ย มันชวนขนลุกกว่าเดิมอีกนะเว้ย `
+`...มีธุระอะไรล่ะ `
+`...อย่างน้อยในช่วงสุดท้ายก็ปล่อยให้ฉันทำตามใจชอบเถอะ" `
+`".........คุณแบทเลอร์ ปรารถนาจะใช้ช่วงเวลาอันน้อยนิดก่อนตาย `
+`ไปอย่างเกียจคร้านเช่นนั้นหรือขอรับ?" `
+`คำพูดนั้น...ช่างแทงใจนัก... `
+`......ไม่มีทางเป็นอย่างนั้นอยู่แล้ว `
 `"............... `
-`I just...can't cope if I don't drink. `
-`...I can't even taste the alcohol at all..." `
-`"...You are just like the Master. `
-`Indeed, you inherited the Master's blood strongly..." `
-`"You mean Grandfather, the heavy drinker, was drinking to drown his sorrows the whole time...? `
-`First I've heard of it." `
-`......After a number of sad incidents, `
-`the Master's life... `
-`was reduced to one of atonement alone." `
-`"...What is it you know?" `
-`"......{f:5:Beatrice}'s ceremony was completed when the eighth twilight ended. `
-`...I believe I can tell you everything now." `
-`"...Wh-What did you say...?" `
-`My drunkenness was completely blown away. `
-`I lowered my feet from the table and listened carefully to hear what Genji would say next... `
-`"Battler-sama, `
-`...I shall guide you to the Master's study. `
-`...It would probably be best to hear it directly from both the Master and..." `
-`"From both Grandfather...and...? `
-`H-Hey, what in the world do you mean by that...?!!" `
-`"...Come, this way. `
-`I shall guide you, `
-`Battler-sama." `
-`After Genji-san told me to follow him, he started to walk down the corridor. `
-`I threw my drunkenness off completely and went after him... `
-`We climbed a big staircase......towards the third floor. `
-`Genji-san stopped walking halfway. `
-`He then turned back and spoke. `
-`"......Battler-sama, `
-`...from here on, `
-`......you will probably see things you will not be able to understand." `
-`"Don't think that'll scare me. `
-`......I've already seen enough incomprehensible things today to make me sick." `
-`"......Please, accept what you see as you see it... `
-`and accept what you hear as you hear it." `
-`"Why? `
-`What? `
-`...There is no need for questions like that. `
-`...You will learn the truth, and that is all. `
-`I will leave it completely up to you, Battler-sama, `
-`whether to accept it, believe it, or deny it." `
+`ป่านนี้แล้วจะทำอะไรได้เล่า `
+`...ฉันน่ะเตรียมใจตายไว้ทุกเมื่อแล้วนะ..." `
+`"......เหมือนกับท่านเจ้าบ้านเลยสินะขอรับ `
+`คุณได้รับสืบทอดสายเลือดของท่านเจ้าบ้านมาอย่างเข้มข้นจริงๆ ..." `
+`"หมายความว่าท่านปู่ที่เป็นคนคอทองแดงนั่น ที่จริงแล้วคิดว่าตัวเองจะตายเมื่อไหร่ก็ได้งั้นเหรอ...? `
+`เพิ่งเคยได้ยินเป็นครั้งแรกเลยนะเนี่ย" `
+`.........ชีวิตของท่านเจ้าบ้านนั้น `
+`......หลังผ่านพ้นเหตุการณ์อันน่าเศร้ามาหลายต่อหลายครั้ง `
+`......ท้ายที่สุดแล้ว ก็กลายเป็นสิ่งที่มีอยู่เพียงเพื่อไถ่บาปเท่านั้นขอรับ" `
+`"...คุณรู้อะไรมางั้นเหรอ" `
+`"............พิธีกรรมของท่าน{f:5:เบียทริเช่} สิ้นสุดลงจนถึงราตรีที่แปดแล้วขอรับ `
+`...กระผมคิดว่า ตอนนี้คงเล่าทุกสิ่งให้ฟังได้แล้วขอรับ" `
+`"...วะ...ว่าไงนะ...?" `
+`ความเมาของฉันปลิวหายไปจนหมดสิ้น `
+`ฉันดึงเท้าลงจากโต๊ะ แล้วเงี่ยหูฟังอย่างตั้งใจว่าคุณเก็นจิจะพูดอะไรต่อ... `
+`"คุณแบทเลอร์ `
+`......กระผมจะขอนำทางไปยังห้องหนังสือของท่านเจ้าบ้านขอรับ `
+`...การได้ฟังเรื่องราวโดยตรงจากพวกท่านเจ้าบ้าน น่าจะดีที่สุดขอรับ" `
+`"จากพวก...ท่านปู่...? `
+`ฮ-เฮ้ย หมายความว่ายังไงกันแน่...!!" `
+`"......เอาเถิด เชิญทางนี้ขอรับ `
+`กระผมจะนำทางให้ `
+`คุณแบทเลอร์" `
+`พอคุณเก็นจิบอกให้เดินตามมา เขาก็เริ่มก้าวเดินไปตามทางเดิน `
+`ฉันสลัดความเมาทิ้งไปจนเกลี้ยง แล้วรีบเดินตามหลังเขาไป... `
+`เราขึ้นบันไดใหญ่.........มุ่งสู่ชั้นสาม `
+`ระหว่างทาง คุณเก็นจิก็หยุดฝีเท้าลง `
+`แล้วหันกลับมาพูด `
+`".........คุณแบทเลอร์ `
+`......นับจากนี้ไป `
+`.........คุณแบทเลอร์คงจะได้เห็นสิ่งที่ไม่เข้าใจเป็นแน่ขอรับ" `
+`"อย่ามาขู่กันน่า `
+`.........ถ้าเป็นเรื่องไม่เข้าใจล่ะก็ วันนี้ฉันเห็นมาจนเอียนแล้วล่ะ" `
+`".........ได้โปรดยอมรับสิ่งที่เห็น ให้เป็นไปตามที่เห็น... `
+`และยอมรับสิ่งที่ได้ยิน ให้เป็นไปตามที่ได้ยินด้วยเถิดขอรับ" `
+`"ทั้งคำว่า 'ทำไม' `
+`และคำว่า 'อะไร' `
+`...ไม่มีสิ่งใดจำเป็นเลยขอรับ `
+`...คุณแบทเลอร์เพียงแค่จะได้ล่วงรู้ความจริงเท่านั้น `
+`การที่คุณจะยอมรับ จะเชื่อ `
+`หรือจะปฏิเสธมัน กระผมขอปล่อยให้ขึ้นอยู่กับคุณแบทเลอร์ทั้งหมดขอรับ" `
 `".................." `
-`Genji-san checked one last time to see whether I was prepared to know the truth. `
-`The eighth twilight had already ended. `
-`And on the ninth twilight, the witch would revive, ...and nobody would be left alive. `
-`It meant that {f:5:Beatrice} had already been revived. `
-`...And, it probably also meant that none of us would be allowed to return alive. `
-`If I was going lose my life anyway, ...I wanted to know the truth in the end. `
-`...It didn't matter how hard it might be to accept. `
-`".........Yeah. `
-`...Even if a demon or a witch shows up, ...I'm prepared." `
-`"......Indeed, you are just like the Master in his youth. `
-`...Battler-sama, please be diligent in your studies. `
-`In the future, you will surely have great aspirations. `
-`And when that time comes, see to it that you are never forced to regret a lack of study and training." `
-`"......I'd be happy to, assuming I ever get a chance to work hard in my studies." `
+`คุณเก็นจิเอ่ยยืนยันเป็นครั้งสุดท้าย ว่าฉันมีใจพร้อมที่จะรับรู้ความจริงหรือไม่ `
+`ราตรีที่แปดจบลงไปแล้ว `
+`ถ้าเป็นเช่นนั้น ในราตรีที่เก้า แม่มดก็จะฟื้นคืนชีพ ......และจะไม่มีใครรอดชีวิตไปได้ `
+`นั่นหมายความว่า {f:5:เบียทริเช่}ได้ฟื้นคืนชีพขึ้นมาแล้ว `
+`...และคงหมายความว่า พวกเราทุกคนคงไม่ได้รับอนุญาตให้รอดชีวิตกลับไป `
+`หากต้องสูญเสียชีวิตไปอยู่ดี ......ในวาระสุดท้ายนี้ ฉันก็อยากจะรู้ความจริง `
+`...ต่อให้ความจริงนั้น จะยากเกินกว่าจะยอมรับได้เพียงใดก็ตาม `
+`"............อืม `
+`......ไม่ว่าจะมียักษ์โผล่มา หรือแม่มดโผล่มา ...ฉันก็เตรียมใจไว้แล้วล่ะ" `
+`".........คุณช่างเหมือนกับท่านเจ้าบ้านสมัยหนุ่มๆ จริงๆ ขอรับ `
+`......คุณแบทเลอร์ โปรดตั้งใจศึกษาเล่าเรียนด้วยเถิดขอรับ `
+`ในภายภาคหน้า คุณจะต้องมีความมุ่งมั่นอันยิ่งใหญ่อย่างแน่นอน `
+`และเมื่อถึงเวลานั้น ขออย่าให้คุณต้องมานึกเสียใจไปตลอดชีวิต เพราะวิชาความรู้ที่ยังไม่เพียงพอเลยขอรับ" `
+`".........ถ้าหากยังมีโอกาสได้ทุ่มเทให้กับการเรียนล่ะก็ เอาด้วยแน่นอน" `
 `"..............." `
-`Genji-san's silence felt like it was further confirming a certain resigned feeling I had... `
-`And then, ......the door to Grandfather's study, surrounded by a sweet smell, came into sight. `
-`Genji-san took a gold key with an elegant design out from his pocket. `
-`The master keys had been confiscated by Aunt Rosa, but he'd kept the key to this study alone on his person. `
-`He put it in the keyhole, ......and it made a heavy clunking sound. `
-`"......Master, `
-`it is I, Genji. `
-`I have brought Battler-sama with me." `
-`There was no reply, but it seemed that permission to go inside had been given... `
-`"Come, Battler-sama. `
-`...Please, go in." `
-`".........Okay. `
-`...I'll go in." `
-`I readied myself...and threw the door open... `
-`At that moment, ...I got slightly disoriented by the dazzling golden glow...... `
-`It was......unbelievably... `
-`...a swarm of butterflies that shone gold. `
-`The gold butterflies that completely filled the inside of the study poured out all at once... `
-`" Wha-...... `
-`...What is... `
-`...this......?" `
-`It was almost like golden leaf confetti. `
-`The interior of Grandfather's study was filled with a golden glow... `
-`And, ...on a sofa like a reception chair in front of the study desk, `
-`......I could see Grandfather's back. `
-`There was someone on the side opposite from Grandfather. `
-`...It was in shadow, so I couldn't see it well... `
-`"...Master, `
-`I've brought Battler-sama." `
-`"......Battler, is it? `
-`I'm busy thinking now... `
-`Be silent for a while..." `
-`Kinzo declared that unhappily, his back still turned. `
-`It seemed he was enjoying a chess game with a visitor... `
-`Apparently, the opponent had counterattacked with a superb move. `
-`Kinzo seemed to be enjoying himself as he thought deeply, while occasionally laughing and groaning... `
-`"I have thought for 30 years. `
-`...I have thought for 30 years about how to counter this move... `
-`Have fun, have fun with the move I have fermented for 30 years." `
-`"...Heheheheheheheh. `
-`Indeed, this is a deeply matured move. `
-`...What fun, what fun, ...*cackle*cackle*cackle*cackle*, hahahahahahaha...!! `
-`I see I'm no match for you." `
-`"...Wh... `
-`...What is... `
-`...this......?!" `
-`"So you came, Battler. `
-`I've been waiting for a while. `
-`Be silent for Kinzo's sake. `
-`...Isn't it too early to resign, Kinzo? `
-`I could've countered that move in several ways already. `
-`*cackle*cackle*cackle*...!" `
-`It should have been... `
-`my first meeting with that witch. `
-`However, ...I knew this witch. `
-`Even though it was our first meeting, `
-`.........I knew her...... `
-`from the portrait...! `
-`"Genji, `
-`serve some alcohol for Battler. `
-`What would be an appropriate liquor for this man...?" `
-`"...That which the Master has loved since the days of his youth." `
-`"Good, good, serve it. `
-`...You did well coming here, Ushiromiya Battler. `
-`First, sit down. `
-`......You called my name many times, did you not? `
-`In deference to that, I allowed you to meet me. `
-`...So, what will you ask me? `
-`What will you inquire? `
-`...The door of the Golden Land will soon be opened. `
-`Soon, we will have a banquet to celebrate my revival, at which I will be welcoming in the witches. `
-`...In the meantime, I'll answer your questions, as many as you like." `
-`"...I-I've got a bunch of things I wanna ask!! `
-`What happened on this island?! `
-`And why did incidents like these occur?! `
-`I want to ask about the closed rooms too!! `
-`What about the chapel?! `
-`What about Jessica's room?! `
-`And the servant room?! `
-`And Aunt Natsuhi's room?! `
-`And the parlor?!" `
-`"There's so much more I wanna ask!! `
-`About the witch's true nature!! `
-`Is {f:5:Beatrice} really a witch?!! `
-`What's your goal, what do you want to make us do and why did you call me here?!! `
-`Answer me, about everything!!!" `
-`"Aaaaahh, be quiet!! `
-`You think you'll get answers if you ask?!?!" `
-`"Don't say that, Kinzo. `
-`A fragile and fleeting spider web did offer protection from King Herod once. `
-`...Just like there are no useless things in this world, there are also no useless questions." `
-`"Veeery well, I'll answer all your questions. `
-`...But, only on one condition." `
-`"What is it?" `
-`"If you hear everything and are able to accept my existence, `
-`......then you will kneel and kiss my shoes. `
-`I called you here because I wanted to make you surrender to me." `
-`"...Kinzo and I made a bet. `
-`We bet on which would come first, Kinzo thinking of a new move, or me making you surrender. `
-`I don't think I'll lose. `
-`*cackle*cackle*cackle*cackle*...!" `
-`"...D-Damn you, talking so tough!! `
-`Yeah, all right. `
-`Try and convince me. `
-`...Try and convince me that you're a witch who can use weird, awesome, powerful magic!!" `
-`"If I surrender, I'll kiss you or do anything else!!!" `
-`The witch cackled gloatingly. `
-`Then, she glared at him unpleasantly with eyes that said a man can't go back on his word... `
-`"Well said!! `
-`So, from what question shall I begin?! `
-`I'll answer everything!! `
-`Come, what will the first one be?!?!" `
+`ความเงียบงันของคุณเก็นจิ ให้ความรู้สึกเหมือนกำลังย้ำเตือนความรู้สึกปลงตกบางอย่างของฉันให้หนักแน่นขึ้น... `
+`แล้วจากนั้น .........บานประตูห้องหนังสือของท่านปู่ที่ส่งกลิ่นหอมหวานโชยมา ก็ปรากฏสู่สายตา `
+`คุณเก็นจิหยิบกุญแจสีทองลวดลายประณีตออกมาจากอกเสื้อ `
+`กุญแจมาสเตอร์ถูกคุณน้าโรซ่ายึดไปแล้ว แต่เขายังคงเก็บกุญแจห้องหนังสือนี้ไว้กับตัวเพียงดอกเดียว `
+`เมื่อเสียบเข้าไปในรูกุญแจ .........ก็มีเสียงดังแกร๊กอันหนักแน่นสะท้อนออกมา `
+`".........ท่านเจ้าบ้านขอรับ `
+`กระผมเก็นจิเองขอรับ `
+`กระผมพาคุณแบทเลอร์มาแล้วขอรับ" `
+`ไม่มีเสียงตอบรับใดๆ ทว่าดูเหมือนจะได้รับอนุญาตให้เข้าไปข้างในแล้ว... `
+`"เอาล่ะครับ คุณแบทเลอร์ `
+`......เชิญเข้าไปเถิดครับ" `
+`"...............อืม `
+`......ฉันจะเข้าไปล่ะนะ" `
+`ผมทำใจกล้า...แล้วผลักประตูเปิดออก... `
+`ชั่วขณะนั้น...แสงสีทองอันเจิดจ้าก็แทบจะทำให้ผมตาพร่ามัว......... `
+`สิ่งนั้นคือ.........ไม่อยากจะเชื่อเลยว่า... `
+`......ฝูงผีเสื้อที่เปล่งประกายสีทอง `
+`เหล่าผีเสื้อทองคำที่อัดแน่นจนเต็มห้องหนังสือพากันทะลักล้นออกมาพร้อมๆ กัน...... `
+`"อะ............ `
+`......อะไรกัน `
+`.........นี่มันอะไรกันวะเนี่ย............" `
+`มันช่างดูคล้ายกับกระดาษโปรยแผ่นทองคำเปลว `
+`ภายในห้องหนังสือของท่านปู่เปี่ยมล้นไปด้วยประกายสีทอง... `
+`และแล้ว...ตรงหน้าโต๊ะทำงานก็มีโซฟารับแขกตั้งอยู่ `
+`.........ผมมองเห็นแผ่นหลังของท่านปู่ `
+`มีใครบางคนนั่งอยู่ฝั่งตรงข้ามของท่านปู่ `
+`...เงามืดบดบังจนมองเห็นไม่ชัดเจน... `
+`"......ท่านเจ้าบ้านขอรับ `
+`กระผมพาคุณแบทเลอร์มาแล้วขอรับ" `
+`"............แบทเลอร์รึ `
+`ตอนนี้ข้ากำลังใช้ความคิดอย่างหนัก... `
+`จงเงียบเสียงไปสักประเดี๋ยว......" `
+`คินโซยังคงหันหลังพลางเอ่ยออกมาด้วยน้ำเสียงหงุดหงิดเช่นนั้น `
+`ดูเหมือนว่าเขากำลังเพลิดเพลินกับการเล่นหมากรุกกับแขกผู้มาเยือน... `
+`ดูท่าว่าคู่ต่อสู้จะแก้หมากกลับมาด้วยการเดินที่ยอดเยี่ยมเหนือชั้น `
+`คินโซดูมีความสุขกับการขบคิดอย่างลึกซึ้ง พลางหัวเราะบ้างครางฮึ่มบ้างเป็นบางครั้ง... `
+`"ข้าคิดมาถึง 30 ปี `
+`......ข้าคิดมาถึง 30 ปีเทียวนะว่าตาเดินนี้จะแก้กลับอย่างไร... `
+`จงสนุกเสียเถิด จงสนุกกับตาเดินที่ข้าบ่มเพาะมา 30 ปีนี้ให้เต็มที่" `
+`"......หึๆๆๆๆๆๆๆ `
+`ช่างเป็นตาเดินที่บ่มเพาะมาจนรสชาติล้ำลึกอย่างแท้จริง `
+`......สนุกเหลือเกิน สนุกเหลือเกิน... คุ-คุ-คุ-คุ ฮ่าๆๆๆๆๆๆๆ...!! `
+`สู้ไม่ได้เลย สู้ไม่ได้จริงๆ" `
+`"......น... `
+`............นี่มัน `
+`......มันอะไรกันเนี่ย......?!" `
+`"มาแล้วรึ แบทเลอร์ `
+`รออยู่ประเดี๋ยวหนึ่งก่อน `
+`จงเงียบเสียงเพื่อคินโซเสีย `
+`...ยังเร็วไปที่จะยอมแพ้นะ คินโซ? `
+`หากเป็นข้ายังแก้กลับไปได้อีกตั้งหลายตา `
+`คุ-คุ-คุ-คุ...!" `
+`กับแม่มดตนนั้น... `
+`......มันควรจะเป็นการพบกันครั้งแรก `
+`ทว่า...ผมรู้จักแม่มดตนนี้ `
+`ทั้งที่เป็นการพบกันครั้งแรก `
+`...แต่ก็รู้จักดี...... `
+`......จากในภาพเหมือนนั่น......! `
+`"เก็นจิ `
+`จงยกเครื่องดื่มมาเลี้ยงต้อนรับแบทเลอร์เสีย `
+`สิ่งใดกันเล่าที่จะคู่ควรกับชายผู้นี้มากที่สุด...?" `
+`"......สิ่งนั้นที่ท่านเจ้าบ้านโปรดปรานมาตั้งแต่วัยหนุ่มขอรับ" `
+`"เช่นนั้นก็ดี จัดการเสิร์ฟให้เสียสิ `
+`......ยินดีที่ได้มานะ อุชิโรมิยะ แบทเลอร์ `
+`ก่อนอื่นก็นั่งลงก่อนเถิด `
+`.........เจ้าเรียกชื่อข้าตั้งหลายครั้งมิใช่หรือ? `
+`เห็นแก่สิ่งนั้น ข้าจึงอนุญาตให้เจ้าเข้าพบข้าได้ `
+`...แล้วเจ้าจะถามสิ่งใดจากข้าเล่า? `
+`จะไต่ถามเรื่องอันใดกัน? `
+`......ประตูแห่งดินแดนทองคำใกล้จะเปิดออกแล้ว `
+`งานเลี้ยงต้อนรับเหล่าแม่มดเพื่อเฉลิมฉลองการคืนชีพของข้ากำลังจะเริ่มขึ้นในไม่ช้านี้แล้วนะ `
+`...จนกว่าจะถึงตอนนั้น ข้าจะตอบคำถามของเจ้าให้มากเท่าที่ต้องการเลยทีเดียว" `
+`"ถ...เรื่องที่อยากถามน่ะมีเป็นภูเขาเลากาเลยโว้ย!! `
+`มันเกิดอะไรขึ้นบนเกาะนี้กันแน่! `
+`แล้วทำไมคดีพรรค์นี้ถึงได้เกิดขึ้นมาได้?! `
+`เรื่องห้องปิดตายนั่นฉันก็อยากถามเหมือนกัน!! `
+`ที่โบสถ์น้อยล่ะเป็นยังไง?! `
+`ที่ห้องของเจสสิก้าล่ะ?! `
+`แล้วห้องคนรับใช้ล่ะ?! `
+`แล้วห้องของป้านัตสึฮิล่ะ?! `
+`แล้วห้องรับแขกนั่นล่ะว่าไง?!" `
+`"สิ่งที่อยากถามน่ะยังมีอีกเพียบเลยนะเว้ย!! `
+`ตัวจริงของแม่มดคืออะไรกันแน่!! `
+`{f:5:เบียทริเช่}เป็นแม่มดจริงๆ งั้นเรอะ!! `
+`มีเป้าหมายอะไร คิดจะให้พวกเราทำอะไร แล้วทำไมถึงเรียกฉันมาที่นี่กันแน่ห้ะ!! `
+`ตอบมาให้หมดทุกเรื่องเลยสิวะ!!!" `
+`"เอ๊ยยย หนวกหูจริงเว้ย!! `
+`คิดว่าถามแล้วจะได้คำตอบกลับมารึไงกันวะ?!?!" `
+`"อย่าเอ็ดไปเช่นนั้นเลย คินโซ `
+`แม้แต่ใยแมงมุมที่เปราะบางและแสนสั้น ก็ยังเคยช่วยคุ้มครองจากกษัตริย์เฮโรดมาแล้วมิใช่หรือ `
+`...ดั่งเช่นที่ไม่มีสิ่งไร้ประโยชน์ใดบนโลกนี้ คำถามที่ไร้ประโยชน์ก็ย่อมไม่มีเช่นกัน" `
+`"เอาเถิด เอาเถิด ข้าจะตอบทุกคำถามให้เอง `
+`......ทว่า มีข้อแม้อยู่เพียงข้อเดียว" `
+`"อะไรล่ะ" `
+`"หากเจ้าได้ฟังทุกสิ่งแล้วยอมรับการมีอยู่ของข้าได้ `
+`............จงคุกเข่าลงแล้วจุมพิตที่รองเท้าของข้าเสีย `
+`ที่ข้าเรียกเจ้ามาที่นี่ ก็เพราะอยากให้เจ้าสยบยอมต่อข้ายังไงเล่า" `
+`"...ข้ากับคินโซได้พนันกันไว้ `
+`ว่าระหว่างที่คินโซคิดตาเดินต่อไปออก กับที่ข้าทำให้เจ้าสยบยอมได้ อะไรจะเกิดขึ้นก่อนกัน `
+`ข้าไม่คิดว่าตนเองจะแพ้หรอกนะ `
+`คุ-คุ-คุ-คุ-คุ...!" `
+`"......ป...ปากดีนักนะแก!! `
+`เออ ก็ได้สิ `
+`ทำให้ฉันยอมรับให้ได้ดูสิฟะ `
+`...ทำให้ฉันยอมรับให้ได้ดูสิว่าเธอเป็นท่านแม่มดตัวจริงเสียงจริง แล้วก็ใช้มหาเวทมนตร์อันน่าอัศจรรย์และสุดยอดได้น่ะ!!" `
+`"ถ้าฉันยอมสยบ จะให้จูบหรือทำอะไรก็เอาเลยโว้ย!!!" `
+`แม่มดหัวเราะ คุ-คุ-คุ อย่างสะใจ `
+`จากนั้นก็จ้องมองมาอย่างน่ารังเกียจด้วยสายตาที่บอกว่า ลูกผู้ชายพูดแล้วไม่คืนคำนะ... `
+`"พูดได้ดีนัก!! `
+`เอาล่ะ จะให้ตอบคำถามไหนก่อนดีเล่า?! `
+`ข้าจะตอบทุกสิ่งทุกอย่างเอง!! `
+`มาสิ เริ่มจากอะไรก่อนดีเล่า?!?!!" `

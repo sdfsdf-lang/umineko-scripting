@@ -1,1188 +1,1188 @@
-`...Rosa and the rest returned from the chapel to the parlor in the mansion. `
-`So many things had happened since early in the morning. `
-`Of course they were high-strung... `
-`Battler and George, who had cried, raged, and let their emotions explode after seeing their parents' tragic bodies, `
-`returned to the parlor and sat in the sofas, dazed, as though everything up until then had been a lie... `
-`Only Maria was completely unchanged and looked just like normal. `
-`...When she wasn't playing pranks, she was basically a kid who played wordlessly by herself, `
-`so even if she was dazed, she would probably look just as she did. `
-`...But as she turned on the TV and flipped through the channels, it looked as though nothing about her had changed from normal. `
-`Did Rosa think anything in particular about this attitude, which was clearly different from normal people? `
-`...She stared at Maria's back as though looking at something that wasn't quite heartwarming. `
-`Eventually, Kumasawa came to say good morning. `
-`...Her cheerful manner was clearly out of place, and she couldn't help but be bewildered by the strange atmosphere in the room. `
-`...Then, when she heard the details from Gohda, she reacted loudly with shock. `
-`"O-O-O-Of course you've contacted the police, right...?! `
-`What should we do in a time like this, oooh, what should we do...?!" `
-`"......Please calm down and listen. `
-`...It seems a machine somewhere was somehow done in by lightning last night. `
-`Because of that, we haven't been able to use the phones..." `
-`"Whaaaat?!! `
-`Th-Then, until the typhoon passes, we can't even contact the police?!" `
-`Maybe Kumasawa's exaggerated surprise was a little comical. `
-`Even in this kind of situation, Rosa giggled. `
-`...Because of that, the fog of confusion that had covered her head cleared up a little. `
-`"......I've got to stay strong. `
-`...It's not just Maria. `
-`I'm acting as a parent for George-kun and Battler-kun too, so I have to stay strong..." `
-`Rosa had been the youngest sibling, with a large difference in age between her and the others. `
-`So, she had always been treated as a child. `
-`Every time she learned something new, it was something obvious to her siblings, `
-`and she had built up a complex, becoming convinced of her own incompetence. `
-`So, she had developed a passive personality, asking her siblings for advice every time something happened... `
-`......But she no longer had any brothers or sisters. `
-`Now, Rosa was the only one of the four Ushiromiya siblings left. `
-`...Furthermore, if Kinzo continued to shut himself away even in this extraordinary situation, `
-`...Rosa would have to surpass this crisis as the Head's representative. `
-`"......I'm not a child anymore, not a child. `
+`...พวกโรซ่ากลับจากโบสถ์น้อยมายังห้องรับแขกในคฤหาสน์ `
+`มีเรื่องประดังประเดเข้ามาขนาดนั้นตั้งแต่เช้าตรู่ `
+`จะไม่ให้จิตใจพังทลายได้อย่างไรกัน... `
+`แบทเลอร์กับจอร์จที่ได้เห็นสภาพอันน่าสังเวชของพ่อแม่จนร่ำไห้ กราดเกรี้ยว และระเบิดอารมณ์ออกมาอย่างบ้าคลั่ง `
+`พอกลับมาถึงห้องรับแขกแล้วทิ้งตัวลงบนโซฟา ก็เหม่อลอยราวกับเรื่องก่อนหน้านี้เป็นเพียงเรื่องโกหก... `
+`มีเพียงมาเรียคนเดียวที่ไม่เปลี่ยนไปเลยและดูเป็นปกติดี `
+`...เวลาไม่ได้เล่นพิเรนทร์ เธอก็เป็นเด็กเงียบๆ ที่เล่นคนเดียวอยู่แล้ว `
+`ต่อให้กำลังใจลอยอยู่ ก็คงดูไม่ออกอยู่ดี `
+`...ทว่าท่าทางที่เปิดโทรทัศน์แล้วกดเปลี่ยนช่องไปมานั้น ดูไม่ต่างไปจากปกติเลยแม้แต่น้อย `
+`โรซ่าคิดอย่างไรกับความรู้สึกนึกคิดที่ผิดแผกจากคนทั่วไปอย่างเห็นได้ชัดนี้กันนะ `
+`...เธอจ้องมองแผ่นหลังนั้นด้วยสายตาที่ต่างไปจากความเอ็นดูอยู่เล็กน้อย `
+`ในที่สุด คุมาซาวะก็เข้ามากล่าวทักทายตอนเช้า `
+`...ท่าทางร่าเริงนั้นช่างไม่เข้ากับสถานการณ์เอาเสียเลย เธอจึงอดที่จะตกตะลึงกับบรรยากาศแปลกประหลาดในห้องรับแขกไม่ได้ `
+`...ครั้นได้ฟังเรื่องราวจากโกดะ เธอจึงตกใจอย่างเอะอะโวยวาย `
+`"นะ-นะ-แน่นอนว่าติดต่อตำรวจไปแล้วใช่ไหมคะ...?! `
+`เวลาแบบนี้ควรทำยังไงดี โอ๊ย จะทำยังไงดีล่ะเนี่ย...!" `
+`"......ใจเย็นๆ แล้วฟังก่อนนะครับ `
+`...ดูเหมือนว่าฟ้าผ่าเมื่อคืนจะทำให้เครื่องจักรบางอย่างพังไปน่ะครับ `
+`เพราะเหตุนั้น โทรศัพท์ก็เลยใช้การไม่ได้..." `
+`"ว่าไงนะคะ?!! `
+`ถ-ถ้าอย่างนั้น จนกว่าพายุไต้ฝุ่นจะพัดผ่านไป ก็ติดต่อตำรวจไม่ได้เลยเหรอคะ?!" `
+`ท่าทางตกใจเว่อร์ของคุมาซาวะอาจจะดูตลกอยู่บ้างเล็กน้อย `
+`แม้จะอยู่ในสถานการณ์เช่นนี้ โรซ่าก็ยังเผลอยิ้มขำออกมา `
+`...ด้วยเหตุนั้น หมอกแห่งความสับสนที่ปกคลุมสมองของเธออยู่จึงสลายไปเล็กน้อย `
+`"......ฉันต้องเข้มแข็งเข้าไว้ `
+`...ไม่ได้มีแค่มาเรีย `
+`ตอนนี้ฉันต้องทำหน้าที่แทนพ่อแม่ของทั้งจอร์จคุงกับแบทเลอร์คุงด้วย เพราะงั้นจะอ่อนแอไม่ได้เด็ดขาด......" `
+`โรซ่าเป็นลูกคนสุดท้องที่อายุห่างจากพี่น้องคนอื่นมาก `
+`เธอจึงถูกปฏิบัติเหมือนเป็นเด็กมาโดยตลอด `
+`สิ่งที่เธอเพิ่งเรียนรู้ใหม่ มักจะเป็นเรื่องธรรมดาสามัญสำหรับพวกพี่ชายพี่สาวเสมอ `
+`จนเธอกลายเป็นคนมีปมด้อย และปักใจเชื่อว่าตัวเองช่างไร้ความสามารถ `
+`ส่งผลให้เธอติดนิสัยเป็นฝ่ายตั้งรับ คอยขอคำสั่งจากพวกพี่ๆ ทุกครั้งที่มีเรื่องเกิดขึ้น... `
+`.........ทว่า บัดนี้ไม่มีทั้งพี่ชายและพี่สาวอีกแล้ว `
+`สี่พี่น้องอุชิโรมิยะเหลือเพียงโรซ่าคนเดียว `
+`...ยิ่งไปกว่านั้น หากคินโซยังคงเอาแต่ขังตัวเองอยู่แม้จะเกิดวิกฤตร้ายแรงถึงเพียงนี้ `
+`......โรซ่าก็ต้องฟันฝ่าวิกฤตนี้ไปให้ได้ในฐานะตัวแทนของประมุขตระกูล `
+`"............ฉันไม่ใช่เด็กอีกต่อไปแล้ว ไม่ใช่เด็กแล้ว `
 `............" `
-`...Rosa slapped her knees lightly and stood up. `
-`She must not wait for orders now. `
-`...She had to start moving herself. `
-`She picked up the receiver of the extension phone on the side table. `
-`...Then she immediately remembered that the phones were down. `
-`Genji and Shannon, whom she had sent to see Kinzo, hadn't returned yet. `
-`...She had a good guess at what was going on. `
-`He was probably yelling something nonsensical again and becoming unmanagable. `
-`...His precious chapel had been defiled with blood. `
-`That was easy to imagine. `
-`She had planned on using the extension phone to call the study, but unfortunately, the phones were down. `
-`Rosa decided to go to the study directly, with her own two feet. `
-`Her old self would've been too frightened to go see Kinzo. `
-`...And in fact, if she did meet him, she would probably be blamed somehow and insulted. `
-`But this was no time to be frightened. `
-`......As his true daughter, she had to make him aware of the current situation. `
-`"...Kumasawa-san, `
-`I'm going to see Father. `
-`...Take special care of George-kun and Battler-kun. `
-`...I'm sure they're on edge right now." `
-`"Yes, yes... `
-`That may be true... `
-`...It is truly pitiable... `
-`I shall make them something warm to drink." `
-`"Thank you." `
-`Rosa went out into the hallway and headed towards Kinzo's study. `
-`The atmosphere in this mansion, which she'd spent her younger days in and should've been full of memories, seemed somehow different... `
-`She began to climb the stairs in the entrance hall... `
-`...Just then. `
-`In the faint darkness down the stairs behind Rosa's back, ...something glowed. `
-`It was a single, fluttering gold butterfly. `
-`...It fluttered around and sparkled. `
-`That butterfly danced about without a sound. `
-`...It was only natural. `
-`No one can hear the sound of a butterfly's wings beating. `
-`......And then, ...it came to a rest on Rosa's back as she slowly climbed the stairs. `
-`Rosa didn't notice it. `
-`If someone not in-the-know saw it, they'd probably assume it was just single sheet of gold leaf in the shape of a butterfly that had been stuck there. `
-`Without noticing a thing, Rosa continued heading towards Kinzo's study... `
-`"......So, how will you entertain me with this next one? `
-`...There are still many, many pieces left. `
-`...*cackle*cackle*cackle*cackle*...!" `
-`In the parlor, which had fallen silent again, the only sound was that of the TV that Maria was watching alone. `
-`If there was anything audible besides that, it was the sound of the rain, which had continued on and on since the previous night. `
-`Every one of those who had witnessed that unearthly and horrible scene stayed silent, as though praying that the events of that morning had all been a dream. `
-`Because Kumasawa alone hadn't seen it, her reaction was slightly different. `
-`...The silence itself seemed more unbearable to her, and she was anxious to encourage everyone somehow. `
-`...However, she was aware that she must avoid saying anything careless, and she seemed to be pondering how she could be most helpful... `
-`Normally, it would be time for breakfast. `
-`...However, possibly because something so outrageous had happened, Gohda seemed to have forgotten to prepare a meal. `
-`...Or maybe everyone was so beaten up that they'd forgotten their hunger. `
-`Kumasawa wanted to bring up the subject of what they should do for breakfast, but it didn't seem like the right atmosphere, so she really couldn't. `
-`But she really was hungry. `
-`...So, she casually made a proposal. `
-`"...It seems everyone is tired after all that has happened. `
-`...In times like this, I think the best thing is to heat yourself with some warm black tea." `
-`"...Indeed, that is an excellent plan. `
-`I agree as well." `
-`"Hohohoh. `
-`How about some delicious black tea with biscuits and jam? `
-`Ah, yes, I hear Halloween will be here soon, and we have some delicious-looking pumpkin-shaped cookies on the shelf..." `
-`"...Ah, Kumasawa-san, that's......" `
-`Of course, she had said the wrong thing. `
-`...She had reminded Battler and the rest about that horrible and tragic Halloween party in the chapel... `
-`Nanjo hurriedly whispered into Kumasawa's ear. `
+`...โรซ่าตบเข่าตัวเองเบาๆ แล้วลุกขึ้นยืน `
+`เวลานี้เธอจะมัวมารอรับคำสั่งไม่ได้ `
+`...เธอต้องเป็นฝ่ายเคลื่อนไหวด้วยตัวเอง `
+`เธอจึงยกหูโทรศัพท์สายในบนโต๊ะข้างขึ้นมา `
+`......แล้วก็นึกขึ้นได้ทันทีว่าโทรศัพท์เสียอยู่ `
+`เก็นจิกับชาน่อนที่เธอส่งไปหาคินโซก็ยังไม่กลับมา `
+`...พอจะเดาออกอยู่แล้ว `
+`คงกำลังตะโกนเรื่องไม่เป็นเรื่องและอาละวาดจนคุมไม่อยู่อีกตามเคย `
+`...โบสถ์น้อยอันล้ำค่าถูกทำให้แปดเปื้อนด้วยเลือด `
+`เรื่องแค่นั้นจินตนาการได้ไม่ยากเลย `
+`คิดว่าจะโทรสายในไปที่ห้องหนังสือ แต่ในเมื่อโทรศัพท์เสียก็ช่วยไม่ได้ `
+`โรซ่าตัดสินใจเดินตรงไปยังห้องหนังสือด้วยสองขาของตัวเอง `
+`ถ้าเป็นตัวเธอในอดีต การจะไปหาคินโซคงเป็นเรื่องน่ากลัวจนทำไม่ลง `
+`...อันที่จริง ถ้าไปพบก็คงถูกหาเรื่องตำหนิแล้วด่าทออยู่ดี `
+`แต่ตอนนี้ไม่ใช่เวลาจะมามัวกลัวแล้ว `
+`.........ในฐานะลูกสาวแท้ๆ เธอต้องไปบอกให้เขารับรู้ถึงสถานการณ์ปัจจุบันให้ได้ `
+`"...คุณคุมาซาวะ `
+`ฉันจะไปหาท่านพ่อนะคะ `
+`...ฝากช่วยดูแลโดยเฉพาะจอร์จคุงกับแบทเลอร์คุงด้วยนะคะ `
+`...สองคนนั้นคงจะกำลังจิตใจย่ำแย่มากทีเดียว" `
+`"ค่ะๆ... `
+`ก็คงจะเป็นอย่างนั้นสินะคะ... `
+`...ช่างน่าเวทนาจริงๆ... `
+`เดี๋ยวป้าจะไปชงเครื่องดื่มอุ่นๆ มาให้ทานกันนะคะ" `
+`"ขอบคุณนะ" `
+`โรซ่าเดินออกไปที่โถงทางเดิน มุ่งหน้าไปยังห้องหนังสือของคินโซ `
+`บรรยากาศในคฤหาสน์ที่เธอเคยใช้ชีวิตวัยเด็กและน่าจะเต็มไปด้วยความทรงจำมากมาย กลับให้ความรู้สึกว่ามีบางอย่างผิดแผกไป... `
+`แล้วเธอก็เริ่มก้าวขึ้นบันไดตรงห้องโถงทางเข้า... `
+`...ทันใดนั้นเอง `
+`ในความมืดสลัวของโถงชั้นล่างด้านหลังโรซ่า ...มีบางสิ่งเปล่งประกายขึ้น `
+`มันคือผีเสื้อทองคำตัวหนึ่งที่กำลังกระพือปีกร่อนไปมา `
+`...โบยบินพลิ้วไหว เปล่งประกายระยิบระยับ `
+`ผีเสื้อตัวนั้นร่ายรำอย่างเงียบเชียบโดยไร้สุ้มเสียง `
+`...ก็แน่ล่ะ `
+`เสียงกระพือปีกของผีเสื้อย่อมไม่มีทางได้ยินอยู่แล้ว `
+`.........จากนั้น ...มันก็ร่อนลงเกาะบนแผ่นหลังของโรซ่าที่กำลังเดินขึ้นบันไดไปอย่างช้าๆ `
+`โรซ่าไม่รู้ตัว `
+`และต่อให้คนไม่รู้ความมาเห็นเข้า ก็คงมองเห็นเป็นเพียงแผ่นทองคำเปลวรูปผีเสื้อแผ่นหนึ่งที่ติดอยู่เท่านั้น `
+`โรซ่ายังคงมุ่งหน้าไปยังห้องหนังสือของคินโซต่อไปโดยไม่สังเกตเห็นอะไรเลย...... `
+`".........เอาละ ต่อไปจะให้ข้าเล่นสนุกอย่างไรดีนะ `
+`...หมากยังเหลืออยู่อีกตั้งเยอะแยะ `
+`...คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ...!" `
+`ภายในห้องรับแขกที่เงียบสงัดลงอีกครั้ง ได้ยินเพียงเสียงโทรทัศน์ที่มาเรียกำลังดูอยู่คนเดียว `
+`หากจะมีสิ่งอื่นใดให้ได้ยินอีก ก็มีเพียงเสียงสายฝนที่เทกระหน่ำไม่หยุดหย่อนมาตั้งแต่เมื่อวาน `
+`ทุกคนที่ได้เห็นภาพเหตุการณ์อันน่าสยดสยองเกินกว่าจะเป็นเรื่องบนโลกมนุษย์ต่างพากันนิ่งเงียบ ราวกับกำลังสวดภาวนาให้เรื่องที่เกิดขึ้นเมื่อเช้านี้เป็นเพียงแค่ความฝัน `
+`มีเพียงคุมาซาวะคนเดียวที่ไม่ได้เห็น จึงมีบรรยากาศต่างไปเล็กน้อย `
+`...เธอกลับรู้สึกอึดอัดกับความเงียบนี้ และกระวนกระวายอยากจะหาทางให้กำลังใจทุกคน `
+`...ทว่า จะพูดอะไรซี้ซั้วออกไปก็ไม่ได้ จึงเอาแต่ใคร่ครวญว่าจะมีสิ่งใดที่ตนพอจะช่วยได้บ้าง... `
+`ตามปกติแล้วควรจะเป็นเวลาอาหารเช้า `
+`......แต่เพราะเกิดเรื่องเช่นนั้นขึ้น โกดะจึงดูเหมือนจะลืมเตรียมไปเสียสนิท `
+`...ไม่สิ ทุกคนคงบอบช้ำจนลืมความหิวไปแล้วเสียมากกว่า `
+`คุมาซาวะคิดจะเอ่ยปากถามเรื่องอาหารเช้า แต่ดูจากบรรยากาศแล้วคงไม่เหมาะ จึงไม่กล้าพูดออกไป `
+`แต่ท้องไส้ที่หิวโซก็ช่างทรมานเหลือเกิน `
+`...เธอจึงแกล้งเสนอขึ้นมาลอยๆ เช่นนี้ `
+`"...ทุกคนเจอเรื่องมาเยอะคงเหนื่อยกันแย่เลยนะคะ `
+`......เวลาแบบนี้ การดื่มชาดำร้อนๆ ให้ร่างกายอบอุ่นขึ้นนี่แหละดีที่สุดเลยค่ะ" `
+`"...อืม นั่นเป็นข้อเสนอที่ดีนะ `
+`ฉันเองก็เห็นด้วย" `
+`"โฮ่ะโฮ่ะโฮ่ะ `
+`รับชาดำหอมอร่อยกับบิสกิตทาแยมสักหน่อยเป็นอย่างไรคะ `
+`จริงสิ ใกล้จะถึงช่วงฮาโลวีนแล้ว บนชั้นมีคุกกี้รูปฟักทองน่าอร่อยอยู่ด้วยนะคะ..." `
+`"...อ๊ะ คุณคุมาซาวะ เรื่องนั้นมัน........." `
+`แน่นอนว่า นั่นเป็นคำพูดที่ไม่สมควรพูดออกไป `
+`...เพราะมันทำให้ในหัวของพวกแบทเลอร์นึกย้อนไปถึงปาร์ตี้ฮาโลวีนอันน่าสยดสยองในโบสถ์น้อยนั่น... `
+`นันโจรีบกระซิบกระซาบข้างหูคุมาซาวะทันควัน `
 `"............" `
-`"...Battler-san, I am so sorry! `
-`...I didn't mean to upset you, truly I didn't..." `
-`"No, don't worry about it. `
-`......I'll definitely turn this boiling anger back on the culprit." `
-`"......I wonder if that culprit is still on the island." `
-`"Probably. `
-`At least, until the typhoon passes, no boat will come." `
-`"Y-Yes, that is true! `
-`After all, the boats stop coming even when it's just a little windy. `
-`They certainly wouldn't come during a typhoon, yes!" `
-`"...It creeps me out." `
-`"You think so, Aniki? `
-`Me too. `
-`......And that's even putting aside whether the culprit's that mystery guest or not." `
-`"Indeed. `
-`...We've naturally suspected the mysterious guest who calls herself {f:5:Beatrice}, `
-`but we still cannot be certain she is the culprit. `
-`...There is still the possibility she's a {i:victim whose corpse still hasn't been found}. `
-`"...When I think of it that way, there's something I just can't understand." `
-`"What...do you mean by that...?" `
-`"It's simple. `
-`It's just like Kumasawa baa-chan said a short while ago. `
-`Right now, this island is right in the middle of a typhoon, and escape is impossible. `
-`The same thing goes for the culprit. `
-`......In that case, having the crime come to light should've been the thing the culprit wanted to avoid most." `
-`"...I see. `
-`...So, there was no need to draw that creepy magic circle on the entrance to the chapel and show off the fact that the corpses were there." `
-`"Yeah, that's it. `
-`And, if they were able to take the time and effort to do something so horrible to those six people, `
-`it should've been possible for them to hide the six corpses where they'd be impossible to find." `
-`"I agree. That brutal Halloween party probably wasn't directed at those who died. `
-`...It was directed at the people who would eventually discover it, us. `
-`It's probably safe to say that the magic circle was there to help us find it." `
-`"...The culprit knows they won't be able to escape from this island for a while. `
-`...And yet, they acted as though they wanted to make us find the corpses in the middle of this typhoon. `
-`...What does it mean? `
-`...If I were the culprit, I definitely wouldn't play around and make us find the bodies." `
-`"......{f:5:Beatrice}-sama was not in her room. `
-`...And the room did not seem particularly disturbed. `
-`...Ah, no, Milady did disturb it quite a lot though..." `
-`"...Come to think of it, what happened to Jessica?" `
-`"Kanon-san is looking after her. `
-`...They are probably in Milady's room." `
-`"......That isn't good. `
-`...The culprit is definitely still on the island. `
-`...In this situation, I don't believe it's a very good idea to isolate ourselves in small numbers." `
-`"Wh-What do you mean by that...? `
-`Y-Y-You don't mean to say that the culprit plans to kill all of us...?! `
-`Awawawawawawawawa..." `
-`"Let us remain calm... `
-`That is not yet certain..." `
-`"But unfortunately, we can't deny that the possibility exists. Ihihi. `
-`...This letter was in the chapel. `
-`According to this, the culprit is the witch, `
-`and if we don't solve the riddle of Grandfather's epitaph and find the gold, they'll massacre the whole family, ...or something like that." `
-`"Is that true...?! `
-`Umm, would you allow me to read it as well...?" `
-`"E-E-E-Eeeeeeeeeeeekk... Eeeeeeeeeeekk......!" `
-`"...Umumumumumumumu..." `
-`As they read the witch's letter, Gohda, Kumasawa, and Nanjo's faces grew even paler than they had been... `
-`Kumasawa could no longer hide her shaking. `
-`"......If you don't want to die, try finding Grandfather's hidden gold... Is that it? `
-`...Screwing around with us. `
-`I'll bet she can't solve the riddle, so she's trying to make us solve it...!" `
-`"However, ...I wonder what the truth is. `
-`Madam always stated that the Legend of the Gold was nothing more than an illusion created by the Master. `
-`...It is doubtful whether it actually existed..." `
-`"True... `
-`Supposedly, they thought it would be nice if it did exist, but only half-believed it. `
-`...The relatives started believing in the Legend of the Gold only after Kinzo's health worsened and the inheritance problem came up. `
-`Until then, hardly anyone believed in it, I understand." `
-`"...Oh, so maybe that's why... `
-`Do you remember? `
-`On the table in the chapel, `
-`...there were three gold ingots. `
-`That alone would be worth quite a lot. `
-`Doesn't that prove that the Legend of the Gold was real?" `
-`"E-Excuse me, ...please wait. `
-`Just now, did you say there were three gold bars...?" `
-`"...Yeah, there were definitely three of them piled up. `
-`So what?" `
-`"Umm, uh, I......happened to hear Krauss-sama say something once. `
-`...Yes, I just happened to hear it, you see! `
-`It's not like I was trying to listen in on secret discussions, no indeed!" `
-`"Don't worry about that now. `
-`So then what? `
-`Is there something wrong with there being three of those gold bars?" `
-`"...Y-Yes. `
-`According to Krauss-sama, ...there was only one bar ever found to support the Legend of the Gold." `
-`"...That is correct. `
-`I believe Kinzo-san showed the president of Marusoo a mountain of gold and let him take one bar back with him, or so the story goes." `
-`"That one bar came to be in Krauss-sama's possession. `
-`And, he said that `
-`no other gold supporting the Master's Legend of the Gold existed..." `
-`"You're talking about Uncle Krauss here? `
-`So what does that mean? `
-`...No wait, ...three?! `
-`Wait, wait, where did they come from, that's too many, right?!" `
-`"Perhaps there is another explanation. `
-`Maybe the other relatives also found one each, and they each brought one of them there..." `
-`"No, I cannot believe that. `
-`When all of the relatives came to the mansion, I was entrusted with their luggage. `
-`I did not feel a suspicious weight back then." `
-`"...I think those would weigh about 10kg. `
-`If that much weight was in their bags, even I would notice. `
-`But it didn't seem that way." `
-`"Same here. `
-`At the most, there were some changes of clothes, a first aid kid, Kyrie-san's makeup. `
-`Stuff like that, I think. `
-`Aunt Rosa's luggage also looked pretty light." `
-`"...In that case, those three piled-up gold bars were being shown to them...or maybe to us. `
-`...The Legend of the Gold is definitely real. `
-`It isn't an illusion. `
-`They're telling us to try and find out the secret if we can." `
-`"Could they be scheming...to have us solve the epitaph, which points to where the gold is hidden, and then try to snatch it away?" `
-`"......Yeah, that does make some sense. `
-`...But there are a couple parts that don't fit. `
-`To start, our parents, who should've been the most likely to solve the epitaph, were killed first. `
-`That seems to create a contradiction right off the bat to me." `
-`"......And something else makes even less sense. `
-`...If the Legend of the Gold is actually true, `
-`{i:then how were they able to pile up all that gold}? `
-`...It's almost like the culprit's already found the gold... `
-`and is telling us to try and find it too." `
-`"Maybe the culprit found those three like Uncle Krauss did. Maybe that convinced them that the legend is true, and they're trying to make us search for the rest... `
-`I think that way fits the best." `
+`"......คุณแบทเลอร์ ป้าต้องขอโทษจริงๆ ค่ะ! `
+`...ไม่ได้มีเจตนาร้ายเลยนะคะ โธ่..." `
+`"ไม่หรอกน่า ไม่คิดมากหรอก `
+`.........ความโกรธที่เดือดพล่านอยู่นี่ ฉันจะเอาไปคืนให้คนร้ายแบบสาสมแน่" `
+`".........คนร้ายคนนั้น ยังอยู่บนเกาะนี้หรือเปล่านะ" `
+`"ก็คงอยู่ล่ะนะ `
+`ก็จนกว่าพายุไต้ฝุ่นจะผ่านไป เรือไม่มีทางมาอยู่แล้วนี่" `
+`"ชะ...ใช่ค่ะ เป็นอย่างนั้นจริงๆ! `
+`เรือน่ะแค่ลมแรงนิดหน่อยก็งดเดินเรือแล้วนี่คะ `
+`ยิ่งเป็นพายุไต้ฝุ่นแบบนี้ ไม่มีทางขึ้นเรือไปได้หรอกค่ะ โธ่!" `
+`"......น่าขนลุกจังนะ" `
+`"พี่ก็คิดงั้นเหรอ `
+`ฉันก็เหมือนกัน `
+`.........ถึงจะตัดเรื่องที่ว่าคนร้ายใช่แขกปริศนาคนนั้นหรือไม่ทิ้งไปก็เถอะ" `
+`"นั่นสินะครับ `
+`......พวกเราเผลอระแวงแขกปริศนาที่อ้างตัวว่าเป็น{f:5:เบียทริเช่}ไปโดยไม่รู้ตัวก็จริง `
+`แต่มันก็ยังไม่ได้ฟันธงว่าเป็นคนร้ายเสียทีเดียว `
+`...ยังคงมีความเป็นไปได้ว่าเธออาจจะเป็น{i:เหยื่อที่ยังไม่พบศพ}อยู่เหมือนกัน `
+`"......พอคิดถึงเรื่องนั้นแล้ว มันมีเรื่องหนึ่งที่ผมไม่เข้าใจเอาเสียเลยน่ะครับ" `
+`"เรื่องนั้น......หมายความว่าอย่างไรหรือครับ......?" `
+`"ง่ายนิดเดียว `
+`ก็เหมือนกับที่ยายคุมาซาวะเพิ่งพูดไปเมื่อกี้นั่นแหละ `
+`ตอนนี้เกาะนี้อยู่ใจกลางพายุไต้ฝุ่น หนีออกไปไหนไม่ได้ `
+`ฝั่งคนร้ายเองก็คงไม่ต่างกัน `
+`.........ถ้าอย่างนั้น สำหรับคนร้ายแล้ว ถ้าเป็นไปได้ สิ่งที่อยากเลี่ยงที่สุดก็คงเป็นการถูกจับได้ว่าก่อคดีขึ้นมา" `
+`"......จริงด้วยสินะครับ `
+`...ก็ไม่มีความจำเป็นต้องวาดวงเวทมนตร์ชวนขนลุกนั่นไว้ตรงทางเข้าโบสถ์น้อย เพื่อป่าวประกาศว่ามีศพอยู่ที่นี่เลยนี่ครับ" `
+`"ใช่แล้ว มันเรื่องนั้นแหละ `
+`ยิ่งไปกว่านั้น ถ้ามีเวลาว่างพอจะลงมือทำเรื่องทารุณกับทั้งหกคนได้ขนาดนั้นละก็ `
+`ก็ย่อมต้องซ่อนศพทั้งหกคนไว้ในที่ที่ไม่มีใครหาเจอได้อยู่แล้ว" `
+`"เห็นด้วยนะ ปาร์ตี้ฮาโลวีนอันโหดร้ายนั่น บางทีอาจไม่ได้ทำเพื่อคนที่ตายไปแล้วหรอก `
+`......แต่มีไว้เพื่อพวกเราที่จะมาพบเข้าในภายหลังต่างหากล่ะ `
+`พูดได้เต็มปากเลยว่าวงเวทมนตร์นั้นมีไว้เพื่อเรียกร้องความสนใจให้มาเจอ" `
+`"...คนร้ายรู้ดีว่าคงหนีไปจากเกาะนี้ไม่ได้ไปอีกสักพัก `
+`......ทั้งที่เป็นอย่างนั้น กลับทำเหมือนอยากให้พวกเราเจอศพท่ามกลางพายุไต้ฝุ่นซะงั้น `
+`......นี่มันหมายความว่าไงกันแน่ `
+`...ถ้าฉันเป็นคนร้าย ฉันไม่มีทางทำอะไรแผลงๆ ให้คนอื่นมาเจอศพเข้าเด็ดขาด" `
+`"............ท่าน{f:5:เบียทริเช่}ไม่ได้อยู่ในห้องของเธอครับ `
+`...และห้องก็ดูไม่ได้ถูกรื้อค้นอะไรเป็นพิเศษด้วย `
+`......อา ไม่สิ ถึงคุณหนูจะเข้าไปอาละวาดเสียเละเทะไปหน่อยก็เถอะครับ..." `
+`"...จะว่าไป เจสสิก้าล่ะ?" `
+`"คุณคาน่อนคอยดูแลอยู่ครับ `
+`...คงจะอยู่ในห้องของคุณหนูน่ะครับ" `
+`"............ไม่ดีเลยนะ `
+`...คนร้ายยังอยู่บนเกาะนี้อย่างไม่ต้องสงสัย `
+`......ในสถานการณ์ตอนนี้ ผมไม่คิดว่าการแยกกลุ่มกันอยู่น้อยคนจะเป็นความคิดที่ดีเท่าไหร่" `
+`"มะ...หมายความว่าอย่างไรกันคะ... `
+`ยะ...ยะ...อย่าบอกนะคะ ว่าคนร้ายกะจะฆ่าพวกเราทุกคนน่ะค่ะ...!? `
+`หวาวาๆๆๆๆๆๆๆๆ..." `
+`"ใจเย็นๆ ก่อนเถอะครับ... `
+`มันยังไม่ได้แน่นอนว่าเป็นอย่างนั้นสักหน่อย..." `
+`"แต่น่าเจ็บใจชะมัดที่ปฏิเสธความเป็นไปได้นั้นไม่ได้เลยนี่สิ อิฮิฮิ `
+`......จดหมายฉบับนี้ตกอยู่ในโบสถ์น้อย `
+`ตามที่เขียนไว้ในนี้ คนร้ายคือท่านแม่มด `
+`แล้วถ้าไม่แก้ปริศนาในจารึกของท่านปู่เพื่อหาทองคำให้พบ จะฆ่าล้างตระกูลให้หมด...ประมาณนี้นี่แหละ" `
+`"เรื่องนั้นเป็นความจริงหรือครับ...!? `
+`คือว่า จะรบกวนให้ผมได้อ่านบ้างจะได้ไหมครับ..." `
+`"ฮะ...ฮิ...ฮี่...ฮี๊~~~~~~...ฮี๊~~~~~~......!" `
+`"......อืมมมมมมมม......" `
+`ขณะที่อ่านจดหมายของแม่มด สีหน้าของโกดะ คุมาซาวะ และนันโจก็ยิ่งซีดเผือดลงไปกว่าเดิม... `
+`คุมาซาวะไม่อาจซ่อนอาการสั่นเทาไว้ได้อีกต่อไป `
+`".........ถ้าไม่อยากตาย ก็จงหาทองคำลับของท่านปู่ให้เจองั้นเหรอ `
+`...ล้อกันเล่นหรือไงวะ `
+`ตัวเองแก้ปริศนาไม่ได้ เลยกะจะให้พวกเราแก้ให้แทนชัดๆ เลยนี่หว่า...!" `
+`"แต่ว่า... ในความเป็นจริงแล้วมันจะเป็นอย่างไรกันแน่นะครับ `
+`คุณผู้หญิงมักจะพูดตัดบทอยู่เสมอว่า ตำนานทองคำเป็นเพียงภาพลวงตาที่ท่านเจ้าบ้านทรงสร้างขึ้นมาเท่านั้น `
+`......มันน่าสงสัยอยู่นะครับว่าจะมีตัวตนอยู่จริงๆ หรือไม่..." `
+`"นั่นสินะครับ... `
+`คงจะคิดว่าถ้ามีจริงก็คงดี แต่ก็คงเชื่อครึ่งไม่เชื่อครึ่งกันอยู่แล้ว `
+`......บรรดาญาติๆ เพิ่งจะเริ่มมาเชื่อตำนานทองคำก็ตอนที่คุณคินโซสุขภาพทรุดโทรมลงจนเกิดปัญหาเรื่องมรดกนี่เอง `
+`ก่อนหน้านั้น เข้าใจว่าแทบไม่มีใครเชื่อเลยด้วยซ้ำครับ" `
+`"...งั้นเหรอ เพราะอย่างนี้เองสินะ `
+`จำได้ไหมล่ะ? `
+`บนโต๊ะในโบสถ์น้อยนั่น `
+`...มีทองคำแท่งวางอยู่สามแท่งสินะ `
+`แค่ของพวกนั้นอย่างเดียวก็มีมูลค่ามหาศาลแล้ว `
+`นั่นมันเป็นการพิสูจน์เลยไม่ใช่เหรอว่าตำนานทองคำมีอยู่จริงน่ะ" `
+`"อะ...เอ่อ... เดี๋ยวรอก่อนนะคะ `
+`เมื่อครู่ บอกว่ามีทองคำสามแท่งงั้นหรือคะ......?" `
+`"......เออ กองซ้อนกันอยู่สามแท่งแน่ๆ ล่ะ `
+`แล้วมันทำไมล่ะ?" `
+`"คือว่า ป้า...เคยได้ยินที่คุณเคราส์พูดอยู่น่ะค่ะ `
+`......แค่บังเอิญได้ยินมาเท่านั้นเองนะคะ?! `
+`ไม่ได้แอบเงี่ยหูฟังเรื่องคุยลับๆ เลยสักนิดนะคะ โธ่!" `
+`"ตอนนี้ช่างเรื่องนั้นเถอะน่า `
+`แล้วมันยังไงล่ะ `
+`ทองแท่งนั่นมีสามแท่งแล้วมันผิดปกติตรงไหน?" `
+`"...ค่ะ ใช่แล้วค่ะ `
+`ตามที่คุณเคราส์ว่าไว้... ทองคำที่จะเป็นหลักฐานยืนยันตำนานทองคำได้น่ะ ถูกพบแค่แท่งเดียวเท่านั้นค่ะ" `
+`"......จริงด้วยสิครับ `
+`รู้สึกว่าจะมีเรื่องเล่าประมาณว่า คุณคินโซพาประธานของมารุโซไปดูกองภูเขาทองคำ แล้วให้เอากลับไปได้แท่งหนึ่งสินะครับ" `
+`"แล้วทองคำแท่งหนึ่งนั้นน่ะ คุณเคราส์เป็นคนเก็บไว้นั่นเองค่ะ `
+`แล้วท่านก็ยังพูดเอาไว้อีกด้วยนะคะ `
+`ว่าทองคำที่เป็นหลักฐานยืนยันตำนานทองคำของท่านเจ้าบ้านน่ะ มีแค่แท่งนี้แท่งเดียวเท่านั้น..." `
+`"ที่ว่าคุณเคราส์นี่ หมายถึงลุงเคราส์ใช่ไหม? `
+`ถ้าอย่างนั้นมันหมายความว่าไงวะ? `
+`......เดี๋ยวก่อนดิ ...สามแท่งงั้นเรอะ?! `
+`เฮ้ยๆ มันโผล่มาจากไหนกันล่ะนั่น มันเกินมาไม่ใช่เหรอวะ?!" `
+`"หรือว่าจะคิดแบบนี้ได้ไหมครับ `
+`ญาติคนอื่นอาจจะเจอกันคนละแท่ง แล้วต่างคนต่างพกมารวมกันไว้ตรงนั้น..." `
+`"ไม่ครับ ผมคิดว่าคงไม่ใช่อย่างนั้น `
+`ตอนที่ทุกท่านในตระกูลมาถึงคฤหาสน์ ผมเป็นคนรับฝากสัมภาระของทุกท่านไว้เอง `
+`ตอนนั้น ผมไม่รู้สึกถึงน้ำหนักที่น่าสงสัยเลยครับ" `
+`"……ผมว่าแท่งนั้นน่าจะหนักสัก 10 กิโลได้นะ `
+`ถ้ามีของหนักขนาดนั้นอยู่ในกระเป๋า ขนาดผมก็คงสังเกตเห็นแล้วล่ะ `
+`แต่มันไม่มีเค้าแบบนั้นเลย" `
+`"ฝั่งฉันก็เหมือนกันว่ะ `
+`อย่างมากก็มีแค่เสื้อผ้าเปลี่ยน ยาสามัญประจำบ้าน แล้วก็เครื่องสำอางของคุณคิริเอะ `
+`คิดว่ามีแค่นั้นแหละ `
+`สัมภาระของน้าโรซ่าก็ดูเบาเหมือนกันด้วย" `
+`"……ถ้าอย่างนั้น ทองคำแท่งสามแท่งที่วางซ้อนกันอยู่ ก็คือสิ่งที่แสดงให้พวกผู้ใหญ่ หรือไม่ก็พวกเราดูสินะ `
+`……ตำนานทองคำมีอยู่จริงอย่างไม่ต้องสงสัย `
+`ไม่ใช่แค่เรื่องเพ้อฝัน `
+`เหมือนจะบอกให้พวกเราลองไขความลับออกมาดู" `
+`"หรือว่าจะมีเจตนา...หลอกให้พวกเราไขจารึกที่บอกที่ซ่อนนั่น แล้วคิดจะชุบมือเปิบหรือเปล่าครับ" `
+`"…………จริงอยู่ ฟังดูมีเหตุผลที่สุด `
+`…แต่ก็มีอีกสองสามจุดที่มันฟังไม่ขึ้นอยู่นะ `
+`ข้อแรกเลย พวกพ่อแม่ที่น่าจะมีโอกาสไขจารึกได้มากที่สุด กลับถูกฆ่าเป็นกลุ่มแรก `
+`ฉันว่าตรงนี้มันขัดแย้งกันตั้งแต่เริ่มเลยล่ะ" `
+`"………แล้วตรงนี้สิที่ยิ่งฟังไม่ขึ้นเข้าไปใหญ่ `
+`……ถ้าบอกว่าตำนานทองคำมีอยู่จริง `
+`{i:แล้วทำไมถึงเอาทองมาวางซ้อนกันได้ล่ะ} `
+`……มันดูเหมือนกับว่าคนร้ายเจอมันอยู่คนเดียวแล้ว `
+`แล้วกำลังบอกว่าพวกแกก็ลองหาดูสิ ไม่ใช่เรอะ" `
+`"คนร้ายอาจจะเจอทองสามแท่งนั้นเหมือนกับลุงเคราส์ เลยมั่นใจในตำนานทองคำ `
+`แล้วคิดจะให้พวกเราช่วยตามหาส่วนที่เหลือ… คิดแบบนี้น่าจะลงตัวที่สุดนะ" `
 `"......... `
-`...The pieces on the chessboard aren't lined up at all. `
-`......We don't have a clue what the culprit is planning, what they want, or what they want to make us do. `
-`......Is there any point? `
-`No matter what we think, is there anything we can figure out right now...? `
+`……หมากบนกระดานเชสไม่เข้าที่เข้าทางสักตัว `
+`…………ไม่รู้เลยว่าคนร้ายกำลังวางแผนอะไร อยากทำอะไร หรืออยากให้พวกเราทำอะไรกันแน่ `
+`………มันเปล่าประโยชน์งั้นเหรอ? `
+`ต่อให้คิดไป ในตอนนี้จะมีอะไรที่รู้ได้บ้างไหมนะ...? `
 `........." `
-`"...Kihihi. `
-`It was written down. `
-`What she wanted to make us do. `
-`Couldn't anyone read it? Kihihihihihihihihihi." `
-`Maria suddenly laughed in a creepy voice. `
-`...I'd thought she'd been concentrating on the TV, but apparently, she'd been listening in too. `
-`Without turning away from the TV, ...she very simply told us what we were forgetting. `
-`"{f:5:Beatrice} hasn't said once that she wants the gold. `
-`...All she's asking is whether you're all capable of solving the epitaph's riddle or not. `
-`...Though I'll bet she's pretty sure you could never do it. `
-`...Kihihihihihihihihihihihihihihihihi." `
-`"...So, are you saying you {i:can} solve it, Maria?" `
-`"...I don't care. `
-`After all, she'll take me to the Golden Land. `
-`So I won't get in {f:5:Beatrice}'s way. `
-`Kihihihihihihihihihihi, `
-`ouch." `
-`"In any case, it looks like we'll have to ask Maria if we want to learn anything more. `
-`...Maria, tell us. `
-`......Who is this {f:5:Beatrice}? `
-`What is she planning?" `
-`"Kihihihihihihihihihihihihihihihihi! `
-`You know, {f:5:Beatrice} is a witch! `
-`She can do anything with her strange powers. `
-`The power of magic can do anything. `
-`It can even create gold or bread. `
-`And of course, it can create sweets too, right? `
-`You saw, didn't you? `
-`Kihihihihihihihihihihihihihihihihihihihihihihihi!" `
-`"......hn?" `
-`At that time, everyone jumped at the sound of a door being slammed shut. `
-`When we turned around, we saw that Rosa had suddenly returned, bringing Genji and Shannon. `
-`...Then, she rapidly approached Maria, her heels squeaking, and hit her on the cheek. `
-`"...Stop talking about that. `
-`Battler-kun and the rest will take it badly." `
-`".........Uu-..." `
-`Without waiting for a response, she hit Maria's cheek once more. `
-`Everyone could only stand there, stunned. `
-`"I don't know what uu- means. `
-`What about yes?" `
-`"......Uu-." `
-`She mercilessly hit Maria's cheek again. `
-`...Maybe Maria didn't feel like resisting after being hit twice. `
-`She weakly said yes. `
-`"...R-Rosa-san, there's no reason to be so harsh..." `
-`"...This is my daughter's education. `
-`Do not interrupt." `
-`The atmosphere around Rosa, with Genji and Shannon standing at attention behind her, was somehow cold, and yet dignified, `
-`...completely different from how she had seemed before she left. `
-`She was holding something that looked like a gun. `
-`...I couldn't imagine that she'd be holding a toy in this situation. `
-`"Aunt Rosa, what is...?" `
-`"...This is Father's. `
-`Because of the current situation, I borrowed it specially. `
-`......Everyone should understand. `
-`The culprit is still nearby. `
-`We don't know what might happen." `
-`"......I agree. `
-`...Rather than trying to figure out what the culprit is planning, it might be better to first think about our own safety." `
+`"……คิฮิฮิ `
+`เขียนไว้อยู่แล้วนี่นา `
+`ว่าอยากให้ทำอะไร `
+`ทุกคนอ่านตัวหนังสือไม่ออกเหรอ คิฮิฮิฮิฮิฮิฮิฮิฮิ" `
+`อยู่ๆ มาเรียก็หัวเราะด้วยน้ำเสียงชวนขนลุก `
+`…นึกว่ากำลังจดจ่ออยู่กับทีวีเสียอีก แต่ดูเหมือนจะคอยเงี่ยหูฟังทางนี้อยู่ด้วย `
+`โดยที่ไม่หันหน้าหนีไปจากทีวีเลยสักนิด… เธอบอกสิ่งที่พวกเราหลงลืมไปออกมาอย่างแสนจะเรียบง่าย `
+`"{f:5:เบียทริเช่}ไม่ได้บอกเลยสักคำว่าอยากได้ทอง `
+`……เบียทริเช่ถามแค่ว่าทุกคนจะไขปริศนาของจารึกได้หรือไม่ได้ แค่นั้นเองนะ `
+`…แต่คงคิดว่ายังไงก็ไม่มีทางทำได้อยู่แล้วล่ะมั้ง `
+`……คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ" `
+`"...งั้นจะบอกว่ามาเรีย{i:ไขได้}งั้นเหรอ?" `
+`"…ไม่-รู้ `
+`ก็มาเรียจะได้ไปดินแดนทองคำนี่นา `
+`เพราะงั้นไม่ไปขวาง{f:5:เบียทริเช่}หรอก `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิ `
+`โอ๊ย" `
+`"ดูเหมือนถ้าอยากรู้อะไรมากกว่านี้ คงต้องถามเอาจากมาเรียเท่านั้นแล้วสินะ `
+`…มาเรีย เล่าให้ฟังหน่อยสิ `
+`……………{f:5:เบียทริเช่}นี่เป็นใครกันแน่ `
+`วางแผนอะไรอยู่?" `
+`"คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ! `
+`{f:5:เบียทริเช่}น่ะ เป็นแม่มดนะ! `
+`ใช้พลังประหลาดทำได้ทุกอย่างเลย `
+`ด้วยพลังของเวทมนตร์จะทำอะไรก็ได้ `
+`จะสร้างทองขึ้นมาก็ได้ สร้างขนมปังขึ้นมาก็ได้ `
+`ขนมหวานเองก็สร้างได้อยู่แล้วใช่ไหมล่ะ? `
+`เห็นแล้วนี่นา? `
+`คิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิฮิ!" `
+`"……เอ๋?" `
+`ตอนนั้นเอง เสียงปิดประตูดังลั่นทำให้ทุกคนสะดุ้ง `
+`เมื่อหันกลับไปมอง ก็พบว่าโรซ่าพาเก็นจิกับชาน่อนกลับมาตั้งแต่เมื่อไหร่ก็ไม่รู้ `
+`……แล้วเธอก็ก้าวฉับๆ ส้นรองเท้ากระทบพื้นตรงดิ่งเข้ามาหามาเรีย แล้วฟาดฝ่ามือเข้าที่แก้มฉาดใหญ่ `
+`"……หยุดพูดเรื่องแบบนั้นเดี๋ยวนี้นะ `
+`พวกแบทเลอร์คุงจะรู้สึกไม่ดีเอานะ" `
+`"………………อู-…" `
+`โดยไม่ฟังอีร้าค่าอีรม เธอตบเข้าที่แก้มนั่นอีกฉาดหนึ่ง `
+`ภาพนั้นทำให้ทุกคนทำได้แค่อึ้งงัน `
+`"อู- ไม่รู้เรื่องหรอกนะ `
+`ต้องตอบว่าค่ะสิ?" `
+`"……………อู-" `
+`เธอตบเข้าที่แก้มอย่างไร้ความปรานีอีกครั้ง `
+`……โดนตบหน้าเข้าไปถึงสองครั้ง คงไม่คิดจะขัดขืนอีกแล้ว `
+`มาเรียเอ่ยตอบว่า ค่ะ ออกมาอย่างสิ้นแรง `
+`"ค...คุณโรซ่า ไม่จำเป็นต้องรุนแรงถึงขนาดนั้นหรอกครับ..." `
+`"…นี่เป็นการสั่งสอนลูกสาวของดิฉันค่ะ `
+`กรุณาอย่าสอดมือเข้ามา" `
+`บรรยากาศรอบตัวของโรซ่าที่มีเก็นจิและชาน่อนยืนสงบนิ่งอยู่เบื้องหลัง ดูเย็นชาอย่างประหลาด แต่ก็น่าเกรงขาม `
+`…แตกต่างไปจากบรรยากาศตอนที่ออกไปอย่างสิ้นเชิง `
+`เมื่อมองดู ก็เห็นว่าน้าโรซ่าถือของที่คล้ายกับปืนอยู่ `
+`……คงเป็นไปไม่ได้เด็ดขาดที่จะเอาของเล่นมาถือในสถานการณ์แบบนี้ `
+`"น้าโรซ่าครับ นั่นมัน…？" `
+`"……ของท่านพ่อค่ะ `
+`เพราะเกิดเรื่องแบบนี้ขึ้น ดิฉันเลยขอยืมมาเป็นกรณีพิเศษ `
+`………ทุกคนก็น่าจะเข้าใจดี `
+`คนร้ายยังอยู่แถวนี้ `
+`ไม่รู้ว่าจะเกิดอะไรขึ้นบ้าง" `
+`"……………เห็นด้วยครับ `
+`……แทนที่จะคอยสืบหาว่าคนร้ายกำลังวางแผนอะไรอยู่ พวกเราคำนึงถึงความปลอดภัยของตัวเองก่อนน่าจะดีกว่า" `
 `"............" `
-`"Father was fine, but he was considerably shaken by these sudden events. `
-`...Fortunately, he said he won't leave his room, so he should be safe. `
-`For now, we should all try to stay together as much as possible." `
-`"...I agree. `
-`We don't even know where the culprit's hiding, and...after all, there's no proof that there's only one of them. `
-`......" `
-`Even though I'd said it myself, I shivered. `
-`That's right. `
-`Could a single person kill six people and set up such a horrible scene all alone? `
-`...Isn't it natural to assume that this crime was carried out by multiple culprits? `
-`"...I agree with Rosa-san. `
-`It probably is good for us to stay together." `
-`"Yes, yes, I think it's good too, yes, yes!" `
-`"......Maybe it's about time we called for Milady and Kanon-san." `
-`"That's right. `
-`...Let's have them come down." `
-`George-aniki tried to grab the extension phone, but Gohda-san shook his head. `
-`...That's right, the phones are down right now, aren't they? `
-`"...I'll go with a couple people. `
-`If George-aniki and Gohda-san come too, that should be enough." `
-`"......No. `
-`Let's all go together. `
-`...It's a "Wolves and Sheep Puzzle". `
-`{i:If we're in balance while gathered together like this}, then maintaining this situation will be safest." `
-`"...A "Wolves and Sheep Puzzle"?" `
-`"...Uu-. `
-`I've got it. `
-`I'll show you." `
-`"Maria, turn off the television. `
-`...Genji-san, `
-`please tell me where Jessica-chan's room is. `
-`Let's all go together." `
-`"...Yes. `
-`I will guide you." `
-`"Come on, everyone. `
-`We'll move together. `
-`Follow my instructions." `
-`We stood up. `
-`Maria alone looked like she had some regrets about the TV, but she decided to go along with everyone for now and got up. `
-`"...Shannon, thank goodness. `
-`I was a bit worried when you took so long to get back." `
-`"I am sorry to have worried you. `
-`The Master ordered me to transcribe something for him..." `
-`"Transcribe?" `
-`"......Shannon." `
-`"...I-I am sorry, excuse me..." `
-`We headed for Jessica's room, with the armed Aunt Rosa and Genji-san in the lead. `
-`Jessica and Kanon-kun were a boy and a girl of about the same age. `
-`It'd sure be a shame if we barged in on them at a bad time...or at least that's what we'd be joking about normally. `
-`However, Aunt Rosa was on edge, constantly exuding a sense of tension. `
-`...So it definitely wasn't the sort of atmosphere for careless remarks like that. `
-`"Hey, don't fall behind!! `
-`Everyone move together! `
-`We don't know when or where the culprit might leap out at us, right?!" `
-`...No, maybe Aunt Rosa's attitude was more appropriate. `
-`...Since Grandfather hadn't come down, Aunt Rosa was our leader. `
-`This wasn't a situation where she could smile like she always did. `
-`...And Aunt Rosa was a mother too. `
-`She probably also thought that, if she didn't get ahold of herself, some harm might befall her beloved daughter. `
-`The culprit had killed six of our parents at once. `
-`...The method they had used was unknown, but there was a good chance this opponent could take down a large number of people in a flash. `
-`Would that be with weapons, or with numbers? `
-`...Or with the magic of a witch? `
-`In any case, I couldn't think of any reason why it'd be okay to let our guards down... `
-`The rest of us had better take much, much greater care, just like Aunt Rosa... `
-`"......Everyone, stop!" `
-`Aunt Rosa spoke in a sharp voice. `
-`Wondering what this was all about, we peered forwards... `
-`...and immediately realized the reason... `
-`"......Wh-What is this..." `
-`"Eeep......!" `
-`"Everyone, get back...!" `
-`Gohda-san and Genji-san approached the door... `
-`Beyond this door...was probably Jessica's room. `
-`"This...seems to be the same paint that was scribbled on the door to the chapel." `
-`"...It appears so. `
-`It seems not much time has passed since it was drawn." `
-`"What the heck...? `
-`...Is that...another magic circle?!" `
-`"...It's the first magic circle of the moon. `
-`...It has the power to open unopening doors." `
-`Drawn on the door to Jessica's room...was the same kind of creepy scribble that had been drawn on the door to the chapel. `
-`...That strange pattern must've had some occult meaning. `
-`But it didn't matter what that meaning was. `
-`We were worried about whether those two were okay. `
-`"Th-That doesn't matter! `
-`Are Jessica-chan and Kanon-kun safe?!" `
-`"...This does not bode well... `
-`We should quickly bring those two downstairs." `
-`"Milady! `
-`Milady!! `
-`Are you there? `
-`Please answer!!" `
-`Gohda-san knocked violently and yelled, ...but there was no answer. `
-`He gripped the doorknob with a clatter, but the lock just resisted him. `
-`"...Rosa-sama, it seems to be locked." `
-`"There's no helping it. `
-`Please open it up." `
-`Genji nodded, and Gohda quickly unlocked the door with the master key. `
-`...In the back of my mind, horrible images floated up and disappeared, one after another. `
-`...A magic circle had been drawn on the door to the chapel. `
-`Behind that lay six coprses. `
-`...So, if there's a magic circle drawn on the door to Jessica's room, ...then beyond it must be...... `
-`"...J-Jessica-sama!!" `
-`"Wh-What happened? `
-`Is she there?!" `
-`"Jessica!! `
-`What happened?!!" `
-`...It was truly heartless. `
-`...The expression on Gohda-san's face and his cry as he opened the door... `
-`prepared us for the brutal fate that Jessica had met even before we saw her... `
-`Everyone rushed into Jessica's room at once. `
-`...That scene told everyone that their worst fears were spot on... `
-`"...Jessicaaaaaaaaaaaaaaa!!!" `
-`"......How...horrible... `
-`...D-Doctor Nanjo!!" `
-`Inside the room, which seemed elegant for the bedroom of one so young, Jessica lay crumpled on the ground. `
-`There was a large pool of blood on the floor. `
-`...And there was a knife or something sticking deep into her back... `
-`...Was it a knife? `
-`There was a design on the handle that just had to symbolize something demonic. `
-`It had to be a weapon (?) with some kind of occult meaning. `
-`"...This is......horrible. `
-`...She has passed away. `
-`...This probably reached her lungs... `
-`...Not much time has passed since she died." `
-`"Jessicaaaaaaaaaaaa!! `
-`Damn it, damn iiiiiiiiiiiiiiiiiit!!" `
-`"...B-Battler-sama..." `
-`"I was naive!! `
-`I knew it!! `
-`Since the culprit couldn't escape the island, they were definitely close by! `
-`So why didn't I get cautious sooner?!! `
-`...I was naive!! `
-`I just assumed that a culprit would commit their crime and then just sneak away and hide!" `
-`"...We were stunned then. `
-`We thought Jessica-chan giving in to rage and running off was just something that couldn't be helped. `
-`...But we were naive. `
-`We should have stopped her...!" `
-`"...Gohda-san, why did you leave those two alone?! `
-`If only you had been with them, something like this...!!" `
-`"N-No, ...th-that is...umm!! `
-`I said it was dangerous, so we should return! `
-`It's just that, Milady said that she wanted to be alone! `
-`Kanon-san told me to leave it to him, and...! `
-`...Speaking of which, where is Kanon-san...?!" `
-`"That's right! `
-`What in the world happened to Kanon-kun?!" `
-`"...K-Kanon-kun... `
-`Where......" `
-`"Kanon-san should have been with Milady... `
-`Where in the world did he go...?!" `
-`"You don't think...they got him...?!" `
+`"ท่านพ่อปลอดภัยดีค่ะ แต่ก็ดูเสียขวัญไปบ้างกับเหตุการณ์ที่เกิดขึ้นกะทันหัน `
+`…โชคดีที่ท่านบอกว่าจะไม่ออกมาจากห้อง คงจะปลอดภัยดีค่ะ `
+`แล้วก็ พวกเราควรรวมตัวกันอยู่ในที่เดียวกันให้มากที่สุดค่ะ" `
+`"…เห็นด้วยเลย `
+`ไม่รู้ด้วยซ้ำว่ามันไปซ่อนตัวอยู่ที่ไหน แล้วก็…ไม่มีอะไรรับประกันเลยว่ามันจะมีแค่คนเดียว `
+`……………" `
+`พอพูดออกมาเอง ก็รู้สึกขนลุกซู่ `
+`ใช่แล้ว `
+`คนเพียงคนเดียว จะฆ่าคนถึงหกคน แล้วจัดฉากที่ทารุณโหดร้ายขนาดนั้นได้ด้วยตัวคนเดียวจริงๆ งั้นเหรอ `
+`……คิดว่ามีคนร้ายหลายคนร่วมกันก่อเหตุมันไม่เป็นธรรมชาติกว่าหรือไง `
+`"……เห็นด้วยกับคุณโรซ่านะครับ `
+`พวกเรารวมตัวอยู่ด้วยกันที่เดียวน่าจะดีกว่า" `
+`"ใช่ค่ะใช่ ป้าก็คิดว่าแบบนั้นดีเหมือนกันค่ะ ใช่ค่ะใช่!" `
+`".........พวกคุณหนูก็คงถึงเวลาที่ควรเรียกมาทางนี้ได้แล้วเหมือนกันนะครับ" `
+`"จริงด้วยนะ `
+`……ให้ลงมากันเถอะ" `
+`พอพี่จอร์จจะยกหูโทรศัพท์สายใน คุณโกดะก็ส่ายหน้า `
+`……จริงด้วย ตอนนี้โทรศัพท์ใช้การไม่ได้อยู่นี่นะ `
+`"……เดี๋ยวฉันกับอีกสองสามคนไปตามให้เอง `
+`ถ้าได้พี่จอร์จกับคุณโกดะไปด้วยก็คงพอแล้วล่ะ" `
+`"…………ไม่ได้หรอก `
+`ไปด้วยกันหมดนี่แหละ `
+`…มันเป็น "ปริศนาหมาป่ากับแกะ" นะจ๊ะ `
+`{i:ถ้าพวกเราทุกคนมารวมอยู่ตรงนี้แล้วปลอดภัย} สภาพนี้แหละจะปลอดภัยที่สุด" `
+`"…"ปริศนาหมาป่ากับแกะ" เรอะ?" `
+`"……อู- `
+`มาเรียมีนะ `
+`จะให้ดูเอาไหม" `
+`"มาเรีย ปิดทีวีซะ `
+`……คุณเก็นจิ `
+`ช่วยบอกทีค่ะว่าห้องของเจสสิก้าจังอยู่ทางไหน `
+`พวกเราไปกันหมดนี่แหละค่ะ" `
+`"……ขอรับ `
+`กระผมจะนำทางให้" `
+`"เอาล่ะ ทุกคน `
+`เคลื่อนไหวไปด้วยกันนะ `
+`ทำตามที่ฉันสั่งด้วย" `
+`พวกเราลุกขึ้น `
+`มีเพียงมาเรียที่ดูเหมือนยังอาลัยอาวรณ์กับทีวี แต่ก็ยอมลุกตามทุกคนไปแต่โดยดี `
+`"…ชาน่อน ค่อยยังชั่ว `
+`เห็นกลับมาช้า พี่ก็เลยเป็นห่วงนิดหน่อยน่ะ" `
+`"ขออภัยที่ทำให้เป็นกังวลนะคะ `
+`พอดีได้รับคำสั่งจากท่านเจ้าบ้านให้ช่วยคัดลอกเอกสารน่ะค่ะ…" `
+`"คัดลอกเหรอ?" `
+`"…………ชาน่อน" `
+`"ขะ……ขอโทษค่ะ เสียมารยาทแล้ว…" `
+`พวกเรามุ่งหน้าไปยังห้องของเจสสิก้า โดยมีน้าโรซ่าที่ถือปืนกับคุณเก็นจิเดินนำหน้า `
+`เจสสิก้ากับคาน่อนคุงเป็นชายหญิงที่อายุใกล้เคียงกัน `
+`ถ้าเป็นเวลาปกติคงได้ปล่อยมุกแซวไปแล้วว่า ถ้าดันไปโผล่ผิดจังหวะคงน่าสงสารแย่ `
+`ทว่าน้าโรซ่ากำลังตึงเครียด และแผ่รังสีแห่งความระแวดระวังออกมาตลอดเวลา `
+`…บรรยากาศจึงไม่ใช่สิ่งที่จะมาเล่นมุกพล่อยๆ แบบนั้นได้เลย `
+`"เร็วเข้า อย่าเดินช้าสิ!! `
+`ทุกคนต้องไปด้วยกันนะ! `
+`คนร้ายอาจจะกระโจนเข้ามาจากที่ไหนเมื่อไหร่ก็ไม่รู้เข้าใจไหม?!" `
+`…เปล่าหรอก ท่าทีของน้าโรซ่าอาจจะถูกต้องแล้วก็ได้ `
+`……ในเมื่อท่านปู่ไม่ยอมลงมา น้าโรซ่าก็คือผู้นำของพวกเรา `
+`สถานการณ์มันไม่ได้อยู่ในขั้นที่จะมายิ้มแย้มเหมือนอย่างเคยได้ `
+`……อีกอย่าง น้าโรซ่าเองก็เป็นแม่คน `
+`คงคิดอยู่เหมือนกันว่าถ้าตัวเองไม่ทำตัวให้เข้มแข็งเข้าไว้ ลูกสาวสุดที่รักอาจจะต้องตกอยู่ในอันตราย `
+`คนร้ายฆ่าพวกพ่อรวดเดียวถึง 6 คน `
+`……แม้จะไม่รู้ว่าฆ่าด้วยวิธีไหน แต่มีความเป็นไปได้สูงว่าฝ่ายตรงข้ามจะเป็นตัวอันตรายที่สามารถสังหารหมู่คนจำนวนมากได้ในพริบตา `
+`ใช้อาวุธ หรือว่าใช้จำนวนคนกันแน่ `
+`……หรือว่าจะเป็นเวทมนตร์ เพราะอีกฝ่ายคือแม่มดกันนะ `
+`ไม่ว่าจะอย่างไร ก็มองไม่เห็นปัจจัยไหนที่จะยอมให้ประมาทได้เลยสักนิด… `
+`พวกเราเองก็ต้องเพิ่มความระมัดระวังให้มากขึ้นไปอีก เหมือนอย่างน้าโรซ่า… `
+`"…………ทุกคน หยุดก่อน!" `
+`น้าโรซ่าส่งเสียงเฉียบขาด `
+`ตอนที่พวกเราเพ่งมองไปข้างหน้าด้วยความสงสัยว่าเกิดอะไรขึ้น `
+`……พวกเราก็รู้ซึ้งถึงเหตุผลนั้นในทันที… `
+`"………อะ……อะไรกันคะเนี่ย……" `
+`"ฮี้……………!" `
+`"ทุกท่าน ถอยออกมาก่อนครับ…!" `
+`คุณโกดะกับคุณเก็นจิเดินเข้าไปใกล้ประตู… `
+`อีกฟากของประตูนั่น คงจะเป็นห้องของเจสสิก้า `
+`"นี่มัน……ดูเหมือนจะเป็นสีชนิดเดียวกับที่ใช้เขียนละเลงบนประตูโบสถ์น้อยเลยนะครับ" `
+`"……ดูเหมือนจะเป็นเช่นนั้นขอรับ `
+`ดูแล้วน่าจะเพิ่งวาดขึ้นมาได้ไม่นาน" `
+`"อะไรวะนั่น…… `
+`……วงเวทมนตร์…อีกแล้วเรอะ?!" `
+`"……วงเวทมนตร์แห่งดวงจันทร์ลำดับที่ 1 ล่ะ `
+`…มีพลังในการเปิดประตูที่ไม่มีวันเปิดได้นะ" `
+`บนประตูห้องของเจสสิก้า……มีรอยขีดเขียนชวนขนลุกแบบเดียวกับที่เห็นบนประตูโบสถ์น้อยแห่งนั้น `
+`……ลวดลายประหลาดนั่นจะต้องมีความหมายทางศาสตร์ลี้ลับอยู่แน่ๆ `
+`แต่ความหมายจะเป็นยังไงตอนนี้ช่างมันเถอะ `
+`พวกเราเป็นห่วงว่าพวกเจสสิก้าจะปลอดภัยหรือไม่มากกว่า `
+`"ระ เรื่องนั้นช่างมันก่อนเถอะ! `
+`เจสสิก้าจังกับคาน่อนคุงปลอดภัยดีไหม?!" `
+`"…รู้สึกสังหรณ์ใจไม่ดีเลยครับ… `
+`รีบพาพวกคุณเจสสิก้าลงไปข้างล่างกันเถอะครับ" `
+`"คุณหนู! `
+`คุณหนูครับ!! `
+`อยู่ข้างในไหมครับ? `
+`ช่วยตอบด้วยครับ!!" `
+`คุณโกดะเคาะประตูอย่างรุนแรงพลางตะโกนเรียก แต่…ก็ไม่มีเสียงตอบรับใดๆ `
+`แม้จะลองบิดลูกบิดประตูดังแกรกๆ แต่ก็มีเพียงสัมผัสที่บ่งบอกว่าประตูปิดล็อกอยู่ตอบกลับมาเท่านั้น `
+`"……คุณโรซ่า ดูเหมือนจะลงกลอนอยู่นะขอรับ" `
+`"ช่วยไม่ได้นะ `
+`ช่วยเปิดทีค่ะ" `
+`พอเก็นจิพยักหน้า โกดะก็ใช้กุญแจมาสเตอร์ไขประตูทันที `
+`…ในหัวของฉัน มีภาพจินตนาการอันเลวร้ายผุดขึ้นมาและดับไปอย่างต่อเนื่อง `
+`……มีวงเวทมนตร์ถูกวาดไว้บนประตูโบสถ์น้อย `
+`แล้วที่อีกฟากนั้นก็มีศพถึง 6 ศพ `
+`……ถ้าอย่างนั้น หากมีวงเวทมนตร์ถูกวาดไว้บนประตูห้องของเจสสิก้า……ที่อีกฟากนั้นก็คง………… `
+`"จะ…………คุณเจสสิก้าครับ!!" `
+`"ก เกิดอะไรขึ้นน่ะ `
+`อยู่ข้างในเหรอ?!" `
+`"เจสสิก้า!! `
+`เกิดอะไรขึ้นวะ!!" `
+`……มันช่างไร้ความปรานีเสียจริง `
+`...คำพูดและสีหน้าของโกดะซังยามเปิดประตู... `
+`...ทำให้พวกเราทำใจยอมรับได้ตั้งแต่ยังไม่ทันเห็นสภาพของเจสสิก้า ว่ามีชะตากรรมอันโหดร้ายเพียงใดรออยู่... `
+`ทุกคนต่างกรูเข้าไปในห้องของเจสสิก้าพร้อมกัน `
+`...ภาพเบื้องหน้าบ่งบอกชัดว่า สิ่งที่ทุกคนต่างจินตนาการไว้ในแง่ร้ายที่สุดได้กลายเป็นจริงแล้ว... `
+`"...เจสสิก้าาาาาาาาาาาาาาาาาาา!!" `
+`".........ทำไม...ถึงได้......... `
+`...ห-หมอนันโจ!!" `
+`ภายในห้องที่ดูหรูหราเกินวัย มีร่างของเจสสิก้านอนแน่นิ่งอยู่ `
+`บนพื้นมีแอ่งเลือดขนาดใหญ่ `
+`......และที่กลางหลังของเธอนั้น มีมีดหรืออะไรบางอย่างปักเสียบอยู่อย่างมิดด้าม...... `
+`...มันคือมีดงั้นเหรอ `
+`ตรงด้ามจับมีลวดลายที่มองอย่างไรก็ชวนให้นึกถึงปีศาจประดับอยู่ `
+`คงเป็นอาวุธ(?) ที่มีความหมายในเชิงลัทธิมนตร์ดำไม่ผิดแน่ `
+`"...นี่มัน.........โหดร้ายเหลือเกิน `
+`...เสียชีวิตแล้วครับ `
+`......นี่คงจะลึกไปถึงปอดเลยสินะครับ... `
+`......เวลาตั้งแต่เสียชีวิตยังผ่านไปไม่นานเท่าไรครับ" `
+`"เจสสิก้าาาาาาาาาาา!! `
+`โธ่เว้ย โธ่เว้ยยยยยยยยยยยยยยยยยยยยย!!" `
+`"......ค-คุณแบทเลอร์..." `
+`"ฉันประมาทไปเอง!! `
+`ทั้งที่รู้อยู่แล้ว!! `
+`ตราบใดที่หนีออกไปจากเกาะไม่ได้ คนร้ายก็ต้องวนเวียนอยู่แถวนี้แน่ๆ! `
+`แล้วทำไมถึงไม่ระวังตัวให้เร็วกว่านี้นะ!! `
+`...ฉันมันชะล่าใจไปเอง!! `
+`ดันคิดไปเองว่าคนร้ายพอลงมือเสร็จแล้วจะต้องแอบย่องหนีไปซ่อนตัวซะได้!" `
+`"...ตอนนั้นพวกเรามัวแต่ตื่นตระหนกกันอยู่ `
+`คิดว่าการที่เจสสิก้าจังระเบิดอารมณ์โกรธแล้ววิ่งเตลิดไปมันช่วยไม่ได้ `
+`...แต่พวกเราประมาทไปจริงๆ `
+`ควรจะหยุดเธอไว้แท้ๆ...!" `
+`"...โกดะซัง ทำไมถึงทิ้งพวกเจสสิก้าไว้ล่ะคะ! `
+`ถ้าคุณอยู่ด้วยล่ะก็ เรื่องแบบนี้คงไม่...!!" `
+`"ม-ไม่ใช่นะครับ ร-เรื่องนั้นคือว่า!! `
+`กระผมบอกแล้วนะครับว่ามันอันตราย ให้กลับกันเถอะ! `
+`แต่ว่า คุณหนูบอกว่าอยากอยู่คนเดียวนี่ครับ! `
+`แถมคาน่อนซังยังบอกให้ปล่อยเป็นหน้าที่เขาเองอีกต่างหากครับ! `
+`...แล้วถ้าว่ากันตามนั้น คาน่อนซังหายไปไหนแล้วล่ะครับ...?!" `
+`"จริงด้วย! `
+`แล้วคาน่อนคุงล่ะไปไหนแล้ว?!" `
+`"ค-...คาน่อน... `
+`อยู่ที่ไหนกัน........." `
+`"คาน่อนซังน่าจะอยู่กับคุณหนูแท้ๆ... `
+`หายไปไหนกันแน่ครับเนี่ย...!" `
+`"อย่าบอกนะว่า โดนเล่นงานไปอีกคนแล้วงั้นเหรอ...?!" `
 `"............ `
-`Quiet. `
-`......Someone might be hiding in this room. `
-`Search under the bed and in the closet!" `
-`There was a chance that Kanon-kun's corpse had been pushed away somewhere. `
-`At Rosa-san's order, everyone searched throughout the room together. `
-`...But there wasn't a single human hiding anywhere. `
-`"...He's nowhere!! `
-`Could the culprit have taken him out of the room?! `
-`Then we'll have to search for him quickly and save him! `
-`...If we're slow, something awful might happen!! `
-`Aunt Rosa, let's search all over the mansion! `
-`Let's search for the culprit! `
-`Let's save Kanon-kun!!" `
+`เงียบก่อน `
+`.........อาจมีใครซ่อนอยู่ในห้องนี้ก็ได้ `
+`ลองหาดูใต้เตียงกับในตู้เสื้อผ้าซิ!" `
+`มีความเป็นไปได้ว่าศพของคาน่อนคุงอาจจะถูกยัดไว้ที่ไหนสักแห่ง `
+`เมื่อได้ยินคำสั่งของโรซ่าซัง ทุกคนก็พร้อมใจกันค้นทั่วห้อง `
+`......ทว่า ไม่มีมนุษย์ซ่อนอยู่เลยแม้แต่คนเดียว `
+`"...ไม่มีเลยสักที่เว้ย!! `
+`หรือว่าจะถูกคนร้ายพาตัวออกไปข้างนอกงั้นเหรอ?! `
+`งั้นก็ต้องรีบตามหาแล้วไปช่วยสิ! `
+`...ถ้ามัวชักช้า เดี๋ยวได้แย่แน่ๆ เลยนะเว้ย!! `
+`น้าโรซ่า ไปค้นในคฤหาสน์กันเถอะ! `
+`ไปตามหาคนร้ายกัน! `
+`ไปช่วยคาน่อนคุงกันเถอะ!!" `
 `"......... `
-`......Quiet!!!" `
-`When Aunt Rosa yelled at us, we fell instantly silent. `
-`She was probably contemplating something. `
-`...However, what in the world could that be...? `
-`...Aunt Rosa walked around the room as though looking for something, or as though she was collecting her thoughts. `
-`......Then, she found something on the side table by the bed and picked it up. `
-`"......If anyone knows, tell me. `
-`...Which key is this?" `
-`Aunt Rosa showed everyone a key with a cute mascot attached to it. `
-`...Judging from its cute appearance, I didn't doubt that it was Jessica's key, but I had no way of knowing for sure. `
-`"...It is probably the key to this room, ...to Milady's room." `
-`After hearing that, Aunt Rosa made a point of going outside the door and checking. `
-`......Without a doubt, it was the key to this room. `
-`"......I wonder why it was set in a place like this. `
-`Wouldn't you normally keep such an important key in your pocket?" `
-`"...Umm, ......Milady wasn't in the habit of locking her room. `
-`It seems she would only do it when she went to school, `
-`because she didn't want someone like Krauss-sama to look inside her room..." `
-`"......I see. `
-`She wasn't at school, so it's natural that Jessica-chan would set the key down here. `
-`How many keys can open this door?" `
-`"J-Just the one Milady had..." `
-`"Can't it be opened with your master keys?" `
-`"...They can open it." `
-`"How many master keys are there? `
-`Are all of the servants holding them? `
-`Are there extras?" `
-`"Yes. `
-`We all have one. `
-`......As for extras, ...I wonder." `
-`"There used to be several, ...but Madam scolded us harshly, saying that was careless, so they should have been dealt with." `
-`"...That is correct. `
-`There is only one held by each servant. `
-`There are no more." `
-`"...Hmm? `
-`Wait a sec. `
-`...I think we talked about extra master keys in the last game, right?" `
-`"Indeed. `
-`Well, regarding that, `
-`I have noticed that having several master keys whose locations are unknown is quite disadvantageous for me." `
-`"...That's probably right. `
-`Since you wanna make me believe in magic using closed rooms, it'd really hurt you if there were more master keys than we thought. `
-`...After all, every time a trick involving locks shows up, `
-`I planned to resist by arguing that the culprit had a master key that someone lost in the past or a duplicate." `
-`"Yes, that's correct. `
-`So I've decided to make a move to defeat that. `
-`...I'll update our setting." `
+`............เงียบเดี๋ยวนี้!!!" `
+`พอน้าโรซ่าตะโกนลั่น พวกเราก็เงียบกริบลงทันควัน `
+`คงกำลังครุ่นคิดอะไรบางอย่างอยู่กระมัง `
+`...แต่ว่า มันคือเรื่องอะไรกันแน่นะ...... `
+`...น้าโรซ่าเริ่มเดินวนไปมารอบห้อง ราวกับกำลังมองหาอะไรบางอย่าง... หรือไม่ก็เพื่อจัดระเบียบความคิด `
+`............ทันใดนั้น เธอก็สังเกตเห็นอะไรบางอย่างบนโต๊ะข้างเตียง แล้วหยิบมันขึ้นมา `
+`"............มีใครรู้บ้าง ช่วยบอกที `
+`...นี่คือกุญแจของอะไรเหรอ?" `
+`น้าโรซ่าชูกุญแจที่มีมาสคอตน่ารักห้อยอยู่ให้ทุกคนดู `
+`...ดูจากความน่ารักแล้ว ไม่น่าสงสัยเลยว่าเป็นกุญแจของเจสสิก้า แต่ผมก็บอกไม่ได้ว่าเป็นกุญแจของอะไรกันแน่ `
+`"...คงจะเป็น กุญแจห้องนี้...ห้องของคุณหนูขอรับ" `
+`พอได้ยินเช่นนั้น น้าโรซ่าก็อุตส่าห์เดินออกไปนอกประตูเพื่อตรวจดูให้แน่ใจ `
+`.........เป็นกุญแจของห้องนี้จริงๆ ไม่ผิดแน่ `
+`"............ทำไมถึงวางทิ้งไว้ตรงนี้กันนะ `
+`ปกติแล้ว กุญแจสำคัญขนาดนี้ไม่น่าจะเก็บไว้ในกระเป๋าเสื้อผ้าหรอกเหรอ" `
+`"...คือว่า............คุณหนูไม่ได้มีนิสัยชอบล็อกห้องตัวเองเท่าไรค่ะ `
+`เพียงแต่ เวลาจะไปโรงเรียนเท่านั้น `
+`ที่เธอบอกว่าไม่อยากให้ท่านเคราส์หรือใครเข้ามาดูในห้องตามใจชอบ ถึงได้ล็อกห้องไว้น่ะค่ะ..." `
+`".........อย่างนี้นี่เอง `
+`เพราะไม่ได้ไปโรงเรียน การที่เจสสิก้าจังจะวางกุญแจไว้ตรงนี้จึงเป็นเรื่องปกติสินะ `
+`แล้วมีกุญแจที่เปิดประตูห้องนี้ได้กี่ดอกกัน?" `
+`"ม-...มีเพียงดอกเดียวที่คุณหนูถืออยู่เท่านั้นค่ะ..." `
+`"กุญแจมาสเตอร์ของพวกเธอเปิดไม่ได้งั้นเหรอ?" `
+`"...เปิดได้ขอรับ" `
+`"กุญแจมาสเตอร์มีกี่ดอกล่ะ? `
+`คนรับใช้ทุกคนมีกันหมดเลยหรือเปล่า? `
+`มีดอกสำรองไหม?" `
+`"ครับ `
+`พวกเรามีกันคนละดอกครับ `
+`.........ส่วนดอกสำรองนั้น... มีหรือเปล่านะครับ" `
+`"เมื่อก่อนเคยมีอยู่สองสามดอกค่ะ... แต่ถูกคุณผู้หญิงเอ็ดอย่างรุนแรงว่าประมาทเลินเล่อ จึงน่าจะมีการจัดการเรียบร้อยแล้วค่ะ" `
+`"...ถูกต้องแล้วขอรับ `
+`มีเพียงพวกเราคนรับใช้ที่ถือไว้คนละดอกเท่านั้น `
+`นอกเหนือจากนี้ไม่มีอีกแล้วขอรับ" `
+`"...หืม? `
+`เดี๋ยวสิเฮ้ย `
+`...ถ้าจำไม่ผิด ในเกมคราวก่อน เราคุยกันว่ากุญแจมาสเตอร์มีดอกสำรองอยู่ไม่ใช่เรอะ?" `
+`"อืม `
+`เกี่ยวกับเรื่องนั้นน่ะนะ `
+`ข้าสังเกตเห็นว่า หากมีกุญแจมาสเตอร์ที่ไม่ทราบที่อยู่ตั้งหลายดอก มันจะเสียเปรียบต่อข้าเกินไปน่ะสิ" `
+`"...มันก็แหงอยู่แล้วล่ะ `
+`สำหรับแกที่อยากให้ฉันยอมเชื่อเรื่องเวทมนตร์ด้วยห้องปิดตายแล้ว การมีกุญแจมาสเตอร์นอกเหนือความคาดหมายคงเสียเปรียบแย่เลยสิ `
+`...ยังไงซะ ทุกครั้งที่มีทริกเรื่องการลงกลอนโผล่มา `
+`ฉันก็กะจะโต้กลับด้วยตรรกะที่ว่า คนร้ายถือครองกุญแจมาสเตอร์ที่เคยทำหายในอดีตหรือกุญแจผีอยู่แล้วนี่หว่า" `
+`"ใช่แล้ว เป็นเช่นนั้นจริง `
+`เพราะงั้น ข้าจึงตัดสินใจเดินหมากเพื่อทลายจุดนั้นเสีย `
+`......ข้าจะเปลี่ยนเงื่อนไขการตั้งค่า" `
 `" `
-`{p:1:The only master keys are the ones held by the servants, one key each}. `
-`*cackle*cackle*" `
-`"...Messing with me. `
-`...More importantly, `
-`what kind of move is this? `
-`...What's Aunt Rosa talking about?" `
-`"*cackle*cackle* `
-`Who knows? `
-`You should try listening in." `
-`"......Thank you. `
-`I have the situation sorted out. `
-`...And, I've been able to pinpoint the culprit who assaulted Jessica-chan, or at least one of their accomplices." `
-`"Wh-What did you say...?! `
-`Who is it?!" `
-`"...Aunt Rosa, you don't mean Kanon-kun, do you...?" `
-`"...Huh, ...what?! `
-`Wh-Why Kanon-kun?!" `
-`"This room was locked. `
-`And the only keys that can unlock it are the master keys, held by each servant, and the key Jessica had. `
-`...But Jessica-chan's key was closed up in here. `
-`...Which means it's only possible that one of the master keys locked this room up." `
-`"......It is as you say." `
-`"In that case, someone killed Jessica, then locked the door! `
-`That person had a master key. `
-`And there are only five people with master keys!" `
-`"O-Oh my!! `
-`It wasn't me, not me! `
-`No, I could never do such a thing!" `
-`"...Kumasawa-san got up late. `
-`After we returned from the chapel to the parlor, we did meet you there, `
-`but it's impossible to prove where you were and what you were doing until that time. `
-`You watched us from the shadows, chased after Jessica-chan and Kanon-kun when they were isolated, and stealthily attacked them." `
-`"A-are you saying that I visited Milady's room, `
-`and did something so horrible?! `
-`I, I, I did no such thing! `
-`Gracious no, no such thing!!" `
-`"What about you, Gohda-san? `
-`You said you left Jessica-chan in Kanon-kun's care and returned. `
-`...But I wonder if that's true? `
-`...Maybe you actually killed the two of them, hid Kanon-kun's corpse, `
-`and then came back with an innocent look on your face!!" `
-`"Nothing of the sort happened! `
-`I, Gohda, swear that I did not do anything like that!!" `
-`"...I-It wasn't us...!! `
-`We were following the Master's orders and..." `
-`"Yes. `
-`You and Genji-san alone are clean. `
-`That's backed up by what I heard from Father. `
-`The two of you were in Father's room the whole time, transcribing and witnessing for him. `
-`Father and I can guarantee that." `
-`"......Thank you very much." `
-`"In that case, the argument becomes who is more suspicious, Gohda-san or Kumasawa-san? `
-`...I thought that myself right after entering this room. `
-`......But still, I found it strange. `
-`Look at the state of Jessica-chan's body. `
-`Doesn't everyone think it's strange?" `
-`"...Strange, ...you say...?" `
-`"Jessica-chan was struck in the back. `
-`......Come on, they say it all the time, right? `
-`That in crimes where the victim is struck in the back, there's a high likelihood that the culprit was someone whose face was known to the victim. `
-`She definitely wouldn't invite a person she didn't trust into her room...and defenselessly expose her back." `
-`"...R-Rosa-sama, you don't mean... `
-`...to say that was Kanon-kun, do you...?" `
-`"I do. `
-`We're all fully aware of the state Jessica-chan was in right before she was killed. `
-`...After seeing her parents' tragic bodies, Jessica-chan was very panicked. `
-`It's easy to imagine that, after she regained her composure, she'd be in a horrible slump." `
-`"...It would be very understandable if Jessica's frame of mind led her to shut herself up alone in her room. `
-`And those particulars match with Gohda-san's story." `
-`"...Jessica-chan said to leave her alone. `
-`...Then, Kanon-kun, who is of a similar age and who may have some adolescent relationship with her, said to leave this matter in his hands. `
-`That feeling is also very understandable." `
-`"......So, for that reason, I think Jessica-chan welcomed Kanon-kun into her room." `
-`"But what if it had been Gohda-san or Kumasawa-san? `
-`Would she have let them into her room?" `
-`"...I-I believe that I have gained Milady's trust. `
-`But even so, err..." `
-`"Oh, then I guess you're still a suspect after all, Gohda-san. `
-`I assumed Jessica-chan probably didn't like you very much, so I didn't think she would've let you into her room. `
-`I was convinced that you couldn't possibly be the culprit, but maybe I was mistaken?" `
-`"No, umm...! `
-`......I am sad to say that I may not have been accepted by Milady. `
-`...Wh-What about you, Kumasawa-san?" `
-`"H-Hohohohohoho! `
-`We are far too separated by age to understand the feelings of a young person like Milady very well... `
-`And for the same reason, perhaps Milady never opened up her heart to us. `
-`Right, Gohda-san?!" `
-`"Yes, that's right! `
-`It would have been quite difficult for her to open her heart to the likes of us! `
-`And it would be inconceivable for Milady to let us into her room when she was grieving!" `
-`Gohda-san and Kumasawa baa-chan each rubbed their hands together, affirming each other with forced smiles on their faces. `
-`It was a truly unpleasant rondo. `
-`"So, it was a person who might be allowed to enter Jessica-chan's room while she was grieving. `
-`A person who might have been given access to her defenseless back, `
-`and who had a master key. `
-`That only points to one suspect. `
-`...It was impossible for anyone except Kanon-kun." `
-`"...P-Please, wait...! `
-`Kanon-kun definitely wouldn't do something like-" `
-`"Oh, then is there someone else? `
-`Is Gohda-san or Kumasawa-san suspicious after all? `
-`Who do you think is more suspicious, Shannon-chan...? Come on." `
-`"I...I...could never......" `
-`"It wasn't me, Shannon-san! `
-`Yes, it was not me!" `
-`"Of course, it wasn't me either! `
-`The ones who had close relationships with Milady were Kanon-san...and after him, you, right?!" `
-`"......Yeah, isn't that right? `
-`...Jessica-chan might also let Shannon-chan into her room. `
-`You were supposedly with Father. `
-`......But in reality, `
-`...could you be the culprit......?" `
-`"...Sh-Shannon couldn't be the culprit! `
-`Didn't you just say she was doing some important work with Grandfather?!" `
-`"Yes, I know. `
-`Neither Shannon-chan nor Genji-san is the culprit. `
-`Father confirmed that they were together the whole time. `
-`......Well then, what do you think, everyone...?" `
-`After being told that, no one could respond... `
-`Even if someone did manage to argue back, they'd then have to offer the name of a different suspect. `
-`...And no matter who that suspect was, it would have to be someone right here. `
-`...No one could do something like that. `
-`Aunt Rosa glanced at everyone in turn, fingering the gun like it was a toy... `
-`......She seemed so different from the kind Aunt Rosa I knew. `
-`...No, it's probably because I'm not fully aware of danger we're in. `
-`...Maybe Aunt Rosa's attitude would seem natural if I could truly sense the peril surrounding us... `
-`"It looks like no one has an opinion. `
-`Then I'll give you mine." `
-`"Of course, I can't deny the possibility that Kanon-kun's a victim without a corpse. `
-`But until we find that corpse, I certainly can't rule Kanon-kun out as a suspect. `
-`...There's a chance he'll suddenly appear again, `
-`claiming to have been attacked by the culprit and confined somewhere." `
-`"But take care. `
-`Most likely...no, there's no doubt about it. `
-`...... {i:Kanon-kun killed Jessica-chan}. `
-`"............N-No way......" `
-`"...I-I can't believe it... `
-`Kanon did that... `
-`......to Milady? `
-`...That's too much!!" `
-`"I feel the same as Shannon. `
-`I'm opposed to labeling Kanon-kun as the culprit." `
-`"Then is the culprit Gohda-san or Kumasawa-san? `
-`Tell me who's more suspicious." `
-`""I-I-I-It wasn't us!!"" `
-`"If it wasn't Kanon-kun, then who could've locked this door? `
-`How about it, Shannon-chan? `
-`George-kun? `
-`...Huh? `
-`Huh huh huh...?" `
-`Aunt Rosa closed in on Shannon-chan and George-aniki, laughing unpleasantly. `
-`...Of course, they couldn't say anything back. `
-`They wanted to believe in Kanon-kun. `
-`...But if they did, they'd have to suspect the other servants. `
-`The simplest culprit was the mystery guest, {f:5:Beatrice}. `
-`...But she was nothing more than a guest and didn't have a master key. `
-`......So, if {f:5:Beatrice} is the culprit, despite lacking a master key... `
-`...Then do we have to accept the argument that she really is a witch, who locked the door with the power of magic...? `
-`"......That's a dirty argument... `
-`...Dirty, ...so dirty..." `
-`"What are you worried about? `
-`Make it my fault. `
-`You can just make it the fault of the 19th person, the mystery guest, right? `
-`If you do, you won't have to watch this ugly battle of humans blaming each other, right...? `
-`*cackle*cackle*cackle*cackle*!" `
-`"So then what? `
-`The culprit is the 19th person, the guest {f:5:Beatrice}. `
-`...She's a witch, so she could lock the door without a key, using magic. `
-`Are you telling me to accept that? `
-`Damn it...! `
-`...Damn it, damn it...!!" `
-`"...*cackle*cackle*cackle*cackle* `
-`In the last game, I learned all your weak points. `
-`So, what will you do, what will you do...? `
-`You said you definitely wouldn't accept me, right? `
-`Then, ......you can use Kanon as the perfect sacrifice he is." `
-`"Kanon killed Jessica! `
-`If you support Rosa's theory, everything is settled here, right? `
-`Kanon is already dead. `
-`There should be no need to show concern for the dead. `
-`And, you won't have to suspect anyone in this room! `
-`*cackle*hahahahahahahahahahaha!" `
-`"Damn it!! `
-`I won't accept you!!! `
-`But...Kanon-kun being the culprit...is impossible!!" `
-`"......I don't want to suspect anyone. `
-`...However, at times, "there's no smoke without fire" turns out to be true. `
-`...Anyway, you can never be too cautious..." `
-`"D-Doctor Nanjo, `
-`...what do you mean by that...?" `
-`"...Umm, please do not misunderstand. `
-`...I do not wish to label Kanon-san as the culprit. `
-`...However, until we understand the situation, there is a possibility that he's the culprit, `
-`and I believe thinking that way is safer." `
-`"...H-Hohohoh... `
-`Yes, that's right, ...you cannot be too cautious." `
-`The general concensus certainly didn't seem to find fault with Nanjo for what he said. `
-`True, no one actually thought Kanon was the culprit. `
-`...But unless they suspected him, they'd have to suspect one of the servants here. `
-`...We didn't want to do that. `
-`We didn't want to suspect. `
-`We didn't want to be suspected. `
-`"That's correct. `
-`...We cannot be too vigilant. `
-`I take it no one objects to that, right?" `
-`"Understand? `
-`...There's a very high likelihood that these murders are connected to Father's Legend of the Gold. `
-`That means the crime must have been plotted by someone who wants to keep a vast amount of gold—worth several ten billion yen—all for themselves. `
-`...With that kind of money, you could play around for the rest of your life in any country. `
-`...And with a motivation like that, they might even intend to kill all of us." `
+`{p:1:กุญแจมาสเตอร์มีเพียงดอกเดียวต่อคนรับใช้แต่ละคนเท่านั้น} `
+`คุ-คุ-คุ-คุ" `
+`"...เล่นตลกอะไรวะ `
+`......ยิ่งกว่านั้น `
+`นี่มันหมายความว่าไงกันแน่ `
+`......น้าโรซ่ากำลังพูดเรื่องอะไรอยู่น่ะ" `
+`"คุ-คุ-คุ-คุ `
+`ใครจะรู้เล่า? `
+`ลองเงี่ยหูฟังบทสนทนาดูสิ" `
+`"............ขอบใจนะ `
+`สถานการณ์เริ่มกระจ่างแล้วล่ะ `
+`......และฉันก็ระบุตัวคนร้ายที่ทำร้ายหนูเจสสิก้า หรืออย่างน้อยก็ระบุตัวหนึ่งในผู้สมรู้ร่วมคิดได้แล้วด้วย" `
+`"วะ ว่าไงนะ...!? `
+`คนคนนั้นคือใครกันครับ?!" `
+`"...คงไม่ได้หมายถึงคาน่อนคุงหรอกใช่ไหมครับ น้าโรซ่า..." `
+`"......เอ๊ะ ......เอ๋ะ?! `
+`ทะ ทำไมถึงเป็นคาน่อนคุงได้ล่ะคะ!" `
+`"ห้องนี้ถูกลงกลอนอยู่ `
+`และกุญแจที่สามารถใช้ลงกลอนห้องนี้ได้ ก็มีเพียงกุญแจมาสเตอร์ที่คนรับใช้ทุกคนถืออยู่ กับกุญแจดอกนี้ที่หนูเจสสิก้าถืออยู่เท่านั้น `
+`......แต่กุญแจของหนูเจสสิก้าถูกขังเอาไว้ข้างในนี้ `
+`...นั่นหมายความว่า สิ่งที่ใช้ลงกลอนได้จึงมีแค่กุญแจมาสเตอร์เท่านั้น" `
+`"............เป็นไปตามที่ท่านว่าขอรับ" `
+`"ถ้าเป็นแบบนั้น ก็แปลว่ามีใครบางคนฆ่าหนูเจสสิก้า แล้วก็ลงกลอนเอาไว้! `
+`คนผู้นั้นถือกุญแจมาสเตอร์อยู่ `
+`และคนที่มีกุญแจมาสเตอร์ก็มีอยู่แค่ 5 คนเท่านั้น!" `
+`"ระ เรื่องแบบนั้น!! `
+`ไม่ใช่ดิฉันหรอกนะคะ ไม่ใช่ดิฉัน! `
+`ใช่ค่ะ คนอย่างดิฉันจะไปทำเรื่องแบบนั้นได้ยังไง!" `
+`"......คุณคุมาซาวะตื่นสาย `
+`หลังจากพวกเรากลับจากโบสถ์น้อยมายังห้องรับแขก ถึงจะได้เจอกับคุณที่นั่นก็จริง `
+`แต่จนกว่าจะถึงตอนนั้น คุณไปอยู่ที่ไหนและทำอะไรอยู่ก็ไม่มีหลักฐานพิสูจน์ `
+`คุณอาจจะคอยลอบสังเกตพวกเราจากเงามืด แล้วสะกดรอยตามพวกหนูเจสสิก้าที่แยกตัวออกไปเพื่อลอบโจมตีก็ได้" `
+`"จะ จะบอกว่าดิฉันไปหาคุณหนูที่ห้อง `
+`แล้วทำเรื่องโหดร้ายขนาดนี้ลงไปอย่างนั้นหรือคะ?! `
+`มะ ไม่จริงเลยสักนิดค่ะ! `
+`ใช่ค่ะ ป้ายสีกันเกินไปแล้วนะคะ!!" `
+`"แล้วคุณโกดะล่ะว่ายังไง? `
+`คุณบอกว่าฝากหนูเจสสิก้าไว้กับคาน่อนคุงแล้วก็กลับมา `
+`...แต่นั่นเป็นเรื่องจริงหรือเปล่านะ `
+`......ความจริงแล้วคุณอาจจะฆ่าทั้งสองคน ซ่อนศพของคาน่อนคุงเอาไว้ `
+`แล้วก็ทำเป็นไม่รู้ไม่ชี้เดินกลับมาหรือเปล่าล่ะ?!" `
+`"ไม่มีเรื่องแบบนั้นแน่นอนครับ! `
+`กระผม โกดะ ขอสาบานเลยว่าไม่ได้ทำเรื่องพรรค์นั้นเด็ดขาดครับผม!!" `
+`"......มะ ไม่ใช่พวกเราเหมือนกันนะคะ...!! `
+`พวกเราทำตามคำสั่งของท่านเจ้าบ้าน..." `
+`"จ้ะ `
+`เฉพาะเธอกับคุณเก็นจิเท่านั้นที่ไม่มีปัญหา `
+`เรื่องนั้นได้รับการยืนยันจากปากท่านพ่อแล้ว `
+`พวกเธอสองคนคอยคัดลอกเอกสารและอยู่เป็นพยานในห้องของท่านพ่อมาตลอด `
+`ท่านพ่อกับฉันรับประกันให้ได้" `
+`".........ขอบพระคุณเป็นอย่างยิ่งขอรับ" `
+`"ถ้าเป็นแบบนี้ มันก็คงต้องคิดตามตรรกะที่ว่า ระหว่างคุณโกดะกับคุณคุมาซาวะ ใครน่าสงสัยกว่ากัน `
+`......ตอนแรกที่ฉันเข้ามาในห้องนี้ ฉันก็คิดแบบนั้นเหมือนกัน `
+`.........แต่ว่านะ ฉันกลับรู้สึกว่ามันแปลกๆ `
+`ลองดูสภาพศพของหนูเจสสิก้าสิ `
+`ทุกคนไม่คิดว่ามันแปลกบ้างเหรอ?" `
+`"......ที่ว่าแปลก... หมายความว่าอย่างไรหรือครับ...?" `
+`"หนูเจสสิก้าถูกแทงข้างหลังนะ `
+`.........ก็นะ ปกติเขาจะพูดกันไม่ใช่เหรอคะ? `
+`ว่าคดีที่ถูกแทงข้างหลังน่ะ มีความเป็นไปได้สูงว่าคนร้ายจะเป็นคนคุ้นเคย `
+`ไม่มีทางเลยที่เธอจะยอมเปิดห้องให้คนที่ตัวเองไม่ไว้ใจ แล้วหันหลังให้อย่างไร้การป้องกันเด็ดขาด" `
+`"มะ...คงไม่ใช่ว่า ท่านโรซ่า... `
+`............จะบอกว่าคนคนนั้นคือคาน่อนคุงหรอกนะคะ..." `
+`"ใช่ `
+`พวกเรารู้สภาพของหนูเจสสิก้าก่อนจะถูกฆ่าเป็นอย่างดี `
+`......หลังจากได้เห็นศพที่น่าเวทนาของพ่อแม่ หนูเจสสิก้าก็สติแตกเอามากๆ `
+`และหลังจากนั้น พอเริ่มสงบสติอารมณ์ได้ ก็คงจะรู้สึกหดหู่ใจอย่างหนัก เรื่องนั้นจินตนาการได้ไม่ยากเลย" `
+`"......จิตใจของหนูเจสสิก้าที่ทำให้เธอเลือกที่จะขังตัวเองอยู่คนเดียวในห้อง จึงเป็นเรื่องที่เข้าใจได้เป็นอย่างดี `
+`และความเป็นมาตรงจุดนี้ ก็ตรงกับเรื่องที่คุณโกดะเล่าด้วย" `
+`"......หนูเจสสิก้าที่บอกว่าอยากอยู่คนเดียว `
+`...แล้วความรู้สึกของคาน่อนคุงที่อายุใกล้เคียงกัน และอาจจะมีความสัมพันธ์แบบวัยรุ่นต่อกัน ที่บอกว่าขอให้ปล่อยให้เป็นหน้าที่ของตนเอง `
+`มันเข้าใจได้เป็นอย่างดีจริงๆ" `
+`".........และเพราะอย่างนั้นเอง ฉันถึงคิดว่าหนูเจสสิก้ายอมเปิดห้องต้อนรับคาน่อนคุงเข้าไป" `
+`"แต่ถ้าเป็นคุณโกดะหรือคุณคุมาซาวะล่ะจะเป็นยังไง `
+`เธอจะยอมเปิดห้องให้เข้าไปไหมนะ?" `
+`"......ผะ ผมเชื่อมั่นว่าได้รับความไว้วางใจจากคุณหนูนะครับ `
+`แต่มันก็แบบว่า คือ..." `
+`"งั้น คุณโกดะก็ยังคงเป็นหนึ่งในผู้ต้องสงสัยอยู่ดีสินะคะ? `
+`ฉันคิดว่าคุณโกดะน่าจะไม่ค่อยเป็นที่ชื่นชอบของหนูเจสสิก้าเท่าไหร่ ก็เลยคิดว่าหนูเจสสิก้าที่กำลังอ่อนไหวคงไม่ยอมเปิดห้องให้เข้าหรอก `
+`ฉันถึงได้คิดว่าคุณไม่มีทางเป็นคนร้ายได้ แต่ว่าฉันคิดผิดงั้นเหรอ?" `
+`"มะ ไม่ใช่แบบนั้นครับ คือ...! `
+`.........น่าเสียดายที่บางทีคุณหนูอาจจะยังไม่ยอมรับในตัวผมก็เป็นได้ครับ `
+`...คะ คุณคุมาซาวะล่ะครับว่ายังไง?" `
+`"โฮะ โฮะโฮะโฮะโฮะโฮะ! `
+`พวกคนแก่อย่างพวกเราน่ะ อายุห่างกันมากเกินไปจนไม่อาจเข้าใจความรู้สึกของคนหนุ่มสาวอย่างคุณหนูได้หรอกค่ะ... `
+`และคุณหนูก็คงไม่เปิดใจให้กับพวกเราเหมือนกันนั่นแหละค่ะ `
+`จริงไหมคะ คุณโกดะ?!" `
+`"ครับ ใช่แล้วครับ! `
+`พวกเราน่ะไม่มีทางที่เธอจะเปิดใจให้หรอกครับ! `
+`ไม่มีทางที่จู่ๆ คุณหนูที่กำลังโศกเศร้าจะยอมให้พวกเราเข้าไปในห้องหรอกครับ!" `
+`คุณโกดะกับยายคุมาซาวะต่างถูไม้ถูมือ พลางส่งยิ้มประจบประแจงเออออรับกันไปมา `
+`เป็นการรับมุกตบมุกที่ชวนให้รู้สึกสะอิดสะเอียนอย่างยิ่ง `
+`"เพราะงั้น คนที่หนูเจสสิก้าผู้กำลังโศกเศร้าจะยอมอนุญาตให้เข้าไปในห้อง `
+`คนที่เธอจะยอมหันหลังให้อย่างไร้การป้องกัน `
+`และคนผู้นั้นก็ถือกุญแจมาสเตอร์อยู่ `
+`ข้อบ่งชี้ทั้งหมดนั้นชี้ไปที่คนเพียงคนเดียว `
+`...เป็นใครไปไม่ได้นอกจากคาน่อนคุงหรอกนะ" `
+`"ดะ...ได้โปรด เดี๋ยวก่อนสิคะ...! `
+`คาน่อนคุงไม่มีทางทำเรื่องแบบนั้นแน่...!" `
+`"แหม แล้วจะเป็นใครอื่นอีกล่ะ? `
+`คิดว่าโกดะซังกับคุมาซาวะซังน่าสงสัยจริงๆ สินะ? `
+`ชาน่อนจังคิดว่าคนไหนน่าสงสัยกว่ากันล่ะ...? ว่าไงล่ะ" `
+`"ดิ...ดิฉัน...เรื่องแบบนั้น............" `
+`"ไม่ใช่ดิฉันแน่นอนค่ะ คุณชาน่อน! `
+`ใช่แล้วค่ะ ไม่ใช่ดิฉันแน่นอน!" `
+`"แน่นอนว่าไม่ใช่กระผมเหมือนกันครับ! `
+`คนที่สนิทกับคุณหนูก็คือคุณคาน่อน แล้วก็คุณชาน่อนไม่ใช่หรือครับ!" `
+`".........อือ นั่นสินะ `
+`...ถ้าเป็นชาน่อนจัง เจสสิก้าจังก็คงยอมให้เข้าห้องเหมือนกัน `
+`แต่ว่า เธอก็น่าจะอยู่กับท่านพ่อนี่นา `
+`.........แต่ความจริงแล้ว `
+`...เธอคือคนร้ายอย่างนั้นเหรอ............?" `
+`"ชะ...ชาน่อนไม่มีทางเป็นคนร้ายเด็ดขาด! `
+`ก็เพิ่งบอกไปเมื่อกี้ไม่ใช่เหรอครับว่าเธอมีธุระสำคัญต้องทำอยู่กับท่านปู่!" `
+`"ใช่ ฉันรู้แล้ว `
+`ทั้งชาน่อนจังและเก็นจิซังไม่ใช่คนร้ายหรอก `
+`ท่านพ่อเองก็ยืนยันว่าอยู่ด้วยกันตลอด `
+`.........เอาล่ะ ทุกคนคิดว่ายังไงกันบ้างล่ะ...?" `
+`พอถูกถามแบบนั้น ก็ไม่มีใครสามารถตอบอะไรได้... `
+`เพราะหากเถียงกลับ ก็จะต้องระบุชื่อคนอื่นที่น่าสงสัยขึ้นมาแทน `
+`...และไม่ว่าบุคคลนั้นจะเป็นใคร ก็คือคนที่อยู่ที่นี่ `
+`...เรื่องพรรค์นั้น ใครจะไปทำลง `
+`น้าโรซ่ากวาดสายตามองหน้าทุกคนพลางจับปืนเล่นราวกับเป็นของเล่น... `
+`.........ท่าทางนั้นช่างห่างไกลจากน้าโรซ่าผู้อ่อนโยนตามปกติเหลือเกิน `
+`...ไม่สิ หรือเป็นเพราะความรู้สึกถึงวิกฤตของตัวฉันเองยังไม่พอหรือเปล่านะ `
+`...หากไม่ตระหนักว่าท่าทีของน้าโรซ่าเป็นเรื่องธรรมดาแล้วล่ะก็ ตัวฉันก็คงยังขาดความรู้สึกถึงอันตรายอยู่จริง ๆ สินะ... `
+`"ดูท่าจะไม่มีความเห็นกันสินะ `
+`งั้นฉันจะบอกความเห็นของฉันให้" `
+`"ความเป็นไปได้ที่คาน่อนคุงจะเป็นเหยื่อที่ไร้ศพนั้น แน่นอนว่าปฏิเสธไม่ได้ `
+`แต่ตราบใดที่ยังไม่พบศพ ความเป็นไปได้ที่คาน่อนคุงจะเป็นผู้ต้องสงสัยก็ไม่อาจปฏิเสธได้เลยแม้แต่น้อยนะ `
+`......ไม่แน่ว่าคาน่อนคุงอาจจะ `
+`โผล่พรวดพราดออกมาพร้อมข้ออ้างว่าถูกคนร้ายทำร้ายแล้วเอาไปขังไว้ที่ไหนสักแห่งก็ได้" `
+`"แต่ว่า ระวังตัวไว้เถอะ `
+`บางทีอาจจะ... ไม่สิ แน่นอนเลยล่ะ `
+`.........{i:คาน่อนคุงนั่นแหละที่ฆ่าเจสสิก้าจัง} `
+`"............บะ...บ้าไปแล้ว............" `
+`"ดะ...ดิฉันไม่อยากจะเชื่อเลยค่ะ... `
+`คาน่อนคุงเนี่ยนะ `
+`.........จะทำกับคุณหนูแบบนั้น `
+`...มันเกินไปแล้วนะคะ!!" `
+`"ผมก็คิดเหมือนชาน่อนครับ `
+`ผมขอคัดค้านการด่วนสรุปว่าคาน่อนคุงเป็นคนร้ายครับ" `
+`"ถ้าอย่างนั้น ระหว่างโกดะซังกับคุมาซาวะซัง ใครคือคนร้ายล่ะ? `
+`บอกมาสิว่าใครน่าสงสัยกว่ากัน" `
+`""มะ...มะ...พวกเราไม่ได้ทำนะคะ/ครับ!!"" `
+`"ถ้าไม่ใช่คาน่อนคุงแล้ว ใครกันที่จะล็อกประตูบานนี้ได้? `
+`ว่ายังไงจ๊ะ ชาน่อนจัง `
+`จอร์จคุง `
+`...เอ้า? `
+`ว่าไงล่ะ ว่าไงล่ะ...?" `
+`น้าโรซ่ายิ้มอย่างน่ารังเกียจพลางเดินรุกไล่ต้อนชาน่อนจังกับพี่จอร์จ `
+`...แน่นอนว่าทั้งสองคนไม่อาจเถียงอะไรกลับไปได้เลย `
+`พวกเขาอยากจะเชื่อใจคาน่อนคุง `
+`...แต่ถ้าเชื่อ ก็ต้องไปสงสัยคนรับใช้คนอื่นแทน `
+`คนร้ายที่คิดง่ายที่สุดก็คือแขกลึกลับอย่าง{f:5:เบียทริเช่} `
+`......แต่หล่อนเป็นเพียงแค่แขก และไม่มีกุญแจมาสเตอร์ `
+`.........ถ้าเช่นนั้น หาก{f:5:เบียทริเช่}เป็นคนร้ายทั้งที่ไม่มีกุญแจมาสเตอร์แล้วล่ะก็ `
+`...เราก็ต้องยอมรับตรรกะแบบนี้...ว่าหล่อนเป็นแม่มดจริง ๆ และล็อกประตูด้วยพลังแห่งเวทมนตร์อย่างนั้นเหรอ......? `
+`"............ตรรกะสกปรกชะมัด... `
+`...สกปรก... สกปรกสิ้นดี......" `
+`"เจ้ากลุ้มใจอะไรอยู่เล่า `
+`โยนความผิดมาให้ข้าเสียก็สิ้นเรื่อง `
+`แค่โบ้ยให้เป็นความผิดของแขกลึกลับ บุคคลที่ 19 ก็พอแล้วมิใช่หรือ `
+`ทำเช่นนั้น เจ้าก็ไม่ต้องทนดูพวกมนุษย์แก่งแย่งโยนความผิดให้กันอย่างน่าสมเพชอีกต่อไปแล้ว...มิใช่หรือ...? `
+`คุ-คุ-คุ-คุ!" `
+`"แล้วมันยังไงล่ะวะ `
+`คนร้ายคือแขกคนที่ 19 {f:5:เบียทริเช่} `
+`...ยัยนี่เป็นแม่มด ต่อให้ไม่มีกุญแจมาสเตอร์ก็เลยล็อกประตูด้วยเวทมนตร์ได้งั้นสิ `
+`จะบอกให้ฉันยอมรับเรื่องพรรค์นั้นเรอะ? `
+`อย่ามาล้อเล่นน่า...! `
+`...อย่ามาล้อเล่นนะเว้ย...!!" `
+`"......คุ-คุ-คุ-คุ `
+`จากเกมคราวก่อน ข้ารู้จุดอ่อนของเจ้าทะลุปรุโปร่งหมดแล้ว `
+`เอาล่ะ จะเอาอย่างไร จะทำอย่างไรต่อไปเล่า...? `
+`เจ้าบอกเองมิใช่หรือว่าจะไม่มีวันยอมรับข้าเด็ดขาด? `
+`เช่นนั้น.........ก็จงใช้คาน่อนเป็นเครื่องสังเวยอันเหมาะเจาะเสียสิ" `
+`"คาน่อนฆ่าเจสสิก้า! `
+`หากเจ้าสนับสนุนทฤษฎีของโรซ่า ทุกอย่างตรงนี้ก็จะจบลงด้วยดีมิใช่หรือ? `
+`คาน่อนน่ะตายไปแล้วนะ `
+`ไม่มีความจำเป็นอันใดที่ต้องไปใส่ใจคนตายอีก `
+`อีกทั้ง เจ้าก็ไม่ต้องระแวงสงสัยใครก็ตามที่อยู่ในห้องนี้อีกด้วย! `
+`คุ-ฮะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!" `
+`"โธ่เว้ย!! `
+`ฉันไม่มีวันยอมรับแกเด็ดขาด!!! `
+`แต่ว่า... จะให้คาน่อนคุงเป็นคนร้ายเนี่ย... เรื่องพรรค์นั้นมันเป็นไปไม่ได้หรอกโว้ย!!" `
+`".........ผมไม่อยากสงสัยใครเลยครับ `
+`...แต่ว่า ในบางครั้ง เรื่องที่ว่า 'หากน่าสงสัยก็นับว่าผิด' มันก็มีอยู่จริงนะครับ `
+`……เอาเป็นว่า ระวังตัวไว้ก็ไม่เสียหายหรอกครับ…" `
+`"ค...คุณหมอนันโจ... `
+`นั่นหมายความว่ายังไงกันคะ..." `
+`"...คือว่า อย่าเข้าใจผิดไปนะครับ `
+`...ผมไม่ได้คิดอยากจะด่วนสรุปว่าคุณคาน่อนเป็นคนร้ายหรอกครับ `
+`......แต่จนกว่าจะเข้าใจสถานการณ์ การคิดเผื่อไว้ว่ามีความเป็นไปได้ที่คุณคาน่อนจะเป็นคนร้าย `
+`ผมเชื่อว่าคิดแบบนั้นจะปลอดภัยกว่าน่ะครับ" `
+`"ฮะ...โฮ่ะโฮ่ะโฮ่ะ... `
+`จริงด้วยสินะคะ... เรื่องระแวดระวังไว้ มันไม่มีคำว่าเกินไปหรอกค่ะ" `
+`บรรยากาศในห้องไม่ได้คิดจะกล่าวโทษนันโจแม้แต่น้อย `
+`เอาเข้าจริง ไม่มีใครคิดเลยสักนิดว่าคาน่อนคือคนร้าย `
+`...แต่ถ้าไม่สงสัยเขา ก็จำต้องสงสัยคนรับใช้คนใดคนหนึ่งที่อยู่ที่นี่ตอนนี้ `
+`......นั่นเป็นสิ่งที่ทุกคนไม่อยากทำ `
+`การต้องสงสัยผู้อื่น มันน่าชิงชัง `
+`การต้องถูกสงสัย ก็ชวนให้ชิงชัง `
+`"คิดแบบนั้นน่ะถูกแล้วล่ะ `
+`......เรื่องระแวดระวังน่ะ ไม่มีคำว่าเกินไปหรอก `
+`ไม่มีใครคัดค้านเรื่องนี้ใช่ไหม?" `
+`"เข้าใจนะ? `
+`...คดีฆาตกรรมนี้มีโอกาสสูงมากที่จะเกี่ยวข้องกับตำนานทองคำของท่านพ่อ `
+`ถ้าเป็นเช่นนั้น นี่ต้องเป็นการลงมือของใครสักคนที่หมายจะฮุบทองคำมหาศาลมูลค่าหลายหมื่นล้านเยนไว้คนเดียวเป็นแน่ `
+`......ถ้าได้เงินขนาดนั้นมา ไม่ว่าจะไปอยู่ประเทศไหนก็เสวยสุขไปได้ชั่วชีวิต `
+`...เพื่อการนั้น มันอาจถึงขั้นคิดจะฆ่าพวกเราทุกคนให้เหี้ยนเลยก็ได้" `
 `"........." `
-`"Because she didn't have a master key, the 19th person, `
-`the guest {f:5:Beatrice}, is removed from suspicion for the murder of Jessica-chan alone. `
-`But we cannot conclude that she's unrelated to the crime. `
-`...After all, it's a vast amount of gold we're talking about. `
-`We can't deny the possibility that there are multiple culprits. `
-`...Right now, one of the people here among us might have been bought by the culprit!!" `
-`As Aunt Rosa yelled, she looked all around, her gun still raised. `
-`...Don't believe anyone, suspect the person next to you, ...that's what she was saying. `
-`But no one wanted to suspect. `
-`...They didn't want to suspect anyone here. `
-`That weakness in their hearts demanded an answer from those not present... `
-`"There are only two ways you can be sure someone isn't a suspect. `
-`......If it's yourself, or if they're already no more than a corpse. `
-`......The same goes for Kanon-kun." `
-`"Until we catch sight of his corpse, he is the most likely suspect in Jessica-chan's murder!! `
-`So take care. `
-`Even if he's still alive, even if he smoothes things over with some explanation, you definitely mustn't trust him! `
-`Got it?!" `
-`No one gave an answer of their own initiative. `
-`...However, those who met Aunt Rosa's eyes had to nod their heads... `
-`Humans are beings who live by molding themselves to fit society. `
-`...In other words, from the time they're born, trusting each other is genetically imprinted on them. `
-`...It's...unpleasant to go against that. `
-`They never want to suspect someone. `
-`...But if they're forced to suspect someone, `
-`...they find it safest to choose someone who isn't present at that moment. `
-`For the purpose of safety and nothing more, they half-heartedly chose Kanon to be the sacrifice. `
-`That's ridiculous...... `
-`I definitely don't want to believe that Kanon-kun is the culprit! `
-`I'd heard it from George-aniki just now, but not only were those two close in age, `
-`they also had that kind of adolescent relationship Aunt Rosa had mentioned. `
-`...It may be a little late now, but yes, they really did have that kind of air about them. `
-`After seeing her parents' tragic corpses, Jessica, bearing deep wounds in her heart, would only have trusted Kanon-kun. `
-`...It was very easy to imagine. `
-`And that's why I don't like it...!! `
-`Kanon-kun was the only one she trusted. `
-`So, she wouldn't have let anyone but Kanon-kun in. `
-`So, Kanon-kun was the only one who could've killed Jessica? ...I just can't accept that kind of argument...!!! `
-`"...Understand?! `
-`Even if Kanon-kun appears, don't let your guards down! `
-`As long as we cannot prove Kanon-kun's innocence, we will assume that Kanon-kun is the culprit who killed Jessica-chan!!" `
-`That was Aunt Rosa's claim. `
-`By using the vague word "assume", ...she managed to convince everyone in the end. `
-`Everyone nodded weakly, `
-`......and, with the excuse that they were just assuming it for the time being, `
-`......they "concluded" that Kanon was the culprit who had killed Jessica... `
-`......I wonder what the dead Jessica and Kanon would think if they could hear this exchange. `
-`Jessica...was crying. `
-`...She was crying into the chest of the person who had put his life on the line to fight for her, Kanon. `
-`It was frustrating. `
-`So frustrating that it felt like her chest would explode... `
-`She grieved and resented how far the dignity of the dead had been trampled... `
-`"...How can...those guys treat Kanon-kun like the culprit?!!" `
-`".........Because there's...no corpse." `
-`"How can they treat you like the culprit just because there's no corpse?! `
-`You risked your life to fight for me, right...?! `
-`Then, ...that witch erased the corpse for fun...! `
-`For them to call you the culprit after that...it's horrible, it's too horrible!!" `
-`"...It's okay. `
-`...I wasn't able to protect you in the end, `
-`......but I was able to be of use to you in our final minutes..." `
-`"...Why doesn't everyone understand that?! `
-`Stop it, Aunt Rosa!! `
-`Don't call Kanon-kun the culprit with that messed up logic!!" `
-`"......She isn't saying I'm the culprit. `
-`...She's just saying I'm suspicious... `
-`no, `
-`...she's saying to be careful." `
-`"She {i:is} saying it!! `
-`These people are saying you're the culprit so they can stop thinking! `
-`They aren't thinking about who the culprit who killed me is anymore!! `
-`They aren't thinking of the possibility that you aren't the culprit!! `
-`And after this, every time something happens, they'll use the excuse that Kanon-kun did it, since we don't know where he is!! `
-`...I can't stand that!!" `
-`"......It's okay. `
-`...At least you know the truth." `
-`"If only I know the truth, that's pointless!! `
-`I know it after dying. `
-`Truth belongs to living humans!! `
-`If the truth doesn't remain, the dead won't be rewarded!! `
-`They won't know what Kanon-kun risked his life for!!" `
-`"*cackle*cackle*cackle*cackle* Hahahahahahahahahahahaha! `
-`Truly a splendid sight. `
-`You hardly ever find a sweeter honey than the laments of the dead." `
-`"Lament, lament. `
-`No matter how much you lament, the voices of the dead never reach the living." `
-`"Damn it, damn iiiiiiit!! `
-`It doesn't matter who!! `
-`Hear my voice!! `
-`Kanon-kun isn't the culprit!! `
-`Kanon-kun's corpse was just erased! `
-`Why, why don't you understand that?!!" `
-`"......Milady." `
-`"...I can't stand this!! `
-`It's too sad! `
-`I hate it!! `
-`This way...it's like Kanon-kun died for nothing, right?!! `
-`The honor of the dead means nothing unless it's acknowledged by the living! `
-`It doesn't matter who! `
-`Notice it! `
-`Notice it, please!! `
-`Kanon-kun isn't the culprit!! `
-`Aaaaaaaaaaaaaahh, don't go, don't go, everyone!! `
-`Please, don't let it end like this...! `
-`Don't go, ...don't goooooooooooooo!!!" `
-`Rosa announced that this room would be sealed until the police came. `
-`...The rest didn't want to suspect each other, so they happily accepted that. `
-`...For now, they accepted that Kanon was the culprit. `
-`...Without even imagining how much disgrace that gave to the dead, they accepted it. `
-`"...Milady, ...you've done enough... `
-`...Thank you..." `
-`"Don't go!! `
-`Don't go, everyone!! `
-`I'm begging you, come back!! `
-`Don't leave us behind like this!!" `
-`"Don't...keep treating Kanon-kun...as the culpriiiiiiiit!! `
-`Uwaaaaaaaaaaaaaaaaaaahhh...!!" `
-`"It won't reach!! `
-`The laments of the dead never reach!" `
-`"You make me laugh, yes, that face of yours makes me laugh!! `
-`Did you think your voice would reach them? `
-`It won't reach, will it, Jessicaaaaaaa??? `
-`*cackle*cackle*cackle*cackle*, wahahahahahahahahahahahahahahahahahahahahahahaha!!" `
-`"It's all useless." `
-`"Huh? `
-`......Battler-kun, did you say something?" `
-`"Yeah, it's useless. `
-`...{i:It's all useless}." `
-`Just as everyone was about to leave the room... `
-`...Battler stood alone with his back to them, still looking down at Jessica's corpse. `
-`"What do you mean, ...it's all useless? `
-`Do you have some objection...?" `
-`"I agree that we've gotta stay on our guards, `
-`...but sorry, I'm not buying all that about Kanon-kun being the culprit." `
-`"...Hoh. `
-`So you're speaking up at a time like this. `
-`If Kanon wasn't the culprit, and it wasn't my doing, how do you explain this closed room that Jessica's room has become...?" `
-`"......To be honest, I don't even have a clue on that point. `
-`...Seriously, why'd I have to go and say it's all useless?" `
-`"...Guess I'd better take responsibility for my own words. `
-`Ihihihihi...! `
-`......I'm empty-handed with zero weapons to argue with. `
-`...But I'm not gonna sit around on the sidelines anymore, {f:5:Beatrice}!!" `
-`"...B-Battler-sama..." `
-`"...I-Is there some proof that Kanon-kun isn't the culprit...?" `
-`The expression that rose to those two faces was definitely one of anticipation. `
-`...They didn't want to believe that Kanon was the culprit. `
-`They really believed in Kanon. `
-`So, they were expectant because they wanted me to strengthen their belief in him even more! `
-`"Then, Battler-kun, which of the other servants do you suspect? `
-`Gohda-san? `
-`Or is it Kumasawa-san?" `
-`"Quit it, Aunt Rosa. `
-`...I know the person called Kumasawa baa-chan well. `
-`...She'll sometimes slack off while on the job, but she always makes things fun for people. `
-`...Even if her eyes were dazzled by money, she isn't the kind of person who'd kill for it." `
-`"...B-Battler-sama......" `
-`"And I just met Gohda-san yesterday. `
-`...Honestly, I still don't really understand him. `
-`...But there is something I do understand." `
-`".........I-I......" `
-`"...I've never seen anyone who cooks as happily as he does. `
-`...He's the same. `
-`The same as Kumasawa baa-chan. `
-`...Gohda-san likes to make people happy." `
-`"As if a person like that could kill those who praised his own food as delicious, ...even if money was piled up in front of him!!" `
-`"...Then, who do you think killed Jessica-chan, Battler-kun? `
-`Who do you think shut Jessica up in a room that could only be locked by a master key?" `
-`"Wait. `
-`...Before I argue about that, there's something I wanna make clear. `
-`I don't want to talk about, if so-and-so is not the culprit, then so-and-so must be the culprit. `
-`...I just want to talk about how it's completely impossible for Kanon-kun to be guilty." `
-`"You say you can prove that Kanon isn't the culprit? `
-`*cackle* How?!" `
-`"It's actually simple. `
-`...And it's something I almost overlooked. `
-`...Beato!" `
-`"Repeat it!! `
-`If you can say it, try saying it: "Kanon-kun had a master key on him"!!" `
-`"............Hoh...!" `
-`"...Kanon-kun doesn't have a master key on him?! `
-`How could you possibly know that?!" `
-`"A short while ago, I heard from Gohda-san about what happened. `
-`...About how Jessica went to raid the VIP room, `
-`right before she and Kanon-kun went off on their own." `
-`"......Gohda-san, you did a good job remembering it. `
-`You protected Kanon's honor." `
-`"...I- `
-`I... `
-`...did...?!" `
-`"I heard him say the same thing. `
-`But I don't really understand! `
-`Could you explain it, Battler-kun?!" `
-`"...That's right. `
-`When Jessica unlocked the VIP room, `
-`she borrowed the key from Kanon-kun, {i:but didn't give it back}! `
-`So Kanon-kun doesn't have a master key on him!!" `
-`"*cackle*cackle*! `
-`Is that really so? `
-`True, Gohda has no recollection of the master key being returned to Kanon. `
-`However, she might have returned it when Gohda wasn't looking! `
-`How does that prove that it definitely didn't happen?! `
-`*cackle*cackle*cackle* If you could just search the pocket of Kanon's corpse, you'd be able to say for sure, but you can't!! `
-`It's impossible to prove!!" `
-`"It's all useless. `
-`It's actually pretty simple, isn't it?" `
-`"...No way...! `
-`So, you're saying that's why Kanon-kun didn't have a key on him?!" `
-`"Yeah. `
-`And to prove it, all you have to do is search Jessica. `
-`...Kanon-kun's master key should be in Jessica's pocket. `
-`Doctor Nanjo, would you check for us?" `
-`"...I-Indeed." `
-`Nanjo dashed up to Jessica and searched in her jacket pocket... `
-`Everyone...was expectant......! `
-`"...Mu..." `
-`...Please. `
-`Be there......!! `
-`"...Here it is! `
-`Is this it?" `
-`"......Yes. `
-`That is a master key. `
-`Without a doubt." `
-`At Genji's statement, there was a small "oooh" of joyful voices. `
-`"That's Kanon-kun's master key. `
-`......I'll say it again." `
-`""Kanon-kun doesn't have a master key on him." `
-`So there's no way he could've locked the door!!" `
-`"...It certainly does...appear that way. `
-`...But Kanon-kun was the last person to meet Jessica-chan. `
-`The fact that he's suspicious hasn't changed." `
-`"Let's...give that stuff a rest." `
-`"...Huh?" `
-`"Fundamentally, humans are supposed to be creatures that trust each other. `
-`...But because we live in a tough world, we learn how to be deeply suspicious. `
-`...So we suspect everything. `
-`We're sad creatures. `
-`...I won't deny that's our nature." `
-`"......But the one thing I won't let you do is reach conclusions without proof!! `
-`If someone looks suspicious, that doesn't make them guilty, it makes them innocent!! `
-`Of course, the world is filled with wolves. `
-`I'm not saying you should carelessly believe everyone!" `
-`"But if you're gonna conclude that someone's guilty, you'd better have some perfect evidence! `
-`Unless you do, don't go around accusing them based on speculation!!!" `
-`"......Nnn... `
-`That's......" `
-`"...I was the one who brought up "there's no smoke without fire". `
-`......That was careless of me. `
-`I apologize." `
-`"......Battler-sama......" `
-`"...W-Wonderful reasoning, Battler-kun! `
-`Thank you too, Gohda-san. `
-`Because of what you remembered, Kanon-kun's been cleared from suspicion!" `
-`"N-No, I...hahahaha..." `
-`Clap clap clap... `
-`...It was the crisp sound of the witch applauding. `
-`"Well done, well done. `
-`...Not a bad job." `
-`"......Crap. `
-`Did I fall for that bait piece just like you wanted...?" `
-`"You magnificently proved that Kanon at least couldn't lock the door to this room. `
-`The servants should all have had master keys. `
-`With that as proof, Kanon was treated as the culprit, but you've at least managed to clear away that suspicion. `
-`*cackle*cackle*cackle*." `
-`"...In that case, `
-`...how did the culprit who killed Jessica lock the door? `
-`So that's the problem we have now. `
-`Tch. `
-`...I got drawn into exactly the flow you wanted..." `
-`"I got you, didn't I...? `
-`Furthermore, you said something outrageous about not doubting any of the other servants. `
-`Well then, I can't wait to see how you try to smooth that over..." `
-`"Shut up. `
-`...Let's start right away. `
-`You'll probably just deny it anyway, ...but first let's check the definition of this room as a closed room." `
-`"Very well. `
-`First, `
-`{p:1:there are absolutely no types of hidden doors}. `
-`{p:1:This door is the only way in or out}. `
-`{p:1:The only way to lock this door is with Jessica's single key or the master keys, only one of which is held by each servant}." `
-`It is on the second floor, but it is probably possible to enter or leave through the window. `
-`However, `
-`{p:1:the window is locked from the inside}." `
-`"...I can spin the chessboard around already. `
-`...If I start by arguing about the door and the lock, I'll probably be stuck dancing on the palm of your hand." `
-`"Do as you like. `
-`Well then, what should I repeat?" `
-`"......Repeat it. `
-`"Kanon-kun was killed in this room"." `
-`"Very well. `
-`"{p:1:Kanon was killed in this room}". `
-`But I erased his corpse with magic, right? `
-`*cackle*cackle*cackle*!" `
-`"Again, repeat it. `
-`"Kanon-kun's corpse is in this room"." `
-`"*cackle*cackle*cackle*cackle*! `
-`I refuse. `
-`I can't repeat it. `
-`...Because I erased the corpse with magic. `
-`*giggle*giggle*giggle*!" `
-`"Yeah, figures you wouldn't say that. `
-`...There's got to be a secret hidden in there somewhere. `
-`...Damn, where's the mysterious point I've gotta find? `
-`......Did they lock it without the master key? `
-`Or did they somehow kill those two while they were inside the room and it was locked? `
-`Or did they kill those two, and then somehow escape?" `
-`"...I hate to say it, but I'll have to cover up the moat first. `
-`...Repeat it. `
-`..."The last time it was locked was due to a master key"." `
-`"I also refuse that. `
-`*cackle*cackle*." `
-`"...This refusing thing is really vague. `
-`I don't know if you refuse because it's impossible to repeat, or whether you can repeat it and you're refusing on purpose..." `
-`"Back when discussing the lock to the chapel, you completely turned the tables on me. `
-`When I have an advantage, there's no need to go out of my way to use red when it might be risky. `
-`That's all it is." `
-`"......I guess that makes sense. `
-`...Originally, the point of the red was to counter my strange theories." `
-`"Naturally, I'll use it in a way that works to my advantage. `
-`Now that I know I've got to worry about you twisting it around, I won't use it pointlessly." `
-`"...*cackle*cackle* `
-`Well then, what move will you use next? `
-`I imagine a move placing suspicion on Gohda or Kumasawa will be easiest, yes...?" `
-`"...Damn. `
-`It feels like you're leading me by the nose, and it pisses me off... `
-`Stay quiet a bit, I'm thinking...!" `
-`"Of course, this door is the same as the chapel. `
-`{p:1:When locked, it does not permit any form of entry or exit}." `
-`"I'll say more. {p:1:No trick could have the effect of locking the door from the outside without using a key}. `
-`*cackle*cackle*...!" `
-`"Tch. `
-`Damn you for always using red when I don't ask for it..." `
-`......Time to step back to square one. `
-`...For now, I've just gotta think. `
-`I'll lay out everything I know. `
-`First, there are two victims. `
-`Jessica and Kanon-kun. `
-`...Kanon-kun's corpse isn't here, but {f:5:Beatrice} admitted in red that Kanon-kun was killed. `
-`So even without a corpse, he's included as a victim. `
-`There are a few questionable points. `
-`And depending on which I focus on, my line of thought changes a lot. `
-`First, after the culprit committed murder in this room, how did they lock it? `
-`If we assume the culprit's someone with a master key, it's extremely simple. `
-`...But I'd like to avoid that if I can. `
-`Because I'd have to suspect Gohda-san or Kumasawa-san...or maybe even Shannon-chan and Genji-san. `
-`Here, I noticed something. `
-`...I was contradicting myself. `
-`I was strangling my own neck. `
-`I want to deny {f:5:Beatrice} no matter what. `
-`I want to erase the existence of that brutal, fickle, ridiculous witch! `
-`So, I have to explain everything with humans, not magic. `
-`...But that also means suspecting some human. `
-`I don't want to suspect anyone. `
-`...Of course, if there's some clear proof, I'll have to believe that the person in question is the culprit, `
-`...but until that happens, I don't want to suspect people. `
-`Am I just naive...? `
-`Am I just a kid who doesn't want to have my feelings betrayed, when those feelings tell me that this person at least could never commit murder...? `
-`I want to deny that a witch did it, and I also want to deny that a human did it. `
-`......I don't even know what I'm doing right now... `
-`"*cackle*cackle*! `
-`In the first place, the only victory condition in our game was whether or not you could deny my existence. `
-`...Even though that alone put you at a disadvantage, you've increased the number of victory conditions all by yourself, making your own victory harder...!" `
-`...It's just as she says. `
-`...If I just argue that someone with a master key did it, this closed room can be broken easily. `
-`...However, the number of keys that can open this door is limited, `
-`and since it's clearly known who has them, `
-`using that argument means I'd be suspecting someone I know well... `
-`...In fact, ...have I just been averting my eyes from the truth? `
-`Even while attacking that closed room trick in the chapel, which was exhilarating to destroy, `
-`I proposed that "someone stole the key from Maria's handbag and returned it". `
-`If that theory's right, then the question becomes who could've stolen the key from her handbag. `
-`...Maria's handbag was probably most unguarded while she slept. `
-`......In that case, `
-`......in addition to me, `
-`...George-aniki and Jessica are also suspects. `
-`So George-aniki or Jessica is the culprit? `
-`Or maybe an accomplice?! `
-`...All of our parents have been killed, right?! `
-`And yet, ...and yet, ...one of us consented to that and assisted with the crime?! `
-`We all lamented, mourned, shed tears together in the chapel. `
-`...And yet, one among us...was lying?! `
-`"...*cackle*cackle* `
-`That theory of yours about taking the key out of the handbag and putting it back cast a pronounced suspicion on the cousins, did it not...? `
-`And despite that, you acted like you didn't even notice, `
-`announcing a theory like that so happily...! `
-`*giggle*giggle*giggle*" `
-`"......D-Damn it... `
-`That doesn't guarantee that one of the family or the servants is the culprit! `
-`If you snuck up on us while hiding in a cardboard box, for example, `
-`there's a good chance you could've slunk into our room when we were fast asleep and stolen the key, right?!" `
-`"Hmmmmmm. `
-`Perhaps that will do for that situation. `
-`By suspecting the guest, the 19th person, you won't have to suspect the others." `
-`"......In that case, how was Jessica's room locked? `
-`It's no trouble at all for me to open the lock with magic, but of course, I don't have a master key. `
-`If you deny my magic, you also have to deny that I'm a suspect, correct...?" `
-`"So, in other words, that means suspecting one of the 18...!!" `
-`"...O-Oh, yeah, thanks for the help. `
-`...I've managed to sort things out a bit. `
-`...My goal is to figure out how the 19th person, the Human guest {f:5:Beatrice}, committed the crimes. `
-`If I do that, I won't have to suspect anyone!!" `
-`"*cackle*cackle*! `
-`If you can do that? `
-`Foolish man. `
-`...This wasn't a closed room from the beginning. `
-`After all, there are a total of six keys that can open it." `
-`"And several people possessed such keys! `
-`You can suspect any of them! `
-`Suspect as much as you like!! `
-`But you went to all the trouble of denying all of them, making it a closed room yourself." `
-`"......Understand? `
-`This is a closed room born from your mental contradiction. `
-`*cackle*cackle*! `
-`You, and no one else, sealed that door." `
-`"...So you're trying to say that I've got two options: `
-`...accept that a witch opened it with magic, or accept that someone I know is the culprit. `
-`Damn, are you trying to fork the rook?!" `
-`"I just wanted to show you that moves such as this can exist as well." `
-`"...*cackle* `
-`So, what will you do, Ushiromiya Battleeeeeeer? `
-`Isn't it actually simple...? `
-`Don't you just have to make sacrifices of that overly self-confident cook and that hag who wouldn't be a loss if she died? `
-`*cackle*cackle*cackle*cackle*cackle*cackle*!!" `
-`"...............Damn it!! `
-`If I suspect Gohda-san and Kumasawa-san, everything will be fine?! `
-`That's useless! `
-`......I can't think of Gohda-san as the culprit! `
-`I can't think of Kumasawa-san as the culprit!! `
-`But I won't accept you!! `
-`No matter what!!" `
-`"In that case, they'd have to enter the room without using magic or a master key, `
-`kill Jessica and Kanon, and even erase Kanon's corpse without using magic." `
-`"...How could it be done?! `
-`How could it be done so that you can deny me, while still not suspecting anyone else?!! `
-`*cackle*cackle*cackle*cackle*cackle*!" `
-`"......I resign." `
-`"Huh? `
-`Battler-kun, what did you say?" `
-`"...I give up. `
-`I was able to prove that Kanon-kun couldn't have locked this door. `
-`...But that doesn't mean I've managed to figure out who killed Jessica." `
-`"...N-No, ...that's more than enough... `
-`Umm, ...for Kanon-kun's sake, `
-`...thank you very much...!" `
-`"...No need to thank me. `
-`After all, ...this means you're under suspicion too, Shannon-chan." `
+`"ด้วยเหตุผลที่ว่าไม่มีกุญแจมาสเตอร์ เฉพาะคดีฆาตกรรมเจสสิก้าจังเท่านั้น ที่ฉันตัดแขกบุคคลที่ 19 `
+`{f:5:เบียทริเช่}ออกจากกลุ่มผู้ต้องสงสัย `
+`แต่ก็ไม่อาจบอกได้ว่าหล่อนไม่มีส่วนเกี่ยวข้องกับคดีหรอกนะ `
+`......ก็มันเป็นทองคำมหาศาลนี่นา `
+`จะปฏิเสธความเป็นไปได้ที่คนร้ายจะมีหลายคนก็ไม่ได้ด้วย `
+`......ณ วินาทีนี้ อาจมีคนที่ถูกคนร้ายติดสินบนปะปนอยู่ในหมู่พวกเราตอนนี้ก็ได้!!" `
+`คุณน้าโรซ่าตะโกนพลางกวาดสายตามองไปรอบๆ ทั้งที่ยังถือปืนเล็งค้างไว้ `
+`......อย่าไว้ใจใคร จงระแวงคนข้างกาย ...เธอหมายความเช่นนั้น `
+`แต่ไม่มีใครอยากสงสัย `
+`...ไม่มีใครอยากสงสัยคนที่อยู่ที่นี่ `
+`ความอ่อนแอในใจนั้น จึงร้องหาคำตอบชั่วคราวจากผู้ที่ไม่ได้อยู่ที่นี่... `
+`"คนที่เราจะเชื่อได้ว่าไม่ใช่ผู้ต้องสงสัยน่ะ มีอยู่แค่ 2 จำพวกเท่านั้น `
+`.........คือตัวเราเอง แล้วก็คนที่กลายเป็นศพไปแล้ว `
+`.........คาน่อนคุงเองก็เช่นกัน" `
+`"ตราบใดที่ยังหาศพไม่พบ เขาก็คือผู้ต้องสงสัยอันดับหนึ่งในคดีฆาตกรรมเจสสิก้าจัง!! `
+`เพราะงั้นต้องระวังตัวไว้ `
+`ต่อให้เขายังมีชีวิตอยู่ หรือจะหาเหตุผลอะไรมาปะติดปะต่อ ก็ห้ามเชื่อเด็ดขาดนะ! `
+`เข้าใจใช่ไหม?!" `
+`ไม่มีใครเอ่ยปากตอบรับอย่างกระตือรือร้นสักคน `
+`......ทว่า ผู้ที่ประสานสายตากับคุณน้าโรซ่า ต่างก็จำต้องพยักหน้า... `
+`มนุษย์คือสิ่งมีชีวิตที่สร้างสังคมเพื่ออยู่รอด `
+`......กล่าวคือ การเชื่อใจกันได้ถูกจารึกไว้ในพันธุกรรมตั้งแต่ลืมตาดูโลกแล้ว `
+`...ความรู้สึกอึดอัดที่ถูกบีบให้ฝืนทำตรงข้ามกับสิ่งนั้น `
+`ไม่มีใครอยากสงสัยผู้อื่นเลยสักนิดเด็ดขาด `
+`...ทว่า หากถึงอย่างไรก็ยังต้องสงสัยใครสักคนล่ะก็ `
+`...พวกเขากลับคิดว่า การเลือกคนที่ไม่ปรากฏตัวอยู่ที่นี่ในตอนนี้ คงเป็นทางออกที่ปลอดภัยที่สุด `
+`เพียงเพราะเหตุผลที่ว่าเป็นทางออกที่ปลอดภัย พวกเขาจึงเลือกคาน่อนเป็นเครื่องสังเวยอย่างไม่เต็มใจนัก `
+`บ้าบอชะมัด......... `
+`ผมไม่มีวันอยากเชื่อเด็ดขาดว่าคาน่อนคุงคือคนร้าย! `
+`เพิ่งจะได้ยินจากพี่จอร์จมาเมื่อกี้นี้เองว่า นอกจากทั้งสองคนจะอายุไล่เลี่ยกันแล้ว `
+`พวกเขายังมีความสัมพันธ์แบบวัยแรกรุ่นอย่างที่คุณน้าโรซ่าชี้เอาไว้อีกด้วย `
+`......พอย้อนนึกดูตอนนี้ ก็นึกขึ้นได้ว่าบรรยากาศแบบนั้นมันมีอยู่จริงๆ `
+`เจสสิก้าที่เห็นร่างอันน่าสลดของพ่อแม่จนเกิดบาดแผลลึกในใจ จะยอมเปิดใจให้แค่คาน่อนคุงคนเดียว `
+`...มันเป็นเรื่องที่นึกภาพตามได้ง่ายดายมาก `
+`เพราะงั้นแหละ ถึงได้ไม่สบอารมณ์เอาซะเลย...!! `
+`คนที่ยอมเปิดใจให้มีเพียงคาน่อนคุงคนเดียว `
+`ดังนั้น เธอจึงยอมให้คาน่อนคุงเข้ามาในห้องเพียงคนเดียว `
+`ด้วยเหตุนี้ คนที่ฆ่าเจสสิก้าได้จึงมีแค่คาน่อนคุงคนเดียวงั้นเหรอ ตรรกะแบบนั้นน่ะ......ไม่ว่าจะยังไงก็ยอมรับไม่ได้หรอกโว้ย...!!! `
+`"...เข้าใจไหม?! `
+`ต่อให้คาน่อนคุงปรากฏตัวขึ้นมาก็อย่าได้ประมาท! `
+`ตราบใดที่เรายังพิสูจน์ความบริสุทธิ์ของคาน่อนคุงไม่ได้ พวกเราจะตั้งสมมติฐานว่าคนร้ายที่ฆ่าเจสสิก้าจังคือคาน่อนคุงค่ะ!!" `
+`คุณน้าโรซ่ายืนกรานฟันธงเช่นนั้น `
+`การใช้คำที่คลุมเครือเพียงน้อยนิดอย่าง "สมมติฐาน" ...ท้ายที่สุดก็ช่วยผลักดันให้ทุกคนยอมรับในที่สุด `
+`ทุกคนต่างพยักหน้าอย่างอ่อนแรง `
+`...............ภายใต้ข้ออ้างว่าขอตั้งสมมติฐานไปก่อนว่าคนร้ายที่ฆ่าเจสสิก้าคือคาน่อน `
+`.........พวกเขาก็ "ฟันธง" เช่นนั้นไปแล้ว... `
+`.........หากเจสสิก้ากับคาน่อนที่ตายไปได้ยินการโต้เถียงนี้เข้า ทั้งสองจะคิดอย่างไรกันนะ `
+`เจสสิก้า...กำลังร้องไห้ `
+`......เธอซบอกคาน่อน ผู้ที่ยอมเอาชีวิตเข้าแลกเพื่อต่อสู้เพื่อเธอ พลางร่ำไห้ `
+`มันน่าเจ็บใจ `
+`เจ็บใจจนแทบกระอักอกแตกตาย... `
+`ทั้งโศกเศร้า ทั้งเคียดแค้น ที่ศักดิ์ศรีของผู้ตายถูกเหยียบย่ำถึงเพียงนี้... `
+`"...เจ้าพวกนั้น... ทำไมต้องมาหาว่าคาน่อนคุงเป็นคนร้ายด้วยเล่า...!!" `
+`"..................เพราะว่า...ไม่มีศพครับ" `
+`"แค่ไม่มีศพ ทำไมต้องตราหน้าว่าเป็นคนร้ายด้วยเล่า?! `
+`คาน่อนคุงยอมเสี่ยงชีวิตสู้เพื่อฉันแท้ๆ นะเว้ย...?! `
+`แล้วทีนี้......ยัยแม่มดนั่นก็ทำให้ศพหายไปด้วยความนึกสนุก......! `
+`แล้วยังจะมาหาว่าคนร้ายคือคาน่อนคุงอีกเนี่ย มันเกินไปแล้ว เกินไปแล้วเว้ย!!" `
+`".........ไม่เป็นไรหรอกครับ `
+`......ถึงสุดท้ายจะปกป้องไว้ไม่ได้ก็เถอะ... `
+`.........แต่วาระสุดท้าย ผมก็ได้ทำประโยชน์เพื่อคุณหนูแล้ว..." `
+`"...เรื่องแค่นั้น ทำไมทุกคนถึงไม่เข้าใจกันวะ?! `
+`หยุดเดี๋ยวนี้นะ คุณน้าโรซ่า!! `
+`อย่าเอาการอนุมานมั่วซั่วพรรค์นั้นมาฟันธงว่าคาน่อนคุงเป็นคนร้ายนะโว้ย!!" `
+`".........ไม่ได้พูดว่าเป็นคนร้ายหรอกครับ `
+`...แค่บอกว่าน่าสงสัย... `
+`......ไม่สิ `
+`......แค่บอกว่าให้ระวังตัวไว้ ก็แค่นั้นเองครับ" `
+`"ก็{i:พูดอยู่นี่ไง}เล่า!! `
+`พวกนั้นก็แค่สรุปว่าคาน่อนคุงเป็นคนร้าย จะได้ไม่ต้องใช้สมองคิดต่อแล้วไงล่ะ! `
+`ไม่มีใครคิดอีกต่อไปแล้วว่าใครเป็นคนร้ายที่ฆ่าฉันน่ะ! `
+`ไม่มีใครคิดถึงความเป็นไปได้ที่ว่าคาน่อนคุงไม่ได้เป็นคนร้ายเลยสักนิด!! `
+`แล้วต่อจากนี้ไป พอมีเรื่องอะไรเกิดขึ้น ก็จะคอยอ้างซ้ำๆ โยนความผิดให้คาน่อนคุงที่หายตัวไปตลอดเลยสิ!! `
+`......เรื่องแบบนั้นน่ะ ฉัน...ทนรับไม่ไหวหรอกนะเว้ย!!" `
+`"...............ไม่เป็นไรหรอกครับ `
+`...ขอแค่คุณหนูคนเดียวเท่านั้นที่รู้ความจริง" `
+`"รู้แค่ฉันคนเดียวแล้วมันจะไปมีความหมายอะไรเล่า!! `
+`ตายแล้วถึงได้เข้าใจ `
+`ความจริงน่ะมันเป็นของมนุษย์ที่ยังมีชีวิตอยู่ต่างหากเล่า!! `
+`ถ้าความจริงไม่หลงเหลืออยู่ คนตายก็ไม่ได้รับการชดเชยหรอกนะ!! `
+`แบบนั้นที่คาน่อนคุงยอมเสี่ยงชีวิตแลกมา มันก็กลายเป็นเรื่องที่ไม่มีใครเข้าใจไปเลยสิ!!" `
+`"คุ-คุ-คุ-คุ-คุ-คุ ฮ่าๆๆๆๆๆๆๆๆๆๆๆ! `
+`ช่างเป็นภาพที่น่าอภิรมย์เสียนี่กระไร `
+`น้ำหวานใดเล่าจะหอมหวานเท่าเสียงคร่ำครวญของผู้ตาย ช่างหาได้ยากยิ่งนัก" `
+`"คร่ำครวญเข้าไป คร่ำครวญเข้าไป `
+`ต่อให้เจ้าจะคร่ำครวญเพียงใด เสียงของคนตายก็ไม่มีวันส่งไปถึงคนเป็นหรอก" `
+`"โธ่เว้ย โธ่เว้ยยยย!! `
+`ใครก็ได้!! `
+`ได้ยินเสียงฉันทีสิโว้ย!! `
+`คาน่อนคุงไม่ใช่คนร้ายนะ!! `
+`คาน่อนคุงแค่ถูกทำให้ศพหายไปเท่านั้นเอง! `
+`ทำไม ทำไมถึงไม่เข้าใจเรื่องแค่นั้นกันเล่า!!" `
+`".........คุณหนูครับ" `
+`"......ไม่เอาแบบนี้แล้ว!! `
+`เศร้าจะตายอยู่แล้ว! `
+`เจ็บใจจะบ้าตาย!! `
+`แบบนี้มัน...ก็เหมือนคาน่อนคุงต้องมาตายเปล่าไม่ใช่เหรอไง!! `
+`เกียรติของคนตายน่ะ ถ้าคนเป็นไม่ยอมรับให้ก็ไม่มีทางได้มาหรอกนะ! `
+`ใครก็ได้! `
+`เอะใจทีสิ!! `
+`ช่วยเอะใจทีเถอะ ขอร้องล่ะ!! `
+`คาน่อนคุงไม่ใช่คนร้ายนะ!! `
+`อา~~~~ อย่าเพิ่งไป อย่าเพิ่งไปสิทุกคน!! `
+`ขอร้องล่ะ อย่าปล่อยให้มันจบลงไปทั้งอย่างนี้เลย...! `
+`อย่าไปนะ...อย่าเพิ่งไปปปปปป!!!" `
+`โรซ่าประกาศว่าจะปิดผนึกห้องนี้ไว้จนกว่าตำรวจจะมาถึง `
+`...คนอื่นๆ ที่ไม่อยากจะต้องมาคอยระแวงสงสัยกันเอง ต่างก็ยอมรับเรื่องนั้นด้วยความยินดี `
+`...และยอมรับว่าคาน่อนคือคนร้ายไปพลางๆ `
+`...ยอมรับมันไปโดยไม่ได้ฉุกคิดเลยแม้แต่น้อย ว่านั่นเป็นการหยามเกียรติคนตายมากเพียงใด `
+`"...คุณหนูครับ...พอเถอะครับ... `
+`...ขอบคุณนะครับ..." `
+`"อย่าไปนะ!! `
+`อย่าเพิ่งไปกันสิทุกคน!! `
+`ขอร้องล่ะ กลับมาก่อนสิ!! `
+`อย่าทิ้งพวกเราไว้แบบนี้เลยนะ!!" `
+`"อย่า...มองคาน่อนคุง...เป็นคนร้ายไปทั้งอย่างนี้สิโว้ยยยย!! `
+`ฮือออออออออ...!!" `
+`"ไม่ถึงหรอก!! `
+`คำคร่ำครวญของคนตายไม่มีวันส่งไปถึงหรอก!" `
+`"น่าขัน น่าขันสิ้นดี สีหน้าของเจ้าตอนนี้น่ะ!! `
+`คิดว่าเสียงจะส่งไปถึงงั้นรึ? `
+`มันไม่ถึงหรอกนะ เจสสิก้าาาาา??? `
+`คุ-คุ-คุ-คุ ฮ่าๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆ!!" `
+`"ไม่ได้เรื่องเลยสักนิด" `
+`"เอ๊ะ? `
+`......แบทเลอร์คุง เมื่อกี้พูดอะไรเหรอจ๊ะ?" `
+`"เออ ไม่ได้เรื่อง `
+`...{i:ไม่ได้เรื่องเลยสักนิด}" `
+`ในตอนที่ทุกคนกำลังจะเดินออกจากห้องไป `
+`...มีเพียงแบทเลอร์คนเดียวที่หันหลังให้ทุกคน และยังคงก้มมองร่างของเจสสิก้าอยู่อย่างนั้น `
+`"ที่ว่าไม่ได้เรื่องเลยสักนิดน่ะ...หมายความว่ายังไงกันจ๊ะ? `
+`มีข้อคัดค้านอะไรอย่างนั้นเหรอ...?" `
+`"เรื่องที่ว่าให้ระวังตัวไว้น่ะ ผมเห็นด้วยอยู่หรอก `
+`...แต่ไอ้เรื่องที่จะให้มองว่าคาน่อนคุงเป็นคนร้ายน่ะ โทษทีเถอะนะ ผมขอปฏิเสธว่ะ" `
+`"......โห `
+`นึกไม่ถึงว่าจะเข้ามากัดเอาตรงนี้ `
+`หากคาน่อนไม่ใช่คนร้าย และไม่ใช่ฝีมือข้าแล้วล่ะก็ เจ้าจะอธิบายห้องปิดตายในห้องของเจสสิก้านี้อย่างไรเล่า...?" `
+`".........บอกตามตรงนะ เรื่องนั้นฉันก็มืดแปดด้านว่ะ `
+`...ให้ตายสิ ทำไมฉันต้องไปพลั้งปากพูดว่าไม่ได้เรื่องเลยสักนิดด้วยนะ?" `
+`"...แต่คำพูดของตัวเอง ก็ต้องรับผิดชอบล่ะวะ `
+`อิฮิฮิฮิ...! `
+`............มือเปล่าที่ไม่มีอาวุธทางทฤษฎีสักชิ้น `
+`...แต่นะ ฉันจะไม่ยอมยืนดูอยู่เฉยๆ อีกต่อไปแล้วเว้ย!! {f:5:เบียทริเช่}!!" `
+`"คะ...คุณแบทเลอร์..." `
+`"...ม...มีหลักฐานอะไรที่บ่งบอกว่าคาน่อนคุงไม่ใช่คนร้ายอย่างนั้นเหรอครับ...?" `
+`สีหน้าที่ปรากฏบนใบหน้าของทั้งสองคนนั้นคือความหวังอย่างไม่ต้องสงสัย `
+`...พวกเขาไม่อยากเชื่อเลยสักนิดว่าคาน่อนจะเป็นคนร้าย `
+`ลึกๆ แล้วพวกเขาเชื่อมั่นในตัวคาน่อน `
+`ดังนั้นจึงมีความหวัง อยากจะให้ผมช่วยทำให้ความเชื่อนั้นมั่นคงยิ่งขึ้นไปอีก! `
+`"ถ้าอย่างนั้น แบทเลอร์คุงสงสัยใครในบรรดาคนรับใช้คนอื่นล่ะจ๊ะ? `
+`คุณโกดะเหรอ? `
+`หรือว่าคุณคุมาซาวะ?" `
+`"พอเถอะครับ น้าโรซ่า `
+`...ผมรู้จักคนชื่อยายคุมาซาวะดี `
+`...ถึงบางครั้งจะชอบอู้งานไปบ้าง แต่แกก็เป็นคนที่คอยทำให้คนอื่นสนุกสนานอยู่เสมอ `
+`...ต่อให้ตาโตกับเรื่องเงิน แกก็ไม่ใช่คนที่จะลงมือฆ่าคนได้หรอกครับ" `
+`"ค...คุณแบทเลอร์........." `
+`"แล้วกับคุณโกดะ ผมก็เพิ่งได้พบเมื่อวานนี้เอง `
+`...บอกตามตรง ผมยังไม่ค่อยเข้าใจคนคนนี้เท่าไหร่ `
+`...แต่ก็มีเรื่องที่เข้าใจอยู่" `
+`"............ผ...ผม........." `
+`"...ผมไม่เคยเห็นใครทำอาหารได้อย่างมีความสุขขนาดนี้มาก่อนเลย `
+`...เหมือนกันเลยล่ะครับ `
+`เหมือนกับยายคุมาซาวะเลย `
+`...คุณโกดะเป็นคนที่ชอบทำให้คนอื่นมีความสุขครับ" `
+`"คนแบบนั้นน่ะ ต่อให้เอาเงินมากองตรงหน้า...มีเหรอจะฆ่าคนที่เอ่ยปากชมว่าอาหารของตัวเองอร่อยได้ลงคอ!!" `
+`"...ถ้าอย่างนั้น แบทเลอร์คุงคิดว่าใครเป็นคนฆ่าหนูเจสสิก้ากันล่ะจ๊ะ? `
+`คิดว่าใครเป็นคนขังหนูเจสสิก้าไว้ในห้องที่ล็อกได้ด้วยกุญแจมาสเตอร์เท่านั้นกัน?" `
+`"เดี๋ยวก่อนสิครับ `
+`...ก่อนจะเถียงเรื่องนั้น ผมอยากจะพูดให้ชัดเจนก่อน `
+`ผมไม่ได้อยากจะคุยว่าถ้าคนนั้นคนนี้ไม่ใช่คนร้าย แล้วใครจะต้องเป็นคนร้าย `
+`...ผมแค่อยากจะพูดว่า เรื่องที่คาน่อนคุงเป็นคนร้ายน่ะ มันเป็นไปไม่ได้อย่างเด็ดขาดเลยต่างหากล่ะครับ" `
+`"จะบอกว่าสามารถพิสูจน์ได้ว่าคนร้ายไม่ใช่คาน่อนอย่างนั้นรึ? `
+`คุ-คุ-คุ ด้วยวิธีใดกันเล่า!" `
+`"เรื่องง่ายๆ นิดเดียวเอง `
+`...เกือบจะมองข้ามไปแล้วเชียว `
+`...เบียโตะ!" `
+`"ขอให้ทวนคำ!! `
+`ถ้าพูดได้ก็ลองพูดดูสิ "คาน่อนคุงพกกุญแจมาสเตอร์ติดตัวอยู่" น่ะ!!" `
+`"............โห...!" `
+`"...คาน่อนคุงไม่ได้พกกุญแจมาสเตอร์ติดตัวอยู่อย่างนั้นเหรอ?! `
+`ทำไมถึงรู้เรื่องแบบนั้นได้กันล่ะ!" `
+`"เมื่อกี้ผมเพิ่งได้ยินเรื่องราวมาจากคุณโกดะครับ `
+`...ก่อนที่จะแยกกับคาน่อนคุง `
+`เรื่องที่เจสสิก้าบุกเข้าไปในห้องรับรองพิเศษนั่นน่ะ" `
+`"......คุณโกดะ คุณจำได้แม่นจริงๆ เลยนะ `
+`คุณช่วยปกป้องเกียรติของคาน่อนคุงเอาไว้แล้ว" `
+`"...ผ... `
+`...ผม... `
+`...งั้นหรือครับ...?!" `
+`"เรื่องนั้นผมเองก็ได้ฟังอยู่เหมือนกันนะ `
+`แต่ผมก็ยังไม่ค่อยเข้าใจอยู่ดี! `
+`ช่วยอธิบายหน่อยได้ไหม แบทเลอร์คุง!" `
+`"...ใช่แล้วล่ะ `
+`ตอนที่เจสสิก้าไขเปิดห้องรับรองพิเศษน่ะ `
+`เธอยืมกุญแจมาจากคาน่อนคุง {i:แต่ไม่ได้คืนให้}! `
+`เพราะงั้นคาน่อนคุงถึงไม่ได้มีกุญแจมาสเตอร์ติดตัวอยู่ไงเล่า!!" `
+`"คุ-คุ-คุ-คุ! `
+`จะเป็นเช่นนั้นแน่หรือ? `
+`จริงอยู่ว่าตามความทรงจำของโกดะนั้น มิได้คืนกุญแจมาสเตอร์ให้แก่คาน่อน `
+`ทว่า นางอาจจะคืนให้ในตอนที่โกดะไม่เห็นก็เป็นได้! `
+`เจ้าจะพิสูจน์อย่างไรเล่าว่าเรื่องนั้นมิได้เกิดขึ้นอย่างเด็ดขาด?! `
+`คุ-คุ-คุ-คุ-คุ หากค้นกระเป๋าของศพคาน่อนได้ก็คงพิสูจน์ได้อยู่หรอก แต่ทำไม่ได้นี่สิ!! `
+`การพิสูจน์มันเป็นไปไม่ได้หรอก!!" `
+`"ใช้ไม่ได้เลยแฮะ `
+`มันเป็นเรื่องที่ง่ายแสนง่ายไม่ใช่หรือไงกัน" `
+`"...ไม่จริงน่า...! `
+`ถ้าอย่างนั้น จะบอกว่าคาน่อนคุงไม่ได้พกกุญแจไว้อย่างนั้นเหรอ?!" `
+`"ใช่ `
+`และหลักฐานน่ะ พอตรวจดูที่ตัวเจสสิก้าก็คงรู้ `
+`...ในกระเป๋าเสื้อของเจสสิก้า จะต้องมีกุญแจมาสเตอร์ของคาน่อนคุงอยู่แน่ๆ `
+`คุณหมอนันโจ ช่วยตรวจดูให้หน่อยได้ไหมครับ" `
+`"อ...อืม" `
+`นันโจรีบปรี่เข้าไป แล้วล้วงหาในกระเป๋าเสื้อนอกของเจสสิก้า... `
+`ทุกคน...ต่างเฝ้าคาดหวังสิ่งนั้น.........! `
+`"...อืม..." `
+`...ได้โปรดเถอะ `
+`ขอให้อยู่ทีเถอะ............!! `
+`"...มีอยู่จริงๆ ด้วยครับ! `
+`อันนี้ใช่ไหมครับ?" `
+`"............ขอรับ `
+`นั่นคือกุญแจมาสเตอร์ขอรับ `
+`ไม่มีผิดแน่" `
+`เมื่อได้ยินคำยืนยันอย่างหนักแน่นของเก็นจิ เสียงโห่ร้องเบาๆ ด้วยความโล่งอกก็ดังขึ้น `
+`"นั่นคือกุญแจมาสเตอร์ของคาน่อนคุง `
+`.........ฉันจะพูดอีกครั้งนะ" `
+`""คาน่อนคุงไม่ได้มีกุญแจมาสเตอร์ติดตัวอยู่" `
+`เพราะฉะนั้น เขาไม่มีทางจะล็อกประตูได้เลยสักนิด!!" `
+`"...มันก็...ดูจะเป็นอย่างนั้นจริงๆ นะคะ `
+`...แต่ว่า คาน่อนคุงเป็นคนสุดท้ายที่ได้พบกับเจสสิก้าจังนะ `
+`เรื่องที่เขาน่าสงสัยก็ยังไม่เปลี่ยนไปอยู่ดีนั่นแหละ" `
+`"พอเถอะครับ......เรื่องแบบนั้นน่ะ" `
+`"...เอ๊ะ?" `
+`"โดยเนื้อแท้แล้ว มนุษย์ควรจะเป็นสิ่งมีชีวิตที่เชื่อใจกันแท้ๆ `
+`...แต่เพราะต้องมีชีวิตรอดในโลกที่แสนแล้งน้ำใจ ก็เลยเรียนรู้ความระแวงสงสัยขึ้นมา `
+`...ก็เลยพานระแวงไปหมดทุกสิ่ง `
+`พวกเรานี่มันเป็นสิ่งมีชีวิตที่น่าเศร้าจริงๆ นะ `
+`...สันดานแบบนั้น ผมไม่ปฏิเสธมันหรอก" `
+`"............แต่ว่า การด่วนสรุปโดยไร้หลักฐานเนี่ย ผมไม่ยอมรับเด็ดขาด!! `
+`คนที่น่าสงสัยน่ะไม่ได้แปลว่าผิด แต่แปลว่าบริสุทธิ์ต่างหากล่ะ!! `
+`แน่นอนว่าในโลกนี้มีแต่หมาป่าเต็มไปหมด `
+`ผมไม่ได้บอกให้เชื่อทุกคนโดยไม่ระวังตัวสักหน่อย!" `
+`"แต่ถ้าจะฟันธงว่าใครเป็นคนผิดล่ะก็ จงเตรียมหลักฐานที่สมบูรณ์แบบมาซะ! `
+`ตราบใดที่ยังทำไม่ได้ ก็อย่าได้เที่ยวปรักปรำใครจากแค่การคาดเดาเด็ดขาดเลยเชียวเว้ย!!!" `
+`"............อึ่ก...... `
+`เรื่องนั้นมัน........." `
+`"...คนที่พูดว่าถ้าสงสัยก็ต้องตีว่าผิด...คือฉันเองสินะ `
+`.........ฉันคิดน้อยไปเอง `
+`ต้องขอโทษด้วยนะ" `
+`"............คุณแบทเลอร์........." `
+`"...ก...การอนุมานที่สุดยอดไปเลยนะ แบทเลอร์คุง! `
+`ขอบคุณคุณโกดะด้วยนะครับ `
+`เพราะคุณช่วยจำเรื่องนั้นเอาไว้ ความสงสัยในตัวคาน่อนคุงถึงได้หมดไปได้!" `
+`"ม...ไม่หรอกครับ... ฮะฮะฮะฮะ..." `
+`แปะ แปะ แปะ... `
+`...เสียงปรบมืออันแห้งแล้งของแม่มดดังขึ้น `
+`"ยอดเยี่ยม ยอดเยี่ยม `
+`......ทำได้ไม่เลวเลยนี่" `
+`".........ซวยล่ะสิ `
+`นี่ฉันติดกับหมากเหยื่อล่อเข้าเต็มเปาเลยงั้นเหรอเนี่ย..." `
+`"เจ้าได้พิสูจน์อย่างงดงามแล้วว่า มีเพียงคาน่อนเท่านั้นที่ไม่สามารถล็อกประตูห้องนี้ได้ `
+`คนรับใช้ทุกคนควรจะต้องถือกุญแจมาสเตอร์ `
+`เมื่อสิ่งนั้นเป็นหลักฐานและทำให้คาน่อนถูกปฏิบัติเยี่ยงคนร้าย อย่างน้อยเจ้าก็ปัดเป่าข้อสงสัยนั้นไปได้อย่างงดงามแล้วสินะ `
+`คุ-คุ-คุ-คุ-คุ-คุ" `
+`"...ถ้าเป็นงั้น `
+`...คนร้ายที่ฆ่าเจสสิก้าล็อกประตูได้ยังไงกันล่ะ `
+`มันก็ต้องกลายเป็นปัญหาแบบนั้นสินะ `
+`เชอะ `
+`......โดนลากเข้ามาในทิศทางที่แกต้องการจนได้สินะ..." `
+`"ติดกับจนได้สินะ...? `
+`ยิ่งไปกว่านั้น เจ้ายังพูดเรื่องเกินตัวอย่างการไม่สงสัยคนรับใช้คนอื่นเลยสักคนออกไปแล้วด้วย `
+`เอาเถิด ข้าชักอยากจะดูชมเสียแล้วสิ ว่าเจ้าจะแก้ตัวพัลวันอย่างไรต่อไป..." `
+`"หนวกหูน่า `
+`...รีบมาเริ่มกันเถอะ `
+`ยังไงแกก็คงปฏิเสธเสียงแข็งอยู่ดีนั่นแหละ ...แต่ขอฉันยืนยันนิยามการเป็นห้องปิดตายของห้องนี้ก่อนละกัน" `
+`"ย่อมได้ `
+`ก่อนอื่น `
+`{p:1:ไม่มีประตูเปิดลับชนิดใดทั้งสิ้น} `
+`{p:1:การเข้าออกทำได้จากประตูนี้เท่านั้น} `
+`{p:1:การล็อกประตูนี้ ทำได้ด้วยกุญแจของเจสสิก้าดอกเดียว หรือไม่ก็กุญแจมาสเตอร์ที่คนรับใช้ถือไว้คนละหนึ่งดอกเท่านั้น}" `
+`แม้จะอยู่บนชั้นสอง แต่การเข้าออกจากทางหน้าต่างก็คงเป็นไปได้ `
+`ทว่า `
+`{p:1:หน้าต่างถูกล็อกไว้จากด้านใน}" `
+`"...ขอพลิกกระดานหมากรุกตั้งแต่เริ่มเลยละกันเว้ย `
+`...ถ้าเริ่มจากยกเหตุผลเรื่องประตูยังไง หรือการล็อกยังไงขึ้นมาพูด ก็คงดิ้นไม่หลุดจากฝ่ามือแกแหง" `
+`"ตามใจเจ้าเถิด `
+`เอาล่ะ แล้วจะให้ข้าทวนคำว่าอะไรดีเล่า" `
+`"......ขอให้ทวนคำ `
+`"คาน่อนคุงถูกฆ่าในห้องนี้"" `
+`"ได้สิ `
+`"{p:1:คาน่อนถูกฆ่าในห้องนี้}" `
+`แต่ศพนั้น ข้าเสกให้หายไปด้วยเวทมนตร์แล้วยังไงล่ะ? `
+`คุ-คุ-คุ!" `
+`"ต่อเลย ขอให้ทวนคำ `
+`"ศพของคาน่อนคุงอยู่ในห้องนี้"" `
+`"คุ-คุ-คุ-คุ-คุ-คุ! `
+`ขอปฏิเสธ `
+`ไม่อาจทวนคำได้ `
+`...เพราะว่า ข้าใช้เวทมนตร์ลบศพนั้นไปแล้วยังไงเล่า `
+`คิกคิกคิก!" `
+`"เหอะ แกไม่ยอมพูดอยู่แล้วล่ะนะ `
+`......ตรงนั้นต้องมีความลับซ่อนอยู่แน่ๆ `
+`...โธ่เว้ย จุดที่เป็นประเด็นปริศนามันอยู่ตรงไหนกันแน่วะ? `
+`.........เรื่องล็อกประตูทั้งที่ไม่มีกุญแจมาสเตอร์งั้นเหรอ? `
+`หรือเรื่องวิธีฆ่าสองคนนั้นที่อยู่ในห้องซึ่งล็อกไว้? `
+`หรือว่าจะเป็น ฆ่าสองคนนั้นแล้วหนีออกไปได้ยังไงกันแน่?" `
+`"...เจ็บใจชะมัด แต่ก็คงต้องค่อยๆ ตีกรอบล้อมเมืองเข้าไปทีละชั้นละนะ `
+`...ขอให้ทวนคำ `
+`..."การลงกลอนครั้งสุดท้าย เกิดจากการใช้กุญแจมาสเตอร์"" `
+`"อันนี้ ข้าก็ขอปฏิเสธ `
+`คุ-คุ-คุ" `
+`"...ไอ้การปฏิเสธของแกเนี่ยมันคลุมเครือชะมัด `
+`เลยไม่รู้ว่าปฏิเสธเพราะทวนคำไม่ได้ หรือจริงๆ ทวนคำได้แต่แกล้งปฏิเสธกันแน่..." `
+`"ตอนเรื่องกุญแจโบสถ์น้อย ข้าโดนเจ้าย้อนศรเข้าเต็มเปา `
+`ในเมื่อข้ายังได้เปรียบอยู่ ก็ไม่มีความจำเป็นต้องเสี่ยงใช้สีแดงพูดเลยสักนิด `
+`ก็แค่นั้นเองเล่า" `
+`".........นั่นสินะ `
+`...แต่แรกสีแดงมันมีไว้ให้แกใช้ตอนจะตัดทฤษฎีประหลาดๆ ของฉันนี่หว่า" `
+`"ย่อมต้องใช้ให้เป็นประโยชน์ต่อฝ่ายข้า `
+`ในเมื่อรู้ว่ามีความเสี่ยงที่จะถูกจับผิดคำพูด ก็จะไม่ใช้อย่างเปล่าประโยชน์อีก" `
+`"...คุ-คุ-คุ `
+`เอาล่ะ ต่อไปเจ้าจะเดินหมากอย่างไร? `
+`หมากที่เล็งสงสัยโกดะหรือคุมาซาวะ น่าจะใช้ได้ง่ายที่สุดกระมัง...?" `
+`"...หนอย `
+`เหมือนโดนจูงจมูกเลย น่าหงุดหงิดชะมัด... `
+`หุบปากไปก่อน ฉันกำลังคิดอยู่...!" `
+`"แน่นอนว่า ประตูบานนี้ก็เหมือนกับที่โบสถ์น้อย `
+`{p:1:เมื่อลงกลอนแล้ว ไม่อาจเข้าออกได้ด้วยวิธีการใดทั้งสิ้น}" `
+`"ยิ่งไปกว่านั้น {p:1:กลไกใดๆ ที่จะล็อกประตูจากนอกห้องโดยไม่ใช้กุญแจก็ใช้การไม่ได้ทั้งนั้น} `
+`คุ-คุ-คุ...!" `
+`"เชอะ `
+`พอไม่ได้ขอละกระหน่ำสีแดงใส่จังเลยนะแก..." `
+`............ตั้งหลักใหม่ `
+`...ยังไงตอนนี้ก็ต้องคิดก่อน `
+`จัดระเบียบสิ่งที่รู้ออกมา `
+`อย่างแรก เหยื่อมี 2 คน `
+`เจสสิก้ากับคาน่อนคุง `
+`...ถึงจะไม่มีศพของคาน่อนคุง แต่{f:5:เบียทริเช่}ก็ยอมรับด้วยสีแดงแล้วว่าคาน่อนคุงถูกฆ่า `
+`เพราะฉะนั้น ถึงไม่มีศพก็นับรวมเป็นเหยื่อ `
+`ข้อสงสัยมีอยู่หลายจุด `
+`และแนวทางความคิดจะเปลี่ยนไปมาก ขึ้นอยู่กับว่าจะยึดจุดไหนเป็นหลัก `
+`ก่อนอื่น คนร้ายฆ่าคนในห้องนี้แล้วลงกลอนได้อย่างไร `
+`ถ้าตั้งสมมติฐานว่าคนร้ายคือคนที่มีกุญแจมาสเตอร์ เรื่องนี้ก็จะเรียบง่ายอย่างยิ่ง `
+`......แต่ถ้าเลี่ยงได้ ก็อยากเลี่ยงข้อนี้ `
+`เพราะนั่นหมายถึงต้องสงสัยคุณโกดะหรือคุณคุมาซาวะ... ไม่สิ เผลอๆ จะต้องสงสัยไปถึงชาน่อนจังกับคุณเก็นจิด้วย `
+`ตรงนี้เองที่ผมฉุกคิดได้ `
+`......ผมกำลังขัดแย้งในตัวเอง `
+`กำลังเอาเชือกรัดคอตัวเองอยู่ชัดๆ `
+`ผมต้องการปฏิเสธ{f:5:เบียทริเช่}ไม่ว่าจะต้องแลกด้วยอะไร `
+`อยากจะลบตัวตนของแม่มดที่โหดเหี้ยม เอาแต่ใจ และเหลวไหลพรรค์นี้ให้สิ้นซาก! `
+`เพื่อการนั้น ผมจึงต้องอธิบายทุกอย่างด้วยฝีมือมนุษย์ ไม่ใช่เวทมนตร์ `
+`......ทว่า นั่นก็เท่ากับต้องสงสัยมนุษย์คนใดคนหนึ่งด้วยเช่นกัน `
+`ผมไม่อยากสงสัยใครเลย `
+`......แน่นอนว่าถ้ามีหลักฐานชัดแจ้ง ก็คงจำใจต้องเชื่อว่าเป็นคนร้าย `
+`...แต่ตราบใดที่ยังไม่มี ก็ไม่อยากจะตั้งข้อสงสัย `
+`นี่ผมยังอ่อนต่อโลกเกินไปงั้นเหรอ...? `
+`ผมเป็นแค่เด็กที่ไม่ต้องการให้ความรู้สึกที่เชื่อว่าคนๆ นั้นไม่มีทางฆ่าคนต้องถูกทรยศงั้นเหรอ...? `
+`อยากปฏิเสธแม่มด และก็อยากปฏิเสธมนุษย์ด้วย `
+`.........แบบนี้ก็ไม่รู้แล้วว่าตัวเองกำลังทำอะไรอยู่... `
+`"คุ-คุ-คุ-คุ! `
+`แต่แรกแล้ว เกมระหว่างเจ้ากับข้า เงื่อนไขชัยชนะมีเพียงแค่เจ้าจะปฏิเสธตัวตนของข้าได้หรือไม่เท่านั้น `
+`...ลำพังแค่นั้นเจ้าก็เสียเปรียบอยู่แล้วแท้ๆ แต่เจ้ากลับเพิ่มเงื่อนไขชัยชนะเอาเอง จนทำให้ชัยชนะของตนยากเย็นขึ้นไปอีก...!" `
+`......เป็นอย่างที่เธอว่าจริงๆ `
+`...ถ้าใช้ตรรกะว่าใครสักคนที่มีกุญแจมาสเตอร์เป็นคนร้าย ห้องปิดตายนี้ก็จะถูกทำลายได้อย่างง่ายดาย `
+`......ทว่า จำนวนกุญแจที่เปิดประตูบานนี้ได้มีจำกัด `
+`และในเมื่อรู้ชัดเจนว่าใครเป็นผู้ถือครองบ้าง `
+`การพูดข้อนั้นออกมา ก็เท่ากับว่าผมต้องสงสัยใครสักคนที่รู้จักดี... `
+`...ไม่สิ ......เพียงแค่ผมหลับตาเบือนหนีความจริงอยู่ฝ่ายเดียวหรือเปล่า `
+`แม้แต่กลเม็ดห้องปิดตายของโบสถ์น้อยที่ผมหลงคิดว่าทำลายได้อย่างสะใจนั้น `
+`หากข้อสันนิษฐานของผมที่ว่า "มีใครบางคนขโมยกุญแจไปจากกระเป๋าถือของมาเรียแล้วเอามาคืน" ถูกต้องแล้วล่ะก็ `
+`เรื่องมันก็จะกลายเป็นว่า แล้วใครล่ะที่ขโมยกุญแจไปจากกระเป๋าถือได้ `
+`...เวลาที่กระเป๋าถือของมาเรียไร้การป้องกันที่สุด ก็คงเป็นตอนที่มาเรียกำลังหลับ `
+`......ถ้าเป็นเช่นนั้น `
+`.........นอกจากตัวผมแล้ว `
+`...พี่จอร์จกับเจสสิก้าก็กลายเป็นผู้ต้องสงสัยไปด้วย `
+`พี่จอร์จหรือเจสสิก้าคือคนร้ายงั้นเหรอ? `
+`หรือไม่ก็เป็นผู้สมรู้ร่วมคิดงั้นเหรอ?! `
+`......พวกเราทุกคนต่างก็ถูกฆ่าพ่อแม่ไปนะเว้ย?! `
+`ทั้งอย่างนั้น... ทั้งอย่างนั้น จะบอกว่าหนึ่งในพวกเรา รู้เห็นเป็นใจแล้วช่วยก่อคดีงั้นเหรอ?! `
+`พวกเราต่างคร่ำครวญ โศกเศร้า และหลั่งน้ำตามาด้วยกันในโบสถ์น้อย `
+`...แล้วจะบอกว่า น้ำตาของหนึ่งในพวกเรานั้น... เป็นเรื่องโกหกงั้นเหรอวะ?! `
+`"...คุ-คุ-คุ `
+`ข้อสันนิษฐานของเจ้าที่ว่าแอบหยิบออกจากกระเป๋าถือแล้วนำกลับไปคืนนั่น มันชวนให้สงสัยพวกญาติๆ เข้าอย่างจังเลยมิใช่หรือ...? `
+`ทั้งอย่างนั้น เจ้าก็ยังทำเป็นไม่รู้ไม่ชี้ `
+`แล้วพล่ามทฤษฎีพรรค์นั้นออกมาได้อย่างหน้าตาเฉยนะ...! `
+`คิกคิกคิก" `
+`"ห... ให้ตายสิ... `
+`ถึงอย่างนั้นก็ไม่ได้แปลว่าคนร้ายต้องเป็นญาติหรือคนรับใช้สักหน่อย! `
+`ถ้าอย่างแกเนี่ย แอบย่องเข้ามาเงียบๆ โดยซ่อนตัวอยู่ในกล่องกระดาษ `
+`แล้วลอบเข้าไปในห้องตอนพวกเราหลับสนิทเพื่อขโมยกุญแจ มันก็มีความเป็นไปได้สูงไม่ใช่รึไงวะ!" `
+`"หืมมมม `
+`สำหรับเรื่องนั้น จะว่าอย่างนั้นก็ย่อมได้ `
+`การสงสัยแขกผู้มาเยือนอย่างข้าซึ่งเป็นบุคคลที่ 19 ย่อมทำให้เจ้าไม่ต้องไปสงสัยพวกนั้น" `
+`".........เช่นนั้นแล้ว เรื่องการล็อกห้องของเจสสิก้าเล่าจะว่าอย่างไร? `
+`สำหรับข้า การใช้เวทมนตร์ไขกุญแจมิใช่เรื่องยากเย็นเลย แต่ก็นั่นล่ะ ข้าไม่ได้มีกุญแจมาสเตอร์หรอกนะ `
+`หากเจ้าปฏิเสธเวทมนตร์ของข้า เจ้าก็ต้องปฏิเสธข้อสงสัยที่มีต่อข้าด้วยมิใช่รึ...?" `
+`"และนั่นก็แปลว่า เจ้าต้องสงสัยใครสักคนในหมู่พวกเจ้าทั้ง 18 คนอย่างไรเล่า...!!" `
+`"ข... ขอบใจที่ช่วยชี้แนะเว้ย `
+`...พอจะเรียบเรียงความคิดได้บ้างแล้วล่ะ `
+`......เป้าหมายของฉันก็คือ การหาคำตอบให้ได้ว่าแขกผู้มาเยือนซึ่งเป็นมนุษย์บุคคลที่ 19 อย่าง{f:5:เบียทริเช่}ก่อคดีได้อย่างไร `
+`ถ้าทำแบบนั้นได้ ก็จะได้ไม่ต้องสงสัยใครหน้าไหนทั้งนั้น!!" `
+`"คุ-คุ-คุ-คุ! `
+`หากทำได้ล่ะก็นะ? `
+`ช่างเป็นชายที่โง่เขลานัก `
+`......ห้องพรรค์นี้ เดิมทีไม่ใช่ห้องปิดตายอะไรเลยด้วยซ้ำ `
+`ก็นั่นปะไร กุญแจที่ไขได้มันมีอยู่ตั้ง 6 ดอกเชียวนะ" `
+`"แถมคนถือครองกุญแจเหล่านั้นก็มีอยู่ตั้งหลายคน! `
+`จะสงสัยใครก็ย่อมได้! `
+`สงสัยได้ตามใจชอบเลยเชียวล่ะ!! `
+`ทว่าเจ้ากลับอุตส่าห์ปฏิเสธทั้งหมดนั่น จนสร้างห้องปิดตายขึ้นมาด้วยตัวเองแท้ๆ" `
+`".........เข้าใจรึยังเล่า? `
+`นี่คือห้องปิดตายที่ถือกำเนิดขึ้นจากความคิดอันย้อนแย้งของเจ้าเอง `
+`คุ-คุ-คุ-คุ! `
+`ไม่ใช่ใครอื่นเลย ตัวเจ้าเองต่างหากที่ปิดผนึกประตูบานนั้น" `
+`"...จะบอกว่าฉันมีแค่สองทางเลือกสินะ `
+`...เลือกระหว่างยอมรับว่าแม่มดเปิดมันด้วยเวทมนตร์ หรือยอมรับว่าใครสักคนที่ฉันรู้จักเป็นคนร้าย `
+`บัดซบเอ๊ย คิดจะรุกฆาตสองต่อรึไงวะ!" `
+`"ข้าก็แค่อยากแสดงให้เห็นว่ามีหมากตาเดินเช่นนี้อยู่ด้วยเท่านั้น" `
+`"......คุ-คุ-คุ `
+`เอาล่ะ จะทำอย่างไรเล่า อุชิโรมิยะ แบทเลอร์~~~~? `
+`จริงๆ แล้วมันง่ายดายจะตายไปมิใช่รึ...? `
+`ก็แค่จับตาพ่อครัวที่หลงตัวเองเกินเหตุกัยนังแก่ใกล้ลงหลุมนั่นมาเป็นเครื่องสังเวยเสียก็สิ้นเรื่องมิใช่รึไง `
+`คุ-คุ-คุ-คุ-คุ-คุ!!" `
+`"...............โธ่เว้ย!! `
+`แค่ฉันสงสัยคุณโกดะกับคุณคุมาซาวะแล้วทุกอย่างจะจบงั้นเหรอ?! `
+`ไม่มีทางหรอกโว้ย! `
+`......ฉันคิดว่าคุณโกดะเป็นคนร้ายไม่ลงหรอก! `
+`ฉันคิดว่าคุณคุมาซาวะเป็นคนร้ายไม่ลงเด็ดขาด!! `
+`แต่ฉันก็ไม่ยอมรับแกหรอกเฟ้ย!! `
+`ไม่มีวันเด็ดขาด!!" `
+`"เช่นนั้นแล้ว คนร้ายก็ต้องเข้ามาในห้องนี้โดยไม่ใช้ทั้งเวทมนตร์และกุญแจมาสเตอร์ `
+`สังหารเจสสิก้ากับคาน่อน และยังต้องทำให้ศพของคาน่อนหายวับไปโดยไม่พึ่งพาเวทมนตร์ด้วยสินะ" `
+`"......แล้วจะทำเช่นไรเล่า?! `
+`จะปฏิเสธข้าไปพร้อมกับไม่สงสัยใครหน้าไหนเลยได้อย่างไรกันเล่า!! `
+`คุ-คุ-คุ-คุ-คุ!" `
+`"......ฉันขอยอมแพ้" `
+`"เอ๊ะ? `
+`แบทเลอร์คุง เมื่อกี้พูดว่าอะไรนะ?" `
+`"...ยอมแพ้แล้วล่ะครับ `
+`ผมพิสูจน์ได้แล้วว่าคาน่อนคุงไม่มีทางล็อกประตูบานนี้ได้ `
+`......แต่นั่นก็ไม่ได้หมายความว่าผมจะระบุตัวได้ว่าใครเป็นคนฆ่าเจสสิก้า" `
+`"ม... ไม่หรอกค่ะ ...แค่นี้ก็เพียงพอแล้วค่ะ... `
+`คือว่า... ขอบคุณ... `
+`...ที่ช่วยคาน่อนคุงนะคะ...!" `
+`"...ไม่ต้องขอบคุณหรอกครับ `
+`เพราะนั่นหมายความว่า... ผมเองก็ต้องสงสัยชาน่อนจังด้วยเหมือนกัน" `
 `"........." `
-`"...And sorry, Aunt Rosa. `
-`...It's not like I wanted to resist you. `
-`I don't wanna die, and I want to find Dad and the rest's true enemy. `
-`...Sorry for saying something that wasn't cooperative." `
-`"...No, it's okay. `
-`I was also a little rash. `
-`Let's make up. `
-`As an aunt and nephew, we have to stay on good terms. `
-`......Right?" `
-`Aunt Rosa shifted the gun to one hand and held out her other. `
-`...I reached out, and for the time being, we shook hands. `
-`Aunt Rosa's gaze was sharp. `
-`...In order to deny the witch, she would sacrifice anyone. `
-`...That's what her eyes told me. `
-`And me...? `
-`I denied the witch. `
-`...But I wasn't prepared to lose anything. `
-`I was probably the one who seemed to be fighting the most, ...and yet, the one who was most separated from reality. `
+`"...แล้วก็น้าโรซ่าครับ ขอโทษด้วยนะครับ `
+`......ผมไม่ได้คิดจะต่อต้านน้าเลย `
+`ผมเองก็ไม่อยากตาย แล้วก็อยากลากคอศัตรูตัวจริงของพ่อกับพวกผู้ใหญ่มาให้ได้ `
+`......ขอโทษที่พูดจาไม่ให้ความร่วมมือนะครับ" `
+`"......ไม่หรอกจ้ะ ไม่เป็นไรเลย `
+`น้าเองก็ใจร้อนไปหน่อยเหมือนกัน `
+`พวกเรามาคืนดีกันเถอะนะ `
+`เป็นน้าหลานกันแท้ๆ ต้องรักใคร่กลมเกลียวกันไว้สิ `
+`............เนอะ?" `
+`น้าโรซ่าเปลี่ยนมาถือปืนด้วยมือข้างเดียว แล้วยื่นมืออีกข้างที่ว่างอยู่ออกมาขอจับมือ `
+`...ผมจึงยื่นมือออกไป แล้วจับมือด้วยเพื่อแก้ขัดไปก่อน `
+`สายตาของน้าช่างคมกริบ `
+`......ขอแค่ปฏิเสธแม่มดได้ จะเอาใครมาเป็นเครื่องสังเวยก็ไม่สน `
+`...ดวงตาคู่นั้นกำลังบอกเช่นนั้น `
+`แล้วตัวผมล่ะ...? `
+`ผมปฏิเสธแม่มด `
+`......แต่กลับไม่มีความพร้อมที่จะสูญเสียสิ่งใดไปเลย `
+`บางทีผมอาจคิดว่าตัวเองกำลังต่อสู้หนักหน่วงที่สุดอยู่ฝ่ายเดียว......ทว่ากลับอยู่ห่างไกลจากความจริงที่สุดก็เป็นได้ `
