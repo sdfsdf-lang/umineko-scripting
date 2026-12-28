@@ -1,676 +1,676 @@
-`Without even being allowed to wait for dessert, we were chased out of the room. `
-`I heard that, in the end, our parents were unable to get Grandfather to respond. `
-`...Well, I hate to say it, but I feel like giving Grandfather a high five right now. `
-`He was probably pretty satisfied with how his strange letter had given his children a good shock, since they'd all been so infatuated with the inheritance problem while Grandfather was still alive. `
-`I also felt like our despicable parents had gotten what they deserved in all of this confusion. `
-`...But I couldn't really say that I was feeling great. `
-`I felt all sulky. `
-`Apparently, Grandfather hadn't seemed concerned with the whole thing, but he also hadn't denied anything about the letter either. `
-`When talking about the witch's letter, Grandfather's name kept popping up. `
-`If Grandfather knew that someone was stealing his name, then considering his character, he'd probably be mad with rage. `
-`But even though Grandfather now knew the contents of that letter, he coldly ignored it. `
-`So, did that count as a silent yes? `
-`Aunt Eva and Dad were trying to interpret the letter in their favor, their greed clearly visible. `
-`It wouldn't have mattered so much if that was all, but the adults had now started focusing on Maria, who had received the letter. `
-`They kept pounding her with questions about who had given it to her. `
-`Maria repeated over and over again that she had gotten it from {f:5:Beatrice}, but there was no way such a mysterious person could've sneaked onto the island. `
-`...After all, this island's small, and there's no one living on it outside the Ushiromiya family household. `
-`Maria kept repeating that she'd gotten it from {f:5:Beatrice} no matter how many times she was asked. `
-`The adults seemed to think she was trying to trick them, so they didn't hold back and questioned her until she broke out in tears... `
-`When Maria was released, she sobbed, all worn out from crying. `
-`After our parents ordered us to go to the guesthouse and take Maria with us, `
-`they shut themselves up in the dining hall and started getting louder and louder as they discussed the inheritance. `
-`It seemed that, because of that strange letter, Uncle Krauss's chances of becoming the next Head might've been reduced to a blank slate, `
-`and in exchange for accepting him, my dad and the rest were trying to swindle Uncle Krauss out of a lot of money...or something like that. `
-`Disgusted as we were, Jessica and I were happy to move over to the guesthouse. `
-`We didn't want to be under the same roof as those filthy adults, their heads so filled with thoughts about money. `
-`George-aniki pleaded on our parents' behalf, saying that he wanted us to understand them. `
-`...I understood his reasoning. `
-`No matter how filthy this talk of money was, it wouldn't go away if you just closed your eyes to it. `
-`But even so, how could they sink so low as to overtly fight over the money of the dead...? `
-`Maria had cried herself dry and was hiding in her bed. `
-`She hadn't even twitched for a while, so she was probably sleeping... `
-`"......Who in the world gave that letter to Maria-chan?" `
-`"George nii-san, `
-`you can't ask her that anymore. `
-`Isn't it fine to say that Maria got it from {f:5:Beatrice} and leave it at that...?" `
-`"After all, we don't want to make her cry any more than this." `
-`...Even though we said that, `
-`we couldn't clear away a gloomy feeling. `
-`"There are only 18 people on this island now. `
-`The thought that, somewhere in the rain, a 19th person gave Maria-chan that letter and is now hiding somewhere... `
-`doesn't seem realistic at all." `
-`"Most likely, ...somebody got Shannon or someone to put on the dress from that portrait...and cleverly got Maria to go along with their story." `
-`"...Though, in Maria's case, just seeing the dress would probably convince her that it really was {f:5:Beatrice}." `
-`"Maybe it doesn't really matter who handed her the letter. `
-`The important thing is who sent it. `
-`...The point is that Grandfather wanted to cause an uproar by assuming the name of the witch. `
-`Seriously, that old geezer's good at riling people up." `
-`The most likely answer is that our occult-loving Grandfather was playing around, `
-`handing the letter over to Maria, who shares the same hobby as he does, in such a dramatic way. `
-`...Though, he failed to give any thought for what Maria would have to go through, making it a pretty shitty thing to do... `
-`"Seriously. Messing around with Maria's pure heart... `
-`It doesn't matter who handed the letter over. `
-`Maria says she got it from {f:5:Beatrice}, so let's treat it that way." `
-`"I agree. `
-`Let's do that. `
-`To Maria-chan, {f:5:Beatrice} is kind of like what Santa Claus is to most kids." `
-`"Whether we're dealing with some nonexistent 19th person or Santa Claus, `
-`as long as we all acknowledge them, they'll at least "exist" inside Maria. `
-`...I see, guess it can be important to lie to a child to protect their dreams." `
-`"......Hmm? `
-`What's up, Jessica? `
-`Are you still angry?" `
-`Jessica had her hand on her chin, as though there was something that she just couldn't understand. `
-`When I called out to her, she came to her senses. `
-`"Aah, ...sorry. `
-`Well, ...actually, `
-`...I was wondering if Maria might've actually met {f:5:Beatrice}." `
-`"...What do you mean by that? `
-`Are you saying there's a 19th person on this island?" `
-`"If you truly take Maria-chan's words to heart, then you would arrive at that answer." `
-`"No, that's not what I mean. `
-`...I'm talking about the story that someone we don't know has been living on this island since long ago." `
-`"Living, you say? Where?" `
-`"...In the forest." `
-`The adults were gathered in the dining hall, spending a very long time continuing the discussion that had been started by {f:5:Beatrice}'s letter... `
-`Krauss strongly claimed that the letter was a simple prank, `
-`but he couldn't overturn the claim that Kinzo's failure to deny the letter was answer enough. `
-`Judging by Kinzo's character, if he knew that a letter had been written in his name, he would be mad with rage. `
-`Since all of the siblings knew that, Krauss had no choice but to withdraw his claim. `
-`Without even having to summarize it, the contents of the letter were simple. `
-`The person who could solve the witch's epitaph would receive the Headship and assets. `
-`This did a lot of damage to Krauss, who had been sure that he would receive the Headship, `
-`and was better news than the rest of them, who had already given up, could have hoped for. `
-`However, there were some points that worried them. `
-`"The person who solved the epitaph" was not limited to a member of the Ushiromiya family. `
-`Taken literally, anyone, no matter how doubtful their origin, might receive the Headship. `
-`And furthermore, this meant there was a chance that all of the Ushiromiya family's assets would be stolen by some unknown person. `
-`In that sense, it was definitely not a situation where even the other siblings could afford to lower their guard. `
-`Had this letter come from an assassin sent by Kinzo, calling themselves {f:5:Beatrice}? `
-`...Or was this the scheme of some unknown person trying to steal the Ushiromiya family's wealth? `
-`They still didn't know the truth. `
-`...But they could say one thing for certain. `
-`Maria had received this problematic letter... `
-`received this problematic letter... `
-`today, on this island. `
-`In other words, someone planning something to do with that letter was on this island today. `
-`...Had it been set up by Kinzo, one of the four siblings, `
-`or maybe some unknown person? `
-`No matter how much they suspected each other, they couldn't reach a conclusion. `
-`After getting tired of bickering with each other, `
-`they finally reached the extremely obvious conclusion that doubting each other was just a waste of time... `
-`"...We've made no progress. `
-`We've just been spinning our wheels." `
-`"That's right. `
-`And the mere fact that you've realized it means we won't have to waste any more time." `
-`"It is not certain that Father sent the letter. `
-`My husband is merely exasperated by your inability to hold a conversation." `
-`"Who's unable to hold a conversation? `
-`You keep yelling at me every time I say something. `
-`Do you truly think that such shameful behavior is fitting for a member of the Ushiromiya family?" `
-`"Would you give it a rest, Eva? `
-`You too, Natsuhi-san. `
-`That topic's finished for now." `
-`"Sh-Shall we all cool our heads off for now? `
-`Let's have some cool drinks brought over." `
-`"That sounds good. `
-`It would probably be wiser if we cooled our heads. `
-`Don't you want to take a short break too, dear?" `
-`"...Aneki looks like she's in a bad mood, `
-`so I'll pass on that break. `
-`But I agree about the cool drinks. `
-`Rosa, have someone bring some water. `
-`A whole pitcher." `
-`"Yes, understood..." `
-`Rosa headed over to the extension telephone in a corner of the room and called the servant room. `
-`She then passed on what Rudolf had told her to the person on the other end. `
-`The vicious bickering up until now vanished as though it had been a lie. `
-`That silence continued until Gohda finished setting the table and retreated from the room... `
-`"......Is there anything else that you require?" `
-`"No. `
-`Please leave us." `
-`"Yes. `
-`...Then if you will excuse me. `
-`If you need anything, call me at any time." `
-`After listening to the sound of Gohda's footsteps disappear off into the distance, everyone took a deep breath at the same time to break the tension. `
-`"...It sure is raining hard. `
-`I wonder if this 19th person is taking shelter in the rose garden arbor about now." `
-`"I-I wonder. `
-`...They might be able to escape the rain there, but it would be quite cold." `
-`"...A mysterious 19th person as a visitor. `
-`Sounds pretty interestin', just like a mystery novel. `
-`Normally, in that kind of story, it's a safe bet that the person doesn't exist, that one of us 18 would be fakin' it." `
-`"...I suspect Genji and the others. `
-`Just as I thought, it would have been better if we had dismissed all of the servants of the One-Winged Eagle, no matter what excuses we had to make." `
-`"Come now, don't say that. `
-`We must be grateful for their long years of service. `
-`...Of course, we can't let our guard down." `
-`"I'm sure you agree too, Nii-san, that whether or not Father was behind this, `
-`the person who handed Maria the letter was a servant." `
-`"Indeed. `
-`In any event, we were all being "friendly" in our big happy circle until dinner, weren't we? `
-`All of the siblings have alibis. `
-`Only a servant could have handed Maria that letter." `
-`"...But all of the servants... `
-`said that they were too busy with the bed-making to have any spare time during which they could go to Maria-chan in the rose garden... `
+`พวกเราไม่ได้รับอนุญาตกระทั่งให้อยู่รอของหวาน และถูกไล่ออกจากห้องอาหาร `
+`ได้ยินว่าสุดท้ายแล้ว ท่านปู่ก็ไม่ยอมพูดคุยอะไรกับพวกพ่อแม่อยู่ดี `
+`...ก็นะ พูดยังงี้อาจจะไม่ดีเท่าไหร่ แต่ผมรู้สึกอยากชมท่านปู่จริงๆ ว่าเยี่ยมมาก `
+`ท่านปู่คงจะสะใจไม่น้อย ที่ได้เอาจดหมายชวนพิศวงฉบับนั้นมาสั่งสอนพวกลูกๆ ที่มัวแต่หมกมุ่นกับเรื่องมรดกทั้งที่ตัวเองยังมีชีวิตอยู่ `
+`สำหรับผม พอเห็นพวกพ่อแม่ที่หน้ามืดตามัววิ่งพล่านกันวุ่นวาย ก็อดคิดไม่ได้ว่าสมน้ำหน้า `
+`......แต่ก็พูดได้ไม่เต็มปากหรอกว่ารู้สึกโล่งอก `
+`มันเป็นอารมณ์ที่ชวนให้อยากทำตัวงี่เง่าประชดโลกมากกว่า `
+`ดูเหมือนว่าท่านปู่จะไม่ใส่ใจพวกนั้น แต่ก็ไม่ได้ปฏิเสธเรื่องจดหมายเลยเหมือนกัน `
+`ในจดหมายของแม่มด มีชื่อของท่านปู่ออกมาตั้งหลายครั้ง `
+`ถ้ารู้ว่ามีใครแอบอ้างชื่อตัวเอง นิสัยอย่างท่านปู่คงโกรธจนคลั่งไปแล้ว `
+`ทว่าถึงท่านปู่จะรู้เนื้อหาในจดหมายแล้ว ก็ยังเมินเฉยอย่างไม่สะทกสะท้าน `
+`ถ้าเป็นแบบนี้ จะแปลว่านั่นเท่ากับการตอบตกลงอย่างเงียบๆ แล้วหรือเปล่า `
+`ป้าเอวากับพ่อผมพยายามจะตีความจดหมายให้เข้าข้างตัวเอง จนความโลภแผ่ออกมาทางสีหน้าอย่างเห็นได้ชัด `
+`ถ้าจบแค่นั้นก็ยังพอทำเนา แต่พวกผู้ใหญ่ดันหันเป้าหมายมาที่มาเรีย ผู้เป็นคนรับจดหมายเสียนี่ `
+`พวกนั้นเค้นถามซ้ำแล้วซ้ำเล่าอย่างดึงดันว่าไปรับมาจากใคร `
+`มาเรียตอบซ้ำๆ อยู่นั่นว่าได้รับมาจาก{f:5:เบียทริเช่} แต่คนลึกลับแบบนั้นไม่มีทางแอบขึ้นมาบนเกาะนี้ได้หรอก `
+`...ก็เพราะเกาะนี้เป็นเกาะเล็กๆ ที่ไม่มีใครอื่นอาศัยอยู่นอกจากคนของตระกูลอุชิโรมิยะนี่นา `
+`ไม่ว่าจะถามกี่ครั้ง มาเรียก็เอาแต่พูดซ้ำๆ ว่าได้รับมาจาก{f:5:เบียทริเช่} `
+`พวกผู้ใหญ่คงคิดว่าเธอพยายามกลบเกลื่อน ก็เลยไม่ยอมเพลาการเค้นถามลงเลย จนกระทั่งเธอเริ่มร้องไห้ออกมา... `
+`ตอนที่มาเรียได้รับการปล่อยตัว เธอก็หมดแรงเพราะร้องไห้จนเหนื่อย `
+`หลังจากที่พวกพ่อแม่ออกคำสั่งข้างเดียวให้พามาเรียไปอยู่ที่เกสต์เฮาส์ `
+`ตัวเองก็ขังตัวอยู่ในห้องอาหาร แล้วเริ่มคุยเรื่องมรดกกันอย่างออกรสยิ่งกว่าเดิม `
+`ดูเหมือนว่าเพราะจดหมายพิลึกนั่น เรื่องที่ลุงเคราส์จะได้เป็นประมุขคนต่อไปอาจต้องกลับไปเริ่มนับหนึ่งใหม่ `
+`และพวกพ่อก็กำลังจะไถเงินก้อนโตจากลุงเคราส์เพื่อแลกกับการยอมรับเรื่องนั้น...อะไรทำนองนั้น `
+`ผมกับเจสสิก้าที่เอือมระอา ยินดีอย่างยิ่งที่จะย้ายไปที่เกสต์เฮาส์ `
+`พวกเราไม่อยากอยู่ใต้ชายคาเดียวกับพวกผู้ใหญ่โสโครก ที่ในหัวมีแต่เรื่องเงินพวกนั้นหรอก `
+`พี่จอร์จพยายามแก้ต่างให้พวกผู้ใหญ่ โดยบอกว่าอยากให้พวกเราเข้าใจพวกเขาบ้าง `
+`...ตามเหตุผลแล้วผมก็เข้าใจอยู่หรอก `
+`เรื่องเงินทองต่อให้มันโสโครกแค่ไหน แต่ก็ไม่ใช่ปัญหาที่จะแกล้งหลับตาข้างเดียวแล้วปล่อยให้มันผ่านไปได้ `
+`แต่ถึงอย่างนั้น คนเราจำเป็นต้องลดตัวลงไปเป็นทาสเงินอย่างโจ่งแจ้งขนาดนั้นเลยเหรอ... `
+`มาเรียร้องไห้จนเหนื่อยอ่อน ตอนนี้เลยมุดตัวอยู่ใต้ผ้าห่มบนเตียง `
+`เธอไม่ขยับเลยสักนิดมาพักหนึ่งแล้ว คงจะหลับไปแล้วละมั้ง... `
+`".........มาเรียจังได้รับจดหมายนั่นมาจากใครกันแน่นะ" `
+`"พี่จอร์จ `
+`อย่าถามเรื่องนั้นอีกเลยเว้ย `
+`ถ้ามาเรียบอกว่าได้มาจาก{f:5:เบียทริเช่} ก็ปล่อยให้เป็นแบบนั้นไปไม่ได้หรือไง..." `
+`"อีกอย่าง เราคงไม่อยากทำให้มาเรียต้องร้องไห้ไปมากกว่านี้แล้วด้วยล่ะนะ" `
+`......ถึงจะพูดไปแบบนั้น `
+`แต่ความรู้สึกอึมครึมในใจพวกเราก็ไม่ได้จางหายไปเลย `
+`"บนเกาะนี้ตอนนี้น่ะ มีคนอยู่แค่ 18 คนเท่านั้นนะ `
+`การที่ท่ามกลางสายฝนแบบนี้ จะมีบุคคลที่ 19 ที่ไม่มีใครรู้จัก เอาจดหมายมาฝากให้มาเรียจัง แล้วยังแอบซ่อนตัวอยู่ที่ไหนสักแห่งจนถึงตอนนี้... `
+`พูดตามตรง มันไม่สมจริงเลยสักนิด" `
+`"คงเป็นไปได้มากที่สุดว่า...มีใครสักคนให้ชาน่อนหรือใครแถวนี้ ใส่ชุดเดรสในรูปวาดนั่น แล้วเตี๊ยมกับมาเรียไว้เป็นอย่างดีนั่นแหละ" `
+`"...แต่ก็นะ ถ้าเป็นมาเรีย แค่เห็นชุดเดรสนั่น ก็คงปักใจเชื่อว่าเป็น{f:5:เบียทริเช่}จริงๆ แล้วล่ะ" `
+`"ใครเป็นคนเอามาให้อาจจะไม่ใช่เรื่องสำคัญก็ได้นะ `
+`ที่สำคัญคือคนส่งต่างหากล่ะ `
+`...ประเด็นคือท่านปู่อยากจะแอบอ้างชื่อแม่มดทองคำเพื่อปั่นหัวให้วุ่นวายก็แค่นั้นเอง `
+`ให้ตายสิ เป็นตาแก่ที่ชอบหาเรื่องให้คนอื่นปวดหัวชะมัด" `
+`คำตอบที่เป็นไปได้มากที่สุดก็คือ ท่านปู่ที่คลั่งไคล้ศาสตร์ลี้ลับ `
+`เอามาเรียที่มีความชอบเหมือนกัน มาเล่นละครฉากใหญ่ส่งจดหมายให้ เพื่อความสนุกของตัวเอง `
+`......ถึงแม้ว่าการไม่แยแสว่ามาเรียจะต้องเดือดร้อนแค่ไหน จะเป็นการกระทำที่ชวนให้โมโหสุดๆ ก็เถอะ `
+`"ให้ตายสิ มาล้อเล่นกับจิตใจอันบริสุทธิ์ของมาเรียได้... `
+`ช่างเถอะ ใครจะส่งจดหมายมาก็ช่าง `
+`ในเมื่อมาเรียบอกว่าได้มาจาก{f:5:เบียทริเช่} พวกเราก็ปล่อยให้เป็นแบบนั้นไปเถอะ" `
+`"เห็นด้วยนะ `
+`เอาแบบนั้นเถอะ `
+`ตัวตนแบบซานตาคลอสสำหรับเด็กๆ น่ะ สำหรับมาเรียจังแล้วคงจะเป็น{f:5:เบียทริเช่}สินะ" `
+`"ไม่ว่าจะเป็นบุคคลที่ 19 ที่ไม่มีอยู่จริงหรือซานตาคลอส `
+`ขอแค่พวกเรายอมรับ อย่างน้อยในใจของมาเรียก็ถือว่า "มี" ตัวตนอยู่จริงๆ `
+`...งั้นเหรอ คำโกหกเพื่อปกป้องความฝันของเด็กนี่สำคัญเหมือนกันแฮะ" `
+`"............หืม? `
+`เป็นอะไรไปน่ะ เจสสิก้า `
+`ยังโมโหอยู่อีกเหรอ" `
+`เจสสิก้าเอามือจับคาง ราวกับมีบางอย่างที่เธอข้องใจและยังไม่เข้าใจ `
+`พอผมทักเข้า เธอก็ได้สติกลับมา `
+`"อ่า......โทษที `
+`เปล่าหรอก......คือความจริงแล้ว `
+`......คนที่มาเรียเจอ อาจจะเป็น{f:5:เบียทริเช่}ตัวจริงก็ได้นะ" `
+`"...หมายความว่าไงวะนั่น `
+`จะบอกว่ามีมนุษย์คนที่ 19 อยู่บนเกาะนี้งั้นเหรอ?" `
+`"ถ้าเชื่อคำพูดของมาเรียจังจากใจจริง ก็คงได้คำตอบแบบนั้นแหละนะ" `
+`"ไม่ใช่ ไม่ใช่แบบนั้น `
+`......แต่แต่ไหนแต่ไรมา มันเคยมีเรื่องเล่าว่าบนเกาะนี้ มีใครบางคนที่พวกเราไม่รู้จักอาศัยอยู่ไม่ใช่เหรอ" `
+`"อาศัยอยู่เนี่ยนะ ที่ไหนล่ะ" `
+`"...ในป่าน่ะสิ" `
+`ในห้องอาหาร พวกผู้ใหญ่รวมตัวกันและถกเถียงกันไม่รู้จบ โดยมีจุดเริ่มต้นมาจากจดหมายของ{f:5:เบียทริเช่}... `
+`เคราส์ยืนกรานอย่างหนักแน่นว่าจดหมายเป็นเพียงการแกล้งกันเล่น `
+`แต่เขาก็ไม่อาจหักล้างข้ออ้างที่ว่า การที่คินโซไม่ปฏิเสธนั่นแหละคือคำตอบ `
+`หากพิจารณาจากนิสัยของคินโซ ถ้าเขารู้ว่ามีจดหมายแอบอ้างชื่อตัวเอง เขาจะต้องโกรธจนคลั่งอย่างแน่นอน `
+`เพราะพี่น้องทุกคนต่างรู้เรื่องนั้นดี เคราส์จึงจำต้องยอมถอยข้ออ้างของตนไป `
+`โดยไม่ต้องเสียเวลาสรุป เนื้อหาของจดหมายฉบับนี้นั้นเรียบง่ายมาก `
+`ผู้ที่ไขปริศนาจารึกของแม่มดได้ จะได้รับสืบทอดตำแหน่งประมุขและทรัพย์สมบัติ `
+`นี่นับเป็นความเสียหายร้ายแรงที่สุดสำหรับเคราส์ ผู้ซึ่งคิดว่าจะได้สืบทอดตำแหน่งประมุขอย่างแน่นอน `
+`และเป็นข่าวดีเกินคาดสำหรับคนอื่นๆ ที่แต่เดิมถอดใจไปแล้ว `
+`ทว่า ก็ยังมีจุดที่น่ากังขาอยู่ `
+`จุดที่ว่า "ผู้ที่ไขจารึกได้" ไม่ได้จำกัดอยู่แค่คนที่มีสายเลือดของตระกูลอุชิโรมิยะ `
+`หากยึดตามข้อความเดิม ไม่ว่าคนที่ไขปริศนาได้จะเป็นคนไม่รู้หัวนอนปลายเท้ามาจากไหน ก็จะกลายเป็นว่ามีสิทธิ์สืบทอดตำแหน่งประมุขของตระกูลอุชิโรมิยะไปได้ `
+`เปล่าเลย ยิ่งไปกว่านั้น มันยังมีโอกาสที่ทรัพย์สินทั้งหมดของตระกูลอุชิโรมิยะจะถูกใครบางคนแย่งชิงไปเสียด้วยซ้ำ `
+`ในแง่นั้นแล้ว มันไม่ใช่สถานการณ์ที่พวกพี่น้องคนอื่นๆ นอกจากเคราส์จะนิ่งนอนใจได้เลยแม้แต่น้อย `
+`จดหมายฉบับนี้มาจากมือสังหารของคินโซที่ใช้ชื่อ{f:5:เบียทริเช่}งั้นหรือ `
+`...หรือว่านี่คือแผนการของใครบางคน ที่คิดจะแย่งชิงทรัพย์สมบัติไปจากตระกูลอุชิโรมิยะกันแน่ `
+`ความจริงยังคงไม่มีใครรู้ `
+`...แต่มีสิ่งหนึ่งที่พูดได้แน่นอน `
+`มาเรียได้รับจดหมายเจ้าปัญหาฉบับนี้... `
+`มาเรียได้รับมันในวันนี้ `
+`และบนเกาะแห่งนี้ `
+`พูดอีกอย่างก็คือ คนที่วางแผนการเกี่ยวกับจดหมายฉบับนั้น ยังคงอยู่บนเกาะแห่งนี้ในวันนี้ `
+`......ตัวการคือคินโซ หรือว่าใครคนหนึ่งในบรรดาพี่น้องทั้งสี่ `
+`หรืออาจจะเป็นใครสักคนที่ไม่มีใครรู้จัก `
+`ต่อให้ต่างฝ่ายต่างระแวงกันแค่ไหน ก็ไม่มีทางได้ข้อสรุปออกมาอยู่ดี `
+`หลังจากเหน็ดเหนื่อยกับการสาดคำด่าใส่กัน `
+`ในที่สุดพวกเขาก็มาถึงข้อสรุปอันแสนธรรมดา ว่าการสงสัยกันเองนั้นเป็นเรื่องเสียเวลาโดยสิ้นเชิง... `
+`"...ไม่คืบหน้าเลยนะ `
+`เสียเวลาเปล่าจริง ๆ" `
+`"นั่นสินะ `
+`แค่พี่รู้ตัวขึ้นมาได้ เราก็จะได้ไม่ต้องผลาญเวลาไปมากกว่านี้ยังไงล่ะ" `
+`"ยังไม่ได้ข้อสรุปเลยนะคะว่าผู้ส่งจดหมายคือท่านพ่อ `
+`สามีของดิฉันแค่เอือมระอากับคนที่คุยไม่รู้เรื่องอย่างคุณเท่านั้นเองค่ะ" `
+`"ฝ่ายไหนกันแน่ที่คุยไม่รู้เรื่องยะ? `
+`พอฉันพูดอะไรไป เธอก็เอาแต่ตะเบ็งเสียงใส่ `
+`คิดจริง ๆ หรือจ๊ะว่าท่าทางน่าสมเพชแบบนั้นคู่ควรกับตระกูลอุชิโรมิยะน่ะ?" `
+`"พอเถอะน่า เอวา `
+`คุณนัตสึฮิก็ด้วย `
+`เรื่องมันจบไปรอบหนึ่งแล้วนะ" `
+`"พ-พวกเราพักให้หัวเย็นลงหน่อยดีไหม? `
+`ให้คนยกเครื่องดื่มเย็น ๆ มาให้ดื่มกันเถอะนะ" `
+`"เอาสิ `
+`ทำให้หัวเย็นลงน่าจะฉลาดกว่า `
+`คุณเองก็เริ่มอยากพักสูบบุหรี่แล้วใช่ไหมล่ะ?" `
+`"...พี่เอวาดูอารมณ์บูดขนาดนั้น `
+`เรื่องพักสูบยาคงต้องขอผ่านว่ะ `
+`แต่เรื่องเครื่องดื่มเย็น ๆ น่ะเห็นด้วยนะ `
+`โรซ่า ให้ใครเอาน้ำมาให้หน่อยสิ `
+`เอามาทั้งเหยือกเลยนะ" `
+`"อืม เข้าใจแล้ว..." `
+`โรซ่าเดินไปที่โทรศัพท์สายในตรงมุมห้อง แล้วโทรไปยังห้องคนรับใช้ `
+`จากนั้นจึงถ่ายทอดสิ่งที่รูดอล์ฟเพิ่งบอกไปให้อีกฝ่ายรับทราบ `
+`การสาดคำด่าหยาบคายเมื่อครู่เงียบสงบลงราวกับเป็นเรื่องโกหก `
+`ความเงียบงันนั้นดำเนินต่อไปจนกระทั่งโกดะจัดโต๊ะเสร็จแล้วก้าวออกจากห้องไป... `
+`".........ประสงค์สิ่งใดเพิ่มเติมอีกหรือไม่ครับ" `
+`"ไม่มีค่ะ `
+`ออกไปได้แล้ว" `
+`"ครับผม `
+`...เช่นนั้นต้องขอตัวก่อนครับ `
+`หากต้องการสิ่งใด เรียกได้ทุกเมื่อเลยนะครับ" `
+`พอได้ยินเสียงฝีเท้าของโกดะห่างออกไปจนลับหู แต่ละคนก็ลอบถอนหายใจออกมาพร้อมกันเพื่อคลายความตึงเครียด `
+`"...ฝนตกหนักจริง ๆ นะ `
+`แม่มดบุคคลที่ 19 คนนั้น ป่านนี้กำลังหลบฝนอยู่ที่ศาลาในสวนกุหลาบหรือเปล่านะ" `
+`"...จะใช่เหรอ `
+`......อาจจะพอบังฝนได้ก็จริง แต่คงหนาวจนตัวสั่นเลยนะ" `
+`".........ผู้มาเยือนที่เป็นบุคคลที่ 19 ลึกลับงั้นเรอะ `
+`ฟังดูเหมือนนิยายสืบสวนน่าสนใจดีแท้ `
+`ตามปกติเรื่องพรรค์นี้มันมักจะเป็นแค่ใครสักคนในพวกเรา 18 คนแอบอ้างทั้งนั้นล่ะ ตัวจริงไม่มีอยู่จริงหรอก" `
+`"...ดิฉันเพ่งเล็งไปที่พวกเก็นจินะคะ `
+`คิดแล้วเชียว ไม่ว่าจะต้องหาข้ออ้างแบบไหน ก็น่าจะไล่คนรับใช้ที่มีตรานกอินทรีปีกเดียวออกไปให้หมดเสียตั้งแต่แรก" `
+`"เอาน่า อย่าพูดอย่างนั้นเลย `
+`ยังมีบุญคุณที่พวกเขารับใช้เรามานานอยู่ `
+`...แน่นอนว่า จะประมาทไม่ได้หรอกนะ" `
+`"พี่ก็คงเห็นด้วยสินะ ไม่ว่านี่จะเป็นฝีมือท่านพ่อหรือไม่ก็ตาม `
+`คนที่เอาจดหมายนั่นไปให้หนูมาเรียก็คือคนรับใช้สักคนนั่นแหละ" `
+`"อืม `
+`ก็พวกเราอยู่พร้อมหน้ากันอย่าง "สนิทสนม" มาตลอดจนถึงมื้อค่ำไม่ใช่หรือไง `
+`พี่น้องทุกคนต่างมีที่อยู่ยืนยันความบริสุทธิ์ `
+`คนที่จะเอาจดหมายไปให้มาเรียได้มีแต่คนรับใช้คนใดคนหนึ่งเท่านั้น" `
+`"...แต่ว่า พวกคนรับใช้ทุกคนก็... `
+`บอกว่ายุ่งอยู่กับการจัดเตียงจนไม่มีเวลาปลีกตัวไปหามาเรียที่สวนกุหลาบได้เลยนี่นา... `
 `........." `
-`"Hey hey, what are you trying to say then? `
-`You aren't saying that the witch of the forest, {f:5:Beatrice}-sama, came over and actually handed Maria that letter, are you?" `
-`"Ahahaha. `
-`Rosa, you used to believe in that so much, it really frightened you, right? `
-`Don't tell me you still believe at this age. `
-`In the witch of the forest." `
-`...If she did exist, I'd love for her to appear. `
-`But no matter how much I wished, she didn't appear before me even once. `
-`She didn't save me from my crisis... `
-`"O-Of course not... `
-`I just thought that since all 18 of us said we didn't do it, there might really be a 19th person..." `
-`"That can't be. In the first place, we were the only ones who came in on that boat. `
-`We didn't see any mysterious stranger ridin' with us. `
-`You don't think they coulda swam across this rough sea, right? `
-`I can't really imagine it. `
-`Wahahahahahaha." `
-`"...Logically, that's true. `
-`It is difficult to imagine that there's a single hidden and uninvited guest on this isolated island... `
-`...However, `
-`......it looks like some of us still can't abandon the possibility completely, right?" `
-`Hideyoshi had laughed it off, saying there couldn't be a 19th person, `
-`but Kyrie had sensitively picked up on the delicate atmosphere among the four siblings. `
-`In a normal situation, there shouldn't have been any uninvited guests on this small, isolated island. `
-`How would they have come here, and from where, and where were they hiding? `
-`And why hadn't they appeared openly, even though they had sent a letter in their name? `
-`...Nothing could explain that. `
-`But not only had the four siblings not joined in on Hideyoshi's laughing, `
-`they also seemed unable to completely deny in their hearts the possibility of a 19th person... `
-`"Kyrie-san, `
-`please don't misunderstand. It's not as though we believe in anything like that fairy tale-like legend of the witch." `
-`"...Is this another topic to insult Father? `
-`Simply speaking of such a thing is a betrayal against him." `
-`"*giggle*giggle* `
-`I wonder. `
-`...However, this is Father we're talking about. `
-`It could be possible, ...right?" `
-`"......I-I don't know anything..." `
-`"What's this, what's this? `
-`Why's everyone gotten so gloomy...? `
-`What are you talkin' about? `
-`...In short, the legend of the witch isn't a joke, ...but a fact? `
-`That's ridiculous!" `
-`"Hahahaha. `
-`Of course, nobody believes in some witch riding a broom and flying in the sky. `
-`...But the woman in that portrait, `
-`...{f:5:Beatrice}, might really have existed on this island." `
-`"......Hideyoshi-san, `
-`it looks like we aren't talking about a witch, but something a little simpler. `
-`...So, it must be something like this." `
-`"Everyone suspects that Father had a mistress named {f:5:Beatrice} secretly living somewhere on this island. `
-`...Is that it?" `
-`"Father was always exemplary at keeping strictly to the rules! `
-`It is completely inconceivable that he would bring something so filthy onto this island...!" `
-`Natsuhi snapped at them immediately, but it looked like the four siblings, including Krauss, didn't agree. `
-`...On the contrary, they appeared to think Kinzo wouldn't even have hesitated to do something like that. `
-`From the beginning, it had been whispered that Kinzo had built a mansion on this island `
-`specifically because of the existence of an entrancing mistress... `
-`"...I'm sorry, Natsuhi-san. I know how much you respect Dad, but that rumor's been around for a long time. `
-`All the buildings on Rokkenjima were built by Dad on his own." `
-`"...People've always guessed he had some contraption or secret room set up in this mansion that only he knew about, `
-`and it's always been whispered that, hidden somewhere on this island, there's a secret mansion none of us know about." `
-`"I see. `
-`This island might look small on a map, ...but it's quite large for just the Ushiromiya family to live on. `
-`...So people have suspected that he built a secret mansion somewhere in the uncivilized forest for his mistress to live in? `
-`That would be quite a large-scale scheme." `
-`"In the beginning, people thought it might be somewhere inside this mansion. `
-`...That there might be a hidden basement, with a fabulous hidden room, where the witch in that portrait was secretly hiding. `
-`...After seeing that intricate auto-lock on Dad's study, it isn't too hard to imagine, right?" `
-`"...After all, Father did spread the rumor that a large amount of gold was hidden somewhere by some mechanism. `
-`I wouldn't be surprised if there existed some hidden room inside this very mansion that none of us knows about yet." `
-`"When Mother was alive, she would often scour the entire mansion searching for Father when he wasn't anywhere to be found. `
-`...Mother also suspected what Rudolf just said. `
-`She believed there was a hidden door or stairway somewhere, and that his blonde-haired mistress was hidden behind it." `
-`It's hard to believe, but there are some actual examples in other countries of people cheating with someone over a period of several decades by making them live in a hidden attic room. `
-`Furthermore, Kinzo had a mansion this extravagant. `
-`...It was possible to suspect the existence of a hidden room... `
-`"From what I've heard, `
-`...the legend of the Rokkenjima witch was just a fairy tale made up to scare children away from the uncivilized forest. `
-`...But it's starting to sound like there's a little more to the story." `
-`"Well, `
-`as you know, this is a lonely island without anything but the Ushiromiya mansion on it. `
-`When Rosa and I were little brats, on stormy nights, we got so scared by the sound of trees rustling in the direction of the forest. `
-`We had this crazy delusion that something weird might be looking out at us from between those trees. `
-`It's only natural for a brat to think of stuff like that." `
-`"...But when Rosa and I complained about it, some people figured it was more than a brat's imagination. `
-`...Isn't that right, Aneki?" `
-`"......Yeah. `
-`Nii-san and I thought you might've coincidentally spotted Father's mistress, living in secrecy on this island, as she went out for a walk when no one was looking. `
-`Of course, Mother felt the same." `
-`"...Even among the older servants, you often heard that ghost story about how the witch of the portrait wanders the mansion at midnight. `
-`Outwardly, I laughed it off as just a ghost story, but on the inside, I suspected very much that it hinted at the existence of a hidden mistress." `
-`"In that case, ......you're sayin' that the existence of a 19th person... `
-`might not be completely ridiculous? `
-`...That they might actually be somewhere around here...?" `
-`"......Sounds like one of those "Devil's Proofs" Rudolf's always talking about. `
-`...It might be possible to prove that there is a 19th person, but it's impossible to prove that a 19th person doesn't exist. `
-`...Should we continue this discussion under the assumption that there's a person named {f:5:Beatrice} hiding somewhere on this island...?" `
-`"That's a good plan, from the perspective of risk management. `
-`It's probably much more prudent to say she might exist, rather than saying she couldn't exist." `
-`"I-I see. `
-`Sorry, I was a bit careless... `
-`Rosa-san, sorry for laughin' just now..." `
-`"Huh, ...ah, ...it's fine, I don't mind." `
-`Hideyoshi apologized deeply for taking the worst-case scenario lightly, despite calling himself the president of a company. `
-`Silence fell again. `
-`Preparing for the existence of a 19th person... `
-`would mean, in effect, acknowledging the presence of some unknown person hidden on this island. `
-`And since this person might be planning something shady, `
-`it was only natural that the conversation would turn in an ominous direction... `
-`"...In the past, Father would sometimes suddenly disappear without telling anyone where he went. `
-`After all, he is a man who values silence. `
-`It wouldn't have been out of the ordinary for him to shut himself up in some library room after purposefully not telling anyone where he was going." `
-`"...However, when the witch theory was slowly refined into the theory about his mistress, people eventually whispered that he was secretly going back and forth to see her." `
-`"Mom was totally paranoid in her last years. `
-`She'd sometimes suddenly start making a fuss, asking the servants to start looking for Dad immediately because of some urgent situation." `
-`"...Yes, that did happen sometimes. `
-`Mother was always doing things like that in her later years, and that frightening atmosphere still hasn't gone away. `
-`...I can say it for certain now. `
-`She was a person to be pitied." `
-`"So then, ...what happened with those large-scale searches of the house? `
-`Did they find anythin'?" `
-`"No. `
-`Father wasn't caught foolishly in a hidden room even once. `
-`Always, after a long time had passed, he would suddenly show up somewhere. `
-`Then he'd say that he'd taken a nap in some library room, or that the wind had summoned him to take a walk on the beach." `
-`"...But it was always some place where the servants had already looked. `
-`...We never knew where Father had gone. `
-`Even at that time, Grandfather was famous for his occult inclinations, `
-`so some of the servants exaggerated, saying that he might have turned into butterflies and danced around the rose garden." `
-`"So in short, Father frequently disappeared, and no one knew where he went." `
-`"Yeah. `
-`Since we couldn't find him no matter how much we looked inside the mansion, we got more and more sure that Dad might've been somewhere outside. `
-`But the area outside the mansion isn't large at all. `
-`...Which leaves only the forest." `
-`"And if you tie that in with the legend of the witch, you get a theory like this: `
-`Father actually built a hidden mansion somewhere in the forest, `
-`inside of which a mistress by the name of {f:5:Beatrice} lived, and he sometimes went to see her." `
-`"...I was also young at the time. `
-`I was so eager to find where Father was having his affair that, at one time, I followed him when he went outside." `
-`"...Of course, it was a failure. `
-`Every time Father went out, he was oddly intent on avoiding places where he might be seen...and was extremely careful to prevent anyone from spotting him. `
-`And, he was extraordinarly earnest in his attempts to do so. `
-`But that actually made me sure. `
-`He must have been going out for some reason that the members of his family couldn't know about." `
-`"And that'd be going to meet his mistress. `
-`Probably tryin' to avoid being seen." `
-`After seeing Hideyoshi nod and say "yes, yes" as though this was quite obvious, Eva got a little sullen. `
-`"...Well, anyway, `
-`this island was like a sketchbook in which Father, with his Western obsession, could draw out all of his dreams. `
-`...Everything about this island was exactly how Father wanted it. `
-`It wouldn't be odd at all if there was a hidden mansion somewhere for his mistress to live in..." `
-`Eva's words spoke for what all of the siblings had come to think. `
-`For a while, the room returned to silence again, and everyone listened to the sound of the wind and rain... `
-`...Was there a hidden mansion on this island, and had Kinzo's mistress been living there in hiding for a long, long time...? `
-`Everyone thought they were being too suspicious, and they hesitated for a long time without speaking, `
-`...but everyone shared a common opinion. `
-`Kyrie, who had been listening the whole time with her eyes closed, spoke to no one in particular. `
-`"...How long has this rumor about Father's mistress been around?" `
-`"As soon as we moved to this island, about 30 years ago. `
-`After all, it probably would've been impossible for him to have a hidden mansion built while we were here. `
-`People and materials would have to be going in and out. `
-`It would've been exposed quickly." `
-`"So, if it was possible, it happened before we moved here. `
-`...It probably could've been built along with this mansion when we were still living in Odawara." `
-`"Since Father had to set up a double life with his family and his mistress, it's probably reasonable to assume that he had it all planned from the beginning. `
-`And his relationship with that mistress probably went back to the days when we lived in Odawara." `
-`"Probably. `
-`If, as Father says, she is the source of the vast amount of gold he used to gain the funds that resurrected the Ushiromiya family, `
-`we could probably conclude that they had a close relationship since Odawara. `
-`...A relationship trusting enough for her to lend him a vast quantity of gold. `
-`I can't even imagine how old that relationship must have been." `
-`"......Perhaps Father gave her some kind of valuable advice for succeeding in business. `
-`It's natural to think that, out of a sense of gratitude for that, this person gave Father the gold. `
-`If you think about it that way, it's obvious that they would have a close relationship after that. `
-`Rather than a festering relationship with a mistress, it was probably a relationship of gratitude to the person who saved the Ushiromiya family from its crisis." `
-`"...I don't know if what Natsuhi-san's saying has a ring of truth to it or not. `
-`But, even in that case, isn't building a hidden mansion and havin' her live in it going a bit too far? `
-`Doesn't that mean they felt something a bit more than gratitude?" `
-`"Well, this is all just speculation. `
-`...In the first place, no one's ever found that hidden mansion. `
-`...Aniki, you were planning on expanding this island into a resort, right? `
-`As you were doing that, you didn't manage to stumble on it by chance, did you? `
-`Maybe you even bumped into some gold there, too." `
-`"...Hahahaha. `
-`Do you think Rokkenjima is Treasure Island or something?" `
-`"Don't play dumb. `
-`...We know that, although you say you're opening a resort, you have really been planning to investigate the entire island, right? `
-`Judging by all that trouble and confusion we were talking about earlier, you haven't been very successful, have you?" `
-`"I don't know what you're talking about, but it's a misunderstanding. `
-`Isn't it perfectly natural that investigating this island would be the first step in turning it into a resort?" `
-`Krauss tried to play dumb, but it was plainly obvious to his siblings, who knew him so well. `
-`...Krauss was definitely sure of the existence of a hidden mansion. `
-`And under the pretense of opening a resort, he had been closely investigating the island, searching for a clue as to the location of the hidden gold. `
-`They couldn't tell whether that conviction was just him overthinking things, or whether it was based on some physical proof. `
-`...Still, if Krauss, with all his guile, was sure, `
-`that was enough proof for the other siblings to be sure too... `
-`"...The story about a witch livin' in a forest is obviously a fairy tale, `
-`but the story about some blonde-haired girl livin' secretly in a mansion no one knows about in the middle of the forest...isn't much better." `
-`"That's right. `
-`That really would be just like a fairy tale. `
-`You like those, don't you, Rosa?" `
-`"...Huh, ...w-well..." `
-`"When the mansion was built on this island, Father was at the height of his prosperity. `
-`With his money, he could probably obtain anything, make any of his wild imaginings real. `
-`...A mansion in the forest where a witch quietly waits... `
-`...It sounds like the kind of situation Father would like." `
-`"...Doesn't it? `
-`Like something from the occult or a fairy tale. `
-`...It feels like Dad's kind of hobby." `
-`On this island, on which the Ushiromiya family had lived for 30 years now, `
-`a hidden mansion that no one knew about had been quietly built to house a witch, about whom nothing was known except what could be guessed from a portrait... `
-`Even this hastily thrown together theory... `
-`might not be completely delusional, considering all of Kinzo's strange habits and his vast wealth... `
-`"...It might not have been impossible for Father to build a hidden mansion to satisfy his dreams. `
-`...However, let's be realistic. `
-`Would it be possible to house his beloved woman in that hidden mansion for decades without it becoming inconvenient...?" `
-`"...Well, `
-`if there was love, it could've been doable, right?" `
-`"Think of the facilities needed to let his beloved woman live healthily. `
-`...And in a way that would satisfy Father. `
-`For example, even if it was on a small scale, it would have to be an intricate and pleasant residence." `
-`"And it would probably need to have... `
-`electricity, `
-`gas, `
-`and running water maintained, `
-`As well as possibly some people to help her. `
-`Even providing for her meals would be quite difficult." `
-`"She would need clothes and makeup, daily necessities. `
-`...The needs of a woman aren't simple. `
-`......Would it be possible to maintain all of that without any of the family or the servants noticing?" `
-`"......When you say it that way, it sure sounds like a weak point in our theory. `
-`...But that isn't enough to get rid of my feeling that Dad might've been able to do it anyway. `
-`After all, it's Dad we're talking about." `
-`"That's right. `
-`...It's our Father." `
-`"If Father wanted to succeed in an endeavor, he would succeed no matter what. `
-`...Saying that something would be difficult for a normal person and therefore impossible...doesn't apply when it comes to Father." `
-`"Indeed. `
-`You should never underestimate Father. `
-`...Father's madness can't be understood by normal people." `
-`I wouldn't put it past "that" Kinzo. `
-`...As long as you stick to this phrase, a considerable amount of credibility can dwell in any absurd story. `
-`However, that didn't cause the importance of what Kyrie had said to waver. `
-`This was different from stealthily raising a kitten in a cardboard box and keeping it a secret from your parents. `
-`Taking care of a person in secret over a period of 30 years would be an incalculably massive task... `
-`"...After all, Father's Legend of the Gold started before he gained possession of Rokkenjima. `
-`That'd mean his relationship with his mistress was over 30 years long... `
-`How old would that make her? `
-`In the worst case, she could be as old as us or older, right?" `
-`"...By that age, the body starts to break down. `
-`I don't care what the mansion's like, I wouldn't use the word "agreeable" to describe livin' in a place where people's eyes can't reach, almost like she was under house arrest..." `
-`"That's right. `
-`...If what Father told us about {f:5:Beatrice} is true, then that relationship has lasted for over 30 years. `
-`...She might've been a charming young woman at the time, but it probably makes sense to assume she's an old bag like us now. `
-`I can easily imagine that, given the contents of that letter." `
-`"You should talk. `
-`Heheheh." `
-`Krauss laughed as if none of this applied to him. `
-`Of course, Eva was offended, but she didn't strike back. `
-`"Quit it, Aniki. `
-`...So if everything we're thinking's true, then she should be joining in on Dad's inheritance problem with her head held high. `
-`After all, ...there's a good chance their love was mutual, unlike with Mom. `
-`Even if she knows she's his mistress, she might also be proud to be his true wife." `
-`"......That is an insult to Mother." `
-`"Yeah, sorry. `
-`...However, everyone knows that it was a political marriage decided on by the elders among his relatives. `
-`...Because of that, it definitely wouldn't be strange for Dad to have a mistress." `
-`The family sank after the Great Kanto Earthquake, and Father was set up as the Ushiromiya Family Head against his will. `
-`However, in the beginning, the elder relatives treated Kinzo like a dummy and influenced him powerfully, almost like he was a puppet. `
-`He wasn't permitted to decide anything by himself, not even his marriage partner... `
-`...Ever since he met that Golden Witch {f:5:Beatrice} in those distant days, `
-`Kinzo's Legend of the Gold was quickly embellished into something dramatic. `
-`In other words, `
-`...it could mean... `
-`that Kinzo really did find a woman he loved. `
-`If she also knew the whole story, `
-`even if they weren't marriage partners, it wouldn't have been odd for her to consider herself his true wife inside her heart. `
-`...And now, the person registered as his true wife was already dead... `
-`"...Which means she might feel confident staking her claim, not just for the rights to his assets, but regarding the battle over the Headship too." `
-`"......I see. `
-`I'm starting to see the purpose of this letter. `
-`The Headship goes to the one who solves the riddle of the epitaph... `
-`Is that what it means...?" `
-`"Even if that mistress was added into the family ranking system, she isn't a direct relative of Father, so she'd be inferior even to the children. `
-`...In other words, she'd be one step below Rosa in rank. `
-`That wouldn't be a good position to enter the battle for the Headship from." `
-`"I see, so that's it. `
-`...If someone can solve the witch's riddle, they'll get the Headship regardless of rank. `
-`In other words, it's the most advantageous condition {f:5:Beatrice} could possibly get, since she's got no chance otherwise." `
-`The revival of the Ushiromiya family was made possible by the gold {f:5:Beatrice} had bestowed. `
-`...That was quite a distinguishing service she had provided. `
-`She had built that wealth together with Kinzo, so it was natural that she would think of herself as the one who should inherit it... `
-`It would also be natural for her to despise the thought of giving it up to the children of the wife Kinzo never loved. `
-`"H-How could she be so impudent...?! `
-`Even if such a mistress actually exists, joining in on the battle for the rights to the Head's inheritance would be a reckless action far above her place! `
-`What disregard for her own position...!" `
-`Natsuhi turned red, her fist quivering. `
-`...She had also come into the Ushiromiya register due to complicated circumstances. `
-`Those who knew that understood more or less why she was so angry for the sake of Kinzo's dead wife. `
-`"...Well, thanks to that reckless action of hers, we all have an even chance now, right? `
-`Father has even given it his silent approval. `
-`...Will the person who succeeds the Ushiromiya family be his mistress {f:5:Beatrice}, or one of us, the relatives he doesn't love? `
-`Maybe he wants to make us struggle over that to see who's worthy." `
-`As Eva giggled roguishly, Krauss shrugged his shoulders and looked away. `
-`"...However, since she's the one who brought this rule to light in the first place, `
-`maybe that means it gives her a significant advantage." `
-`"Th-That's right. `
-`...In the first place, if {f:5:Beatrice} meant that letter literally, then she's Father's alchemist. `
-`In other words, she's the manager of his gold. `
-`It wouldn't be strange at all if she knew where it was hidden, would it?!" `
-`"Isn't that harsh? `
-`It's like she's giving us a riddle she knows the answer to! `
-`She'll probably show up rudely, say "Hey, here's the answer, I'll take the Headship now", `
-`and snatch everything away from us!" `
+`"เฮ้ย ๆ แล้วเธอจะบอกว่ายังไงล่ะนั่น `
+`คงไม่ได้จะบอกว่าท่าน{f:5:เบียทริเช่} แม่มดแห่งพงไพร เสด็จมาเอาจดหมายไปยื่นให้หนูมาเรียด้วยตัวเองหรอกนะ?" `
+`"อัฮฮ่าฮ่าฮ่า `
+`เมื่อก่อนโรซ่าเคยเชื่อเป็นตุเป็นตะแล้วกลัวจนตัวสั่นเลยนี่นะ? `
+`เธอคงไม่ได้โตจนป่านนี้แล้วยังเชื่ออยู่อีกหรอกนะจ๊ะ? `
+`เรื่องแม่มดแห่งพงไพรน่ะ" `
+`...ถ้ามีอยู่จริง ฉันก็อยากให้ปรากฏตัวออกมาเสียเหลือเกิน `
+`แต่ไม่ว่าจะภาวนาเพียงใด เธอก็ไม่เคยปรากฏตัวต่อหน้าฉันแม้แต่ครั้งเดียว `
+`ไม่เคยช่วยฉันให้พ้นจากความยากลำบากเลยสักนิด... `
+`"ม-ไม่มีทางหรอก... `
+`แต่ในเมื่อพวกเราทั้ง 18 คนต่างบอกว่าตัวเองไม่ได้ทำ ฉันก็แค่คิดว่าบางทีอาจจะมีบุคคลที่ 19 อยู่จริง ๆ ก็ได้นี่นา..." `
+`"ไม่มีทางหรอกน่า ข้อแรก คนที่นั่งเรือมาก็มีแค่พวกเราเท่านั้น `
+`ผู้โดยสารลึกลับอะไรนั่นพวกเราไม่เห็นแม้แต่เงา `
+`คงไม่ได้จะบอกว่าว่ายน้ำข้ามทะเลคลั่งนี่มาหรอกนะ? `
+`คิดยังไงก็เป็นไปไม่ได้หรอกน่า `
+`ว่าฮ่าฮ่าฮ่าฮ่าฮ่า" `
+`"...ตามหลักเหตุผลก็ใช่อยู่หรอกนะ `
+`ตามสามัญสำนึกแล้ว คงยากที่จะคิดว่ามีแขกที่ไม่ได้รับเชิญแอบซ่อนอยู่บนเกาะที่ตัดขาดจากโลกภายนอกแห่งนี้สักคนหนึ่ง... `
+`...แต่ว่า `
+`.........ดูเหมือนจะมีบางคนยังตัดความเป็นไปได้นั้นทิ้งไปไม่ขาดสินะคะ?" `
+`แม้ฮิเดโยชิจะหัวเราะกลบเกลื่อนว่าไม่มีทางมีบุคคลที่ 19 ไปได้ `
+`แต่คิริเอะกลับจับบรรยากาศแปลก ๆ ท่ามกลางพี่น้องทั้งสี่ได้อย่างฉับไว `
+`หากคิดตามสามัญสำนึก ย่อมเป็นไปไม่ได้ที่จะมีผู้มาเยือนที่ไม่ได้รับเชิญอยู่บนเกาะเล็ก ๆ ที่ตัดขาดแห่งนี้ `
+`คนผู้นั้นจะมาจากไหน อย่างไร และไปซ่อนตัวอยู่ที่ใดกัน `
+`แล้วทำไมทั้งที่อ้างชื่อตัวเองในจดหมาย ถึงไม่ยอมปรากฏตัวออกมาอย่างผ่าเผยเล่า `
+`...ไม่มีสิ่งใดอธิบายได้เลยสักอย่าง `
+`ทว่า ในเมื่อพวกพี่น้องทั้งสี่ไม่ได้หัวเราะเออออไปกับฮิเดโยชิ `
+`นั่นหมายความว่าลึก ๆ ในใจพวกเขายังไม่อาจปฏิเสธความเป็นไปได้ของบุคคลที่ 19 ได้อย่างสิ้นเชิง... `
+`"คุณคิริเอะ `
+`ไม่อยากให้เข้าใจผิดหรอกนะ พวกเราไม่ได้เชื่อเรื่องตำนานแม่มดเพ้อฝันพรรค์นั้นเลยแม้แต่น้อยหรอก" `
+`"...จะเอาเรื่องนี้มาลบหลู่ท่านพ่ออีกแล้วเหรอคะ `
+`แค่ยกเรื่องแบบนั้นขึ้นมาพูด ก็ถือเป็นการทรยศต่อท่านพ่อแล้วค่ะ" `
+`"คิกคิก `
+`ก็ไม่แน่หรอกนะ `
+`......แต่ว่า นี่ท่านพ่อเชียวนะ `
+`บางทีอาจจะเป็นเรื่องจริงก็ได้...ไม่ใช่เหรอจ๊ะ?" `
+`"……………ฉ-ฉันไม่รู้อะไรทั้งนั้นแหละ……" `
+`"อะไรกัน อะไรกันเนี่ย `
+`ทำไมทุกคนต้องทำหน้าเคร่งเครียดกันขนาดนั้นด้วยล่ะ... `
+`มันหมายความว่ายังไงกันแน่? `
+`...หมายความว่า...ตำนานแม่มดไม่ใช่เรื่องตลกขบขันอะไรทั้งนั้น...แต่เป็นเรื่องจริงงั้นเรอะ? `
+`งี่เง่าสิ้นดี!" `
+`"ฮ่าฮ่าฮ่าฮ่า `
+`แน่นอนอยู่แล้ว ไม่มีใครเชื่อเรื่องแม่มดขี่ไม้กวาดบินบนฟ้าหรอกน่า `
+`……แต่ว่านะ ผู้หญิงในภาพเหมือนคนนั้นน่ะ `
+`…{f:5:เบียทริเช่}อาจจะมีตัวตนอยู่บนเกาะนี้จริงๆ ก็ได้นะเว้ย" `
+`"………คุณฮิเดโยชิ `
+`ดูเหมือนจะไม่ใช่เรื่องแม่มดอะไรทำนองนั้นหรอก แต่เป็นเรื่องที่เรียบง่ายกว่านั้นเยอะนะ `
+`…ถ้าให้พูดก็คงประมาณนี้น่ะค่ะ" `
+`"ทุกคนสงสัยกันว่าคุณพ่ออาจจะซ่อนชู้รักที่ชื่อว่า {f:5:เบียทริเช่} เอาไว้ที่ไหนสักแห่งบนเกาะนี้ `
+`……หมายความว่าอย่างนี้ใช่ไหมคะ?" `
+`"ท่านพ่อเป็นบุคคลตัวอย่างที่ปฏิบัติตามกฎอย่างเคร่งครัดนะคะ! `
+`การจะพาตัวตนที่น่ารังเกียจพรรค์นั้นเข้ามาบนเกาะนี้ เป็นเรื่องที่เป็นไปไม่ได้อย่างเด็ดขาดค่ะ…!" `
+`นัตสึฮิแหวใส่ทันควัน แต่สี่พี่น้องรวมถึงเคราส์สามีของเธอดูเหมือนจะไม่ได้คิดเช่นนั้น `
+`…ตรงกันข้าม พวกเขากลับมองว่าเพราะเป็นคินโซต่างหาก ถึงได้ทำเรื่องระดับนั้นได้ลงคอ `
+`เรื่องการมีอยู่ของชู้รักที่ทำให้คินโซลุ่มหลงจนโงหัวไม่ขึ้นนั้น `
+`มีเสียงกระซิบกระซาบกันมาตั้งแต่ตอนที่เริ่มสร้างคฤหาสน์บนเกาะนี้แล้ว…… `
+`"……ก็ต้องขอโทษพี่นัตสึฮิที่เคารพตาแก่อยู่หรอกนะ แต่ข่าวลือแบบนั้นน่ะมันมีมานานมากแล้วล่ะ `
+`สิ่งก่อสร้างทั้งหมดบนเกาะร็อกเค็นจิมะนี้ ตาแก่สร้างขึ้นมาด้วยตัวคนเดียวทั้งนั้น" `
+`"…ตั้งแต่แรกก็มีคนสงสัยแล้วว่าในคฤหาสน์อาจจะมีกลไกหรือห้องลับที่ตาแก่รู้คนเดียวซ่อนอยู่รึเปล่า `
+`แล้วก็กระซิบกระซาบกันมาตลอดด้วย ว่าอาจจะมีคฤหาสน์ลับที่พวกเราไม่เคยรู้ ซุกซ่อนอยู่ที่ไหนสักแห่งบนเกาะนี้" `
+`"นั่นสินะ `
+`บนแผนที่อาจจะดูเป็นเกาะเล็กๆ …แต่มันกว้างใหญ่เกินไปสำหรับการอยู่อาศัยของตระกูลอุชิโรมิยะเพียงตระกูลเดียวจริงๆ `
+`……แล้วทุกคนก็เลยคิดว่าอาจจะมีการสร้างคฤหาสน์ลับไว้ที่ไหนสักแห่งในป่าดิบ เพื่อให้ชู้รักคนนั้นอยู่อาศัยสินะคะ? `
+`เป็นแผนการที่สเกลใหญ่ไม่เบาเลยนะ" `
+`"ตอนแรกก็มีคนพูดกันว่าอาจจะอยู่ในคฤหาสน์นี้ซะด้วยซ้ำ `
+`……ประมาณว่ามีชั้นใต้ดินลับ มีห้องลับสุดหรูหรา แล้วแม่มดในภาพเหมือนคนนั้นก็แอบซ่อนตัวอยู่ที่นั่นน่ะ `
+`…พอดูจากกลไกระบบล็อกอัตโนมัติอันซับซ้อนในห้องหนังสือของตาแก่แล้ว มันก็พอจะเข้าใจได้ใช่ไหมล่ะ?" `
+`"……ยังไงเสีย ท่านพ่อก็เป็นคนที่ป่าวประกาศเองว่าเอาทองคำมหาศาลไปซ่อนไว้ในที่ลับ ด้วยกลไกอันเป็นความลับ `
+`ต่อให้ในคฤหาสน์นี้จะมีห้องลับที่พวกเรายังไม่รู้ซ่อนอยู่อีก ก็ไม่ใช่เรื่องน่าประหลาดใจแต่อย่างใดหรอกนะ" `
+`"สมัยท่านแม่ยังมีชีวิตอยู่ ท่านก็อาศัยจังหวะที่ท่านพ่อไม่อยู่ ออกตามหาทั่วคฤหาสน์แบบพลิกแผ่นดินอยู่บ่อยๆ นี่นะ `
+`……สิ่งที่รูดอล์ฟพูดน่ะ ท่านแม่เองก็เคยสงสัยเหมือนกันย่ะ `
+`ท่านปักใจเชื่อเลยล่ะว่าต้องมีประตูลับหรือบันไดลับอยู่ที่ไหนสักแห่ง แล้วมีชู้รักผมทองซ่อนอยู่ข้างในนั้น" `
+`แม้จะยากที่จะเชื่อ แต่ในต่างประเทศก็เคยมีกรณีจริงที่ซ่อนชู้รักให้อาศัยอยู่ในห้องใต้หลังคาอย่างลับๆ นานหลายสิบปีมาแล้ว `
+`ยิ่งเป็นคินโซที่มีคฤหาสน์โอ่อ่าขนาดนี้ด้วยแล้ว `
+`……การจะสงสัยว่ามีห้องลับอยู่ย่อมเป็นเรื่องที่คิดได้ไม่รู้จบ… `
+`"ตำนานแม่มดแห่งเกาะร็อกเค็นจิมะเนี่ย `
+`...ตำนานแม่มดแห่งร็อกเคนจิมะก็เป็นแค่นิทานที่แต่งขึ้นเพื่อกันเด็กๆ ไม่ให้เข้าไปในป่าดิบเถื่อน `
+`…แต่ชักรู้สึกแล้วสิว่ามันไม่ได้มีอยู่แค่นั้น" `
+`"ก็นะ `
+`ก็อย่างที่รู้กัน เกาะอันเงียบเหงานี้มันไม่มีอะไรเลยนอกจากคฤหาสน์ของอุชิโรมิยะนี่นา `
+`สมัยที่ฉันกับโรซ่ายังเป็นเด็กกะโปโล ในคืนที่มีพายุฝนฟ้าคะนอง พวกเรากลัวเสียงต้นไม้เสียดสีกันที่ดังมาจากในป่าจะตายชัก `
+`พากันเพ้อเจ้อไปว่าอาจจะมีตัวประหลาดอะไรสักอย่างแอบสอดแนมออกมาจากช่องว่างระหว่างต้นไม้รึเปล่า `
+`เรื่องพรรค์นั้น ถ้าเป็นเด็กใครๆ ก็ต้องคิดกันทั้งนั้นแหละ" `
+`"…แต่พอได้ยินฉันกับโรซ่าไปบ่นแบบนั้น ก็คงมีพวกที่ไม่ยอมปักใจเชื่อว่าเป็นแค่จินตนาการของเด็กอยู่ด้วยสินะ `
+`…ใช่ไหมล่ะ พี่" `
+`"………นั่นสินะ `
+`ฉันกับพี่เคราส์คิดกันว่า ชู้รักที่ซ่อนตัวอยู่บนเกาะนี้อาจจะแอบออกมาเดินเล่นตอนไม่มีคนเห็น แล้วพวกเธอไปบังเอิญเห็นเข้าพอดีน่ะสิ `
+`แน่นอนว่าท่านแม่เองก็คิดแบบนั้นเหมือนกัน" `
+`"…แม้แต่ในหมู่คนรับใช้เก่าแก่ ก็เคยมีเรื่องเล่าสยองขวัญเล่าต่อๆ กันมาว่า ในยามดึกสงัดจะมีแม่มดในภาพเหมือนออกมาเดินเพ่นพ่านในคฤหาสน์ `
+`ต่อหน้าฉันก็แกล้งหัวเราะปัดไปว่าเป็นแค่เรื่องผี แต่ในใจน่ะ ฉันสงสัยเรื่องการมีอยู่ของชู้รักลับๆ คนนั้นมากทีเดียวล่ะ" `
+`"ถ้าอย่างนั้น……ที่ว่าอาจจะมีบุคคลที่ 19 อยู่บนเกาะนี้นี่ `
+`มันก็ไม่ใช่เรื่องเหลวไหลไร้สาระเสียทีเดียวแล้วสิเนี่ย `
+`…ไม่สิ แปลว่าอาจจะมีอยู่จริงที่ไหนสักแห่งงั้นเหรอ……?" `
+`"………กลายเป็นเรื่อง "การพิสูจน์ปีศาจ" อย่างที่คุณรูดอล์ฟชอบพูดขึ้นมาจนได้สินะคะ `
+`…การพิสูจน์ว่ามีคนที่ 19 นั้นสามารถทำได้ แต่การพิสูจน์ว่าไม่มีคนที่ 19 อยู่เลย เป็นเรื่องที่เป็นไปไม่ได้ `
+`……พวกเราควรจะถกเถียงกันต่อไปโดยตั้งสมมติฐานว่ามีบุคคลชื่อ {f:5:เบียทริเช่} แฝงตัวอยู่ที่ไหนสักแห่งบนเกาะนี้ ดีไหมคะ……?" `
+`"ถ้ามองจากพื้นฐานการบริหารความเสี่ยง มันก็ถูกต้องแล้วล่ะนะ `
+`…การระวังตัวไว้ก่อนว่าอาจจะมี ย่อมดีกว่าการคิดเอาเองว่าไม่มีทางมีแน่ๆ อยู่แล้ว" `
+`"น- นั่นสินะ `
+`ขอโทษที ลุงประมาทเลินเล่อเกินไปหน่อย… `
+`คุณโรซ่า เมื่อกี้ต้องขอโทษด้วยนะที่หัวเราะออกไปน่ะ…" `
+`"เอ๊ะ …อ๋อ ……ไม่ได้คิดมากหรอกค่ะ" `
+`ฮิเดโยชิก้มหัวขอโทษอย่างจริงจังว่า ทั้งที่ตัวเองเป็นถึงประธานบริษัทแท้ๆ แต่กลับมีความตระหนักรู้เรื่องความเสี่ยงต่ำเกินไป `
+`ทุกคนในห้องจึงตกอยู่ในความเงียบงันอีกครั้ง `
+`การเตรียมรับมือกับการมีอยู่ของบุคคลที่ 19 นั้น `
+`หมายความถึงการยอมรับว่า บัดนี้มีคนแปลกหน้าแอบซ่อนตัวอยู่บนเกาะแห่งนี้ `
+`และหากบุคคลผู้นั้นกำลังวางแผนการที่ไม่ดีอะไรบางอย่างอยู่ด้วยแล้ว `
+`ย่อมเลี่ยงไม่ได้ที่จะต้องมีบรรยากาศชวนขนลุกแฝงเข้ามาในบทสนทนา… `
+`"……เมื่อก่อนนี้ มีบางครั้งที่จู่ๆ ท่านพ่อก็หายตัวไปโดยไม่บอกว่าไปไหน `
+`เพราะอย่างไรเสีย ท่านก็เป็นคนที่รักความเงียบสงบ `
+`การจงใจไม่บอกใครแล้วไปขังตัวเองอยู่ในหอสมุดสักแห่ง จึงไม่ใช่เรื่องน่าแปลกใจอะไรเลย" `
+`"……ทว่า เมื่อตำนานแม่มดถูกแทนที่ด้วยทฤษฎีเรื่องชู้รัก ในที่สุดก็เริ่มมีเสียงกระซิบกระซาบกันว่า ท่านอาจจะแอบไปหาชู้รักก็เป็นได้" `
+`"แม่ในช่วงบั้นปลายชีวิตนี่เป็นก้อนความระแวงเลยนี่นา `
+`บางทีจู่ๆ ก็โวยวายสั่งให้พวกคนรับใช้ออกตามหาพ่อเดี๋ยวนี้เพราะเกิดเรื่องฉุกเฉิน จำได้เลยว่าเคยมีเรื่องวุ่นวายแบบนั้นด้วย" `
+`"……เคยมีจริงๆ นั่นแหละนะ `
+`ช่วงบั้นปลายชีวิต ท่านแม่ทำแต่เรื่องแบบนั้น จนถึงตอนนี้ฉันยังลืมบรรยากาศอันน่ากลัวนั้นไม่ลงเลย `
+`…ตอนนี้ถึงกล้าพูดออกมาได้ `
+`ท่านเป็นคนที่น่าสงสารจริงๆ" `
+`"แล้ว…ผลจากการค้นบ้านครั้งใหญ่คราวนั้นเป็นยังไงบ้างล่ะ `
+`เจออะไรบ้างไหม" `
+`"เปล่าเลย `
+`อย่าว่าแต่ห้องลับเลย ไม่เคยมีใครหาตัวท่านพ่อเจอเลยแม้แต่ครั้งเดียว `
+`แล้วพอเวลาผ่านไปสักพักใหญ่ๆ ท่านก็จะโผล่หน้าออกมาจากที่ไหนสักแห่งแบบหน้าตาเฉย `
+`แล้วก็อ้างว่าไปงีบหลับอยู่ในหอสมุดห้องไหนสักห้องบ้างล่ะ ลมพัดชวนให้ไปเดินเล่นริมหาดบ้างล่ะ พูดทำนองนั้นน่ะ" `
+`"…แต่สถานที่เหล่านั้น ล้วนเป็นจุดที่พวกคนรับใช้ไปตรวจค้นจนทั่วแล้วทั้งนั้น `
+`……สุดท้ายก็ไม่เคยมีใครรู้เลยว่าท่านพ่อไปอยู่ที่ไหนมา `
+`ตั้งแต่ตอนนั้น ท่านพ่อก็มีชื่อเสียงเรื่องการหมกมุ่นในศาสตร์ลี้ลับอยู่แล้ว `
+`คนรับใช้บางคนถึงขั้นแต่งเรื่องคุยโวกันว่า ท่านอาจจะแปลงร่างเป็นผีเสื้อไปบินร่อนอยู่ในสวนกุหลาบก็ได้นะ" `
+`"สรุปก็คือ คุณพ่อมักจะหายตัวไปในที่ที่ไม่มีใครรู้เป็นประจำสินะคะ" `
+`"ใช่ `
+`เพราะหาทั่วคฤหาสน์เท่าไหร่ก็ไม่เจอ ความเห็นก็เลยเริ่มเทไปทางที่ว่าตาแก่ออกไปข้างนอกคฤหาสน์แน่ๆ `
+`แต่ถึงจะบอกว่านอกคฤหาสน์ มันก็ไม่ได้มีที่ทางอะไรกว้างขวางขนาดนั้น `
+`……พอนึกดูแล้ว ที่เหลืออยู่ก็มีแค่ป่าอันกว้างใหญ่เท่านั้น" `
+`"พอมันมารวมเข้ากับตำนานแม่มดในป่า สมมติฐานที่ผุดขึ้นมาก็เลยเป็นแบบนี้ `
+`ตาแก่อาจจะแอบสร้างคฤหาสน์ลับไว้ที่ไหนสักแห่งในป่าจริงๆ `
+`แล้วให้ชู้รักที่ชื่อว่า {f:5:เบียทริเช่} อาศัยอยู่ที่นั่น แล้วตัวเองก็แวะเวียนไปหาเป็นครั้งคราว" `
+`"…ตอนนั้นฉันเองก็ยังหนุ่มน่ะนะ `
+`ด้วยความกระตือรือร้นที่จะจับให้ได้คาหนังคาเขาว่าท่านพ่อแอบไปมีชู้ที่ไหน ฉันถึงกับเคยพยายามสะกดรอยตามตอนที่ท่านออกไปข้างนอกด้วยซ้ำ" `
+`"…แน่นอนว่าล้มเหลวน่ะ `
+`เวลาที่ท่านพ่อจะออกไปข้างนอก ท่านจะเกลียดสายตาคนเป็นพิเศษ และระแวดระวังอย่างยิ่งว่าจะมีใครมองเห็นหรือไม่ `
+`ชนิดที่ว่าผิดปกติเลยทีเดียวล่ะ `
+`เพราะอย่างนั้น ในทางกลับกันมันจึงทำให้ฉันยิ่งมั่นใจ `
+`ว่าท่านต้องออกไปข้างนอกด้วยเหตุผลที่ให้คนในครอบครัวรู้ไม่ได้อย่างแน่นอน" `
+`"ก็ออกไปหาเมียน้อยน่ะสิ `
+`คงต้องหลบๆ ซ่อนๆ สายตาคนอยู่แล้วล่ะนะ" `
+`เมื่อเห็นฮิเดโยชิพยักหน้าหงึกๆ พลางเออออเหมือนเป็นเรื่องธรรมดา เอวาก็เริ่มหน้าบึ้งขึ้นมาหน่อยๆ `
+`"...แต่เอาเถอะ `
+`เกาะนี้เป็นสถานที่ที่ท่านพ่อผู้คลั่งไคล้ตะวันตก เนรมิตความฝันของตัวเองให้เป็นจริงราวกับวาดลงบนสมุดสเก็ตช์ภาพเชียวนะ `
+`......ทุกอย่างบนเกาะนี้เป็นไปตามใจท่านพ่อทุกประการ `
+`ถ้าจะมีคฤหาสน์ลับไว้ให้เมียน้อยอยู่สักหลัง ก็ไม่เห็นจะแปลกตรงไหนเลย..." `
+`คำพูดนั้นของเอวา เหมือนช่วยพูดแทนสิ่งที่พี่น้องทั้งสี่คิดกันมาตลอด `
+`ชั่วขณะหนึ่ง ความเงียบกลับมาครอบงำในห้องอีกครั้ง ทุกคนต่างเงี่ยหูฟังเสียงลมและสายฝน... `
+`......บนเกาะนี้มีคฤหาสน์ลับที่ไม่มีใครล่วงรู้ และมีเมียน้อยของคินโซแอบอาศัยอยู่ที่นั่นมาตลอดอย่างยาวนานจริงๆ หรือ......? `
+`ทุกคนต่างคิดว่าตนเองระแวงเกินไป และลังเลที่จะเอ่ยปากพูดมาเนิ่นนาน... `
+`......ทว่านั่นกลับเป็นความเห็นร่วมกันของทุกคน `
+`คิริเอะซึ่งหลับตาฟังเรื่องนั้นมาตลอด เอ่ยถามขึ้นมาลอยๆ `
+`"...ข่าวลือเรื่องเมียน้อยของท่านพ่อนั่น มีมาตั้งแต่เมื่อไหร่เหรอคะ?" `
+`"มีมาตั้งแต่ช่วงแรกๆ ที่ย้ายมาอยู่เกาะนี้แล้วล่ะ ก็ราวๆ สามสิบปีก่อนได้มั้ง `
+`ก็นะ การก่อสร้างคฤหาสน์ลับน่ะ ถ้าพวกเราย้ายมาอยู่บนเกาะกันแล้วคงทำไม่ได้หรอก `
+`เพราะต้องมีคนกับเครื่องจักรเข้าออกนี่หว่า `
+`ประเดี๋ยวเดียวก็แตกแล้ว" `
+`"เพราะงั้นถ้าเป็นไปได้ ก็คงเป็นช่วงก่อนที่พวกเราจะย้ายมา `
+`...คงสร้างเสร็จไปพร้อมๆ กับคฤหาสน์หลังนี้ตั้งแต่สมัยที่พวกเรายังอยู่ที่โอดาวาระกันล่ะมั้ง" `
+`"คงสมเหตุสมผลดีที่จะคิดว่า ท่านพ่อตั้งใจวางแผนตั้งแต่แรกเพื่อรักษาสมดุลระหว่างชีวิตครอบครัวกับชีวิตเมียน้อยทั้งสองทางน่ะนะ `
+`และความสัมพันธ์กับเมียน้อยคนนั้น ก็น่าจะย้อนไปได้ถึงสมัยอยู่ที่โอดาวาระด้วย" `
+`"คงงั้น `
+`ถ้าหากเป็นจริงตามที่ท่านพ่อบอก ว่าทองคำมหาศาลที่กลายเป็นทุนฟื้นฟูตระกูลอุชิโรมิยะได้มาจากเธอล่ะก็ `
+`ก็น่าจะมองได้ว่าพวกเขาสนิทสนมกันมาตั้งแต่สมัยโอดาวาระแล้ว `
+`......ความสัมพันธ์ที่ไว้ใจกันถึงขนาดให้กู้ยืมทองคำมหาศาลได้ `
+`ไม่อยากจะนึกเลยว่าความผูกพันนั้นเก่าแก่แค่ไหน" `
+`".........ท่านพ่ออาจได้รับคำแนะนำล้ำค่าบางอย่างในการทำธุรกิจให้ประสบความสำเร็จก็ได้ค่ะ `
+`จึงเป็นเรื่องปกติที่จะคิดว่า คนผู้นั้นมอบทองคำให้ด้วยความรู้สึกซาบซึ้งในบุญคุณ `
+`ถ้าคิดแบบนั้น หลังจากนั้นจะยังสนิทสนมกันอยู่ก็เป็นเรื่องธรรมดาค่ะ `
+`นั่นคงไม่ใช่ความสัมพันธ์อันเสื่อมเสียแบบเมียน้อยแน่ แต่ต้องเป็นในฐานะผู้มีพระคุณที่ช่วยกอบกู้ตระกูลอุชิโรมิยะจากวิกฤติต่างหาก" `
+`"……ที่นัตสึฮิซังพูดมันก็มีเหตุผลอยู่หรอกนะ `
+`แต่ถึงจะอย่างนั้น การสร้างคฤหาสน์ลับให้ไปอยู่ มันไม่ออกนอกหน้าไปหน่อยเรอะ `
+`มันต้องมีความรู้สึกบางอย่างที่มากกว่าแค่คำว่าบุญคุณอยู่ด้วยไม่ใช่เหรอ" `
+`"ก็นะ ทั้งหมดมันก็แค่การคาดเดา `
+`……อีกอย่าง ก็ยังไม่มีใครหาคฤหาสน์ลับนั่นเจอสักคน `
+`...พี่ใหญ่ พี่คิดจะพัฒนาเกาะนี้ให้เป็นรีสอร์ตใช่ไหมล่ะ? `
+`ตอนทำ ไม่แน่อาจจะบังเอิญไปสะดุดเจอก็ได้นะ? `
+`เผลอๆ อาจจะเจอทองคำอยู่ที่นั่นด้วยก็ได้" `
+`"...ฮะฮะฮะฮ่า `
+`แกคิดว่าเกาะร็อกเค็นจิมะเป็นเกาะมหาสมบัติหรือไงกัน?" `
+`"อย่ามาแกล้งไขสือหน่อยเลย `
+`...พวกเรารู้นะว่าที่พี่อ้างเรื่องพัฒนารีสอร์ต จริงๆ แล้ววางแผนจะสำรวจทั่วทั้งเกาะใช่ไหมล่ะจ๊ะ? `
+`แต่ดูเหมือนจะทำไม่สำเร็จเพราะเกิดเรื่องวุ่นวายอย่างที่พูดกันไปเมื่อกี้นี้สินะ?" `
+`"ไม่รู้ว่าพูดเรื่องอะไร แต่เข้าใจผิดแล้วล่ะ `
+`การสำรวจเกาะถือเป็นเรื่องปกติอย่างยิ่งในฐานะขั้นแรกของการทำรีสอร์ตไม่ใช่หรือ" `
+`เคราส์พยายามแกล้งทำเป็นไขสือ แต่สำหรับพวกพี่น้องที่รู้จักเขาดีแล้ว มันช่างดูเสแสร้งอย่างเห็นได้ชัด `
+`...เคราส์มั่นใจอย่างไม่ต้องสงสัยเลยว่ามีคฤหาสน์ลับอยู่จริง `
+`ดังนั้น เขาจึงอ้างเรื่องการพัฒนารีสอร์ตเพื่อสำรวจเกาะอย่างละเอียด หวังจะหาเบาะแสที่ซ่อนทองคำ `
+`ไม่อาจรู้ได้เลยว่าความมั่นใจนั้นเป็นแค่การคิดไปเอง หรือว่ามีหลักฐานเป็นชิ้นเป็นอันกันแน่ `
+`……ทว่าในเมื่อคนเจ้าเล่ห์อย่างเคราส์ยังปักใจเชื่อ `
+`พวกพี่น้องก็มั่นใจเช่นกันว่าจะต้องมีหลักฐานที่น่าเชื่อถือพอให้คิดเช่นนั้นแน่ๆ... `
+`"……เรื่องที่มีแม่มดอาศัยอยู่ในป่าน่ะ ฟังดูเป็นนิทานหลอกเด็กก็จริง `
+`แต่เรื่องที่มีคฤหาสน์ที่ไม่มีใครรู้ซ่อนอยู่ในป่า แล้วมีสาวผมบลอนด์แอบอาศัยอยู่อย่างเงียบๆ เนี่ย มันก็ฟังดูเป็นนิทานพอกันเลยนะ" `
+`"นั่นสินะ `
+`ถ้าดูแค่สถานการณ์ล่ะก็ เหมือนหลุดมาจากนิทานอะไรสักเรื่องเลยเนอะ `
+`โรซ่า เธอชอบอะไรแบบนี้ไม่ใช่เหรอจ๊ะ" `
+`"……เอ๋ ……ก...ก็ นะ..." `
+`"ช่วงที่สร้างคฤหาสน์บนเกาะนี้น่ะ เป็นยุคที่ท่านพ่อรุ่งเรืองถึงขีดสุดเชียวล่ะ `
+`ถ้าใช้เงินหว่าน ไม่ว่าความเพ้อฝันแบบไหนก็คงเนรมิตให้เป็นจริงได้ทั้งนั้น `
+`...คฤหาสน์ของแม่มดที่ตั้งอยู่อย่างเงียบสงบในป่า `
+`……เป็นสถานการณ์แบบที่ท่านพ่อน่าจะชอบซะด้วย" `
+`"……นั่นสิวะ `
+`จะว่าแนวไสยศาสตร์หรือแนวเทพนิยายดีล่ะ `
+`...รู้สึกเหมือนจะเป็นรสนิยมของตาแก่นั่นเลย" `
+`บนเกาะแห่งนี้ที่ตระกูลอุชิโรมิยะอาศัยอยู่มานานถึงสามสิบปี `
+`มีคฤหาสน์ลับที่ไม่มีใครรู้ตั้งอยู่อย่างเงียบเชียบ และมีแม่มดที่รู้จักเพียงแค่จากภาพเหมือนอาศัยอยู่... `
+`เรื่องเล่าที่ยากจะเชื่อในทันทีนี้ `
+`...เมื่อมีทั้งนิสัยประหลาดและทรัพย์สมบัติมหาศาลของคินโซแล้ว ก็อาจจะไม่ใช่แค่เรื่องเพ้อฝันเสียทีเดียว... `
+`"……การที่ท่านพ่อจะวาดฝันแบบนั้น แล้วสร้างคฤหาสน์ลับขึ้นมา อาจจะไม่ใช่เรื่องที่เป็นไปไม่ได้ก็ได้ค่ะ `
+`……แต่ถ้าพูดกันตามความเป็นจริงแล้ว `
+`การให้ผู้หญิงที่ตนรักอาศัยอยู่ในคฤหาสน์ลับนั่นมานานหลายสิบปีโดยไม่ขัดสนเลยเนี่ย มันทำได้จริงงั้นเหรอคะ...?" `
+`"……แหม `
+`ถ้ามีรักซะอย่าง มันก็น่าจะทำได้ไม่ใช่เหรอจ๊ะ?" `
+`"สิ่งอำนวยความสะดวกเพื่อให้ผู้หญิงที่ตนรักอยู่อย่างสุขสบายไงคะ `
+`……แถมยังต้องในแบบฉบับของท่านพ่ออีกด้วย `
+`ถึงแม้ขนาดจะเล็ก แต่ก็ต้องเป็นคฤหาสน์ที่พิถีพิถันและอยู่สบายอย่างไม่ต้องสงสัย" `
+`"แล้วการจะดูแลรักษามัน `
+`ทั้งไฟฟ้า `
+`แก๊ส `
+`และประปา `
+`หรือบางทีอาจจำเป็นต้องมีคนคอยดูแลเรื่องรอบตัวด้วย `
+`แค่เรื่องอาหารการกินก็คงยุ่งยากน่าดูแล้วนะคะ" `
+`"เสื้อผ้า เครื่องสำอาง ข้าวของเครื่องใช้ประจำวัน `
+`...ของใช้รอบตัวของผู้หญิงมันไม่ได้เรียบง่ายขนาดนั้นหรอกนะ `
+`……จะดูแลสิ่งเหล่านั้นทั้งหมดได้โดยไม่ให้คนในตระกูลหรือคนรับใช้รู้เห็นเลยจริงๆ หรือคะ" `
+`"…………พอเธอพูดถึงขนาดนั้น มันก็ฟังดูมีน้ำหนักน้อยลงจริงๆ นั่นแหละ `
+`...แต่ถึงอย่างนั้น ความรู้สึกที่ว่าถ้าเป็นตาแก่นั่นอาจจะทำได้จริงๆ มันก็ยังค้างคาอยู่นะ `
+`...ก็นะ เพราะเป็นตาแก่นั่นนี่หว่า" `
+`"นั่นสินะ `
+`...ก็ท่านพ่อคนนั้นนี่นะ" `
+`"ถ้าเป็นสิ่งที่ท่านพ่อคิดจะทำแล้ว ไม่ว่าจะเกิดอะไรขึ้นท่านก็ต้องทำให้สำเร็จค่ะ `
+`...เหตุผลประเภทที่ว่า คนทั่วไปทำได้ยากก็คงเป็นไปไม่ได้ ใช้กับท่านพ่อคนนี้ไม่ได้หรอกค่ะ" `
+`"อืม `
+`กับเรื่องของท่านพ่อเท่านั้นที่ไม่ควรประเมินต่ำไปเด็ดขาด `
+`……ความบ้าคลั่งของท่านพ่อน่ะ ความคิดคนธรรมดาไม่อาจเข้าใจได้หรอก" `
+`ถ้าเป็นคินโซคน "นั้น" ล่ะก็ อาจจะทำลงไปจริงๆ ก็ได้ `
+`...ตราบใดที่มีคำนำหน้านี้แปะอยู่ เรื่องเหลวไหลแค่ไหนก็พลอยดูมีความน่าเชื่อถือขึ้นมาไม่น้อยทีเดียว `
+`ถึงกระนั้น ข้อโต้แย้งของคิริเอะก็ไม่ได้สั่นคลอนลงไปเลย `
+`มันเทียบไม่ได้เลยกับการแอบเลี้ยงแมวไว้ในกล่องกระดาษไม่ให้พ่อแม่รู้ `
+`การแอบดูแลมนุษย์คนหนึ่งอย่างเป็นความลับมานานถึงสามสิบปี มันต้องใช้ความพยายามมหาศาลจนประเมินค่าไม่ได้เลยจริงๆ... `
+`"……อีกอย่าง ตำนานทองคำของท่านพ่อมันเริ่มขึ้นตั้งแต่ก่อนจะได้เกาะร็อกเค็นจิมะมาครอบครองซะอีกนะ `
+`งั้นก็แปลว่าความสัมพันธ์กับชู้รักคนนั้นก็ยาวนานกว่า 30 ปีแล้วสินะ... `
+`แล้วตอนนี้จะอายุเท่าไหร่กันล่ะ? `
+`เผลอๆ อาจจะรุ่นราวคราวเดียวกับพวกเรา หรือแก่กว่าด้วยซ้ำไม่ใช่เรอะ?" `
+`"...อายุป่านนั้น สังขารก็คงเริ่มโรยราแล้วด้วย `
+`ไม่รู้หรอกนะว่าเป็นคฤหาสน์แบบไหน แต่การใช้ชีวิตหลบๆ ซ่อนๆ ไม่ให้ใครเห็นจนเกือบเหมือนโดนกักบริเวณเนี่ย คงพูดไม่ได้เต็มปากหรอกว่าอยู่สบาย..." `
+`"นั่นสินะ `
+`...ถ้าเรื่องที่ท่านพ่อเล่าเกี่ยวกับ{f:5:เบียทริเช่}เป็นความจริงล่ะก็ ความสัมพันธ์นั้นก็กินเวลากว่า 30 ปีแล้ว `
+`...ตอนนั้นอาจจะเป็นสาวน้อยพราวเสน่ห์ก็จริงอยู่ แต่ตอนนี้คงสมเหตุสมผลกว่าถ้าจะมองว่าเป็นผู้หญิงเขี้ยวลากดินรุ่นราวคราวเดียวกับพวกเรา `
+`ดูจากเนื้อความในจดหมายนั่นก็เดาได้ไม่ยากเลยนี่นะ" `
+`"ว่าแต่คนอื่นเข้า `
+`คุ-คุ-คุ" `
+`เคราส์หัวเราะราวกับจะบอกว่า หล่อนเองก็ไม่ได้ต่างกันหรอก `
+`แน่นอนว่าเอวาฉุนกึก แต่เธอก็ไม่ได้ต่อปากต่อคำกลับไป `
+`"พอเถอะพี่ `
+`...แล้วถ้าสิ่งที่พวกเราคิดมันเป็นจริง ยัยนั่นก็คงอยากจะเข้ามาร่วมศึกแย่งมรดกของพ่ออย่างผ่าเผยแน่ๆ `
+`ก็แหม... ไม่เหมือนกับแม่ตรงที่มีโอกาสสูงที่พ่อกับยัยนั่นจะรักกันจริงๆ นี่นา `
+`เจ้าตัวนอกจากจะรู้ว่าตัวเองเป็นชู้รักแล้ว ก็อาจจะมีความภาคภูมิใจในฐานะภรรยาตัวจริงอยู่ด้วยก็ได้" `
+`"......นั่นถือเป็นการดูหมิ่นท่านแม่นะคะ" `
+`"เออ โทษที `
+`...แต่ทุกคนก็รู้อยู่แก่ใจนี่ว่า พ่อกับแม่แต่งงานกันเพราะการเมืองตามที่พวกผู้อาวุโสในตระกูลจัดแจง `
+`...เพราะงั้นแหละ ถึงได้มั่นใจว่าพ่อจะมีชู้รักก็ไม่แปลกอะไรเลย" `
+`ตระกูลตกต่ำลงหลังเหตุการณ์แผ่นดินไหวครั้งใหญ่ในคันโต และคินโซก็ถูกดันขึ้นมาเป็นประมุขตระกูลอุชิโรมิยะโดยไม่ได้ต้องการ `
+`ทว่าในช่วงแรก คินโซอยู่ภายใต้อิทธิพลอันแข็งแกร่งของพวกผู้อาวุโสในตระกูลที่หวังจะใช้เขาเป็นหุ่นเชิด จึงไม่ต่างอะไรกับตุ๊กตาชักใย `
+`เขาไม่ได้รับอนุญาตให้ตัดสินใจอะไรด้วยตัวเอง แม้แต่คู่แต่งงานก็ยังปฏิเสธไม่ได้... `
+`...นับแต่คินโซได้พบแม่มดทองคำ {f:5:เบียทริเช่} ในวันคืนอันห่างไกลนั้น, `
+`ตำนานทองคำของคินโซก็พลันถูกแต่งแต้มให้กลายเป็นเรื่องราวอันน่าตื่นตา `
+`นั่นหมายความว่า `
+`...มันอาจจะหมายถึง... `
+`การที่คินโซได้พบกับผู้หญิงที่เขารักจากใจจริงเข้าแล้วก็ได้ `
+`หากหญิงผู้นั้นรับรู้ถึงเรื่องราวความเป็นมาทั้งหมด `
+`ต่อให้จะไม่มีความสัมพันธ์ตามกฎหมาย แต่หากเธอจะตระหนักว่าตัวเองเป็นภรรยาที่แท้จริงอยู่ในใจ ก็ไม่ใช่เรื่องแปลกประหลาดอะไรเลย `
+`...และตอนนี้ ภรรยาถูกต้องตามกฎหมายก็ตายไปแล้ว... `
+`"...ถ้าเป็นงั้นจริง ยัยนั่นก็คงตั้งใจเต็มที่ที่จะเข้ามาเอี่ยว ไม่ใช่แค่เรื่องสิทธิ์ในทรัพย์สิน แต่รวมไปถึงศึกแย่งชิงตำแหน่งผู้นำตระกูลด้วยเลยล่ะสิ" `
+`"......อย่างนี้นี่เอง `
+`เริ่มจะมองเห็นเจตนาของจดหมายฉบับนี้ขึ้นมาบ้างแล้วล่ะ `
+`มอบตำแหน่งผู้นำตระกูลให้แก่ผู้ที่ไขปริศนาของจารึกได้... `
+`หมายความแบบนี้เองสินะ...?" `
+`"ต่อให้ชู้รักคนนั้นจะมีลำดับอาวุโสในตระกูลอุชิโรมิยะขึ้นมาจริงๆ แต่ในเมื่อไม่ได้สืบสายเลือดจากท่านพ่อโดยตรง ลำดับก็ต้องต่ำกว่าพวกลูกๆ อยู่แล้ว `
+`...พูดง่ายๆ ก็คือ ลำดับต่ำกว่าโรซ่าไปขั้นหนึ่ง `
+`ไม่มีทางอยู่ในระดับที่จะเข้าร่วมศึกแย่งชิงตำแหน่งประมุขได้เลยสักนิด" `
+`"อย่างนี้นี่เอง `
+`...ถ้าไขจารึกของแม่มดได้ ก็จะได้สืบทอดตำแหน่งผู้นำตระกูลโดยไม่สนลำดับอาวุโส `
+`พูดอีกอย่างก็คือ เป็นเงื่อนไขที่ได้เปรียบที่สุดสำหรับ{f:5:เบียทริเช่}ที่ไม่มีทางเป็นไปได้อย่างสิ้นเชิงนั่นแหละ" `
+`การฟื้นฟูของตระกูลอุชิโรมิยะสำเร็จลงได้ก็เพราะทองคำที่{f:5:เบียทริเช่}มอบให้ `
+`...นั่นหมายความว่า เป็นผลงานความดีความชอบของเธอ `
+`ในเมื่อเป็นทรัพย์สมบัติที่สร้างขึ้นมาร่วมกันระหว่างเธอกับคินโซ จึงเป็นธรรมดาที่จะคิดว่าตนเองควรจะเป็นผู้สืบทอดมัน... `
+`และย่อมเป็นธรรมดาเช่นกันที่จะคิดว่า จะไม่มีวันยอมยกให้พวกลูกๆ ที่เกิดจากภรรยาที่ไร้ความรักแม้แต่แดงเดียว `
+`"บ-บังอาจเกินไปแล้วนะคะ...! `
+`ต่อให้มีชู้รักแบบนั้นอยู่จริง แต่การคิดจะแย่งชิงสิทธิ์สืบทอดตำแหน่งประมุขตระกูล มันช่างเป็นการกระทำอันอุกอาจที่ไม่เจียมตัวเอาเสียเลย! `
+`ช่างไม่รู้จักที่ต่ำที่สูงเสียจริง...!" `
+`นัตสึฮิหน้าแดงก่ำ กำหมัดแน่นจนสั่น `
+`...ตัวเธอเองก็มีเบื้องลึกเบื้องหลังอันซับซ้อนในการเข้ามาสู่ทะเบียนบ้านของตระกูลอุชิโรมิยะเช่นกัน `
+`คนที่รู้เรื่องนั้นดีต่างเข้าใจความรู้สึกของเธอที่ออกตัวปกป้องภรรยาผู้ล่วงลับของคินโซได้พอสมควร `
+`"...แหม แต่ก็เพราะความอุกอาจนั่นแหละไม่ใช่เหรอ พวกเราทุกคนถึงได้มีโอกาสอย่างเท่าเทียมกันแบบนี้? `
+`แถมท่านพ่อเองก็ทรงยอมรับการกระทำอันอุกอาจนี้แบบเงียบๆ ซะด้วย `
+`......คนที่จะได้สืบทอดตระกูลอุชิโรมิยะ จะเป็น{f:5:เบียทริเช่}ที่เป็นชู้รัก หรือจะเป็นพวกเราที่สืบสายเลือดมาแต่ไร้ซึ่งความรักกันแน่ `
+`ท่านคงอยากจะให้พวกเราแย่งชิงกันเพื่อพิสูจน์ให้เห็นกับตาล่ะมั้งนะ" `
+`เมื่อเอวายิ้มเจ้าเล่ห์พร้อมส่งสายตาเย้าแหย่ เคราส์ก็ยักไหล่แล้วเบือนสายตาหนี `
+`"...แต่การที่ทางนั้นเป็นฝ่ายเสนอเงื่อนไขนี้ขึ้นมาเอง `
+`ก็แปลว่าทางนั้นมั่นใจว่าจะชนะมากพอไม่ใช่เหรอคะ" `
+`"น-นั่นก็จริงด้วยแฮะ `
+`...ประการแรก ถ้าข้อความในจดหมายนั้นเป็นจริง {f:5:เบียทริเช่}ก็คือนักเล่นแร่แปรธาตุประจำตัวของท่านพ่อนะ `
+`พูดง่ายๆ ก็คือ ผู้ดูแลทองคำ `
+`ถ้าเธอจะรู้ที่ซ่อนของมันก็ไม่ใช่เรื่องแปลกประหลาดอะไรเลยไม่ใช่เรอะ!" `
+`"แบบนี้มันน่าเกลียดเกินไปแล้ว `
+`เหมือนมาทายปริศนาที่ตัวเองรู้อยู่แล้วว่าคำตอบคืออะไรชัดๆ! `
+`ถ้าจู่ๆ โผล่หน้ามาหน้าตาเฉยแล้วบอกว่า 'นี่คือคำตอบ ตำแหน่งผู้นำตระกูลขอรับไปล่ะนะ' อะไรทำนองนี้ล่ะก็ `
+`พวกเราก็โดนฮุบเอาไปหมดเกลี้ยงเลยสิเนี่ย!" `
 `"............ `
-`...That's right. `
-`The person who brings up a riddle always knows the answer. `
-`There's a good chance that this is all a trap to steal everything from us." `
-`"...If you think about it like that, don't you start to doubt whether she really had any gold in the first place? `
-`Why would she tell us about it? `
-`All she has to do is keep quiet and embezzle it." `
-`"It really is... `
-`strange." `
-`That certainly was the case. `
-`If the epitaph showed the way to the hidden gold, why would she challenge them to try and solve it? `
-`If they actually did solve it, wouldn't the gold all be stolen from her...? `
-`Could it be that this person was trying to stir the siblings up so they'd solve the epitaph, `
-`and then planned to steal it away at the last second...? `
-`It was an extremely logical possibility. `
-`"......No, `
-`if you spin the chessboard around, there might be a pretty good chance that they actually do have the gold." `
-`"Why are you so certain?" `
-`"...Wait, Aneki. `
-`...Kyrie, please keep talking. `
-`Why do you think that?" `
-`"After all, do they really think we'll let go of the Ushiromiya Family Headship... `
-`just because someone tells us the answer to the riddle in the witch's epitaph? `
-`That we'll be so impressed by their answer...that we'll just give up?" `
-`"...Well, `
-`...that's true. `
-`No way they're so naive that they assumed we'd just give up after being told the answer to a riddle, `
-`that we'd just say "Here you go" and hand it over." `
-`"Of course. `
-`The Headship of the Ushiromiya family is not something that can be handed over so easily!" `
-`"That's it exactly. `
-`No matter how {f:5:Beatrice} might one-sidedly propose a game like this, even if she were to spectacularly show us the answer, `
-`there's no way we'd obediently hand over the Headship. `
-`...In other words, unless she has a compelling force in the form of challenging us to a game with equal conditions for us all, `
-`this won't truly count as a game." `
-`"You're right. `
-`...Unless the losers have no choice but to give up on the Headship {i:because of a compelling force}, this won't really count as a game." `
-`"And what might this compelling force be? `
-`Would they bind us in chains and threaten us into handing over the Headship?" `
-`"......I see. `
-`I get it. `
-`...They'd just have to do something to make us want to give up the Headship willingly. `
-`Yes, I see. `
-`...To do that, {f:5:Beatrice} would have to own 10 tons of gold...!" `
-`"I-I see, I get it too! `
-`In other words, ...it's a trade?!" `
-`"Huh? `
-`Wh-What do you mean...? `
-`A trade? `
-`Trade what?!" `
-`"The Ushiromiya Family Headship for the hidden gold. `
-`...{f:5:Beatrice} surely plans to tell us the location of the 10 tons of gold...and use that as a bribe to gain the Ushiromiya Family Headship." `
-`"R‐ridiculous!!" `
-`"They want to trade the Headship of the glorious Ushiromiya family for...m-money?! `
-`That's blasphemy!! `
-`Blasphemy against the Ushiromiya family!!" `
-`"...Please listen without getting mad. `
-`...About how much wealth does this glorious Ushiromiya family have right now? `
-`Are we really that affluent?" `
-`"Th-The definition of affluence is not dependent on property. `
-`It is about heart! `
-`Our financial situation has nothing to-" `
-`Krauss interrupted Natsuhi as she started to go on and on emotionally. `
-`In this situation, the more she went on like that, the worse it would actually sound. `
-`"...Me aside, I hear your current situations are...quite unfavorable." `
-`"Oh, really? `
-`I've heard that your financial situation's really bad too. `
-`Offering up more and more as collateral for new money to gamble with. `
-`Repeatedly dabbling in new gambles, unable to accept your losses. `
-`...If we count what's going on behind the scenes, you're in even bigger financial straits than the rest of us." `
-`"Just how much money have you lost, Nii-san? `
-`You have no talent!" `
-`"Wh-Who are you saying has no talent?!! `
-`And what do you mean, financial straits?!!" `
-`Natsuhi became indignant once more, but Krauss raised his hand again and interrupted her. `
-`"...It seems you are making a small mistake. `
-`Business is not something that can be judged based on current progress alone. `
-`For someone with a long-term outlook on business such as myself, `
-`it may sometimes appear at a glance that I have suffered significant short-term losses." `
-`"Aniki, `
-`we've been collecting evidence. `
-`Your position right now isn't one to be proud of. `
-`...So this is what Kyrie's trying to say. `
-`...Every one of us has got money trouble. `
-`And {f:5:Beatrice} has 10 tons of gold." `
-`"...As the only person who knows the location of the 10 tons of gold, {f:5:Beatrice} is planning on using it to force us to sell the Headship. `
-`...About how much is 10 tons of gold worth?" `
-`"At a rough estimate, ...let's say 2 billion yen? `
-`......No, 20 billion yen. `
-`With that much piled up, we'd be ecstatic to accept her as the Successor." `
-`The scene returned to silence. `
-`In fact, the rain and wind felt even noisier now. `
-`...It was probably the sound of the windstorm racing through the insides of their minds... `
-`"......Th-This isn't funny. `
-`...To think we'd give up the Headship to some woman of doubtful origin... `
-`...just because she had a little money stored up..." `
-`"Don't be stupid...! `
-`The Headship wasn't even yours in the first place, right...?! `
-`We've got nothin' to lose and money to gain. `
-`We'll have to calculate our profit and loss, but it's somethin' worth listenin' to...!" `
-`They knew that Krauss had eaten up much of the Ushiromiya family's assets. `
-`So, it was dregs that remained of that inheritance, ...versus "the cost of being accepted as the Head" that {f:5:Beatrice} would pay. `
-`It was a shame, but honestly, the former was less enticing than the latter. `
-`"...Well, it probably wouldn't end up as four equal portions. `
-`Since Aniki would be giving up his position of Successor, his portion would have to be larger. `
-`...Makes me feel kinda jealous, you know?" `
+`...นั่นสินะ `
+`คนที่ตั้งปริศนาย่อมรู้คำตอบที่ถูกต้องอยู่เสมออยู่แล้ว `
+`มีความเป็นไปได้สูงทีเดียวว่านี่จะเป็นกับดักที่สร้างขึ้นเพื่อแย่งชิงทุกอย่างไปจากพวกเรา" `
+`"...ถ้าคิดไปถึงขั้นนั้นแล้ว ไม่คิดบ้างเหรอว่าตั้งแต่แรกหล่อนมีทองคำอยู่จริงหรือเปล่าก็ชักน่าสงสัยแล้วนะ? `
+`ทำไมถึงต้องมาบอกให้พวกเรารู้ว่ามันมีอยู่ด้วยล่ะ `
+`แค่เงียบไว้แล้วยักยอกไปคนเดียวก็สิ้นเรื่องแล้ว" `
+`"จริงด้วยสิ `
+`...ฟังดูแปลกชะมัด" `
+`มันเป็นอย่างนั้นจริงๆ `
+`ถ้าหากจารึกนั่นบอกที่ซ่อนของทองคำลับจริง ทำไมถึงต้องมายั่วยุให้พวกเขาลองไขดูด้วยล่ะ? `
+`ถ้าเกิดมีคนไขได้ขึ้นมาจริงๆ ทองคำก็ไม่โดนแย่งไปหรอกหรือ...? `
+`หรือว่า จะตั้งใจยุให้พวกพี่น้องไขจารึก `
+`แล้วกะจะแอบมาชุบมือเปิบในวินาทีสุดท้ายกันแน่... `
+`นั่นเป็นข้อสันนิษฐานที่สมเหตุสมผลอย่างยิ่ง `
+`"......ไม่หรอกค่ะ `
+`ถ้าลองพลิกกระดานหมากรุกคิดดูแล้วล่ะก็ ความเป็นไปได้ที่ทางนั้นจะมีทองคำอยู่จริงๆ ก็อาจไม่ได้ต่ำขนาดนั้นนะคะ" `
+`"ทำไมถึงพูดจาฟันธงขนาดนั้นได้ล่ะจ๊ะ?" `
+`"...เดี๋ยวก่อนพี่ `
+`......คิริเอะ พูดต่อทีสิ `
+`ทำไมถึงคิดแบบนั้นล่ะ?" `
+`"ท้ายที่สุดแล้ว พวกเขาคิดจริงๆ เหรอว่าเราจะยอมสละตำแหน่งประมุขตระกูลอุชิโรมิยะ... `
+`เพียงเพราะมีใครมาบอกคำตอบของปริศนาในคำจารึกของแม่มด? `
+`จะซึ้งในคำตอบของปริศนา... จนยอมยกธงขาวง่ายๆ งั้นเหรอ?" `
+`"...อืม นั่นสินะ `
+`......มันก็จริงอย่างที่ว่า `
+`แค่โดนบอกคำตอบของปริศนาเข้าหน่อย แล้วคิดว่าพวกเราจะยอมแพ้ง่ายๆ `
+`แล้วยื่นตำแหน่งผู้นำตระกูลให้แบบ 'เชิญตามสบายเลยครับ' เนี่ย มันก็คงไร้เดียงสาเกินไปหน่อยล่ะนะ" `
+`"แน่นอนอยู่แล้วค่ะ `
+`ตำแหน่งประมุขแห่งตระกูลอุชิโรมิยะ ใช่เรื่องที่จะมายกให้กันด้วยเรื่องแค่นั้นเสียเมื่อไหร่!" `
+`"มันก็คือเรื่องนั้นแหละค่ะ `
+`ต่อให้{f:5:เบียทริเช่}จะเสนอเกมแบบนี้ขึ้นมาฝ่ายเดียว และต่อให้จะแสดงคำตอบให้เห็นอย่างงดงามตระการตาแค่ไหนก็ตาม `
+`พวกเราก็ไม่มีทางยอมส่งมอบตำแหน่งผู้นำตระกูลให้โดยดีหรอกค่ะ `
+`……คือถ้าไม่มีพลังบังคับว่าพวกเราต้องยอมรับคำท้าในเกมนี้ด้วยเงื่อนไขที่เท่าเทียมกันแล้วละก็ `
+`เกมนี้ก็ไม่มีทางเกิดขึ้นได้หรอกนะ" `
+`"นั่นสิ `
+`……ถ้าตอนแพ้ไม่มี{i:พลังบังคับให้ต้องยอมยกตำแหน่งประมุขให้} เกมนี้มันก็เป็นไปไม่ได้หรอก" `
+`"ที่ว่าพลังบังคับนั่นหมายความว่าอย่างไรกัน? `
+`จะเอาโซ่มาล่ามพวกเราแล้วข่มขู่ให้ยอมยกตำแหน่งประมุขให้อย่างนั้นหรือ?" `
+`"………อย่างนี้นี่เอง `
+`เข้าใจแล้วล่ะ `
+`……ก็แค่ทำให้พวกเราอยากสละตำแหน่งประมุขด้วยความเต็มใจก็พอสินะ `
+`จริงด้วยสิ `
+`…ถ้าอย่างนั้นละก็ {f:5:เบียทริเช่}ก็จำเป็นต้องมีทองคำ 10 ตันจริงๆ น่ะสิ…!" `
+`"ง-งั้นรึ ลุงก็เข้าใจแล้วเหมือนกัน! `
+`พูดง่ายๆ ก็คือ…การเจรจาแลกเปลี่ยนสินะ?!" `
+`"เอ๊ะ? `
+`ม-หมายความว่าอย่างไรกันคะ… `
+`แลกเปลี่ยน? `
+`แลกเปลี่ยนอะไรกันคะ?!" `
+`"ตำแหน่งประมุขตระกูลอุชิโรมิยะกับทองคำลับยังไงล่ะ `
+`…{f:5:เบียทริเช่}คงกะจะเปิดเผยที่ซ่อนของทองคำ 10 ตัน แล้วใช้มันติดสินบนเพื่อซื้อตำแหน่งประมุขตระกูลอุชิโรมิยะไปแน่" `
+`"น-น่าขันสิ้นดี!!" `
+`"คิดจะเอาตำแหน่งประมุขของตระกูลอุชิโรมิยะอันทรงเกียรติ…ม-มาแลกเปลี่ยนกับเงินทองเนี่ยนะคะ?! `
+`เป็นการลบหลู่ชัดๆ!! `
+`เป็นการลบหลู่ต่อตระกูลอุชิโรมิยะที่สุดค่ะ!!" `
+`"……ฟังก่อนอย่าเพิ่งโมโหสิ `
+`…ตระกูลอุชิโรมิยะอันทรงเกียรติที่ว่านั่น ตอนนี้มีทรัพย์สมบัติอยู่สักเท่าไหร่กันเชียว? `
+`พวกเราร่ำรวยขนาดนั้นจริงเหรอ?" `
+`"ค-คำนิยามของความร่ำรวยไม่ได้ตัดสินกันที่ทรัพย์สมบัติค่ะ `
+`มันขึ้นอยู่กับจิตใจต่างหาก! `
+`สถานะทางการเงินของพวกเรามันเกี่ยวอะไรกับ—" `
+`เคราส์ยกมือห้ามนัตสึฮิที่เริ่มรัวคำพูดออกมาด้วยอารมณ์ `
+`ในสถานการณ์ตอนนี้ ยิ่งเธอพูดแก้ตัวใส่อารมณ์มากเท่าไหร่ มันก็ยิ่งฟังดูตรงกันข้ามเท่านั้น `
+`"………เรื่องของฉันเอาไว้ก่อนเถอะ แต่ได้ยินมาว่าสถานการณ์ของพวกเธอก็ไม่สู้ดีนักไม่ใช่หรือ" `
+`"แหม จริงเหรอจ๊ะ? `
+`ฉันก็ได้ยินมาเหมือนกันนะว่าสถานะทางการเงินของพี่เองก็ไม่สู้ดีเอามากๆ เลยเหมือนกันน่ะ? `
+`เอาโน่นเอานี่ไปค้ำประกันเป็นว่าเล่นเพื่อเอาเงินมาลงพนันก้อนใหม่ `
+`เพราะไม่ยอมรับความพ่ายแพ้ ก็เลยเอาตัวเข้าไปเสี่ยงกับการพนันรอบใหม่อยู่เรื่อยๆ `
+`…ถ้าพูดถึงเรื่องไส้ในละก็ ในหมู่พวกเราไม่มีใครชักหน้าไม่ถึงหลังเท่าพี่อีกแล้วล่ะ" `
+`"ทำเงินสูญไปเท่าไหร่แล้วล่ะ พี่เคราส์ `
+`ไม่มีฝีมือเอาเสียเลย!" `
+`"บ-บอกว่าใครไม่มีฝีมือกันคะ!! `
+`แล้วที่ว่าชักหน้าไม่ถึงหลังนั่นมันหมายความว่าอย่างไรกันคะ!!" `
+`นัตสึฮิเดือดดาลขึ้นมาอีกครั้ง ทว่าเคราส์ก็ยกมือขึ้นห้ามเธอไว้อีกรอบ `
+`"……ดูเหมือนจะเข้าใจผิดกันไปหน่อยแล้วนะ `
+`ธุรกิจน่ะไม่ได้ตัดสินกันแค่ผลระหว่างทางหรอก `
+`ถ้าเป็นธุรกิจที่มองการณ์ไกลอย่างของฉันแล้วละก็ `
+`ในช่วงเวลาสั้นๆ บางทีอาจดูเหมือนว่าขาดทุนก้อนโตอยู่บ้างก็เท่านั้นเอง" `
+`"พี่ใหญ่ `
+`พวกฉันไปสืบเบื้องลึกมาหมดแล้วน่า `
+`ตอนนี้ไม่ใช่เวลามาวางฟอร์มแล้ว `
+`……คือที่คิริเอะอยากจะบอกมันแบบนี้น่ะ `
+`……พวกเราทุกคนกำลังร้อนเงินกันหมด `
+`และ{f:5:เบียทริเช่}ก็มีทองคำอยู่ 10 ตัน" `
+`"……{f:5:เบียทริเช่}ตั้งใจจะใช้ทองคำ 10 ตันที่มีเพียงตัวเองรู้ที่ซ่อน บังคับให้พวกเรายอมขายตำแหน่งประมุขตระกูลให้น่ะสิ `
+`…ทองคำ 10 ตันมีมูลค่าประมาณเท่าไหร่กันนะ?" `
+`"ถ้ากะคร่าวๆ …สักสองพันล้านเยน? `
+`………ไม่สิ สองหมื่นล้านเยนต่างหาก `
+`ถ้าเอาเงินกองโตขนาดนั้นมากองตรงหน้า พวกเราคงยอมรับหล่อนเป็นประมุขตระกูลคนต่อไปอย่างยินดีปรีดาแน่" `
+`บรรยากาศเงียบกริบลงในทันใด `
+`ไม่สิ กลับรู้สึกว่าเสียงลมฝนด้านนอกอึกทึกขึ้นกว่าเดิมเสียอีก `
+`…บางทีนั่นอาจเป็นเสียงพายุร้ายที่กำลังพัดกระหน่ำอยู่ภายในใจของพวกเขาด้วยก็เป็นได้… `
+`"…………ม-…ไม่ตลกเลยนะยะ `
+`…คิดว่าพวกเราจะยอมยกตำแหน่งประมุขให้ผู้หญิงหัวนอนปลายเท้าไม่รู้มาจากไหน… `
+`……เพียงแค่หล่อนเอาเงินมากองให้งั้นเหรอ……" `
+`"อย่าพูดบ้าๆ น่า…! `
+`เดิมทีตำแหน่งประมุขมันก็ไม่ได้ตกเป็นของเธออยู่แล้วไม่ใช่เรอะ…?! `
+`พวกเราไม่มีอะไรจะเสีย แถมยังมีแต่จะได้เงินมาฟรีๆ นะ `
+`มันก็ต้องคิดคำนวณเรื่องผลได้ผลเสียอยู่หรอก แต่นี่เป็นเรื่องที่น่ารับฟังอยู่นา…!" `
+`พวกเขารู้ดีว่าทรัพย์สินของตระกูลอุชิโรมิยะถูกเคราส์ผลาญไปเสียมาก `
+`ดังนั้น ระหว่างส่วนแบ่งมรดกที่เหลือเพียงเศษเดน กับ "ค่าตอบแทนเพื่อยอมรับตำแหน่งประมุข" ที่{f:5:เบียทริเช่}จะจ่ายให้ `
+`น่าเสียดาย แต่นี่คือความจริงจากใจว่า อย่างหลังนั้นดูมีความหวังมากกว่าอย่างแรกเสียอีก `
+`"…ก็นะ คงแบ่งสี่ส่วนเท่ากันไม่ได้หรอก `
+`พี่ใหญ่ที่ต้องสละตำแหน่งว่าที่ประมุขตระกูล จะได้ส่วนแบ่งมากกว่าก็ช่วยไม่ได้นี่นะ `
+`…น่าอิจฉาชะมัดว่าไหม?" `
 `"............" `
-`"Dear...! `
-`The amount of money isn't the problem, right?! `
-`Your cowardly younger siblings are trying to sell the glory of the Ushiromiya family for money, don't you see?! `
-`Why aren't you displaying your dignity as the oldest son?!" `
-`"......Natsuhi, `
-`stay quiet for a while." `
-`"Dear?!?!" `
-`"...This is a dizzying proposal. `
-`...We were each planning on getting 250 million yen out of Aniki. `
-`If the witch treats us with ten percent of those 10 tons, `
-`...ummm-" `
-`"That's 2 billion." `
-`"...Yeah. `
-`That'd mean she's treating us with ten times our original goal. `
-`That alone would be more than enough for us. `
-`...It's not like I've got any attachment to the Ushiromiya name. `
-`I'd be happy to sell it off..." `
-`"Even if 10 tons is a slightly optimistic figure, `
-`......yes, it'd still be a fascinating prospect for us. `
-`...We were trying to form an alliance among the siblings to kick this outsider called {f:5:Beatrice} out." `
-`"...But, if this is her plan, `
-`...it'll tear apart the unity between us. `
-`...Yeah, by this point we can state it clearly. `
-`...The goal of {f:5:Beatrice}'s letter was to disturb our alliance." `
-`If the three younger siblings, who never had anything to do with the inheritance, `
-`were paid enough money to satisfy them, they would happily accept {f:5:Beatrice} as the next Head. `
-`A moat had been dug all around Krauss. `
-`In that case, the negotiations would be one-on-one between her and Krauss. `
-`He tried to look strong, but Krauss's financial and political situation was extremely weak. `
-`...He might bluff in front of his siblings, but on the inside, he was considering entering negotiations, depending on the sum of money involved. `
-`In order to bury his losses, Krauss had taken advantage of the fact that Kinzo had shut himself up in his room...and had embezzled Kinzo's personal assets. `
-`Therefore, when Kinzo died and the inheritance was distributed, Krauss's situation would probably be investigated. `
-`But if he gave up his seat as the Head to {f:5:Beatrice}, `
-`she would also receive rights to the assets, and as a result, the distribution of the inheritance to the siblings would not occur. `
-`...In other words, Krauss' embezzlement might not have to be made known to the other siblings... `
-`Of course, the siblings were frightened of Kinzo, but it was doubtful whether they still actually respected him as a father. `
-`By this time, they each had their own families, their own wealth, and their own lives. `
-`If they were paid enough money in exchange for Rokkenjima, the wreckage of Kinzo's dreams, `
-`...there was a significant likelihood that they'd relinquish the Ushiromiya family name... `
-`In other words, {f:5:Beatrice}'s victory was already guaranteed in this "game". `
-`Not as the winner of "{f:5:Beatrice}'s game", `
-`...but as the winner of "Kinzo's game". `
-`...Kinzo once ordered that the epitaph be put on display. `
-`And until today, no one had solved it. `
-`So {f:5:Beatrice} "solved" it. `
-`In other words, this is less of a game and more like {f:5:Beatrice}'s declaration of victory... `
-`However, Kyrie still thought there might be a catch. `
-`If this was a declaration of victory, {f:5:Beatrice} would only have had to display the gold openly and state her intent to buy the inheritance. `
-`And yet, she had gone to all of this trouble, telling the siblings to try and solve the epitaph. `
-`Why did she set up this "new game", where she agreed to hand over the all of the gold and the inheritance to the epitaph solver? `
-`Kyrie tried spinning the chessboard around several times. `
-`...She searched for the sort of ideal strategy {f:5:Beatrice} might be after, something that could lead to this kind of thinking. `
-`...In the end, ...she reached a single conclusion. `
-`"......Could it be... `
-`arrogance? `
-`Or maybe... `
-`she's playing...?" `
-`"...What are you talking about?" `
-`"The witch sent us a letter of challenge, forcing us to try and solve the epitaph. `
-`She might be taking us lightly, thinking we could never solve it. `
-`...However, at the very least, there ought to be an extremely small chance that we do solve it." `
-`"After all, we have here four of Father's children by blood, right? `
-`The questioner called together four blood relatives who, if they tried frantically to work together and avoid having those assets stolen from them, `
-`might come across the answer of the riddle by chance." `
-`The reason the witch had a superior position in negotiations compared to the siblings...was that only she knew the location of the hidden gold. `
-`But if that hiding place was exposed to someone other than her, the witch's advantage would crumble. `
-`"In short, {f:5:Beatrice} gains nothing but risk by writing this witch's letter of challenge. `
-`...Of course, it might have had the effect of splitting apart the siblings' alliance, `
-`but if that was her only goal, why would she take this risk, however slight it might be...? `
-`That seems reckless to me." `
-`"...But if we keep in mind a certain type of emotion, that risk becomes comprehensible." `
+`"คุณคะ…! `
+`มันไม่ใช่เรื่องจำนวนเงินหรอกนะคะ?! `
+`พวกน้องๆ ที่ไม่ได้เรื่องคิดจะขายเกียรติยศของตระกูลอุชิโรมิยะกินนะคะ?! `
+`ถ้าไม่แสดงศักดิ์ศรีของลูกชายคนโตให้เห็นตอนนี้แล้วจะทำตอนไหนกันคะ!" `
+`"………นัตสึฮิ `
+`เงียบไปสักพักเถอะ" `
+`"คุณคะ?!?！" `
+`"……นี่มัน เป็นข้อเสนอที่ชวนให้ตาลุกวาวจริงๆ ว่ะ `
+`……เดิมทีพวกเรากะจะรีดเงินจากพี่ใหญ่คนละ 250 ล้านเยน `
+`ถ้าท่านแม่มดยอมทุ่มแจกจ่ายให้พวกเราสักหนึ่งในสิบของ 10 ตันนั่น… `
+`……เอ้อ—" `
+`"ก็สองพันล้านไงล่ะ" `
+`"…เออ `
+`นั่นหมายความว่าพวกเราจะได้เงินมากกว่าที่กะไว้แต่แรกถึงสิบเท่า `
+`ได้ขนาดนั้นก็เหลือเฟือสำหรับพวกเราแล้ว `
+`……ยังไงฉันก็ไม่ได้อาลัยอาวรณ์กับนามสกุลอุชิโรมิยะอะไรนี่อยู่แล้วด้วย `
+`ยินดีขายทิ้งให้อยู่แล้วโว้ย…" `
+`"ถึงการคิดว่าหล่อนจะมอบให้หมดทั้ง 10 ตันจะเป็นการหวังน้ำบ่อหน้าไปหน่อยก็เถอะ `
+`………แต่ก็นั่นสินะ มันเป็นข้อเสนอที่เย้ายวนใจพวกเราเหลือเกิน `
+`…เดิมทีพวกเราคิดจะรวมกลุ่มพี่น้องเพื่อเขี่ยคนนอกอย่าง{f:5:เบียทริเช่}ออกไป" `
+`"……แต่ถ้าแผนการของหล่อนเป็นแบบนี้แล้วละก็ `
+`……ความสามัคคีในหมู่พี่น้องของพวกเราก็คงแตกกระเจิงแน่ `
+`…ใช่แล้วล่ะ ตอนนี้ฉันฟันธงได้อย่างชัดเจนเลย `
+`……เป้าหมายของจดหมายจาก{f:5:เบียทริเช่}ฉบับนั้น ก็เพื่อทำลายความร่วมมือของพวกเรายังไงล่ะ" `
+`หากพี่น้องอีกสามคนที่ไม่ใช่เคราส์ ซึ่งไม่เกี่ยวข้องกับสิทธิ์สืบทอดตำแหน่งประมุขมาตั้งแต่แรก `
+`ได้รับเงินที่น่าพึงพอใจ พวกเขาก็คงยอมรับให้{f:5:เบียทริเช่}สืบทอดตำแหน่งประมุขคนต่อไปอย่างเต็มใจ `
+`คูเมืองรอบตัวเคราส์ที่เป็นป้อมปราการหลักถูกถมจนมิดหมดแล้วนั่นเอง `
+`หากเป็นเช่นนั้น การเจรจาก็จะกลายเป็นการคุยตัวต่อตัวระหว่างเธอกับเคราส์ `
+`แม้จะแสร้งทำเป็นถือไพ่เหนือกว่า แต่สถานะทางการเงินของเคราส์นั้นย่ำแย่อย่างยิ่ง `
+`...ต่อหน้าพวกพี่น้องเขาอาจจะทำเป็นใจดีสู้เสือ แต่ในใจคงคิดว่าหากเงินมากพอก็พร้อมจะยอมรับการเจรจาอยู่แล้ว `
+`เพื่อกลบผลขาดทุน เคราส์จึงอาศัยจังหวะที่คินโซขังตัวเองอยู่แต่ในห้อง...ยักยอกทรัพย์สินส่วนตัวของคินโซไป `
+`ดังนั้น หากคินโซสิ้นลมและมีการแบ่งมรดก เรื่องนี้คงต้องถูกซักไซ้ไล่เลียงความรับผิดชอบอย่างแน่นอน `
+`ทว่า หากเขายกเก้าอี้ของประมุขตระกูลให้แก่{f:5:เบียทริเช่} `
+`สิทธิ์ในทรัพย์สินก็จะตกไปอยู่ที่เธอด้วย ส่งผลให้การแบ่งมรดกในหมู่พี่น้องไม่เกิดขึ้น `
+`......กล่าวคือ การยักยอกของเคราส์ก็อาจจะรอดพ้นสายตาของพี่น้องคนอื่นไปได้... `
+`แม้พวกพี่น้องจะเกรงกลัวคินโซ แต่ก็น่าสงสัยว่ายังมีความเคารพในฐานะพ่อหลงเหลืออยู่จริงหรือไม่ `
+`เวลานี้ต่างคนต่างก็มีครอบครัว มีทรัพย์สิน และมีชีวิตเป็นของตัวเองกันหมดแล้ว `
+`หากได้รับเงินก้อนโตเป็นการแลกกับเกาะร็อกเค็นจิมะอันเป็นซากปรักหักพังแห่งความฝันของคินโซ `
+`......ก็มีความเป็นไปได้สูงมากที่พวกเขาจะยอมสลัดชื่อตระกูลอุชิโรมิยะทิ้งไป...... `
+`สรุปคือ ชัยชนะใน "เกม" นี้ถูกกำหนดให้เป็นของ{f:5:เบียทริเช่}ไว้แล้ว `
+`ไม่ได้หมายถึงผู้ชนะใน "เกมของ{f:5:เบียทริเช่}" `
+`...แต่หมายถึงผู้ชนะใน "เกมของคินโซ" ต่างหาก `
+`...คินโซได้นำจารึกออกมาแสดง `
+`และจวบจนถึงวันนี้ก็ไม่มีใครแก้ปริศนามันได้ `
+`{f:5:เบียทริเช่}จึงเป็นผู้ "ไข" มันได้สำเร็จ `
+`ถ้าอย่างนั้น นี่คงไม่ใช่เกมเท่ากับเป็นการประกาศชัยชนะของ{f:5:เบียทริเช่}หรอกหรือ... `
+`อย่างไรก็ตาม คิริเอะยังรู้สึกติดใจอยู่อีกนิดหน่อย `
+`หากเป็นการประกาศชัยชนะ {f:5:เบียทริเช่} ก็เพียงแค่แสดงทองคำออกมาอย่างเปิดเผยให้สมกับเป็นผู้ชนะ แล้วประกาศเจตนาว่าจะซื้อมรดกไปก็พอ `
+`แต่เธอกลับอุตส่าห์บอกให้พวกพี่น้องลองไขปริศนาจารึกดูในเวลานี้ `
+`การที่เปิด "เกมใหม่" โดยบอกว่าจะมอบตำแหน่งสืบทอดตระกูลและทองคำทั้งหมดให้แก่คนที่ไขได้นั้น มันมีความหมายอะไรแอบแฝงอยู่กันแน่ `
+`คิริเอะลองพลิกกระดานหมากรุกคิดดูซ้ำแล้วซ้ำเล่า `
+`...เธอจึงพยายามค้นหาว่า ต้องเป็นแผนการที่ดีเยี่ยมเช่นไร ถึงจะนำพา{f:5:เบียทริเช่}ไปสู่ความคิดเช่นนั้นได้ `
+`...ในท้ายที่สุด ...เธอก็ได้ข้อสรุปมาหนึ่งอย่าง `
+`"............ความหยิ่งผยอง `
+`...งั้นเหรอ `
+`หรือไม่ก็ `
+`......แค่เล่นสนุก......?" `
+`"...พูดเรื่องอะไรน่ะ?" `
+`"แม่มดส่งสาส์นท้าทายมาให้พวกเรา ให้ลองไขปริศนาจารึกดูนะสิ `
+`คงประเมินพวกเราต่ำไป คิดว่ายังไงก็ไม่มีทางไขได้อยู่แล้วล่ะสิ `
+`......แต่ถึงอย่างนั้น มันก็ต้องมีโอกาสสักหนึ่งในหมื่นที่พวกเราจะไขได้อยู่ไม่ใช่เหรอ" `
+`"ก็แหม ที่นี่มีลูกแท้ๆ ที่สืบสายเลือดของคุณพ่อตั้ง 4 คนเชียวนะ? `
+`ผู้มีสายเลือดของผู้ตั้งคำถามมารวมกันถึง 4 คน ถ้าสู้ยิบตาช่วยกันเค้นสมองเพื่อไม่ให้โดนชิงสมบัติไป `
+`ก็อาจจะบังเอิญไขปริศนานั่นออกขึ้นมาก็ได้" `
+`เหตุผลที่แม่มดกุมความได้เปรียบในการเจรจาเหนือ 4 พี่น้อง...ก็เพราะมีเพียงเธอคนเดียวที่รู้ที่ซ่อนของทองคำลับ `
+`แต่หากมีคนอื่นนอกจากเธอเปิดโปงที่ซ่อนนั้นได้ ความได้เปรียบของแม่มดก็จะพังทลายลง `
+`"สรุปก็คือ ข้อความยั่วยุที่เขียนอยู่ในจดหมายของแม่มดนั่น มีแต่ความเสี่ยงสำหรับ{f:5:เบียทริเช่}ล้วนๆ เลยล่ะ `
+`......จริงอยู่ว่ามันส่งผลให้ความร่วมมือของพวกพี่น้องแตกคอกัน `
+`แต่เพียงเพื่อเป้าหมายแค่นั้น ทำไมถึงต้องยอมแบกรับความเสี่ยงขนาดนี้ด้วย แม้มันจะริบหรี่ก็ตาม......? `
+`ฉันคิดว่ามันดูประมาทเกินไป" `
+`"...แต่ว่านะ หากคำนึงถึงอารมณ์ความรู้สึกบางอย่าง ความเสี่ยงนี้ก็พอจะเข้าใจได้อยู่หรอก" `
 `"......... `
-`...And you're saying it's arrogance?" `
-`"Yes, that's right. `
-`...When people have an overwhelming advantage, they tend to get arrogant. `
-`And when they do, they want to show off that advantage to the losers, so they sometimes take on small risks. `
-`...A moderate amount of risk adds a little spice to the joy of victory. `
-`It'd be boring to win without any risk." `
-`"......I understand. `
-`I like that kind of thing too. `
-`...Yeah, I understand it well." `
-`"I thought of a few plausible explanations for the true motive behind {f:5:Beatrice}'s letter, `
-`...but I think this really might be the truth. `
-`...The emotion hidden behind that letter was... `
-`...arrogance." `
-`"......Arrogance." `
-`"She's trying to throw her weight around, looking down on us, as if there's no way we could figure out such a difficult epitaph. `
-`...It might even be possible, if surprising, that the epitaph wasn't written by Father, but by her." `
-`"...Sounds great. `
-`...Solve the riddle of the epitaph, she says?" `
-`If only I solved it, I would be made the Head, right...? `
-`...I'll solve it... `
-`I'll accept the witch's challenge. `
-`As if those other idiot siblings could solve it. `
-`I'll solve it by myself, and then I'll prove that I'm the one who's fit to succeed the Ushiromiya family... `
-`"I'll take that challenge. `
-`...I will... `
-`solve the riddle..." `
+`...จะบอกว่า นั่นคือความหยิ่งผยองงั้นเหรอ?" `
+`"ใช่แล้วล่ะ `
+`......เวลาคนเราถือไพ่เหนือกว่าอย่างขาดลอย ก็มักจะเกิดความหยิ่งผยองขึ้นมา `
+`แล้วพอเป็นแบบนั้น บางครั้งก็จงใจแบกรับความเสี่ยงเล็กๆ น้อยๆ เพื่อโอ้อวดความเหนือกว่าให้พวกผู้แพ้ได้เห็น `
+`...ความเสี่ยงในระดับพอเหมาะน่ะ เป็นเครื่องเทศที่ช่วยชูรสชาติความหอมหวานของชัยชนะนี่นา `
+`ไม่มีอะไรน่าเบื่อไปกว่าชัยชนะที่ปราศจากความเสี่ยงหรอกนะ" `
+`"............เข้าใจล่ะ `
+`ฉันเองก็ชอบอะไรแบบนั้นเหมือนกัน `
+`...เข้าใจดีเลยล่ะ" `
+`"ถึงฉันจะลองตีความเจตนาที่แท้จริงเบื้องหลังจดหมายของ{f:5:เบียทริเช่}ไปต่างๆ นานาให้ดูเข้าท่า `
+`......แต่นี่อาจจะเป็นความจริงก็ได้นะ `
+`......ความรู้สึกที่ซ่อนอยู่เบื้องหลังจดหมายฉบับนั้นก็คือ `
+`.........ความหยิ่งผยองยังไงล่ะ" `
+`"............ความหยิ่งผยอง" `
+`"คงอยากจะวางก้ามมองเหยียดพวกเรา ว่าจารึกยากขนาดนี้ไม่มีทางแก้กันได้หรอก `
+`...เผลอๆ บางที คนที่คิดจารึกขึ้นมาอาจจะไม่ใช่คุณพ่อ แต่เป็นยัยนั่นเองก็ได้นะ" `
+`"......ก็สวยสิ `
+`......คิดว่าจะไขปริศนาจารึกได้รึเปล่า งั้นเหรอ?" `
+`ถ้าหากฉันไขได้ ก็จะยอมยกตำแหน่งประมุขตระกูลให้ฉันสินะ...? `
+`...จะไขให้ดู... `
+`ฉันจะรับคำท้าของแม่มดเอง `
+`พวกพี่น้องงี่เง่าคนอื่นไม่มีทางไขได้หรอก `
+`ฉันจะไขมันคนเดียว แล้วพิสูจน์ให้เห็นว่าฉันนี่แหละคือคนที่คู่ควรจะสืบทอดตระกูลอุชิโรมิยะ...... `
+`"คำท้านั่น ฉันรับไว้เอง `
+`...ฉันนี่แหละ... `
+`...จะไขปริศนาให้ดู......" `

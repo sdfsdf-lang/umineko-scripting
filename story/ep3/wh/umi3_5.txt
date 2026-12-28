@@ -1,1420 +1,1420 @@
-`"...{f:5:Beatrice}, `
-`I have been calling to you for some time now. `
-`Did you not hear me...?" `
-`"...Mu. `
-`Were you? `
-`My apologies. `
-`I was lost in thought. `
-`Forgive me." `
-`"The weather is pleasant. `
-`...Yes, I can understand how the weather has stolen your heart. `
-`Will you have your black tea here...?" `
-`"......Who...am I?" `
+`"...{f:5:เบียทริเช่} `
+`ข้าเรียกเจ้าอยู่นานแล้วนะ `
+`ไม่ได้ยินรึ...?" `
+`"...หืม `
+`อย่างนั้นรึ? `
+`ขออภัยด้วย `
+`ข้าเหม่อคิดอะไรเพลินไปหน่อย `
+`ยกโทษให้ด้วยนะ" `
+`"อากาศดีนี่นะ `
+`...นั่นสินะ จะเผลอปล่อยใจไปกับความสดใสของวันก็พอเข้าใจได้ `
+`จะดื่มชาตรงนี้เลยหรือไม่...?" `
+`"............ข้า...คือใครกันแน่?" `
 `"............ `
-`...I will bring some tea now. `
-`Wait here for a while." `
-`"Forget about the tea. `
-`Talk with me." `
-`"...Very well." `
-`Kinzo had used the excuse of getting black tea to try and interrupt the conversation for the time being. `
-`...But his attempt had been very transparent. `
-`I sat in a garden chair and beckoned Kinzo to do the same. `
-`Kinzo sat down heavily, exaggerating his age. `
-`For a while, we sat and appreciated the silence... `
-`"...Who am I? `
-`Until today, no one has answered this question. `
-`...For some reason, everyone averts their gaze and evades me." `
+`......เดี๋ยวข้าจะไปยกชามาให้ `
+`รออยู่ตรงนี้สักประเดี๋ยว" `
+`"ชาช่างมันเถอะ `
+`อยู่คุยกับข้าก่อน" `
+`"...ก็ได้" `
+`คินโซยกเรื่องไปนำชามาเป็นข้ออ้าง เพื่อพยายามตัดบทการสนทนาไปก่อน `
+`...ทว่าความตั้งใจนั้นดูออกง่ายดายเหลือเกิน `
+`ฉันนั่งลงบนเก้าอี้ในสวน พลางผายมือชวนให้คินโซนั่งลงด้วย `
+`คินโซทิ้งตัวลงนั่งลึกด้วยท่าทีโอ่อ่าสมวัย `
+`ชั่วขณะหนึ่ง พวกเราต่างดื่มด่ำกับความเงียบงัน... `
+`"...ตัวข้าคือใครกันแน่ `
+`จนถึงทุกวันนี้ ไม่เคยมีใครตอบคำถามนี้แก่ข้าสักคน `
+`...ไม่รู้เพราะเหตุใด ทุกคนจึงเอาแต่หลบตาและบ่ายเบี่ยง" `
 `"........." `
-`"...I have known you for a long time. `
-`I think of you as my best friend, even as a father. `
-`...That is why I want so much for you to tell me. `
-`You should know. `
-`...Who I am..." `
+`"...ข้ากับเจ้ารู้จักกันมานานแล้ว `
+`ข้าคิดว่าเจ้าคือสหายที่ไม่มีใครเทียบได้ และเป็นดั่งบิดาด้วยซ้ำ `
+`...เพราะฉะนั้น ขอร้องเถิด ช่วยบอกข้าที `
+`เจ้าย่อมต้องรู้อยู่แล้ว `
+`...ว่าตัวข้านั้นคือใคร..." `
 `"......... `
-`......Why are you worried about something like that? `
-`You are {f:5:Beatrice}. `
-`The Master of this mansion, is that not so? `
-`...What more could you want to know?" `
-`"......I do not know." `
-`"What's this? `
-`...Don't you even understand what it is you want to know? `
-`How mysterious. `
-`In one's youth, there are times one wants to play in the maze of thought that has no exit. `
-`Perhaps that's what your worries are..." `
-`Kinzo laughed as though it was a trivial matter. `
-`...However, I couldn't help but feel that this behavior was another attempt to force me to stop any further questioning. `
+`............เหตุใดเจ้าจึงต้องใส่ใจเรื่องพรรค์นั้นด้วยเล่า `
+`เจ้าก็คือ{f:5:เบียทริเช่} `
+`เป็นนายหญิงของคฤหาสน์หลังนี้มิใช่รึ `
+`...ยังจะมีสิ่งใดที่เจ้าอยากรู้อีกรึ?" `
+`"............ข้าก็ไม่รู้" `
+`"อะไรกัน `
+`...แม้แต่ตัวเองก็ยังไม่รู้หรือว่าอยากจะรู้อะไร `
+`ช่างแปลกประหลาดแท้ `
+`ในยามเยาว์วัย บางคราคนเราก็อยากหลงเข้าไปเล่นในเขาวงกตแห่งความคิดที่ไร้ทางออก `
+`ความกังวลของเจ้าคงเป็นเช่นนั้นกระมัง..." `
+`คินโซหัวเราะพลางทำเหมือนเป็นเพียงเรื่องไร้สาระ `
+`...ทว่าท่าทีนั้น ฉันกลับรู้สึกได้เพียงว่า เขาทำไปเพื่อไม่ให้ฉันตั้งคำถามนี้ต่อไปอีกเท่านั้น `
 `"............ `
-`...Hmph. `
-`...So you won't tell me...after all." `
-`"There is nothing to tell. `
-`You are {f:5:Beatrice}. `
-`Isn't that more than enough?" `
-`"...No, that's not it. `
-`......What I wish to know is not my name. `
-`It is... `
-`who... `
-`I am. `
-`...Who am I? What am I? `
-`...How long have I been here, ...and how long will I have to continue my days here?" `
+`...หึ `
+`......สุดท้ายแล้ว...เจ้าก็จะไม่ยอมบอกข้าสินะ" `
+`"ไม่มีสิ่งใดต้องบอกนี่ `
+`เจ้าก็คือ{f:5:เบียทริเช่} `
+`แค่นั้นมันยังไม่พออีกรึ?" `
+`"...ไม่ ไม่ใช่ `
+`......สิ่งที่ข้าอยากรู้ไม่ใช่ชื่อ `
+`แต่เป็น... `
+`ตัวข้า... `
+`คือใครกันแน่ต่างหาก `
+`...ข้าคือใคร และข้าคืออะไรกันแน่ `
+`...ข้าอยู่ที่นี่มาตั้งแต่เมื่อไหร่ ...แล้วข้าต้องใช้ชีวิตอยู่ที่นี่ไปจนถึงเมื่อไหร่กัน?" `
 `"......... `
-`...I really should bring some black tea. `
-`Don't you think it a waste of all this fine weather?" `
+`...ข้าไปยกชามาดีกว่า `
+`เจ้าไม่คิดว่ามันน่าเสียดายอากาศดีๆ แบบนี้บ้างรึ" `
 `"............" `
-`"......What's this all about...? `
-`It looks like it's probably the story of your past, right?" `
-`"Something like that. `
-`...To think I would go this far back..." `
-`"Looks like you had some pretty deep worries even then, `
-`...wondering who you were." `
-`"...That is to be expected. `
-`At the time, I was unable to understand who I was, `
-`or why I was alive." `
-`"Well, in puberty, `
-`everyone's captured by those philosophical worries at least once, wondering what meaning there is in their life. `
-`Doesn't this just prove you had a charming period like that at one point?" `
+`"......นี่มันเรื่องอะไรกันน่ะ...? `
+`ดูท่าคงจะเป็นเรื่องในอดีตของเธอสินะ?" `
+`"คงงั้นมั้ง `
+`...ไม่นึกเลยว่าจะย้อนกลับไปไกลขนาดนั้น..." `
+`"สงสัยว่าตัวเองเป็นใครเนี่ย `
+`...มีเรื่องกลุ้มใจที่ดูลึกซึ้งน่าดูเลยไม่ใช่เรอะ" `
+`"...มันก็ช่วยไม่ได้นี่นะ `
+`ในตอนนั้น ตัวข้าไม่เข้าใจเลยว่าตัวเองคือใคร `
+`หรือมีชีวิตอยู่ไปเพื่ออะไร" `
+`"ก็นะ พอถึงวัยรุ่นขึ้นมา `
+`ใครๆ ก็ต้องเคยติดอยู่ในความกังวลเชิงปรัชญาอย่างความหมายของการมีชีวิตอยู่กันสักครั้งทั้งนั้นแหละ `
+`มันก็แค่แปลว่าเธอเคยมีช่วงเวลาใสๆ น่ารักแบบนั้นกับเขาเหมือนกันไม่ใช่เหรอ?" `
 `"......... `
-`...I'd been in that mansion since the time of my birth. `
-`And I lived only inside the mansion. `
-`Of course, I went out into the garden, but the area around the mansion was surrounded by a very tall fence. I was unable to leave through it, `
-`and I was told severely that I mustn't leave." `
-`"...I could walk freely throughout the mansion and the garden, `
-`but outside of that, not once was my desire to take just one step outside of my own accord granted." `
-`"......What do you mean by that? `
-`...Are you trying to say that, as far back as you can remember, you were always a bird in a cage?" `
-`"...That's what I thought at the time. `
-`After all, as soon as I became aware, I was living like that. `
-`I didn't even think to question it." `
-`"Who in the world......are you?" `
-`"That's it. `
-`That is what I also hoped to know." `
-`"......Heh. `
-`I'm sure you'll say something like "I wasn't a human, I was a witch," right?" `
-`"No, that's not true. `
-`That isn't true {i:yet}. `
-`...Or should I say that {i:was once} the case. `
-`...I was constructed by Kinzo, a human built by a human. `
-`...No, perhaps I should call it a cage made of flesh." `
-`"What the hell...? `
-`...This is getting weird." `
-`"...You probably won't believe it anyway, `
-`but listen first. `
-`......I was a mighty witch, who had lived for one thousand years. `
-`But at one point, I was summoned by Kinzo, `
-`...and by that hidden art, I was bound as his prisoner for eternity." `
-`"......Never heard that before. `
-`From what we hear in the Ushiromiya family, you were summoned by Grandfather, `
-`made something like a devil's contract with him, and gave him the gold." `
-`"Indeed. `
-`That is correct. `
-`...Then, I was supposed to vanish until the contract was complete. `
-`But......well, popular women have it rough. `
-`......By some turn of events, Kinzo fell in love with me." `
-`"...Grandfather's nearsightedness must've gotten pretty bad. `
-`With astigmatism too, ihihi. `
-`To fall in love with you, of all things." `
-`"......Hmph. `
-`Well, to me, there could be nothing more bothersome. `
-`...However, the power of Humans is a frightening thing. `
-`He displayed that fearsome power and rooted me to this place. `
-`...He said I wouldn't be freed until I nodded my head in agreement. `
-`...Such an overbearing man." `
-`"Isn't that awesome. `
-`Everyone knew Grandfather was obsessed with the occult, `
-`...but who would've guessed he had the power to root down the Great Witch {f:5:Beatrice}... `
-`...Heh, ridiculous. `
-`Who'd believe such a weird story?" `
-`"...As I thought, you don't believe." `
-`"All I believe is the fact that you lived in this hidden mansion in the middle of the forest. `
-`You are the 19th person on Rokkenjima, right?!" `
-`"...Indeed. `
-`Just as you imagine, this is deep within the forest of Rokkenjima. `
-`A hidden mansion not to be found from the outside world. `
-`Its name is Kuwadorian (Nine Birds' Retreat)." `
-`"...Come to think of it, I heard the guesthouse's real name was Toraian (Visitor's Retreat). `
-`...I see, the naming sense is similar. `
-`...So, you were Grandfather's mistress, who lived here in secret. `
-`Isn't that right?!" `
-`"Mistress isn't the right way to say it. `
-`...You should probably call it Kinzo's unrequited love. `
-`I spoke of it just now, correct? `
-`He fell in love with me of his own accord. `
-`He then courted me, but I rejected him." `
-`"...Then, I was shut up in this hidden mansion. `
-`......No, that's not quite right. `
-`...It would be more correct to say that I was shut up in this body." `
-`"......I've got no idea what you said at the end there." `
-`"You will just make fun of it and refuse to listen, right? `
-`After all, you say you don't believe in witches or magic. `
-`If you have no ears to hear what I tell you, `
-`saying it would be the pinnacle of foolishness." `
+`...ข้าอยู่ที่คฤหาสน์หลังนั้นมาตั้งแต่เกิด `
+`และใช้ชีวิตอยู่แค่ในคฤหาสน์เท่านั้น `
+`แน่นอนว่าข้าออกไปที่สวนได้ แต่บริเวณรอบๆ ถูกล้อมไว้ด้วยรั้วสูงตระหง่านจนไม่อาจออกไปได้ `
+`และยังถูกสั่งห้ามอย่างเด็ดขาดไม่ให้ออกไปอีกด้วย" `
+`"...ข้าเดินไปไหนมาไหนในคฤหาสน์กับสวนได้อย่างอิสระก็จริง `
+`แต่นอกเหนือจากนั้น แม้แต่การจะก้าวออกไปด้วยเจตจำนงของตัวเองเพียงก้าวเดียว ก็ไม่เคยเป็นจริงได้เลย" `
+`"......หมายความว่ายังไงวะนั่น `
+`...จะบอกว่าตั้งแต่จำความได้ เธอก็เป็นนกในกรงมาตลอดงั้นเหรอ" `
+`"...ข้าคิดว่ามันเป็นเรื่องธรรมดาแบบนั้นมาตลอดน่ะสิ `
+`ก็นะ พอรู้ความ มันก็ใช้ชีวิตแบบนั้นมาแล้วนี่ `
+`ไม่เคยคิดสงสัยเลยด้วยซ้ำ" `
+`"เธอเนี่ย......ตกลงแล้วเป็นใครกันแน่วะ" `
+`"นั่นแหละ `
+`นั่นคือสิ่งที่ข้าเองก็ปรารถนาจะรู้เช่นกัน" `
+`"......เหอะ `
+`เดี๋ยวก็คงจะพล่ามประมาณว่า 'ฉันไม่ใช่มนุษย์ แต่เป็นแม่มดค่า' อีกแหงๆ ใช่ไหมล่ะ?" `
+`"ไม่ ไม่ใช่หรอก `
+`{i:ยัง}ไม่ใช่ `
+`...หรือควรพูดว่า {i:เคย}เป็นเช่นนั้นดีเล่า `
+`...ข้าถูกสร้างขึ้นโดยคินโซ เป็นมนุษย์ที่สร้างขึ้นโดยมนุษย์ `
+`...ไม่สิ หรือควรจะเรียกว่ากรงขังที่ทำจากเนื้อหนังดีล่ะ" `
+`"อะไรของเธอน่ะ... `
+`...เริ่มพูดเรื่องแปลกๆ อีกแล้วนะเว้ย" `
+`"...อย่างไรเสียเจ้าก็คงไม่เชื่ออยู่แล้ว `
+`แต่จงฟังก่อนเถิด `
+`......ข้าเคยเป็นแม่มดผู้ยิ่งใหญ่ที่มีชีวิตอยู่มานับพันปี `
+`ทว่าคราหนึ่ง ข้าถูกคินโซอัญเชิญออกมา `
+`...และถูกวิชาลับนั้นพันธนาการให้กลายเป็นเชลยไปชั่วนิรันดร์" `
+`"......เพิ่งเคยได้ยินเป็นครั้งแรกเลยแฮะ `
+`เรื่องที่รู้กันในตระกูลอุชิโรมิยะน่ะ คือเธอถูกคุณปู่อัญเชิญมา `
+`ทำสัญญาทำนองเดียวกับสัญญาปีศาจ แล้วก็มอบทองคำให้ไม่ใช่เรอะ" `
+`"ถูกต้องแล้ว `
+`นั่นถูกต้องแล้ว `
+`...จากนั้น ข้าก็มอบทองคำให้ แล้วควรจะหายตัวไปจนกว่าจะสิ้นสุดสัญญา `
+`แต่ว่า......ก็นะ นั่นเป็นความลำบากของหญิงงามผู้เป็นที่หมายปองนั่นแหละ `
+`......คินโซดันมาตกหลุมรักข้าเข้าเสียได้" `
+`"...สายตาสั้นของปู่คงจะแย่ลงมากแล้วล่ะมั้ง `
+`แถมยังเอียงด้วยอีกต่างหาก อิฮิฮิ `
+`คนมีตั้งเยอะตั้งแยะ ดันมาตกหลุมรักแกเนี่ยนะ" `
+`"......หึ `
+`ก็นะ สำหรับข้าแล้ว ไม่มีเรื่องไหนจะน่ารำคาญใจไปกว่านี้อีกแล้วล่ะ `
+`...ทว่า พลังของมนุษย์ช่างเป็นสิ่งที่น่ากลัวนัก `
+`ชายผู้นั้นสำแดงพลังอันน่าสะพรึงกลัว และตรึงข้าไว้กับดินแดนแห่งนี้ `
+`...เขาบอกว่าจะไม่ยอมปล่อยตัวไป ตราบใดที่ข้ายังไม่ยอมพยักหน้าตกลง `
+`...ช่างเป็นชายที่เอาแต่ใจยิ่งนัก" `
+`"สุดยอดไปเลยไม่ใช่เรอะ `
+`เรื่องที่ปู่คลั่งไคล้ศาสตร์ลี้ลับน่ะใครๆ ก็รู้กันทั้งนั้นแหละ... `
+`...แต่ใครจะไปคิดล่ะว่าแกจะมีพลังถึงขั้นตรึงมหาแม่มด{f:5:เบียทริเช่}ไว้ได้น่ะ... `
+`...เหอะ ไร้สาระสิ้นดี `
+`คิดว่าฉันจะเชื่อเรื่องพิลึกพรรค์นั้นหรือไง?" `
+`"...กะแล้วเชียวว่าเจ้าไม่เชื่อ" `
+`"สิ่งที่ฉันเชื่อ มีแค่ความจริงที่ว่าแกเคยเก็บตัวอยู่ในคฤหาสน์ลับกลางป่านี้เท่านั้นแหละ `
+`แกเองนั่นแหละคือบุคคลที่ 19 ของเกาะร็อกเค็นจิมะ ใช่ไหมล่ะ?!" `
+`"...แน่นอน `
+`อย่างที่เจ้าคาดเดา ที่นี่คือส่วนลึกในป่าของเกาะร็อกเค็นจิมะ `
+`คฤหาสน์ลับที่โลกภายนอกไม่มีทางหาพบ `
+`นามของมันคือ คุวาโดเรียน" `
+`"...จะว่าไป เคยได้ยินว่าชื่อที่แท้จริงของเกสต์เฮาส์คือโทไรอันนี่นะ `
+`...เข้าใจล่ะ เซนส์การตั้งชื่อคล้ายกันเลย `
+`...แล้ว แกก็คือเมียน้อยของปู่ที่มาใช้ชีวิตเก็บตัวอยู่ที่นี่ `
+`ใช่ไหมล่ะ?!" `
+`"คำว่าเมียน้อยนั้นไม่ถูกต้อง `
+`...ควรจะเรียกว่าเป็นความรักข้างเดียวของคินโซเสียมากกว่ากระมัง `
+`เมื่อครู่นี้ข้าก็บอกไปแล้วมิใช่หรือ? `
+`ชายผู้นั้นตกหลุมรักข้าไปเองตามอำเภอใจ `
+`แล้วก็เข้ามาเกี้ยวพาราสี แต่ข้าปฏิเสธไป" `
+`"...แล้วเขาก็ขังข้าไว้ในคฤหาสน์ลับแห่งนี้ `
+`......ไม่สิ การบอกว่าขังไว้ในคฤหาสน์คงจะไม่ถูกนัก `
+`...ควรจะบอกว่า ขังข้าไว้ในร่างนี้เสียมากกว่ากระมัง" `
+`"......ตอนท้ายพูดเรื่องอะไรของแก ฉันไม่เข้าใจสักนิดเลยว่ะ" `
+`"ถึงอย่างไรเจ้าก็คงจะเยาะเย้ยแล้วไม่ยอมฟังอยู่ดีมิใช่หรือ? `
+`ก็เจ้าบอกว่าไม่เชื่อทั้งแม่มดทั้งเวทมนตร์นี่นะ `
+`หากเล่าไปแล้วเจ้าไม่มีหูที่จะรับฟัง `
+`การเอ่ยปากพูดออกไปก็เป็นความโง่เขลาถึงที่สุดแล้ว" `
 `"............ `
-`...I'll decide whether I believe or not. `
-`...After all, if I don't ask, the story won't continue. `
-`Tell me. `
-`...Let's hear this story from your past." `
-`"Very well. `
-`......I refused Kinzo when he courted me, but he was not a man to lose heart at something like that. `
-`He wanted to make me nod my head in agreement no matter what. `
-`He shut me up in this mansion and spent an eternity trying to win my heart." `
-`"...Talk about overbearing. `
-`Guess no one likes obstinate men, huh?" `
-`"......*cackle*cackle* `
-`Regardless of whether I responded to his courting or not, `
-`having a man so desperate for me was...well, as a woman, it wasn't so unpleasant." `
-`"...However, I never accepted his proposal. `
-`I tried to find some way to break through his guard, `
-`but that barrier was firm, and I couldn't crack it." `
-`"...And then?" `
-`"After trying to resist in various ways, `
-`I eventually reached the conclusion that, to escape from Kinzo's barrier, I would have to throw away this body of flesh. `
-`...The physical body is a vessel with many restrictions for a magic user." `
-`"Throw away your body of flesh...? `
-`What does that mean? `
-`Something like an out-of-body experience?" `
-`"Well, if you want to think of it that way. `
-`However, I am no spirit. `
-`Even though I am a witch, in the beginning, I was born with a human's body of flesh. `
-`So for me, throwing away that physical body, `
-`while it didn't mean the same thing as death, it did require a similar level of resolve." `
-`"So in other words, `
-`...you decided that you couldn't be released except by suicide, is that it?" `
-`"It wasn't suicide. `
-`It was nothing more than throwing away my body of flesh. `
-`...Of course, becoming nothing more than soul is a precarious situation. `
-`When the soul leaves its body of flesh, it is constantly exposed to the strong winds of the sun. `
-`It was not easy for me to maintain myself and avoid being scattered by them." `
-`"It was a final measure that I wanted to avoid if I could. `
-`However, there was no other way to break through Kinzo's barrier. `
-`...*cackle* Anyway, I am an unfettered person. `
-`I couldn't stand being kept in a cage until Kinzo's life was over." `
-`I couldn't see this stuff Beato kept going on about, about throwing away her body of flesh, `
-`as anything more than suicide. `
-`Grandfather persistently courted her, and to escape from that, `
-`...she chose her own death...? `
-`"......So you're saying you committed suicide? `
-`What are you talking about? `
-`Isn't that you, sitting carefree there in the garden chair?" `
-`"...That's right. `
-`That is the new cage I was given by Kinzo." `
-`"......Cage? `
-`You mean this mansion?" `
-`"No. `
-`I mean my body, relaxing in the garden chair over there. `
-`......Even though I was so desperate to escape that I became naught but a soul, `
-`Kinzo still had no intention of letting me go." `
-`"...Oh, he was a fearsome person. `
-`Normally, when the object of one's unrequited love shows that she is willing to die, it should be enough to bring that person to their senses, even if their love has lasted a hundred years. `
-`...Perhaps that's why even he managed to become a sorceror of sorts. `
-`...*cackle*." `
-`"Don't try to confuse me with that incomprehensible witch-girl talk. `
-`...What exactly are you trying to say?" `
-`"That Kinzo didn't let me escape even after I became a soul. `
-`...Human emotions are terrifying. `
-`To think he would be able to exhibit such power... `
-`Tying down a dead soul... `
-`is not something that can be accomplished easily, not even for a magician who specializes in such matters. `
-`Because I knew this, Kinzo's fearful magical power shocked me for the first time." `
-`"......Then, Kinzo seized my soul and brought me back. `
-`However, a cage to hold a seized soul cannot be made from iron or lead. `
-`...Only one thing remained." `
-`"......What? `
-`You aren't gonna say it was a magical cage or something, are you?" `
-`"Wrong. `
-`It's that body of flesh over there, just like yours or mine. `
-`...Only a cage made of flesh and blood can tie a soul down to this world. `
-`...Kinzo shut my soul up in a cage of flesh built to be exactly like me." `
+`......จะเชื่อหรือไม่เชื่อ ฉันเป็นคนตัดสินเองเว้ย `
+`...ถ้าไม่ฟัง เรื่องมันก็ไม่เดินหน้าต่อน่ะสิ `
+`พูดมาเถอะ `
+`...มาฟังเรื่องอดีตของแกกันหน่อยสิ" `
+`"ย่อมได้ `
+`.........คินโซถูกข้าปฏิเสธการเกี้ยวพาราสี แต่เขาก็ไม่ใช่ชายที่จะย่อท้อด้วยเรื่องเพียงแค่นั้น `
+`ไม่ว่าจะอย่างไร เขาก็ต้องการทำให้ข้าพยักหน้าตกลงให้ได้ `
+`เขาขังข้าไว้ในคฤหาสน์แห่งนี้ และใช้เวลาชั่วนิรันดร์เพื่อพยายามเอาชนะใจข้า" `
+`"...ช่างเป็นคนที่เอาแต่ใจชะมัด `
+`ผู้ชายตื๊อเก่งแบบนั้นน่ะ ใครๆ ก็เกลียดทั้งนั้นไม่ใช่เรอะ?" `
+`".........คุ-คุ-คุ-คุ `
+`ไม่ว่าจะตอบรับการเกี้ยวพาราสีหรือไม่ก็ตามที `
+`การทำให้ผู้ชายคลั่งไคล้ได้ถึงเพียงนั้น ก็...ก็นะ ในฐานะสตรี มันมิได้น่ารังเกียจสักเท่าใดหรอก" `
+`"...ทว่า ข้าไม่เคยยอมพยักหน้าตกลงเลยสักครั้ง `
+`ข้าพยายามหาทางหลบหนีจากพันธนาการนั้นให้ได้ `
+`แต่ปราการเวทของชายผู้นั้นแข็งแกร่งจนมิอาจทำลาย" `
+`"...แล้วไงต่อ?" `
+`"หลังพยายามขัดขืนด้วยสารพัดวิธี `
+`ในที่สุดข้าก็บรรลุถึงข้อสรุปว่า หากจะหนีรอดจากปราการเวทของคินโซ ก็มีแต่ต้องละทิ้งร่างกายเนื้อนี้ไปเท่านั้น `
+`...สำหรับผู้ใช้เวทมนตร์แล้ว ร่างกายเนื้อนับเป็นภาชนะที่มีข้อจำกัดมากมายยิ่งนัก" `
+`"ละทิ้งร่างกายเนื้อ......? `
+`หมายความว่าไงน่ะ `
+`อารมณ์แบบถอดจิตทำนองนั้นเหรอ?" `
+`"จะคิดเช่นนั้นก็ได้ `
+`ทว่า ข้าหาใช่ภูตพรายไม่ `
+`แม้ว่าจะเป็นแม่มด แต่เดิมทีข้าก็เป็นมนุษย์ที่กำเนิดมาด้วยร่างกายเนื้อ `
+`ดังนั้นสำหรับข้า การละทิ้งร่างกายเนื้อนั้น `
+`แม้จะไม่ถึงขั้นหมายถึงความตาย แต่ก็ต้องอาศัยการเตรียมใจที่เทียบเท่ากัน" `
+`"ถ้างั้นนั่นก็หมายความว่า `
+`...แกตัดสินใจว่าทางเดียวที่จะหลุดพ้นได้คือต้องฆ่าตัวตาย งั้นเรอะ?" `
+`"มิใช่การฆ่าตัวตาย `
+`เป็นเพียงแค่การสลัดทิ้งร่างกายเนื้อเท่านั้น `
+`...แน่นอนว่า การเหลือเพียงแค่วิญญาณนั้นย่อมไม่มั่นคง `
+`เมื่อวิญญาณหลุดพ้นออกจากร่างกายเนื้อ มันจะถูกพัดกระหน่ำด้วยลมสุริยะอันรุนแรงอยู่ตลอดเวลา `
+`การจะรักษาสภาพของตนไว้มิให้ถูกพัดกระจัดกระจายไปนั้น แม้แต่สำหรับข้าก็มิใช่เรื่องง่ายดายเลย" `
+`"มันเป็นหนทางสุดท้ายที่หากเลี่ยงได้ก็อยากจะเลี่ยง `
+`ทว่า เพื่อจะหลบหนีออกจากปราการเวทของคินโซแล้ว มีเพียงวิธีนั้นเท่านั้น `
+`...คุ-คุ-คุ ถึงอย่างไรข้าก็เป็นผู้รักอิสระ `
+`การต้องถูกกักขังเลี้ยงดูไว้ในกรงจนกว่าชีวิตของคินโซจะสิ้นสุดลงนั้น ข้าขอปฏิเสธเด็ดขาด" `
+`เรื่องการละทิ้งร่างกายเนื้ออะไรเทือกนั้นที่เบียโตะพูดออกมา `
+`ฟังยังไงมันก็ไม่มีความหมายอื่นนอกจากการฆ่าตัวตายเลยสักนิด `
+`ถูกปู่ตามตื๊อขอความรักอย่างไม่ลดละ และเพื่อจะหนีจากเรื่องนั้น `
+`......เธอถึงกับเลือกความตายด้วยตัวเองเลยงั้นเหรอ...? `
+`".........ถ้าอย่างนั้น แกจะบอกว่าตัวเองฆ่าตัวตายงั้นเหรอ? `
+`พูดบ้าอะไรของแกวะ `
+`แล้วตัวแกที่กำลังนั่งเอกเขนกอยู่บนเก้าอี้สนามตรงนั้นมันคือใครกันล่ะ" `
+`"...ถูกต้องแล้ว `
+`นั่นแหละคือกรงขังแห่งใหม่ที่คินโซมอบให้แก่ข้า" `
+`"......กรงขัง? `
+`หมายถึงคฤหาสน์หลังนี้น่ะเหรอ?" `
+`"ไม่ใช่ `
+`ข้าหมายถึงร่างกายของข้าที่กำลังนั่งพักผ่อนอยู่บนเก้าอี้สนามตรงนั้นต่างหาก `
+`......ทั้งที่ข้ากลายเป็นเพียงวิญญาณเพื่อที่จะหลบหนีออกไป `
+`แต่คินโซก็ยังไม่คิดที่จะยอมปล่อยข้าไปอยู่ดี" `
+`"...ช่างเป็นคนที่น่ากลัวจริงๆ `
+`ตามธรรมดาแล้ว หากหญิงสาวที่ตนหลงรักข้างเดียวแสดงการตายให้เห็น แม้จะเป็นรักร้อยปีก็คงจะมลายสิ้นไปแล้วแท้ๆ `
+`...อาจเพราะเหตุนี้ ชายผู้นั้นจึงนับได้ว่าเป็นจอมเวทอยู่บ้างกระมัง `
+`...คุ-คุ-คุ" `
+`"อย่ามาพูดจาภาษาแม่มดน้อยไม่รู้เรื่องเพื่อตลบตะแลงกลบเกลื่อนหน่อยเลย `
+`...สรุปแล้วจะบอกอะไรกันแน่ฟะ" `
+`"ก็หมายความว่า คินโซไม่ยอมปล่อยแม้กระทั่งข้าที่กลายเป็นวิญญาณไปแล้วยังไงเล่า `
+`......ความยึดติดของมนุษย์นี่มันน่าสะพรึงกลัวจริงเชียว `
+`ไม่นึกเลยว่าจะสำแดงพลังเวทออกมาได้ถึงเพียงนี้... `
+`การจะเหนี่ยวรั้งวิญญาณของผู้ตายเอาไว้ `
+`ต่อให้เป็นจอมเวทผู้มุ่งมั่นศึกษาศาสตร์นั้นโดยเฉพาะ ก็ยังมิใช่ขั้นที่ใครจะบรรลุได้ง่ายๆ เลย `
+`เพราะข้ารู้ซึ้งถึงข้อนั้นดี ในตอนนั้น ข้าจึงตกตะลึงกับพลังเวทอันน่าสะพรึงกลัวของคินโซเป็นครั้งแรก" `
+`"............แล้วคินโซก็จับกุมวิญญาณของข้า แล้วพากลับมา `
+`ทว่า กรงขังที่จะใช้กักขังวิญญาณเอาไว้ ไม่อาจสร้างขึ้นจากเหล็กหรือตะกั่วได้ `
+`……เว้นเสียแต่สิ่งเดียวเท่านั้น" `
+`"............อะไรเล่า `
+`คงไม่ได้จะบอกว่าเป็นกรงขังเวทมนตร์อะไรเทือกนั้นหรอกนะ" `
+`"ไม่ใช่ `
+`มันคือร่างเนื้อนี้ ต่างหากเล่า เช่นเดียวกับของข้าและของเจ้า `
+`...มีเพียงกรงขังที่สร้างขึ้นจากเลือดและเนื้อเท่านั้น จึงจะสามารถเหนี่ยวรั้งวิญญาณไว้บนโลกนี้ได้ `
+`……คินโซได้ขังวิญญาณของข้าไว้ในกรงขังเนื้อหนังที่สร้างขึ้นมาให้เหมือนกับข้าอย่างกับแกะอีกครั้ง" `
 `"......... `
-`...So to sum up, it's like this? `
-`Grandfather obstinately courted you, you started to hate it, and you committed suicide, `
-`but you weren't clever enough to finish the job? `
-`...Damn, you really took a roundabout way to say something like that." `
-`"No, that's wrong. `
-`My soul was shut up in the seed of a homunculus, `
-`and I was born out of a test tube." `
-`"Huh?! `
-`But that's crazy...! `
-`That isn't even possible, right?!" `
-`"Kinzo accomplished even the miracle of creating life. `
-`And simply to shut my soul up in that cage. `
-`...That he would show such magical power simply because of his own love... `
-`A thoroughly terrifying person." `
-`"Aah, it's already gotten pretty ridiculous! `
-`Say whatever you want. `
-`I won't believe anything. `
-`Just do what you like." `
-`"......Mu. `
-`...What's with this unpleasant attitude?" `
-`"Heh, `
-`in the beginning, I showed a little interest, thinking that there might be some huge hint hidden here, `
-`but the more I ask, the weirder this story starts to get. `
-`I get the feeling that even though this is supposed to be a game about denying witches, `
-`I'm suddenly being forced to just swallow this story about witches." `
-`"Sorry, but I don't feel like listening to this any more. `
-`Just keep rambling on to yourself as much as you want. `
-`I'll be over here, picking at my earwax or something." `
+`...สรุปย่อๆ ก็คือแบบนี้ใช่ไหมล่ะ `
+`คุณปู่ตื๊อจีบไม่เลิกจนเธอทนไม่ไหวเลยฆ่าตัวตาย `
+`แต่กลับตายไม่สำเร็จซะงั้นใช่ไหมล่ะ? `
+`...ให้ตายสิ พูดจาอ้อมค้อมไปได้นะแก" `
+`"หามิได้ ไม่ใช่เช่นนั้น `
+`วิญญาณของข้าถูกขังไว้ในเมล็ดพันธุ์ของโฮมุนคูลัส `
+`แล้วถือกำเนิดขึ้นมาจากหลอดทดลองต่างหาก" `
+`"หาาา?! `
+`เหลวไหลสิ้นดี...! `
+`เรื่องแบบนั้นมันจะมีได้ยังไงกันเล่า?!" `
+`"แม้กระทั่งปาฏิหาริย์แห่งการสรรค์สร้างชีวิต คินโซก็ยังทำได้สำเร็จ `
+`เพียงเพื่อจะใช้เป็นกรงขังวิญญาณของข้าเท่านั้น `
+`……การที่เขาสำแดงพลังเวทได้ถึงเพียงนี้ด้วยเพียงจิตใจที่หลงรักตนเอง... `
+`เป็นคนที่น่าสะพรึงกลัวจนถึงที่สุดจริงๆ" `
+`"อ๊า ชักจะไร้สาระเกินไปแล้วเว้ย! `
+`อยากพูดอะไรก็พูดไปเถอะ `
+`ฉันไม่เชื่ออะไรทั้งนั้นแหละ `
+`ตามใจแกเลยแล้วกัน" `
+`"……………หึ่ม `
+`...อะไรกัน ท่าทีชวนหงุดหงิดแบบนั้นน่ะ" `
+`"เหอะ `
+`ตอนแรกก็นึกว่าจะมีคำใบ้สำคัญอะไรซ่อนอยู่ เลยอุตส่าห์สนใจขึ้นมานิดหน่อยหรอกนะ `
+`แต่ยิ่งฟังก็ยิ่งกลายเป็นเรื่องพิลึกพิลั่น `
+`ทั้งที่เป็นเกมเพื่อปฏิเสธแม่มดแท้ๆ `
+`แต่ฉันชักรู้สึกเหมือนกำลังถูกยัดเยียดให้กลืนเรื่องแม่มดลงคอไปเฉยๆ โดยไม่รู้ตัวแล้วสิ" `
+`"โทษทีนะ แต่ฉันไม่มีกะจิตกะใจจะฟังต่อแล้วว่ะ `
+`อยากพล่ามคนเดียวแค่ไหนก็ตามสบายเลย `
+`ฉันจะนั่งแคะขี้หูรออยู่ตรงนี้แหละเว้ย" `
 `"......... `
-`...Hmph." `
-`When I started acting cold, Beato seemed unusually discouraged. `
-`Of course, her expression was still shameless, `
-`but in that really easy-to-understand expression of hers, `
-`I had the feeling I was able to catch a glimpse of loneliness at my failure to find the story of her past interesting. `
-`...For some reason, that subtle reaction made her seem pitiful, `
-`so even though I kept my careless attitude, I decided to cover for her slightly. `
-`Damn it, even though she's an irritating witch, I'm still weak against her because her chromosomes are XX... `
-`"...Well, I've got absolutely no desire to believe you, but... `
-`...keep going. `
-`Let's have a bit of a story instead of a tea snack." `
-`"So you treat the story of my past like little more than a snack... `
-`...Do you expect me to just casually tell you when you insult me like that...?" `
-`After I made fun of her, Beato reacted a little sensitively. `
-`It looked like, even though making fun of people was her specialty, she was horrible at being made fun of by others. `
-`Just then, my black tea cup suddenly made a sound, surprising me. `
-`"...Milady's soul was seized and breathed into a cage of new life. `
-`In other words, Milady received life as a human once more." `
-`Before I realized it, the demon butler had taken my cup and was adding more black tea to it. `
-`"Ronove, `
-`enough of that. `
-`This person just said it was too ridiculous to be worth listening to. `
-`Well, he's too ridiculous to be worth talking to." `
-`"I'm baking some new cookies right now. `
-`Until they're ready, I thought you might find the story of Milady's past to be a perfect substitute for a snack. `
-`Pu ku ku...!" `
-`"...D-Didn't I say that's enough talking about me?! `
-`Such unpleasant people, the lot of you. `
-`I'm leaving! `
-`Ronove, serve our food and then go. `
-`No pointless chitchat with Battler." `
-`"Certainly. `
-`I will make an effort." `
-`Beato's short temper peculiar to women, which I didn't really understand, took hold of her, and she turned her body into gold butterflies, scattered, and disappeared. `
-`After that, only Ronove and the scent of the black tea were left... `
-`"...I feel kind of bad, like I pissed her off or something." `
-`"As long as you're aware of it yourself, I need say nothing more." `
-`"Wait a sec. `
-`Weren't you the one who struck the finishing blow?" `
-`"Pu ku ku ku. `
-`My, what could you mean by that? `
-`How would you like some sugar and milk?" `
-`"...Just milk will be fine. `
-`......And some tea snacks would be nice too." `
-`"...Well, it will be a bit longer before the cookies are ready." `
-`"Didn't you say we've already got something to use in place of a snack?" `
-`"...Certainly. `
-`If you will listen quietly, I will continue the story." `
-`"She said something about a homunculus. `
-`...I know a bit about that. `
-`It's that thing, right? `
-`A manufactured human created with alchemy or something?" `
-`"Yes. `
-`Milady's soul was shut up in a homunculus, and she was revived into this world, receiving life again as a baby. `
-`...However, because she was a baby, `
-`any professions of love on Kinzo's part would have been quite useless." `
+`……หึ" `
+`พอผมแสดงท่าทีเย็นชาใส่ เบียโตะก็มีท่าทางสลดลงอย่างหาดูได้ยาก `
+`แน่นอนว่าสีหน้าของเธอยังคงดูไร้ยางอายอยู่เช่นเดิม แต่... `
+`ผมกลับรู้สึกเหมือนได้เห็นแวบหนึ่งของอารมณ์ที่เข้าใจง่ายเอามากๆ `
+`ว่าเธอรู้สึกเหงาที่ผมไม่ได้ให้ความสนใจกับเรื่องเล่าอดีตของตนเอง `
+`……ท่าทางเพียงเล็กน้อยนั่น ทำให้ผมรู้สึกสงสารขึ้นมาด้วยเหตุผลกลใดก็ไม่ทราบ `
+`ผมจึงยังคงท่าทีไม่แยแสไว้ตามเดิม แต่ก็ช่วยพยุงสถานการณ์ให้เธอนิดหน่อย `
+`บ้าเอ๊ย ทั้งที่เป็นแม่มดน่าหงุดหงิดแท้ๆ แต่แค่เพราะเธอมีโครโมโซม XX ผมก็ดันใจอ่อนซะได้... `
+`"...ก็นะ ถึงจะไม่มีความคิดที่จะเชื่อเลยแม้แต่น้อยก็เถอะ `
+`............เล่าต่อสิ `
+`ฟังเล่นๆ เป็นของว่างแกล้มน้ำชาก็ได้น่า?" `
+`"คิดจะเอาเรื่องราวในอดีตของข้าไปเป็นของว่างแกล้มน้ำชาอย่างนั้นรึ `
+`……คิดว่าข้าจะหน้าด้านเล่าให้ฟังหลังจากโดนดูถูกเหยียดหยามถึงเพียงนั้นรึไงกัน... ?" `
+`เมื่อเห็นท่าทีกวนประสาทนิดๆ ของผม เบียโตะก็แสดงปฏิกิริยาตอบสนองอย่างไว `
+`ดูท่าว่าแม้เธอจะถนัดการล้อเลียนคนอื่นเป็นอย่างยิ่ง แต่กลับทนไม่ได้เอาเสียเลยเมื่อถูกคนอื่นหยอกเล่นบ้าง `
+`ทันใดนั้น ถ้วยชาฝรั่งของผมก็ส่งเสียงดังขึ้นมา ทำเอาผมตกใจ `
+`"...วิญญาณของคุณหนูถูกจับไว้ และถูกเป่าเข้าไปในกรงขังแห่งชีวิตใหม่ขอรับ `
+`นั่นก็หมายความว่า คุณหนูได้ถือกำเนิดขึ้นมาในฐานะมนุษย์อีกครั้งหนึ่งขอรับ" `
+`พ่อบ้านปีศาจปรากฏตัวขึ้นมาตั้งแต่เมื่อไหร่ไม่รู้ เขายกถ้วยของผมขึ้นแล้วรินชาฝรั่งเติมให้ `
+`"โรโนเว่ `
+`พอเรื่องนั้นได้แล้ว `
+`หมอนี่มันบอกว่าไร้สาระจนไม่อยากฟัง `
+`ข้าเองก็รู้สึกไร้สาระจนไม่อยากจะเล่าแล้วเหมือนกัน" `
+`"ตอนนี้กำลังให้คนอบคุกกี้ชิ้นใหม่อยู่ขอรับ `
+`ระหว่างรอ กระผมคิดว่าเรื่องเล่าในอดีตของคุณหนูคงจะเหมาะเป็นของว่างแกล้มน้ำชาพอดี `
+`ปุ-คุคุคุ...!" `
+`"ก... ก็บอกแล้วไงเล่าว่าพอเรื่องของข้าได้แล้วน่ะ! `
+`ชวนหงุดหงิดกันไปเสียหมดทุกคนเลย `
+`ข้าขอตัวล่ะ! `
+`โรโนเว่ พอเสิร์ฟเสร็จแล้วก็รีบถอยกลับไปซะ `
+`อย่าได้คุยไร้สาระกับแบทเลอร์เชียวล่ะ" `
+`"รับทราบขอรับ `
+`จะพยายามนะขอรับ" `
+`เบียโตะเกิดอารมณ์ฉุนเฉียวตามประสาผู้หญิงที่ผมไม่ค่อยจะเข้าใจขึ้นมา แล้วเปลี่ยนร่างเป็นผีเสื้อทองคำแตกกระจายหายตัวไป `
+`เบื้องหลังเหลือไว้เพียงโรโนเว่และกลิ่นหอมของชาฝรั่งเท่านั้น... `
+`"...รู้สึกไม่สบอารมณ์ยังไงชอบกล เหมือนฉันเป็นคนทำให้ยัยนั่นโกรธงั้นแหละ" `
+`"ในเมื่อคุณเองก็รู้ตัวดีอยู่แล้ว กระผมก็คงไม่มีอะไรจะกล่าวเพิ่มเติมหรอกขอรับ" `
+`"เดี๋ยวสิวะ `
+`คนที่ซ้ำดาบสุดท้ายมันแกไม่ใช่เรอะ" `
+`"ปุ-คุคุคุ `
+`แหม หมายถึงเรื่องอะไรกันหรือขอรับ `
+`รับน้ำตาลกับนมเพิ่มไหมขอรับ?" `
+`"...ขอนมอย่างเดียวพอ `
+`............แล้วก็อยากได้ของว่างแกล้มน้ำชาด้วยสิ" `
+`".........กว่าคุกกี้จะอบเสร็จยังต้องใช้เวลาอีกสักพักนะขอรับ?" `
+`"ก็แกบอกเองไม่ใช่เรอะว่ามีของที่ใช้แทนของว่างอยู่น่ะ?" `
+`"……รับทราบขอรับ `
+`หากท่านยอมรับฟังอย่างสงบ กระผมก็จะเล่าเรื่องต่อให้ฟังขอรับ" `
+`"เมื่อกี้พูดถึงโฮมุนคูลัสอะไรนั่นสินะ `
+`...ฉันพอจะรู้อยู่บ้างหรอก `
+`ไอนั่นใช่ไหมล่ะ? `
+`มนุษย์เทียมที่สร้างขึ้นด้วยการเล่นแร่แปรธาตุอะไรเทือกนั้นใช่ไหมล่ะ?" `
+`"ขอรับ `
+`วิญญาณของคุณหนูถูกกักขังไว้ในโฮมุนคูลัส แล้วถือกำเนิดขึ้นมาเป็นทารกอีกครา ได้ฟื้นคืนชีพกลับมายังโลกใบนี้ขอรับ `
+`……ทว่า ด้วยความที่เป็นทารก `
+`ต่อให้ท่านคินโซจะพร่ำบอกรักเพียงใด ก็สูญเปล่าขอรับ" `
 `"......... `
-`......You aren't saying... `
-`...that Grandfather shut that baby up in this hidden mansion... `
-`until it grew to reach the same age she'd been?!" `
-`"Correct. `
-`That is what I am saying. `
-`However, while her soul was the same, a human spirit is strongly influenced by its container. `
-`Milady lost all her memories of the past and grew up as a very normal human girl." `
-`"And you're saying...that's the Beato sitting in the garden chair?" `
-`"Yes. `
-`That is correct. `
-`It grew to be completely identical. `
-`However, it did not possess her power as a witch. `
-`...Milady was completely human." `
+`………อย่าบอกนะ `
+`……ว่าปู่ขังเด็กทารกคนนั้นไว้ในคฤหาสน์ลับนี้... `
+`จนกว่าจะโตขึ้นมามีอายุเท่าเดิมน่ะ?!" `
+`"ขอรับ `
+`เป็นอย่างที่คิดนั่นแหละขอรับ `
+`ทว่า แม้จิตวิญญาณจะเหมือนเดิม แต่วิญญาณมนุษย์ย่อมได้รับอิทธิพลจากภาชนะอย่างแรงกล้า `
+`คุณหนูจึงสูญเสียความทรงจำในอดีตทั้งหมด และเติบโตขึ้นมาเป็นเด็กสาวมนุษย์ธรรมดาๆ คนหนึ่งขอรับ" `
+`"แล้วนายจะบอกว่า... นั่นคือเบียโตะที่นั่งอยู่บนเก้าอี้สวนตรงนั้นเหรอ?" `
+`"ขอรับ `
+`ถูกต้องแล้วขอรับ `
+`เธอเติบโตขึ้นมาราวกับพิมพ์เดียวกันไม่มีผิดเพี้ยน `
+`ทว่ากลับไม่มีพลังในฐานะแม่มดติดตัวมาด้วย `
+`……คุณหนูเป็นเพียงมนุษย์คนหนึ่งเท่านั้นขอรับ" `
 `"............" `
-`Beato, who was sitting in the garden chair, looking up at the sky, voiced that same question again. `
-`She asked who she was. `
-`...The meaning of those words was finally starting to click. `
-`She couldn't understand why she was living here, all locked up. `
-`Grandfather had seized {f:5:Beatrice}'s soul, shut it up in a body of flesh, `
-`and then shut that up in a hidden mansion. `
-`However, since she had lived here since the time of her birth, she couldn't even understand who she was, `
-`or why she lived shut up in there... `
-`...W-Wait, wait. `
-`Who would take such a stupid story seriously? `
-`Why don't I change my interpretation? `
-`...In other words, couldn't it be something like this? `
-`Grandfather met {f:5:Beatrice}. `
-`He then fell in love with her and courted her, but she didn't accept him. `
-`Then, he flew into a rage and shut her up inside this hidden mansion. `
-`{f:5:Beatrice} tried to escape, but no matter what she did, she couldn't succeed, `
-`...so she finally chose her own death. `
-`...And then, ......no. `
-`...Maybe there was a girl who looked just like {f:5:Beatrice}...no, a baby. `
-`Grandfather raised this child with care. `
-`But maybe he didn't view this child as his daughter. `
-`"The soul was once again shut up in a cage of flesh." `
-`Those words probably meant that he didn't view this kid as her child, `
-`...but as her reincarnation. `
-`Maybe that's what it meant. `
-`If you interpret it that way, even a story this weird might make a little sense... `
-`...No, no, no. `
-`This might be some bullshit Beato cooked up to confuse me. `
-`As if I could accept any of this...! `
-`In the first place...Kuwadorian, was it? `
-`There's no proof whatsoever that a hidden mansion actually existed. `
-`Couldn't this be something she just fabricated on the spot? `
+`เบียโตะที่นั่งบนเก้าอี้สวนและแหงนมองท้องฟ้า ได้เอ่ยถามคำถามเดิมขึ้นมาอีกครั้ง `
+`ถามว่า ตัวเธอเองนั้นคือใคร `
+`...ในที่สุดความหมายของคำพูดนั้นก็เริ่มเชื่อมโยงกัน `
+`เธอไม่เข้าใจว่าทำไมตัวเองถึงต้องมาใช้ชีวิตถูกขังอยู่ที่นี่ `
+`ท่านปู่จับวิญญาณของ{f:5:เบียทริเช่}ไว้ ขังไว้ในกายเนื้อ `
+`แล้วยังนำร่างนั้นไปขังไว้ในคฤหาสน์ลับอีกที `
+`แต่สำหรับเธอที่ใช้ชีวิตอยู่ที่นั่นมาตลอดตั้งแต่ลืมตาดูโลก จึงไม่เข้าใจว่าตัวเองเป็นใคร `
+`หรือกระทั่งว่าทำไมถึงต้องมีชีวิตอยู่โดยถูกขังไว้ในที่แห่งนี้... `
+`......ด... เดี๋ยวก่อน `
+`ใครมันจะไปหลงเชื่อเรื่องไร้สาระพรรค์นั้นกันเล่า `
+`ลองเปลี่ยนมุมมองใหม่ดีกว่า `
+`...หรือก็คือ มันอาจจะเป็นแบบนี้ไม่ใช่เรอะ? `
+`ท่านปู่ได้พบกับ{f:5:เบียทริเช่} `
+`แล้วก็ตกหลุมรักและตามตื๊อ แต่อีกฝ่ายกลับไม่ยอมตกลงด้วย `
+`ก็เลยสติแตก เอาเธอมาขังไว้ในคฤหาสน์ลับนี่ `
+`{f:5:เบียทริเช่}พยายามจะหนี แต่ไม่ว่าจะทำอย่างไรก็ไม่สำเร็จ `
+`……สุดท้ายก็เลยเลือกที่จะจบชีวิตตัวเองลง `
+`……แล้วจากนั้นก็……… อืม `
+`…{f:5:เบียทริเช่}อาจจะมีลูกสาวที่หน้าตาถอดแบบกันมา... ไม่สิ เด็กทารก `
+`ท่านปู่ก็เลยเลี้ยงดูเด็กคนนั้นอย่างทะนุถนอม `
+`แต่ท่านปู่อาจจะไม่ได้มองเด็กคนนั้นเป็นลูกสาวก็ได้ `
+`"กักขังวิญญาณไว้ในกรงขังแห่งกายเนื้ออีกครั้ง" `
+`ความหมายของคำพูดนี้น่าจะหมายถึง `
+`……การที่เขาไม่ได้เชื่อว่าเด็กคนนั้นเป็นลูกของเธอ แต่เชื่อว่าเป็นร่างกลับชาติมาเกิด `
+`แบบนั้นไม่ใช่หรือไงนะ `
+`ถ้าตีความแบบนี้ เรื่องพิลึกพิลั่นนี่ก็อาจจะพอฟังดูสมเหตุสมผลขึ้นมาบ้างก็ได้... `
+`…ไม่ๆๆๆ `
+`เรื่องพรรค์นี้อาจจะเป็นเรื่องเหลวไหลที่เบียโตะปั้นน้ำเป็นตัวขึ้นมาเพื่อปั่นหัวฉันก็ได้ `
+`ใครมันจะไปยอมเชื่อสนิทใจกันล่ะ…! `
+`แล้วก่อนอื่นเลย... คุวาโดเรียนงั้นเรอะ? `
+`ไม่มีหลักประกันอะไรสักนิดว่าคฤหาสน์ลับนั่นมีอยู่จริง `
+`ยัยนั่นอาจจะเพิ่งกุเรื่องมั่วซั่วขึ้นมาสดๆ ร้อนๆ ตอนนี้เลยก็ได้ไม่ใช่หรือไง `
 `" `
-`{p:1:A hidden mansion called Kuwadorian does exist in the forest of Rokkenjima}. `
-`That is the place we were just talking about." `
-`"......Huh? `
-`R-Red?!" `
-`Ronove used the red to say that Kuwadorian actually existed. `
-`...Did that mean the same thing as the red Beato used? `
-`"I may not look it, but I am a demon. `
-`...Please keep this a secret from Milady, yes?" `
-`"...S-Sure!" `
-`Beato, who knew I would try to trip her up, had grown extremely cautious when using red. `
-`To think that Ronove could also use the red... `
-`However, it was the red of a crafty man. `
-`I didn't know how far I could accept it, `
-`but anyway, I might be able to get some kind of hint out of it... `
-`"So that Beato relaxing in the garden of Kuwadorian...and that conversation she had with Grandfather...were the truth?" `
-`"Yes. `
-`It is the truth. `
-`In the past, `
-`{p:1:the pair actually had a conversation like that in this place}." `
-`"Th‐thanks a lot. `
-`I'll ask for some more red. `
-`You said she was born from a homunculus, `
-`but does that kind of unscientific, magical thing actually exist?!" `
-`"I am unable to answer that question. `
-`After all, doing so would cause a stalemate." `
-`"...A stalemate?? `
-`What does that mean?" `
-`"It's a chess term referring to a state in which, similar to a "perpetual check", `
-`any further progress in a game becomes impossible. `
-`This would be the opposite of an endless repetition of moves, `
-`because all moves would disappear, and it would bring about a kind of deadlock. `
-`In chess, this would lead to a draw, just as a perpetual check would. `
-`...However, there can be no draws in the game between you and Milady. `
-`Therefore, I am unable to answer a question that would bring about a stalemate." `
-`"......You obviously want to confuse me by saying incomprehensible stuff, `
-`but simply put, you're trying to dodge the question, because you can't use the red to say that something magical like a homunculus exists, right?" `
-`"If I were to say in red that "a witch exists", what would you do, Battler-sama?" `
-`"......Mu. `
-`...Whether or not I believe that is what our whole fight's about, right? `
-`If I was told that point blank, `
-`it'd be game over." `
-`"If I said "a witch exists" in red, you would have no room for argument. `
-`However, since the reason would never have been made clear to you, Battler-sama, you probably wouldn't accept it. `
-`However, after being told that in red, you would have no room for argument and would not have been shown any proof." `
-`"In this situation, `
-`even though you wouldn't be able to admit defeat, you would have no way to make a counterargument, and it would become a deadlock. `
-`Even though checkmate would not have been reached, there would be no existing moves left." `
-`"Since you would not be able to play your next hand, it would never become Milady's turn, `
-`and the game would stop there for all eternity. `
-`As a result, Milady would be unable to force you to submit. `
-`...That would be a deadlock situation. `
-`In order to avoid that, `
-`I am unable to answer questions of this nature in red." `
-`"...So, to say it quickly, you're saying point-blank questions are prohibited? `
-`Well, that's true, I guess. `
-`If I were told "a witch exists", I'd have to give up from the start." `
-`"I am pleased that you understand. `
-`I believe we might be able to work together if you ask your questions in a different form." `
-`"...Can you help me with that line {f:5:Beatrice} dodged when I told her to repeat it? `
-`About the number of people on this island?" `
-`"If Milady held back on repeating it, then of course I cannot respond. `
-`As Milady's furniture, I am unable to be too forward." `
-`Ronove made an exaggerated gesture, trying to act like a loyal retainer. `
-`This guy's so shameless. `
-`"Heh. `
-`Just when I thought you might actually be useful. `
-`...I'll give up on that and search for a different question. `
-`...That's right. `
-`I was forgetting to check something important. `
-`......This is a story about Beato's memories, right? `
-`When did it happen? `
-`It couldn't be happening right now, right?" `
-`"Correct. `
-`{p:1:This is the world of 1967}. `
-`The world of 19 years previous." `
-`"......Hmmmmm..." `
-`Let's try rearranging this story again. `
-`I wonder if it couldn't be something like this... `
-`Grandfather fell in unrequited love with a person called {f:5:Beatrice}. `
-`Then, he confined her in this hidden mansion and continued to court her. `
-`But she was stubborn and didn't give in. `
-`Eventually, she grew pessimistic about being able to escape from here... `
-`and probably...committed suicide. `
-`......And then, `
-`...her soul was put in a homunculus and... `
-`No, no, if I accept that, it's the same as accepting the witch. `
-`I can interpret that part like this. `
-`She probably...had a posthumous daughter. `
-`Grandfather must've believed that her soul had been placed in a new physical body... `
-`and might have thought that the child was the reincarnation of {f:5:Beatrice}... `
-`...That means, at least 19 years ago, Beato existed on this island as the 19th person, `
-`...umm... `
-`"...I'm starting to get confused. `
-`...Either way, we can't do more than speculate. `
-`The only thing we can say for sure in red... `
-`is that in 1967, in a hidden mansion on Rokkenjima, {f:5:Beatrice} existed as a human. `
-`That's all." `
-`"That is correct. `
-`{p:1:In 1967, in a hidden mansion on Rokkenjima, {f:5:Beatrice}‐sama existed as a human}." `
-`"Oh, thank you. `
-`That really helps." `
-`"Congratulations. `
-`With this, you have made clear the existence of the piece known as the 19th person. `
-`A 19th human for you to blame, just as you longed for." `
-`"...A sacrificial sheep upon which you can shift the blame of any crime. `
-`How amusing that it happens to be Milady. `
-`Pu ku ku ku." `
-`Ronove laughed indiscreetly. `
-`Somehow, I didn't like how he put that, so I didn't feel like laughing along with him. `
-`"...That's right. `
-`There's that thing Aunt Rosa said. `
-`...{f:5:Beatrice} is dead? `
-`"I killed her"? `
-`What did that mean...?" `
-`"As for that, it may be faster to see the actual circumstances rather than listen to me tell you. `
-`Let us advance the clock a little more." `
-`Ronove pulled a stylish pocket watch from his pocket and touched the watch stem. `
-`As soon as he did, I saw gold butterflies gather behind his back and take the form of a person. `
-`...Was it Beato?! `
-`I quickly realized that it was someone else. `
-`It was her. `
-`That oldest sister of the Seven Stakes, who loved tormenting me more than her three meals a day. `
-`...If I don't consider myself lucky to see that sexy ass, I won't be able to keep up with their torture game... `
-`"Ronove-sama. `
-`So, you're still here. `
-`This is an urgent call from {f:5:Beatrice}-sama." `
-`"My, my, `
-`what kind of urgent business could it be? `
-`...It's seems my chat with Battler-sama has run a tad long." `
-`"Well then, Battler-sama, if you will excuse me. `
-`Please continue to enjoy your game with Milady." `
-`"Yeah, yeah. `
-`I'll enjoy it as best I can. `
-`...'Cause my conversations go a lot more smoothly when they're with you, as opposed to her. `
-`And you're more gracious with the red too. `
-`Come and talk again any time you like." `
-`"......Battler-sama, `
-`despite how I look, I am Milady's furniture. `
-`...I can do nothing that Milady does not desire. `
-`What I said in red was something that normally should have come from Milady's mouth. `
-`...I did nothing more than announce the red truth in Milady's place as she sulked." `
-`"So she really was sulking then? `
-`Ihihihi!" `
-`"Pu ku ku ku." `
-`Seeing me and Ronove incomprehensibly hitting it off, that Stake nee-chan cocked her head curiously. `
-`"Ronove-sama, `
-`we are keeping {f:5:Beatrice}-sama waiting. `
-`Let us hurry." `
-`"Yes, I shall go immediately. `
-`Well, Battler-sama, I will see you later. `
-`...It appears that we have finally started getting along. `
-`As I thought, I have the feeling we'll manage to become good friends." `
-`"Sure, if you mean partners at gossiping behind Beato's back." `
-`"Ronove-sama!" `
-`"Yes, yes. `
-`If you will excuse me." `
-`Maybe she didn't like seeing him act so friendly with me, or maybe she really had been told to hurry. `
-`When the Stake nee-chan let out a thunderous cry, Ronove laughed frivolously and disappeared, as if running away... `
-`"...Hmph. `
-`Why am I, the oldest sister of the Seven Stakes of Purgatory, being summoned for menial tasks like this?! `
-`...Even though {f:5:Beatrice}-sama could've told one of the younger sisters, who look like they've got nothing better to do. Sheesh...!" `
-`"Why so grumpy, nee-chan. `
-`If you're hungry, eat a cookie or something. `
-`Why don't I give you the last one? `
-`Ihihi!" `
-`"...Hmmmm? `
-`How thoughtful. `
-`Then, shall I take one?" `
-`I casually pushed the snack plate with the last remaining cookie over to her. `
-`"Thank you." `
-`As though coming as a period at the end of the sentence, a sharp sound pierced the table... `
-`The nails on three of her fingers extended, grew sharp... `
-`and pierced the space between my fingers on the hand that was pushing the plate, missing them by a hair's breadth. `
-`...It had happened in an instant, ...so for a while, I didn't even realize that her fingernails had grown. `
-`The tips of those sharp nails were like blades with a red manicure. `
-`...The spaces between the bases of my fingers hurt sharply. `
-`...Those razor-like blades had been plunged into the table a hair's breadth away from the back of my hand and my fingers... `
-`Because of those three blades, I was unable to even let my careless right hand tremble, and by now, all I could do was let a bead of cold sweat drip down. `
-`"......Whoa. `
-`...Nee-chan, isn't it about time you cut your nails?" `
-`"It's Lucifer. `
-`...That is my glorious name. `
-`The honored furniture who serves {f:5:Beatrice}-sama, and the oldest sister of the Seven Stakes of Purgatory." `
-`"......I'm not like my disgraceful younger sisters. `
-`If you don't show proper respect, you will regret it." `
-`"...And why would I regret it, exactly? `
-`Can't really think of a reason." `
-`"......Heheheheheh. `
-`Stupid kid. `
-`...Do you really wanna play with me that much? `
-`Was it that unforgettable? `
-`I'll thrust my stake deep, deep into you and let you enjoy being gouged to the fullest, okay...? `
-`Heheheheheheheheehehehhh...!" `
-`"...Dammit. `
-`Some day I'll have you down on the floor and say the same thing." `
-`"Oh, really? `
-`Wow, I can't wait. `
-`Hehheheheheheheh... `
-`...Ahahahahahahahahahahahahahahahahaha...!!!" `
-`Rosa eventually regained her calm. `
-`The men wanted to hurry her into talking faster, but Kyrie intervened. `
-`...If something like that really had happened, ...then it would have been a terrible experience that Rosa wouldn't want to remember. `
-`After taking several deep breaths with her hand over her chest, it seemed that she had more or less resolved herself to talk... `
-`"...How old was I then, I wonder... `
-`...Middle school probably, ...though I don't remember well. `
-`Anyway, I think I was about that age..." `
-`"Which means...maybe about 20 years ago?" `
-`"Back then, my grades weren't very good, and Mother was always angry at me. `
-`...I tried to do my best in my own way, `
-`but I couldn't match up to Mother's expectations at all..." `
-`"...Mother was always very strict with Rosa. `
-`I sympathized with her at the time." `
-`"Hmph. `
-`You say that, even though you were always talking behind her back." `
-`"Would you give it a rest, Eva? `
-`And then? `
-`Where did you meet {f:5:Beatrice}, Rosa-san?!" `
-`"Hideyoshi-san, you mustn't rush her now. `
-`...It's okay, Rosa-san. `
-`Tell us at your own pace." `
-`"......Thank you. `
-`...It was a day I'd been harshly scolded by Mother." `
-`Even though my tutor had promised to keep it a secret, `
-`...apparently, they told Mother all about how I had complained. `
-`Mother scolded me brutally, saying my name was a disgrace to the Ushiromiya family. `
-`...Of course, I was doing the best I could. `
-`But I had none of Krauss nii-san's dignity, `
-`I couldn't get excellent grades like Eva nee-san, `
-`and I had no leadership abilities like Rudolf nii-san. `
-`...I never stood out, didn't particularly excel at anything, `
-`and I found myself asking why I'd even been born into the Ushiromiya family. `
-`I began to question more and more why I'd even been born at all. `
-`...This is what happened on the day I experienced my mind going blank for the first time... `
-`For the first time in my life, `
-`...I realized that in addition to facing or surrendering to my problems, `
-`I had the third choice of running away. `
-`Though I say "run away", there was no way I could've left Rokkenjima and gone somewhere else. `
-`But, anyway, I wanted to run away from the mansion and my own self at that time. `
-`...In a way, it was like a kid running away from home, or maybe a passive sort of suicide... `
-`"...I wanted to disappear. `
-`Or maybe it was that child-like form of resistance where I tried to make my parents worry by disappearing... `
-`......I childishly thought that if I went into the center of the forest, escaped from the Ushiromiya house, `
-`and maybe became lost, then I'd make them worry and teach them a lesson." `
-`"And then, ...you went into the forest that you were told never to enter?" `
-`"...Yes. `
-`After reaching the beach, I followed alongside the ocean. `
-`...I didn't have any particular reason, `
-`...but I felt that, if I went around to the opposite side of the island, there might be a place there that no one knew about, `
-`which might become a hidden house just for me." `
-`"If you go around by the beach, that'd be impossible. `
-`It becomes a cliff partway, right? `
-`There's no way you could pass that way." `
-`"...Of course. `
-`So, I kept going wherever I could, which kept taking me deeper and deeper inland. `
-`...It's a horrible forest without any paths, but that was comforting to me then. `
-`...If I could make it through such a dangerous forest, `
-`then I'd be that much further away from the Ushiromiya family." `
-`"......How shameful. `
-`If you were scolded because of your grades, all you had to do was work harder." `
-`"You mustn't say that. `
-`Doesn't Rosa have her talent as a designer instead?" `
-`Literally speaking, he was covering for Rosa, `
-`but everyone knew that Rosa's company hadn't been profitable. `
-`"Quit it. `
-`This is no time for sarcasm. `
-`...So, you managed to end up there by coincidence...? `
-`At {f:5:Beatrice}'s... `
-`hidden mansion." `
-`Rosa nodded weakly... `
-`"About how far did you walk? `
-`Could you show it to us on a map...? `
-`Natsuhi-san, do you have a map of this island?" `
-`"No, there isn't one here now..." `
-`"It wouldn't help. `
-`I was just walking randomly. `
-`Even if you gave me a map, I wouldn't know. `
-`...And 20 years have passed since then. `
-`I probably couldn't reach it again even if I went into the forest..." `
-`"......Hmmmmmm..." `
-`Several people let out dejected sighs. `
-`It was vividly clear that in their haste, they'd thought some hint related to the witch's epitaph... `
-`or maybe even the gold itself might be resting there. `
-`"On Rokkenjima, only the land around the mansion is ready to be developed on. `
-`...The rest is completely uncultivated, and it'd probably take a lot of work to survey the entire island." `
-`"But just knowing that it actually exists is helpful. `
-`It would take some money, but if we enlisted an aerial photography company to investigate, `
-`or asked the businessman who constructed this mansion about what happened at the time, `
-`we could probably find some way to search for it." `
-`"That's right. `
-`...At least we have more options now, as opposed to when we weren't sure it existed." `
-`"...Indeed. `
-`It may be worth investigating right away." `
-`"The siblings will do that investigation together. `
-`We won't leave you on your own, Nii-san." `
-`It wasn't yet certain that the gold was hidden in that secret mansion, `
-`but the sparks seemed to have started flying between Krauss and Eva already. `
-`"Give it a rest for now, you two. `
-`Rosa, please continue." `
-`"......Yes." `
-`Blindly, randomly, I kept running, on and on. `
-`Suddenly, I came across something I thought was an animal trail. `
-`I was very tired and had no idea how far I'd walked, `
-`so at that time, I naturally took the easiest path. `
-`As I did, ......suddenly, right before my eyes, a very, very tall fence appeared. `
-`It was a fence wonderfully adorned in a gothic style. `
-`For an instant, I thought I'd gotten turned around and returned to the original mansion. `
-`Of course, there were fences around the mansion to stop us from entering the forest. `
-`But this fence was decorated differently, ...and moreover, it was very tall. `
-`It probably reached a full two stories up. `
-`It was covered with ivy and created a mysterious, solemn atmosphere... `
-`At the time, ...I believed in the legend of the witch of the forest, {f:5:Beatrice}. `
-`I had been told that she was frightening, `
-`but some of the servants told me that she'd sometimes help you if you respected her. `
-`...Since I had little confidence in those days, `
-`I believed the only way I could be saved was by receiving her help. `
-`That's why I thought what I did. `
-`...I believed that this was the fence of the mansion belonging to {f:5:Beatrice}, the witch of the forest. `
-`I thought that if I could meet with {f:5:Beatrice}, she'd definitely save me. `
-`So I decided to try going in. `
-`But the fence was very, very tall, and it didn't look like I'd be able go over it. `
-`So I chose to walk around it. `
-`I thought that if I did, I'd eventually reach a gate. `
-`But it wasn't that easy. `
-`The fence had an incredible length to match its incredible height, and no matter how far I went, I didn't reach a corner. `
-`It might have encircled a massive area, `
-`...or maybe I just had that impression because my child's legs made it difficult to walk in the forest. `
-`Anyway, I couldn't find a gate for a while, `
-`and I started to feel sad, as though the witch had rejected me... `
-`As I did, I eventually came upon a large tree, whose twisted root had bent the fence. `
-`It might get my clothes dirty, but if I crawled, it looked like I'd be able to sneak in... `
-`"......And there you found the hidden mansion?" `
-`"I don't know if it was the hidden mansion we've been talking about... `
-`Still, at the very least, it wasn't a place that we know of." `
-`It wasn't as though I came out into a garden as soon as I passed the fence. `
-`I had to continue through a lot more uncultivated forest after that. `
-`As I did, ...the forest suddenly opened up. `
-`And what appeared there... `
-`...was an unbelievably fantastical scene. `
-`To think that, on Rokkenjima, where I thought only we lived, `
-`...there could be such a wonderful mansion hidden away... `
-`A beautiful flower garden spanned the front of the mansion. `
-`It was a flower garden of a completely different design from the rose garden we know so well, and it was very lovely. `
-`Of course, the mansion was also wonderful. `
-`...It was a couple sizes smaller than ours, `
-`but it was still elegant and adorable at the same time. `
-`Then, ......I saw her figure. `
-`I saw her sitting in a garden chair positioned to give a view of the flower garden, wearing an elegant dress. `
-`It was that black dress embroidered in gold that we would later know from that portrait. `
-`...I hadn't seen an elegant dress like that except in fairy tales and on the stage of musicals. `
-`...For a person to be wearing it as her normal clothes... That in itself seemed quite fantastical. `
-`That mysterious scene was enough to make me lose my sense of reality. `
-`If someone had told me then that it was a dream, `
-`I might have nodded obediently and waited to wake up in my bed... `
-`I had forgotten to hide myself in my shock, so she eventually spotted me. `
-`At first, her expression was quite listless, `
-`but when she noticed me, her eyes opened very wide. `
-`...It was only natural, considering that a guest she didn't know had suddenly appeared. `
-`I lowered my head automatically, planning to greet her and apologize for entering without permission... `
-`"......Who are you? `
-`The new gardener?" `
-`Those were the first words she said to me. `
-`...I grew slightly calmer. `
-`Because I realized that we could talk to each other. `
-`Because I hadn't been turned into a frog just by meeting her eyes, like a terrifying witch in a fairy tale. `
-`"...I- `
-`I'm sorry. `
-`...I shouldn't have entered the garden without permission..." `
+`{p:1:ภายในป่าของร็อกเค็นจิมะ มีคฤหาสน์ลับที่ชื่อคุวาโดเรียนอยู่จริงขอรับ} `
+`นั่นคือสถานที่ที่พวกเรากำลังพูดถึงกันอยู่ตอนนี้ขอรับ" `
+`"………เอ๊ะ? `
+`ส... สีแดงเหรอ?!" `
+`โรโนเว่ใช้สีแดงยืนยันว่าคุวาโดเรียนมีอยู่จริง `
+`…นั่นมีความหมายเดียวกับสีแดงที่เบียโตะใช้หรือเปล่านะ? `
+`"เห็นอย่างนี้กระผมก็เป็นปีศาจปลายแถวตนหนึ่งนะขอรับ `
+`…ช่วยเก็บเรื่องนี้เป็นความลับกับคุณหนูด้วยนะขอรับ?" `
+`"...อ... อื้ม!" `
+`เบียโตะที่รู้ว่าฉันคอยหาจังหวะจับผิด ตอนนี้เลยระมัดระวังเรื่องการใช้สีแดงเป็นอย่างยิ่ง `
+`ไม่นึกเลยว่าสีแดงนั่น โรโนเว่เองก็ใช้ได้ด้วย... `
+`แต่ก็นะ มันเป็นสีแดงของหมอนี่ที่ไว้ใจไม่ได้ `
+`ไม่รู้ว่าจะปักใจเชื่อได้แค่ไหน `
+`แต่อย่างไรก็ตาม คงเอาไปใช้เป็นเบาะแสอะไรบางอย่างได้แน่…… `
+`"งั้นเบียโตะที่กำลังผ่อนคลายอยู่ในสวนของคุวาโดเรียนนี่... กับบทสนทนากับปู่เมื่อครู่นี้ ก็เป็นความจริงงั้นเหรอ?" `
+`"ขอรับ `
+`เป็นความจริงขอรับ `
+`ในอดีต `
+`{p:1:ทั้งสองท่านเคยสนทนากันเช่นนี้ในสถานที่แห่งนี้จริงๆ ขอรับ}" `
+`"ร... รอดตัวไปที `
+`ขอถามด้วยสีแดงต่อเลยนะ `
+`ที่ยัยนั่นดันบอกว่าเกิดมาจากโฮมุนครูสน่ะ `
+`ตัวตนทางเวทมนตร์ที่ไม่เป็นวิทยาศาสตร์พรรค์นั้น มันมีอยู่จริงเรอะ?!" `
+`"กระผมมิอาจตอบคำถามนั้นได้ขอรับ `
+`เหตุผลก็คือ มันจะทำให้เกิดสเตลเมตขึ้นขอรับ" `
+`"……สเตลเมต?? `
+`มันคืออะไรกันล่ะนั่น" `
+`"เป็นศัพท์หมากรุกสากล เช่นเดียวกับการรุกซ้ำไม่รู้จบ `
+`ที่ใช้ประกาศเมื่อเกมไม่สามารถดำเนินต่อไปได้อีกขอรับ `
+`สิ่งนี้ตรงกันข้ามกับการเดินวนซ้ำไม่รู้จบ `
+`แต่หมายถึงสภาวะจนมุมรูปแบบหนึ่ง ที่ผู้เล่นไม่เหลือตาให้เดินขอรับ `
+`เช่นเดียวกับการรุกซ้ำ ในหมากรุกสากลจะถือว่ากรณีนี้เป็นผลเสมอขอรับ `
+`…ทว่า ในเกมระหว่างคุณหนูกับคุณแบทเลอร์นั้นไม่มีผลเสมอ `
+`ดังนั้น คำถามที่จะนำไปสู่สเตลเมต กระผมจึงมิอาจตอบด้วยสีแดงได้ขอรับ" `
+`"………นายพูดจาเข้าใจยากเพื่อปั่นหัวฉันชัดๆ `
+`แต่พูดง่ายๆ ก็คือ ที่นายเอาแต่เฉไฉ ก็เพราะไม่สามารถพูดด้วยสีแดงว่ามีตัวตนทางเวทมนตร์อย่างโฮมุนครูสอยู่จริงได้ไม่ใช่หรือไง?" `
+`"สมมติว่ากระผมพูดด้วยสีแดงว่า 'แม่มดมีอยู่จริง' คุณแบทเลอร์จะทำเช่นไรหรือขอรับ?" `
+`"……………อึ๊ก `
+`……พวกเรากำลังเถียงกันแทบเป็นแทบตายก็เพราะเรื่องว่าจะเชื่อหรือไม่เชื่อนั่นไม่ใช่เรอะ `
+`ถ้าโดนพูดใส่ตรงๆ แบบนั้นเข้าล่ะก็ `
+`ก็เกมโอเวอร์กันพอดีสิ" `
+`"หากกระผมกล่าวด้วยสีแดงว่า 'แม่มดมีอยู่จริง' คุณแบทเลอร์ย่อมไม่มีช่องให้โต้แย้ง `
+`ทว่าในเมื่อไม่มีการแสดงเหตุผลออกมา คุณแบทเลอร์ก็คงไม่อาจยอมรับมันได้ `
+`แต่เมื่อถูกเอ่ยด้วยสีแดง จึงไม่มีทั้งช่องให้โต้แย้ง และไม่มีหลักฐานแสดงให้เห็น" `
+`"ในกรณีนี้ `
+`ทั้งที่คุณแบทเลอร์ไม่อาจยอมรับความพ่ายแพ้ได้ แต่ก็ไร้หนทางจะโต้เถียง จนกลายเป็นสภาวะจนมุม `
+`ทั้งที่ยังไม่ถูกเช็คเมต แต่กลับไม่มีตาเดินต่อไปหลงเหลืออยู่" `
+`"ในเมื่อคุณแบทเลอร์ไม่สามารถเดินหมากตาต่อไปได้ เทิร์นก็ย่อมไม่มีวันเวียนไปถึงคุณหนู `
+`และเกมก็จะหยุดนิ่งอยู่ตรงนั้นชั่วนิรันดร์ `
+`ผลลัพธ์คือ คุณหนูเองก็มิอาจทำให้คุณยอมจำนนได้เช่นกัน `
+`……นี่แหละคือสภาวะจนมุมขอรับ `
+`เพื่อหลีกเลี่ยงสถานการณ์เช่นนั้น `
+`คำถามที่จะลงเอยในลักษณะนี้ กระผมจึงมิอาจตอบด้วยสีแดงได้ขอรับ" `
+`"……สรุปสั้นๆ ก็คือนายจะบอกว่า ห้ามถามคำถามแบบขวานผ่าซากตรงไปตรงมาสินะ? `
+`ก็นะ มันก็จริงของนายแหละ `
+`ถ้าโดนบอกด้วยสีแดงว่า "แม่มดมีตัวตนอยู่จริง" ฉันก็คงยอมแพ้แต่แรกแล้วล่ะเว้ย" `
+`"เข้าใจได้เช่นนี้ก็ช่วยได้มากขอรับ `
+`หากเป็นคำถามในรูปแบบอื่น กระผมคิดว่าคงพอจะให้ความร่วมมือได้นะขอรับ" `
+`"……แล้วเรื่องที่ยัยนั่นเฉไฉตอนฉัน{f:5:ขอให้ทวนคำ}ล่ะ นายตอบให้ได้ไหม? `
+`เรื่องจำนวนคนบนเกาะนี้น่ะ" `
+`"คำขอให้ทวนคำที่คุณหนูทรงผัดผ่อนไว้ กระผมก็ตอบให้ไม่ได้เช่นกันขอรับ `
+`ด้วยความที่เป็นเครื่องเรือนของคุณหนู กระผมมิอาจทำอะไรเกินหน้าเกินตาได้หรอกขอรับ" `
+`โรโนเว่ทำท่าทางโอ่อ่าชวนเลี่ยน แสดงออกเต็มที่ว่าเป็นข้ารับใช้ผู้ภักดี `
+`เป็นหมอนี่ที่หน้าด้านหน้าทนจริงๆ `
+`"เชอะ `
+`แอบคิดแวบหนึ่งเชียวนะว่านายจะพึ่งพาได้น่ะ `
+`...ยอมแพ้แล้วหาคำถามอื่นก็ได้วะ `
+`...จริงสิ `
+`ลืมตรวจดูเรื่องสำคัญไปเลย `
+`......นี่เป็นเรื่องความทรงจำของเบียโตะสินะ? `
+`เรื่องเมื่อไหร่กันล่ะ `
+`คงไม่ใช่เรื่องในยุคปัจจุบันหรอกนะ?" `
+`"ขอรับ `
+`{p:1:ที่นี่คือโลกในปี 1967 ขอรับ} `
+`เป็นโลกเมื่อ 19 ปีก่อนขอรับ" `
+`"............อืมมม..." `
+`ลองเรียบเรียงเรื่องราวใหม่อีกสักรอบดีกว่า `
+`บางที อาจเป็นเรื่องแบบนี้ก็ได้นะ `
+`ท่านปู่มีชู้รักที่ตัวเองหลงรักข้างเดียวชื่อ{f:5:เบียทริเช่} `
+`แล้วก็ขังเธอไว้ในคฤหาสน์ลับแห่งนี้เพื่อตามตื๊อขอความรักเรื่อยมา `
+`ทว่าเธอก็ดื้อดึงไม่ยอมตกลง `
+`ในที่สุด เธอก็หมดอาลัยตายอยากที่ไม่อาจหนีไปจากที่นี่ได้... `
+`แล้วก็คง...ฆ่าตัวตายไป `
+`......จากนั้น `
+`...ก็เอาวิญญาณไปใส่ในโฮมุนครุส...... `
+`ไม่ได้ๆ ถ้าขืนยอมรับเรื่องพรรค์นั้นเข้าไป ก็เท่ากับยอมรับเรื่องแม่มดกันพอดีสิเว้ย `
+`ตรงนั้นต้องตีความแบบนี้สิ `
+`บางที...เธอที่ตายไปคงจะมีลูกสาวเป็นอนุสรณ์ทิ้งไว้กระมัง `
+`ไอ้เรื่องที่ว่าเอาวิญญาณมาใส่ในร่างเนื้อใหม่นั่นน่ะ... `
+`คงหมายถึงการเชื่อว่าเด็กคนนั้นคือ{f:5:เบียทริเช่}กลับชาติมาเกิดแล้วเลี้ยงดูขึ้นมาอย่างไม่ต้องสงสัย... `
+`...ถ้าเป็นงั้นจริง ก็แปลว่าอย่างน้อยตั้งแต่เมื่อ 19 ปีก่อน เบียโตะก็มีตัวตนอยู่บนเกาะนี้ในฐานะบุคคลที่ 19 `
+`......เอ่อ...... `
+`"...ชักจะสับสนขึ้นมาแล้วสิ `
+`...ยังไงซะ มันก็ไม่พ้นการคาดเดาอยู่ดี `
+`สิ่งเดียวที่พูดด้วยสีแดงได้อย่างแน่นอนก็คือ `
+`ในปี 1967 ณ คฤหาสน์ลับบนเกาะร็อกเค็นจิมะ มี{f:5:เบียทริเช่}ดำรงอยู่จริงในฐานะมนุษย์ `
+`มีแค่นั้นแหละ" `
+`"เป็นเช่นนั้นขอรับ `
+`{p:1:ในปี 1967 ณ คฤหาสน์ลับบนเกาะร็อกเค็นจิมะ ท่าน{f:5:เบียทริเช่}ดำรงอยู่จริงในฐานะมนุษย์}" `
+`"โอ้ ขอบใจนะ `
+`ช่วยได้เยอะเลยว่ะ" `
+`"ขอแสดงความยินดีด้วยขอรับ `
+`ด้วยเหตุนี้ หมากบุคคลที่ 19 ของคุณแบทเลอร์จึงมีความชัดเจนในเรื่องตัวตนแล้ว `
+`มนุษย์คนที่ 19 นอกเหนือจาก 18 คน ที่คุณแบทเลอร์ปรารถนาจะป้ายความผิดให้เหลือเกิน" `
+`"...แกะบูชายัญที่สามารถผลักไสบาปทั้งปวงไปให้ได้ `
+`ช่างน่าขบขันยิ่งนักที่คนผู้นั้นกลับกลายเป็นคุณหนู `
+`ปุ-คุคุคุ" `
+`โรโนเว่หัวเราะอย่างไม่รู้จักกาลเทศะ `
+`รู้สึกไม่ค่อยชอบสำนวนการพูดของเขาเท่าไร ผมก็เลยไม่คิดจะหัวเราะตามไปด้วย `
+`"...จริงสิ `
+`น้าโรซ่าเคยบอกไว้ `
+`...{f:5:เบียทริเช่}ตายไปแล้วงั้นเหรอ? `
+`"ฉันเป็นคนฆ่าเอง" งั้นเหรอ? `
+`มันหมายความว่ายังไงกันแน่นะ...?" `
+`"เรื่องนั้น แทนที่จะฟังจากปากกระผม ไปดูบทสรุปของจริงด้วยตาตัวเองน่าจะเร็วกว่านะขอรับ `
+`ขอหมุนนาฬิกาไปข้างหน้าอีกสักนิดนะขอรับ" `
+`โรโนเว่หยิบนาฬิกาพกสุดเก๋ออกมาจากกระเป๋าเสื้อ แล้วทำท่าจะหมุนเม็ดมะยม `
+`ทันใดนั้นเอง ก็เห็นผีเสื้อทองคำมารวมตัวกันอยู่ด้านหลังของโรโนเว่ และก่อตัวเป็นรูปร่างคน `
+`...เบียโตะเหรอ?! `
+`ไม่ช้าก็รู้ว่าเป็นคนอื่น `
+`ยัยนั่นนี่เอง `
+`พี่สาวคนโตของพวกเจ็ดหมุดที่ชอบทรมานผมยิ่งกว่าข้าวสามมื้อนั่น `
+`...ถ้าไม่คิดเสียว่าโชคดีที่ได้เห็นต้นขาเอ็กซ์ๆ นั่นล่ะก็ คงทนเล่นบททรมานกับพวกหล่อนต่อไปไม่ไหวหรอกนะ... `
+`"ท่านโรโนเว่ `
+`ยังอยู่ที่นี่อีกหรือคะ `
+`ท่าน{f:5:เบียทริเช่}ทรงเรียกพบด่วนค่ะ" `
+`"แหม `
+`มีธุระด่วนอันใดกันหนอ `
+`...ดูเหมือนกระผมจะคุยเพลินกับคุณแบทเลอร์นานไปหน่อยแล้วสินะขอรับ" `
+`"ถ้าเช่นนั้นคุณแบทเลอร์ กระผมคงต้องขอตัวก่อน `
+`ขอให้เพลิดเพลินกับเกมร่วมกับคุณหนูต่อไปนะขอรับ" `
+`"เออๆ `
+`จะสนุกให้เต็มที่แล้วกัน `
+`...คุยกับนายมันออกรสกว่าคุยกับเบียโตะเยอะเลยนี่หว่า `
+`แถมยังยอมใช้สีแดงให้อย่างใจกว้างอีก `
+`ว่างๆ ก็แวะมาคุยกันอีกนะเว้ย" `
+`"............คุณแบทเลอร์ขอรับ `
+`เห็นแบบนี้ กระผมก็เป็นเครื่องเรือนของคุณหนูนะขอรับ `
+`...สิ่งใดที่คุณหนูมิได้ปรารถนา กระผมย่อมทำมิได้หรอกขอรับ `
+`สีแดงที่กระผมกล่าวไปนั้น แท้จริงแล้วควรจะเป็นสิ่งที่คุณหนูตรัสออกมาจากปากตนเอง `
+`...กระผมก็เพียงแค่เปิดเผยความจริงสีแดงแทนคุณหนูที่กำลังแง่งอนอยู่เท่านั้นเองขอรับ" `
+`"กะแล้วเชียว ยัยนั่นแง่งอนอยู่จริงๆ สินะ? `
+`อิฮิฮิฮิ!" `
+`"ปุ-คุคุคุ" `
+`พอเห็นผมกับโรโนเว่เข้าขากันอย่างน่าประหลาด พี่สาวแห่งเจ็ดหมุดก็เอียงคอสงสัย `
+`"ท่านโรโนเว่ `
+`กำลังทำให้ท่าน{f:5:เบียทริเช่}ต้องรอนะคะ `
+`รีบไปเถอะค่ะ!" `
+`"ขอรับ จะไปเดี๋ยวนี้ `
+`ถ้าเช่นนั้นคุณแบทเลอร์ ไว้พบกันใหม่นะขอรับ `
+`...ดูเหมือนว่าพวกเราจะเริ่มสนิทกันขึ้นมาแล้วสินะขอรับ `
+`คิดว่าพวกเราคงเป็นสหายที่ดีต่อกันได้จริงๆ นั่นละขอรับ" `
+`"ถ้าในฐานะสหายร่วมกันนินทาลับหลังเบียโตะล่ะก็นะ-" `
+`"ท่านโรโนเว่คะ!" `
+`"ขอรับๆ `
+`เช่นนั้นกระผมขอตัวก่อนนะขอรับ" `
+`อาจเป็นเพราะไม่พอใจที่เห็นเขาทำตัวสนิทสนมกับผม หรือไม่ก็คงโดนสั่งให้รีบไปจริง ๆ `
+`พอพี่สาวแห่งเจ็ดหมุดตวาดขึ้นมาเสียงเฉียบ โรโนเว่ก็หัวเราะร่าอย่างไม่สะทกสะท้านพลางเลือนหายไปราวกับวิ่งหนี... `
+`"......ฮึ่ม `
+`ทำไมฉันที่เป็นถึงพี่ใหญ่ของหมุดทั้งเจ็ดแห่งแดนชำระ ถึงต้องถูกเรียกมาใช้ทำงานกระจอก ๆ พรรค์นี้ด้วยเล่า! `
+`...เรื่องแค่นี้ ท่าน{f:5:เบียทริเช่}น่าจะไปสั่งพวกน้องสาวคนอื่นที่ดูว่างงานแท้ ๆ เชียว ให้ตายสิ...!" `
+`"จะหงุดหงิดอะไรขนาดนั้นเล่าพี่สาว `
+`ถ้าหิวก็กินคุกกี้สิ `
+`เดี๋ยวฉันยกชิ้นสุดท้ายให้เลยเป็นไง? `
+`อิฮิฮิ!" `
+`"...หืม? `
+`รู้ใจดีนี่ `
+`งั้นขอรับไว้สักชิ้นแล้วกันนะ?" `
+`ผมเลื่อนจานขนมที่มีคุกกี้ชิ้นสุดท้ายเหลืออยู่ไปทางพี่สาวคนนั้นอย่างไม่ใส่ใจ `
+`"ขอบใจนะ" `
+`และราวกับเป็นจุดปิดท้ายคำพูดนั้น เสียงแหลมคมก็เสียบทะลุโต๊ะลงมา... `
+`เล็บจากนิ้วทั้งสามของเธอได้ยืดยาวและแหลมคมขึ้น... `
+`แล้วพุ่งเฉียดซอกนิ้วแต่ละนิ้วบนมือของผมที่กำลังดันจานขนมอยู่นั้นไปเพียงเส้นยาแดงผ่าแปด `
+`...มันเกิดขึ้นเพียงชั่วพริบตา ...จนผมเองก็ยังไม่เข้าใจอยู่ชั่วครู่ว่าเล็บของเธอยาวออกมา `
+`ปลายเล็บอันแหลมคมนั้น ราวกับคมดาบที่เคลือบไว้ด้วยยาทาเล็บสีแดง `
+`...ระหว่างโคนนิ้วของผมรู้สึกเจ็บแปลบขึ้นมา `
+`...คมมีดโกนเหล่านั้นถูกตอกตรึงลงบนโต๊ะโดยเฉียดหลังมือและซอกนิ้วของผมไปเพียงเสี้ยวเดียว... `
+`เพราะใบมีดทั้งสามเล่มนั้น มือขวาที่สะเพร่าของผมจึงไม่อาจแม้แต่จะสั่นไหว ได้แต่ปล่อยให้หยาดเหงื่อเย็นเยียบหยดรินลงมาในตอนนี้เอง `
+`"......ฮิ้ว `
+`...พี่สาว ได้เวลาตัดเล็บแล้วมั้งน่ะ" `
+`"ลูซิเฟอร์ย่ะ `
+`...นั่นคือนามอันสูงส่งของฉัน `
+`เครื่องเรือนผู้น่าภาคภูมิใจผู้รับใช้ท่าน{f:5:เบียทริเช่} และพี่สาวคนโตแห่งหมุดทั้งเจ็ดแห่งแดนชำระ" `
+`"......ฉันไม่เหมือนพวกน้องสาวโง่เง่าที่ขายหน้าพวกนั้นหรอกนะ `
+`ถ้าไม่แสดงความเคารพให้สมกันล่ะก็ จะต้องเสียใจทีหลังแน่" `
+`"...จะเสียใจยังไงเหรอ `
+`ฉันนึกไม่ออกเลยว่ะ" `
+`".........หึหึหึหึหึ `
+`เด็กโง่จริงเชียว `
+`...อยากให้ฉันเล่นด้วยขนาดนั้นเลยเหรอ? `
+`ลืมไม่ลงขนาดนั้นเลยเหรอไง? `
+`จะเอาหมุดของฉันทะลวงเข้าไปให้ลึกสุดใจ แล้วควักให้สาแก่ใจจนเพลิดเพลินไปเลย ดีไหมล่ะ......? `
+`อุ๊ฟุฟุฟุฟุฟุฟุฟุฟุฟุฟุ......!" `
+`".........เวรเอ๊ย `
+`สักวันฉันจะกดเธอลงกับพื้นแล้วพูดประโยคเดียวกันนี่แหละคอยดู" `
+`"แหม งั้นเหรอ? `
+`จะตั้งตารอแล้วกันนะ? `
+`อุ๊ฟุฟุฟุฟุ...... `
+`...อ๊าฮะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า...!!!" `
+`ในที่สุดโรซ่าก็สงบสติอารมณ์ลงได้ `
+`พวกผู้ชายอยากจะเร่งให้เธอรีบพูด แต่ก็ถูกคิริเอะห้ามเอาไว้ `
+`...หากเรื่องเป็นอย่างที่เธอพูดจริง ๆ ......นั่นก็คงเป็นอดีตอันเลวร้ายที่ไม่อยากนึกถึง `
+`หลังจากยกมือทาบอกแล้วสูดหายใจเข้าลึก ๆ อยู่หลายครั้ง เธอก็ดูเหมือนจะรวบรวมความกล้าที่จะเล่าได้ในที่สุด... `
+`"...ตอนนั้นฉันอายุเท่าไรกันนะ... `
+`...น่าจะช่วงม.ต้นมั้ง ...จำไม่ค่อยได้แล้ว `
+`แต่คิดว่าคงราว ๆ นั้นแหละจ้ะ..." `
+`"ก็แปลว่า...ประมาณสัก 20 ปีก่อนงั้นสิ" `
+`"ช่วงนั้นผลการเรียนของฉันไม่ค่อยดี ก็เลยโดนท่านแม่ดุอยู่ตลอด `
+`...ฉันตั้งใจจะพยายามในแบบของตัวเองแล้วแท้ ๆ `
+`แต่ก็ตอบสนองความคาดหวังของท่านแม่ไม่ได้เลยสักนิด..." `
+`"...ท่านแม่เข้มงวดกับโรซ่ามากจริง ๆ `
+`ตอนนั้นฉันยังเห็นใจเลยนะ" `
+`"ฮึ `
+`ทั้งที่เอาแต่นินทาลับหลังแท้ ๆ ช่างกล้าพูดนะ" `
+`"พอเถอะน่าเอวา `
+`แล้วยังไงต่อล่ะ? `
+`คุณโรซ่าไปเจอ{f:5:เบียทริเช่}ที่ไหนกันล่ะ!" `
+`"คุณฮิเดโยชิ ตอนนี้อย่าเพิ่งเร่งเธอเลยค่ะ `
+`...ไม่เป็นไรนะ คุณโรซ่า `
+`ค่อย ๆ เล่าตามสบายเถอะค่ะ" `
+`".........ขอบคุณนะ `
+`...วันนั้นเป็นวันที่ฉันโดนท่านแม่ดุอย่างรุนแรงเป็นพิเศษน่ะ" `
+`ทั้งที่ครูสอนพิเศษสัญญากับฉันว่าจะเก็บเป็นความลับแท้ ๆ `
+`...แต่ดูเหมือนว่าจะเอาเรื่องที่ฉันบ่นพร่ำทั้งหมดไปฟ้องท่านแม่จนหมดสิ้น `
+`ท่านแม่ดุด่าฉันอย่างรุนแรงว่า เป็นคนที่ใช้นามตระกูลอุชิโรมิยะแท้ ๆ แต่กลับน่าสมเพช `
+`...ตัวฉันเองก็พยายามอย่างสุดความสามารถในแบบของตัวเองแล้วแน่นอน `
+`แต่ฉันไม่มีความสง่างามน่าเกรงขามเหมือนพี่เคราส์ `
+`ไม่อาจทำคะแนนสอบได้ยอดเยี่ยมเหมือนพี่เอวา `
+`และไม่ได้มีภาวะผู้นำเหมือนอย่างพี่รูดอล์ฟ `
+`...ฉันไม่เคยโดดเด่น ไม่ได้เก่งกาจอะไรเป็นพิเศษ `
+`กระทั่งตัวฉันเองยังอยากจะถามเลยว่า เกิดมาในตระกูลอุชิโรมิยะเพื่ออะไรกันแน่ `
+`ฉันเริ่มไม่เข้าใจมากขึ้นเรื่อย ๆ ว่าตัวเองเกิดมาเพื่ออะไร `
+`...เรื่องราวในวันนั้น วันที่ฉันได้สัมผัสกับความรู้สึกที่ในหัวขาวโพลนไปหมดเป็นครั้งแรก...... `
+`เป็นครั้งแรกในชีวิต `
+`...ที่ฉันได้รู้ว่านอกจากจะเผชิญหน้าหรือยอมจำนนต่อสิ่งต่าง ๆ แล้ว `
+`ยังมีทางเลือกที่สามคือการหนีอยู่อีกด้วย `
+`ถึงจะบอกว่าหนี แต่ก็คงไม่มีทางออกจากเกาะร็อกเค็นจิมะไปที่อื่นได้หรอก `
+`แต่ถึงอย่างนั้น ฉันก็แค่อยากจะหนีไปจากคฤหาสน์และตัวฉันในตอนนั้นให้พ้น ๆ `
+`......ในแง่หนึ่ง มันก็เหมือนการหนีออกจากบ้าน และเป็นการฆ่าตัวตายทางอ้อมด้วยเช่นกัน... `
+`"...ฉันแค่อยากหายตัวไป `
+`...หรืออาจจะเป็นการต่อต้านแบบเด็ก ๆ ที่อยากให้พ่อแม่เป็นห่วงด้วยการหายตัวไปก็ได้มั้ง... `
+`.........ฉันคิดแบบเด็ก ๆ ว่าถ้าเข้าไปลึกถึงก้นบึ้งของป่า ก็จะหนีพ้นจากตระกูลอุชิโรมิยะได้ `
+`หรือถ้าหลงทางจนทำให้พวกเขาเป็นห่วง ก็คงเป็นการแก้เผ็ดได้บ้างน่ะ" `
+`"แล้วจากนั้น...เธอก็เข้าไปในป่าที่เขาห้ามไม่ให้เข้าไปงั้นเหรอ?" `
+`"...ใช่จ้ะ `
+`พอออกไปที่ชายหาด ฉันก็เดินเลียบไปตามทะเล `
+`...ไม่ได้มีเหตุผลอะไรเป็นพิเศษหรอกนะ `
+`...แต่ฉันรู้สึกว่า ถ้าเดินอ้อมไปอีกฟากหนึ่งของเกาะ ก็อาจจะมีสถานที่ที่ไม่มีใครรู้จักอยู่ `
+`และกลายเป็นที่ซ่อนตัวสำหรับฉันคนเดียวได้น่ะจ้ะ" `
+`"จะเดินอ้อมจากชายหาดน่ะ เป็นไปไม่ได้หรอก `
+`กลางทางมันกลายเป็นหน้าผาไม่ใช่เรอะ? `
+`ที่พรรค์นั้นน่ะ ไม่มีทางผ่านไปได้หรอกเว้ย" `
+`"...แน่นอนสิคะ `
+`เพราะงั้น ตรงไหนที่พอจะผ่านไปได้ ฉันก็มุ่งหน้าลึกเข้าไปข้างในเรื่อย ๆ `
+`...มันเป็นป่ารกชัฏที่ไม่มีแม้แต่ทางเดิน แต่สำหรับฉันในตอนนั้น มันกลับรู้สึกสบายใจอย่างบอกไม่ถูกเลยล่ะจ้ะ `
+`...ถ้าฝ่าดงป่าที่รกชันขนาดนั้นไปได้ ก็คงหนีไปให้พ้นจากตระกูลอุชิโรมิยะได้มากเท่านั้น `
+`...ตอนนั้นฉันคิดแบบนั้นแหละค่ะ" `
+`".........น่าสมเพชจริงนะ `
+`ถ้าโดนดุเพราะผลการเรียน ก็แค่พยายามให้มากขึ้นก็สิ้นเรื่อง" `
+`"อย่าพูดแบบนั้นเลยน่า `
+`แต่โรซ่าก็มีพรสวรรค์ในฐานะดีไซเนอร์มาทดแทนไม่ใช่รึไง" `
+`หากฟังตามคำพูดก็เหมือนจะช่วยแก้ต่างให้ `
+`แต่ใครๆ ต่างก็รู้ดีว่าบริษัทของโรซ่าไม่ได้มีกำไรเลยแม้แต่น้อย `
+`"พอเถอะน่า `
+`ตอนนี้ไม่ใช่เวลามาพูดเหน็บแนมกันนะเว้ย `
+`...แล้ว เธอก็บังเอิญไปถึงที่นั่นสินะ...? `
+`ที่...ของ{f:5:เบียทริเช่}... `
+`คฤหาสน์ลับนั่นแหละ" `
+`โรซ่าพยักหน้าอย่างอ่อนแรง...... `
+`"เดินไปไกลแค่ไหนกันน่ะ `
+`พอจะชี้ตำแหน่งบนแผนที่ได้ไหม...? `
+`คุณนัตสึฮิ มีแผนที่ของเกาะนี้อยู่บ้างไหมล่ะ" `
+`"ไม่ค่ะ ตอนนี้ที่นี่ไม่มีเลย..." `
+`"เปล่าประโยชน์ค่ะ `
+`ฉันแค่เดินไปเรื่อยเปื่อยเท่านั้นเอง `
+`ต่อให้เอาแผนที่มาให้ดู ฉันก็ไม่รู้อยู่ดี `
+`...อีกอย่าง เรื่องมันก็ผ่านมาตั้ง 20 ปีแล้วด้วย `
+`ต่อให้เข้าไปในป่าตอนนี้ ก็คงไม่มีทางไปถึงได้เป็นครั้งที่สองหรอกค่ะ..." `
+`".........อืมมมม..." `
+`หลายคนต่างพากันถอนหายใจด้วยความผิดหวัง `
+`เห็นได้ชัดเลยว่าแต่ละคนใจร้อน คิดไปเองว่าที่คฤหาสน์ลับแห่งนั้นอาจมีคำใบ้เกี่ยวกับจารึกของแม่มด `
+`หรืออาจมีแม้กระทั่งทองคำที่ถูกซ่อนไว้หลับใหลอยู่ตรงนั้น `
+`"บนเกาะร็อกเค็นจิมะน่ะ มีแค่บริเวณรอบคฤหาสน์นี้เท่านั้นแหละที่ปรับหน้าดินเอาไว้ `
+`...ที่เหลือยังรกร้างสิ้นเชิง ถ้าจะสำรวจพื้นที่ทั้งเกาะคงต้องเปลืองแรงเอาเรื่องล่ะนะ" `
+`"แต่แค่รู้ว่ามันมีอยู่จริง ก็นับว่าเป็นผลลัพธ์ที่ดีแล้วล่ะ `
+`อาจต้องใช้เงินอยู่บ้าง แต่เช่นลองจ้างบริษัทภาพถ่ายทางอากาศให้สำรวจดู `
+`หรือไปสอบถามผู้รับเหมาที่สร้างคฤหาสน์หลังนี้ถึงเรื่องในตอนนั้น `
+`ก็น่าจะมีหนทางให้สืบหาอยู่นะ" `
+`"นั่นสินะ `
+`...ยังไงก็ย่อมมีหนทางมากกว่าการตามหาสิ่งที่ไม่รู้ด้วยซ้ำว่ามีอยู่จริงหรือเปล่าแน่ๆ" `
+`"...อืม `
+`มีค่าพอให้รีบไปตรวจสอบดูจริงๆ นั่นแหละ" `
+`"เรื่องสืบหานั่น พี่น้องต้องร่วมมือกันทำนะ `
+`ไม่ยอมให้พี่ทำคนเดียวหรอกย่ะ พี่เคราส์" `
+`แม้ยังไม่ได้ข้อสรุปว่าทองคำซ่อนอยู่ในคฤหาสน์ลับแห่งนั้นหรือไม่ `
+`แต่เคราส์กับเอวาก็ดูเหมือนจะเริ่มส่งประกายไฟใส่กันเสียแล้ว `
+`"พวกพี่ๆ พักเรื่องนั้นไว้ก่อนเถอะน่า `
+`...โรซ่า เล่าต่อทีสิ" `
+`"............อืม" `
+`ฉันเดินเตลิดไปอย่างไร้จุดหมาย ไปเรื่อยๆ จนถึงไหนก็ไม่รู้ `
+`จู่ๆ ก็รู้สึกเหมือนโผล่ออกมาตรงทางเดินสัตว์ `
+`ฉันเหนื่อยมากจนไม่รู้ว่าเดินมาไกลแค่ไหนแล้ว `
+`พอถึงตอนนั้น ขาของฉันจึงมุ่งไปทางที่เดินได้ง่ายกว่าโดยสัญชาตญาณ `
+`ทันใดนั้นเอง.........จู่ๆ ตรงหน้าก็ปรากฏรั้วสูงตระหง่าน สูงมากๆ แห่งหนึ่งขึ้นมา `
+`มันเป็นรั้วที่ประดับตกแต่งด้วยลวดลายโกธิกอันงดงาม `
+`ชั่วขณะหนึ่ง ฉันคิดว่าตัวเองเดินวนเป็นวงกลมจนกลับมายังคฤหาสน์เดิมเสียอีก `
+`จริงอยู่ว่าที่คฤหาสน์ก็มีรั้วกั้นไม่ให้พวกเราเข้าไปในป่า `
+`แต่รั้วนั้นมีลวดลายตกแต่งที่ต่างออกไป......และที่สำคัญ มันสูงมากเหลือเกิน `
+`น่าจะสูงพอที่จะมิดชั้นสองได้สบายๆ เลย `
+`รั้วนั้นปกคลุมไปด้วยเถาไอวี่ แผ่บรรยากาศที่น่าพิศวงและดูขรึมขลังสง่างามออกมาอย่างประหลาด... `
+`ตัวฉันในตอนนั้นน่ะ......เชื่อในตำนานของ{f:5:เบียทริเช่} แม่มดแห่งพงไพร `
+`แม้จะเคยได้ยินมาว่าเป็นตัวตนที่น่าสะพรึงกลัวก็ตาม `
+`แต่คนรับใช้เคยบอกไว้ว่า หากมีความเคารพยำเกรง บางครั้งเธอก็อาจจะช่วยเราได้ `
+`......สำหรับตัวฉันที่กำลังสูญเสียความมั่นใจในแต่ละวันไป `
+`จึงเชื่อว่าการได้รับความช่วยเหลือจากเธอคือหนทางรอดเดียวที่มีอยู่ `
+`เพราะงั้นฉันถึงได้คิด `
+`......ฉันเชื่อมั่นว่านี่คือรั้วคฤหาสน์ของ{f:5:เบียทริเช่} แม่มดแห่งพงไพร `
+`คิดว่าถ้าได้พบ{f:5:เบียทริเช่} เธอจะต้องช่วยฉันได้อย่างแน่นอน `
+`ฉันก็เลยคิดจะลองเข้าไปข้างในดู `
+`แต่รั้วนั้นสูงเหลือเกิน สูงจนดูแล้วไม่มีทางปีนข้ามไปได้ `
+`ฉันจึงตัดสินใจเดินเลาะไปตามแนวรั้ว `
+`เพราะคิดว่าทำแบบนั้นแล้วจะต้องไปถึงประตูรั้วได้อย่างแน่นอน `
+`แต่มันไม่ได้ง่ายดายขนาดนั้น `
+`รั้วนั้นทอดยาวอย่างยิ่งไม่แพ้ความสูงของมันเลย ไม่ว่าจะเดินไปเท่าไรก็ไม่เจอมุมเลี้ยวเสียที `
+`มันอาจจะล้อมรอบอาณาบริเวณที่กว้างใหญ่ไพศาลมากจริงๆ `
+`...หรืออาจเป็นเพราะขาก้าวสั้นๆ ของเด็กและทางเดินในป่าที่ลำบาก จึงทำให้ฉันรู้สึกไปแบบนั้นเองก็ได้ `
+`ไม่ว่าอย่างไรก็หาประตูไม่เจอเสียที `
+`ฉันจึงเริ่มรู้สึกเศร้า เหมือนตัวเองกำลังถูกแม่มดปฏิเสธ... `
+`แล้วในที่สุด ฉันก็พบต้นไม้ใหญ่ที่มีรากบิดเบี้ยวแผ่ออกมาจนดันรั้วให้คดงอ `
+`เสื้อผ้าอาจจะเปรอะเปื้อนไปบ้าง แต่ถ้าคลานเข้าไปก็น่าจะพอมุดลอดเข้าไปได้... `
+`".........แล้วที่ตรงนั้น คือคฤหาสน์ลับงั้นเหรอ?" `
+`"ฉันไม่รู้หรอกค่ะว่านั่นใช่คฤหาสน์ลับที่พวกเราพูดถึงกันหรือเปล่า... `
+`แต่อย่างน้อยที่สุด มันก็ไม่ใช่สถานที่ที่พวกเรารู้จักแน่นอน" `
+`พอมุดพ้นรั้วไปแล้วก็ใช่ว่าจะโผล่มาเจอสวนทันที `
+`หลังจากนั้น ฉันยังต้องเดินฝ่าป่าอันรกร้างต่อไปอีกไกลมาก `
+`แล้วทันใดนั้น......ป่าก็เปิดโล่งออกกะทันหัน `
+`สิ่งที่ปรากฏขึ้นตรงนั้น ราวกับเหลือเชื่อจนแทบไม่อยากจะ... `
+`.........เป็นภาพทิวทัศน์ที่ชวนฝันราวกับภาพมายา `
+`ไม่นึกเลยว่าบนเกาะร็อกเค็นจิมะที่ฉันเชื่อมาตลอดว่ามีแค่พวกเราอาศัยอยู่ `
+`...จะซุกซ่อนคฤหาสน์ที่วิเศษขนาดนี้เอาไว้... `
+`เบื้องหน้าคฤหาสน์ มีทุ่งดอกไม้อันงดงามแผ่กว้างออกไป `
+`มันเป็นทุ่งดอกไม้ที่ให้บรรยากาศแตกต่างจากสวนกุหลาบที่พวกเราคุ้นเคยกันดีอย่างสิ้นเชิง และน่ารักเอามากๆ เลย `
+`แน่นอนว่าตัวคฤหาสน์เองก็ยอดเยี่ยมเช่นกัน `
+`...แม้ว่าจะมีขนาดเล็กกว่าคฤหาสน์ของพวกเราอยู่สักรอบสองรอบ `
+`แต่มันก็เป็นคฤหาสน์ที่ดูสง่างาม ทว่าแฝงไว้ด้วยความน่ารัก `
+`และแล้ว............ฉันก็ได้เห็นร่างของเธอคนนั้น `
+`ฉันเห็นร่างของเธอนั่งอยู่บนเก้าอี้ในสวนซึ่งมองเห็นทุ่งดอกไม้ได้ทั่ว โดยสวมชุดเดรสอันสง่างาม `
+`นั่นคือชุดเดรสสีดำปักดิ้นทองชุดนั้น ที่พวกเราจะได้เห็นจากภาพเหมือนในเวลาต่อมานั่นเอง `
+`...ชุดเดรสอันสง่างามขนาดนั้น ฉันเคยเห็นแค่ในนิทานหรือไม่ก็บนเวทีละครเพลงเท่านั้น `
+`...การที่มีคนสวมชุดแบบนั้นเป็นชุดลำลองในชีวิตประจำวัน แค่นั้นมันก็ให้ความรู้สึกราวกับภาพฝันมากพอแล้ว `
+`ทัศนียภาพอันน่าพิศวงนั้นทำให้ฉันแทบจะสูญเสียความรู้สึกถึงโลกแห่งความเป็นจริงไปเลย `
+`ถ้าในตอนนั้นมีใครสักคนบอกฉันว่าเป็นแค่ความฝัน `
+`ฉันก็คงพยักหน้ารับอย่างว่าง่าย แล้วเฝ้ารอเวลาลืมตาตื่นขึ้นบนเตียงในยามเช้าไปแล้วแน่ๆ... `
+`ฉันที่มัวแต่ตะลึงงันจนลืมแม้กระทั่งจะซ่อนตัว ในที่สุดเธอก็มองเห็นฉันเข้าจนได้ `
+`สีหน้าของเธอนั้นในตอนแรกดูเนือยชาอย่างยิ่ง `
+`แต่เมื่อสังเกตเห็นฉัน มันก็เบิกกว้างขึ้นมาทันที `
+`...ก็ไม่แปลกหรอกนะ เพราะจู่ๆ ก็มีแขกแปลกหน้าโผล่มานี่นา `
+`ฉันคิดว่าควรทักทายและขอโทษที่ถือวิสาสะเข้ามา เลยเผลอก้มหัวลงไป... `
+`"......เจ้าคือใครกัน `
+`คนสวนคนใหม่หรือ" `
+`นั่นคือคำแรกที่เธอเอ่ยกับฉัน `
+`...ฉันรู้สึกโล่งใจขึ้นมานิดหน่อย `
+`เพราะรู้แล้วว่าเราพูดคุยกันรู้เรื่อง `
+`เพราะฉันไม่ได้ถูกสาปให้กลายเป็นกบเพียงแค่สบตา เหมือนกับแม่มดผู้น่ากลัวในเทพนิยาย `
+`"...ข- `
+`ขอโทษด้วยค่ะ `
+`...ขอโทษที่ถือวิสาสะเข้ามาในสวนนะคะ..." `
 `"......... `
-`...Who are you? `
-`Name yourself." `
-`"I-I am Ushiromiya Rosa." `
-`"...Ushiromiya... `
-`.........Hoh. `
-`...One of Kinzo's family?" `
-`"Huh? `
-`Ah, yes! `
-`I'm Kinzo's daughter. `
-`G-Good afternoon...!" `
-`I was a little surprised. `
-`...After all, Father was a great man, feared by everyone. `
-`And yet, she had spoken of him without using honorifics. `
-`So, I was immediately terrified of her. `
-`...After all, `
-`if she could refer to my fearsome father that way, she must be a witch with incredible power. `
-`After staring at me curiously, she beckoned me to come over. `
-`Frightened as I was, I obeyed. `
-`...After all, I thought she might really turn me into a frog. `
-`...The closer I got, the stronger that fear became. `
-`After all, ...as I keep saying over and over, `
-`......that woman and her dress and the flower garden and the mansion... `
-`that whole picture was so fantastical and beautiful that it seemed separate from reality. `
-`It probably wouldn't have surprised me at all to learn that she really was a witch... `
-`And I really was lucky. `
-`She hadn't turned me into a frog. `
-`As I awkwardly stood there, stock still, she motioned to an open chair and urged me to sit down. `
-`"Have a seat. `
-`Welcoming and speaking to those who visit this garden for the first time is my sole pleasure. `
-`......Of course, I have no pleasures other than that." `
-`As she said this, she let an unhappy smile show for just an instant. `
-`Because I was full of a strange mix of tension and excitement, I rudely asked her a question all of a sudden. `
-`"...Umm, `
-`...are you the witch of the forest, `
-`...{f:5:Beatrice}?" `
-`"Indeed. `
-`I am {f:5:Beatrice}." `
-`"As I thought. `
-`{f:5:Beatrice} actually existed..." `
-`"...Did she really look like the portrait?" `
-`"...Yes. `
-`Really, just like the portrait." `
-`"So, `
-`...she wasn't just a witch from Father's imagination..." `
-`"Well, what did you talk with her about?" `
-`"...As she prepared some tea, she asked me all kinds of things about myself. `
-`...First, she was surprised that I had come through the forest. `
-`It seems she believed that many dangerous wolves lived outside the fence." `
-`"...So when I told her I'd come through the forest to reach this place, she was shocked. `
-`She asked how I had managed to escape from the wolves. `
-`Did I give them a biscuit and they let me go? `
-`Or did I cover myself in a magic cloak? ...That kind of thing." `
-`"Wahahaha. `
-`...That sure sounds like a witch. `
-`What an interesting person." `
-`"Quiet, dear. `
-`......This goes way back, `
-`but didn't Father threaten us, saying we should never get near the forest because of the wolves that lived there?" `
-`"Yes, he did say something of the sort. `
-`Ridiculous. `
-`Even though Japanese wolves went extinct long ago. `
-`Truly a trick to fool children." `
-`"I don't remember though. `
-`Did Dad really tell us something like that...? `
-`It was the witch of the forest, right? `
-`I don't think I've ever heard about wolves." `
-`"This was when you were still in elementary school. `
-`Don't you remember? `
-`Back then, you actually said you thought it'd be cool to try petting the wolves. `
-`Father immediately gave up the wolf story and changed it to the story about the witch. `
-`Seriously, what transparent lies they were, ahahahahaha." `
-`"Hahahahah. `
-`At the time, the witch story had a much more immediate effect on you, Rudolf, than the wolves. `
-`I remember it well. `
-`Don't you remember those nights when you clung to my back?" `
-`"...*giggle* `
-`I see, so even Rudolf-san used to be that cute." `
-`"Shut up. `
-`I was just a kid." `
-`"...Well, at any rate, `
-`if Father's the one who shut {f:5:Beatrice} up in there, it makes sense that he'd use the same story about wolves. `
-`To him, the vast forest of Rokkenjima was a wall that shouldn't be crossed, dividing his two incompatible worlds: `
-`the Ushiromiya family and his mistress's mansion." `
-`"Considering the height of that fence, it does sound as though Father turned that whole area, garden and all, into a giant jail cell. `
-`...Just like a border dividing his two separate worlds." `
-`"...Wolves aside, could there have been some breed of stray dogs there at the time? `
-`Perhaps the fence was there to protect against those." `
-`"There aren't any wolves or stray dogs on Rokkenjima. `
-`That fence was probably... `
-`a border between us and {f:5:Beatrice}." `
-`"But if she innocently believed that story about wolves, that's pretty...naive. `
-`That's nothin' like what I'd expect a witch to do." `
-`"...You're right. `
-`I sensed that too. `
-`...She was very pompous, just like my image of a witch, `
-`...but she was somehow very childish. `
-`She was...how should I put it...too straightforward. `
-`...She gave me the impression that she didn't know anything about the world." `
-`"It was as though...she'd come from some fairy-tale land. `
-`...She really was a strange person." `
-`"...What happened after that? `
-`...Did you end up talking about Dad at all?" `
-`"Yes. `
-`Once every few days, usually on an arranged day but sometimes suddenly, `
-`Father would casually appear and they'd drink together, or else take a walk together or something. `
-`She said she just happened to be alone on the day I visited." `
-`"I see. `
-`An obvious mistress, you might say. `
-`...My, my. `
-`I don't know how much younger she was, but good for Father." `
-`"...We can be sure this was no indecent relationship." `
-`"Idiot, there's no way a lover's meeting between a man and a woman wouldn't have some sensuality. `
-`What happened next? `
-`What did you talk about after that?" `
-`"......I'd already introduced myself, so I asked about her. `
-`...When I did, the atmosphere quickly grew depressing. `
-`...How should I put it... She seemed to grow listless and lonely. `
-`...It was that same expression I saw on her face in the beginning." `
-`"Well, she was his hidden mistress, after all. `
-`If she just walked around wherever she liked, Mom might've found her. `
-`...I'll bet she was practically under house arrest." `
-`"Even though she had beautiful clothes, a beautiful mansion, and a garden, she must've felt pretty cramped. `
-`I'll bet she had it rough. `
-`......And then?" `
-`"She was definitely worried about something. `
-`...I remember feeling really sad myself, `
-`when I realized it wasn't something I could do anything about by talking to her." `
-`"......She seemed to forget I was even there. `
-`...She gazed vaguely off into the distance...and was silent for a long, long time. `
-`...I thought I must've said something wrong, `
-`...but it didn't seem to be the type of atmosphere where I could apologize, `
-`...so I remained silent too for a long, long time, until she remembered I was there..." `
-`And then, ...she muttered unexpectedly. `
-`"......Are there really no wolves beyond the fence?" `
-`"...Huh? `
-`Y-Yes, that's right. `
-`I've never seen wolves, not even in a zoo." `
-`"What is a zoo?" `
-`"Ah, ...it's a place where they keep all kinds of animals. `
-`They're full of rare animals like elephants and giraffes and pandas." `
+`...เจ้าคือใครกัน `
+`จงแจ้งนามมาเสีย" `
+`"ช-ชื่ออุชิโรมิยะ โรซ่าค่ะ" `
+`"......อุชิโรมิยะ `
+`.........โฮ่ `
+`...คนในตระกูลของคินโซหรอกหรือ" `
+`"เอ๊ะ? `
+`อ๊ะ...ค่ะ! `
+`ลูกสาวของคินโซค่ะ `
+`ส-สวัสดีค่ะ...!" `
+`ฉันประหลาดใจนิดหน่อย `
+`...ก็แหม ท่านพ่อเป็นผู้ยิ่งใหญ่ที่ใครๆ ต่างก็ยำเกรง `
+`แต่เธอกลับเอ่ยชื่อท่านพ่อออกมาห้วนๆ โดยไม่มีคำยกย่องเลยนี่นา `
+`ฉันเลยรู้สึกกลัวขึ้นมาทันที `
+`...ก็เพราะว่า `
+`การที่สามารถเรียกท่านพ่อผู้น่ากลัวคนนั้นห้วนๆ ได้ เธอจะต้องเป็นแม่มดที่มีพลังมหาศาลแน่ๆ `
+`เธอจ้องมองฉันด้วยความประหลาดใจระคนสงสัยอยู่ครู่หนึ่ง แล้วก็กวักมือเรียกให้ฉันเข้าไปใกล้ `
+`แม้จะเริ่มหวาดกลัวขึ้นมา แต่ฉันก็ยอมทำตามแต่โดยดี `
+`......ก็เพราะคิดว่าอาจจะถูกสาปเป็นกบเข้าจริงๆ น่ะสิ `
+`...และยิ่งเดินเข้าไปใกล้เท่าไร ความกลัวนั้นก็ยิ่งทวีขึ้น `
+`เพราะว่า...อย่างที่ฉันพูดซ้ำแล้วซ้ำเล่า `
+`......ทั้งตัวเธอ ชุดเดรส ทุ่งดอกไม้ และคฤหาสน์... `
+`......ทุกสิ่งทุกอย่างช่างกลมกลืน งดงาม และแฟนตาซีเสียจนเหมือนหลุดออกไปจากโลกแห่งความเป็นจริง `
+`ถึงเธอจะเป็นแม่มดจริงๆ ฉันก็คงไม่รู้สึกแปลกใจเลยสักนิด... `
+`และฉันก็โชคดีจริงๆ `
+`เธอไม่ได้สาปฉันให้กลายเป็นกบ `
+`ระหว่างที่ฉันยืนตัวเกร็งทำอะไรไม่ถูก เธอก็ชี้ไปยังเก้าอี้ที่ว่างอยู่ แล้วเชื้อเชิญให้นั่งลง `
+`"นั่งลงเถิด `
+`การต้อนรับผู้มาเยือนสวนแห่งนี้เป็นครั้งแรกแล้วพูดคุยกัน คือความเพลิดเพลินเพียงหนึ่งเดียวของข้า `
+`.........อันที่จริง ข้าก็ไม่มีเรื่องน่าเพลิดเพลินอื่นใดอีกแล้วล่ะนะ" `
+`พูดจบ เธอก็เผยรอยยิ้มอันแสนเศร้าออกมาเพียงชั่วพริบตา `
+`ด้วยความรู้สึกแปลกๆ ที่ผสมปนเปกันระหว่างความตึงเครียดกับความตื่นเต้น ฉันจึงเผลอถามคำถามเสียมารยาทออกไปอย่างกะทันหัน `
+`"...คือว่า `
+`............คุณคือแม่มดแห่งพงไพร `
+`...{f:5:เบียทริเช่}หรือคะ......?" `
+`"ย่อมเป็นเช่นนั้น `
+`ข้าคือ{f:5:เบียทริเช่}" `
+`"ว่าแล้วเชียว `
+`{f:5:เบียทริเช่}มีตัวตนอยู่จริงด้วยสินะ..." `
+`"...หน้าตาเหมือนในภาพเหมือนจริงๆ หรือ?" `
+`"...ใช่จ้ะ `
+`เหมือนภาพเหมือนนั่นจริงๆ เลยล่ะ" `
+`"แปลว่า `
+`......ไม่ใช่แม่มดในจินตนาการของท่านพ่อสินะ..." `
+`"แล้วเธอได้คุยอะไรกับเธอบ้างล่ะ?" `
+`"...ระหว่างที่ชงชา เธอก็ถามเรื่องต่างๆ ของฉันเยอะแยะเลยล่ะ `
+`......ก่อนอื่นเลย เธอแปลกใจที่ฉันเดินฝ่าป่ามา `
+`ดูเหมือนเธอจะเชื่อว่า นอกรั้วออกไปมีหมาป่าอันตรายอาศัยอยู่เต็มไปหมด" `
+`"...พอฉันบอกว่าฝ่าป่ามาจนถึงที่นี่ เธอก็เลยตกใจมาก `
+`เธอถามว่าฉันหนีรอดจากฝูงหมาป่ามาได้ยังไง `
+`ฉันให้บิสกิตพวกมันแล้วมันก็ปล่อยฉันไปงั้นเหรอ? `
+`หรือฉันคลุมตัวเองด้วยผ้าคลุมเวทมนตร์? ...อะไรทำนองนั้นน่ะ" `
+`"ว่าฮ่าฮ่าฮ่า `
+`...แบบนั้นมันฟังดูสมเป็นแม่มดจริงๆ เลยนะ `
+`เป็นคนน่าสนใจดีแท้" `
+`"คุณ เงียบหน่อยสิ `
+`............ถึงจะนานมากแล้วก็เถอะ `
+`แต่ท่านพ่อเคยขู่พวกเราว่า ในป่ามีหมาป่าอาศัยอยู่ อย่าได้เข้าไปใกล้เด็ดขาดไม่ใช่เหรอ?" `
+`"อืม เคยมีเรื่องแบบนั้นเหมือนกันนะ `
+`ไร้สาระสิ้นดี `
+`ทั้งที่หมาป่าญี่ปุ่นสูญพันธุ์ไปตั้งนานแล้วแท้ๆ `
+`เรื่องหลอกเด็กชัดๆ เลยล่ะนะ" `
+`"จำไม่ได้แฮะ `
+`พ่อเคยเล่าเรื่องแบบนั้นให้ฟังด้วยเหรอ...? `
+`ในป่าน่ะมีแม่มดต่างหากไม่ใช่เรอะ? `
+`เรื่องหมาป่าอะไรนั่นไม่เคยได้ยินเลยสักนิด" `
+`"นั่นมันสมัยที่นายยังอยู่ชั้นประถมย่ะ `
+`จำไม่ได้เหรอ? `
+`ตอนนั้นน่ะ นายดันพูดขึ้นมาเองว่าอยากลองลูบหัวหมาป่าดูมากกว่า `
+`ท่านพ่อก็เลยรีบเก็บเรื่องหมาป่าไป แล้วเปลี่ยนมาเล่าเรื่องแม่มดแทนไงล่ะ `
+`เป็นเรื่องโกหกที่ดูออกง่ายอะไรขนาดนั้นนะ อะฮ่าฮ่าฮ่าฮ่า" `
+`"ฮ่าฮ่าฮ่าฮ่า `
+`ตอนนั้นสำหรับรูดอล์ฟแล้ว เรื่องแม่มดดูจะได้ผลชะงัดกว่าเรื่องหมาป่าเยอะเลยนะ `
+`ฉันจำได้ดีเลยล่ะ `
+`จำไม่ได้หรือไงว่ามีคืนที่นายมากอดหลังฉันแน่นน่ะ?" `
+`"...คิก `
+`คุณรูดอล์ฟเองก็เคยมีช่วงเวลาน่ารักๆ แบบนั้นกับเขาด้วยสินะคะ" `
+`"หนวกหูน่า `
+`นั่นมันเรื่องสมัยเด็กๆ โว้ย" `
+`"...เอาเถอะ ยังไงก็ช่าง `
+`ถ้าคนที่ขัง{f:5:เบียทริเช่}เอาไว้คือท่านพ่อ ก็สมเหตุสมผลดีที่จะเล่าเรื่องหมาป่าเรื่องเดียวกัน `
+`สำหรับเขาแล้ว ป่าอันกว้างใหญ่ของเกาะร็อกเค็นจิมะ ก็คือกำแพงที่ไม่ควรข้ามผ่าน ที่ใช้แบ่งแยกโลกอันเข้ากันไม่ได้ทั้งสองใบ... `
+`ระหว่างตระกูลอุชิโรมิยะกับคฤหาสน์ของภรรยาน้อยออกจากกันนี่นา" `
+`"เมื่อพิจารณาจากความสูงของรั้ว ดูเหมือนท่านพ่อจะเปลี่ยนทั้งบริเวณนั้นรวมทั้งสวน ให้กลายเป็นคุกกักบริเวณขนาดยักษ์เลยสินะ `
+`......ราวกับเป็นพรมแดนที่แบ่งแยกโลกทั้งสองใบออกจากกันจริงๆ" `
+`"...เรื่องหมาป่านั้นช่างเถอะ แต่ในตอนนั้นอาจจะมีพวกสุนัขจรจัดอยู่บ้างไม่ใช่หรือคะ? `
+`รั้วนั้นอาจมีไว้เพื่อป้องกันพวกมันก็ได้ค่ะ" `
+`"บนเกาะร็อกเค็นจิมะไม่มีทั้งหมาป่าทั้งสุนัขจรจัดหรอกย่ะ `
+`รั้วนั้นก็คงจะเป็นอย่างที่พี่กับคุณคิริเอะว่านั่นแหละ... `
+`คงเป็นพรมแดนระหว่างพวกเรากับ{f:5:เบียทริเช่}สินะย่ะ" `
+`"แต่ว่านะ เชื่อเรื่องหมาป่าแบบซื่อๆ เนี่ย ออกจะ...ไร้เดียงสาไปหน่อยนะ `
+`ต่างจากภาพแม่มดที่ฉันจินตนาการไว้เยอะเลยล่ะ" `
+`"......นั่นสินะคะ `
+`ฉันเองก็รู้สึกแบบนั้นเหมือนกัน `
+`...เธอเย่อหยิ่งมากจนดูสมเป็นแม่มดอย่างที่คิดไว้จริงๆ `
+`...แต่ก็มีความเป็นเด็กอยู่ตรงไหนสักแห่ง `
+`จะพูดยังไงดีล่ะ... ออกจะซื่อเกินไป `
+`......ให้ความรู้สึกเหมือนคนไม่ประสีประสาต่อโลกเลยล่ะค่ะ" `
+`"ถ้าจะเปรียบเทียบละก็... เหมือนคนที่หลุดมาจากเทพนิยายจริงๆ ทำนองนั้นเลยค่ะ `
+`......เป็นคนที่น่าพิศวงจริงๆ นะคะ" `
+`"......แล้วหลังจากนั้นเป็นไงต่อล่ะ `
+`...ได้พูดเรื่องของพ่อบ้างไหม?" `
+`"ค่ะ `
+`เห็นว่าหลายๆ วันจะมาสักครั้ง มีทั้งวันที่นัดไว้ล่วงหน้าและวันที่มาแบบกะทันหัน `
+`ท่านพ่อจะแวะมา ดื่มชาด้วยกันบ้าง เดินเล่นด้วยกันบ้างน่ะค่ะ `
+`เธอบอกว่าในวันที่ฉันไปหา บังเอิญว่าเธออยู่คนเดียวน่ะค่ะ" `
+`"อย่างนี้นี่เอง `
+`พูดได้ว่าสมเป็นภรรยาน้อยอย่างแท้จริงเลย `
+`...ให้ตายสิ `
+`ไม่รู้ว่าเด็กกว่ากี่ปี แต่ท่านพ่อก็ไม่เบาเลยนะ" `
+`"......ดิฉันเชื่อมั่นว่าคงไม่มีความสัมพันธ์ในทางมิชอบเช่นนั้นหรอกค่ะ" `
+`"บ้าจริง การพบกันลับๆ ของชายหญิงจะไม่มีเรื่องเสน่หาได้ยังไงกันเล่าย่ะ `
+`แล้วยังไงต่อล่ะ `
+`หลังจากนั้นคุยเรื่องอะไรกัน?" `
+`".........หลังจากแนะนำตัวเองไปแล้ว ฉันก็เลยลองถามเรื่องของเธอดูบ้างน่ะค่ะ `
+`...พอทำแบบนั้น บรรยากาศก็หม่นหมองลงทันทีเลย `
+`......จะพูดยังไงดีล่ะ ดูเหนื่อยล้า ดูอ้างว้างมาก `
+`...เป็นสีหน้าแบบเดียวกับตอนที่ฉันเห็นหน้าเธอเป็นครั้งแรกเลยค่ะ" `
+`"ก็นะ เป็นภรรยาน้อยที่ซ่อนไว้นี่หว่า `
+`ถ้าปล่อยให้เดินเพ่นพ่านตามใจชอบจนแม่มาเจอล่ะก็เป็นเรื่องแน่ `
+`......คงแทบจะไม่ต่างจากการถูกกักบริเวณเลยล่ะมั้ง" `
+`"ต่อให้มีชุดสวยๆ คฤหาสน์กับสวนที่งดงาม แต่ก็คงอึดอัดน่าดูเลยล่ะสิ `
+`ก็คงลำบากไม่น้อยเหมือนกันล่ะนะ `
+`.........แล้วไงต่อล่ะ?" `
+`"เธอคงมีเรื่องกลัดกลุ้มอะไรบางอย่างแน่ๆ ค่ะ `
+`...ฉันสัมผัสได้ถึงบรรยากาศที่สื่อว่า ต่อให้เล่าให้ฉันฟังไปก็คงแก้ปัญหาอะไรไม่ได้ `
+`จำได้ว่าตอนนั้นฉันเองก็รู้สึกเศร้ามากเหมือนกัน" `
+`".........ราวกับว่าเธอลืมไปแล้วด้วยซ้ำว่ามีฉันอยู่ด้วย `
+`...เธอเหม่อมองไปไกล และเงียบอยู่อย่างนั้นเป็นเวลานานแสนนาน `
+`...ฉันคิดว่าตัวเองคงพูดอะไรผิดไปแน่ๆ `
+`......แต่บรรยากาศมันไม่ใช่แบบที่ฉันจะเอ่ยปากขอโทษได้เลย... `
+`......ฉันก็เลยได้แต่เงียบอยู่อย่างนั้นเนิ่นนาน จนกว่าเธอจะนึกขึ้นได้ว่ามีฉันอยู่ด้วย..." `
+`แล้วจู่ๆ เธอก็พึมพำขึ้นมา... `
+`".........ฟากโน้นของรั้ว ไม่มีพวกหมาป่าอยู่จริงๆ รึ" `
+`"...คะ? `
+`ค-ค่ะ `
+`หมาป่าน่ะ แม้แต่ในสวนสัตว์ฉันยังไม่เคยเห็นเลยค่ะ" `
+`"สวนสัตว์คือสิ่งใด" `
+`"เอ่อ... เป็นสถานที่ที่เลี้ยงสัตว์ไว้สารพัดชนิดน่ะค่ะ `
+`มีสัตว์แปลกๆ เต็มไปหมดเลย อย่างพวกช้าง ยีราฟ แล้วก็แพนด้า" `
 `"......... `
-`...So, ...there aren't any wolves in a zoo? `
-`Then, umm, ...it might not be so scary." `
-`"Even if there were wolves, all of the animals are put in cages, so it's safe. `
-`That's why you can safely look at them and learn about them." `
-`The mighty witch of the forest was apparently terrified of wolves. `
-`I remember it looked pretty funny to me, at the time. `
+`...ในสวนสัตว์ ไม่มีหมาป่ารึ `
+`ถ้าเช่นนั้น เอ่อ... ก็คงไม่น่ากลัวกระมัง" `
+`"ถึงจะมีหมาป่า แต่สัตว์ทุกตัวก็ถูกขังอยู่ในกรง ปลอดภัยแน่นอนค่ะ `
+`เพราะงั้นถึงได้เข้าไปดูได้อย่างสบายใจยังไงล่ะคะ" `
+`ระดับแม่มดแห่งพงไพร แต่ด้วยเหตุใดไม่ทราบ ถึงได้หวาดกลัวและไม่ถูกกับหมาป่าขนาดนั้น `
+`จำได้ว่าในตอนนั้น มันดูน่าขันสิ้นดี `
 `"...... `
-`...How am I any different?" `
-`"......Huh?" `
-`She didn't know about zoos. `
-`I explained how fun zoos could be, `
-`but it was very difficult for a person like her, who had never visited one, to understand... `
-`On the contrary, as I explained it to her, her expression grew increasingly dismal. `
-`...She couldn't see the difference. `
-`Apparently, even though she lived in an elegant mansion that was surrounded by a high fence and seemed to lack for nothing, `
-`she couldn't see how she was any different from animals shut up in cages... `
-`"Who am I? `
-`...Everyone calls me {f:5:Beatrice}. `
-`...And that does indeed seem to be the name of a great witch, as you say." `
-`"...But that isn't me. `
-`I cannot use any magic. `
-`...I simply have the soul of that witch sealed inside my body." `
+`...แล้วมันต่างอันใดกับตัวข้าเล่า?" `
+`"............เอ๊ะ?" `
+`เธอไม่รู้จักแม้กระทั่งสวนสัตว์ `
+`ฉันอธิบายไปว่าสวนสัตว์เป็นสถานที่ที่สนุกสนานเพียงใด `
+`แต่การจะให้คนที่ไม่เคยไปสักครั้งอย่างเธอเข้าใจนั้น เป็นเรื่องที่ยากเย็นเหลือเกิน... `
+`มิหนำซ้ำ ยิ่งฉันอธิบายไป สีหน้าของเธอกลับยิ่งกลายเป็นสีเทาหม่นหมองลงเรื่อยๆ `
+`...เธอแยกความแตกต่างไม่ออก `
+`ในคฤหาสน์ที่ล้อมรอบด้วยรั้วสูงแห่งนี้ แม้ภายนอกจะดูเหมือนใช้ชีวิตอย่างหรูหราโดยไม่ขาดตกบกพร่องสิ่งใด `
+`แต่เธอกลับแยกไม่ออก ว่าตนเองแตกต่างจากพวกสัตว์ที่ถูกขังอยู่ในกรงอย่างไร... `
+`"ข้าคือผู้ใดกันแน่ `
+`……ทุกคนเรียกข้าว่า{f:5:เบียทริเช่} `
+`...นั่นคงเป็นชื่อของแม่มดผู้ยิ่งใหญ่ ดั่งที่เจ้าว่ามาจริงๆ สินะ" `
+`"......ทว่า นั่นมิใช่ตัวข้า `
+`ข้ามิอาจใช้เวทมนตร์อันใดได้เลย `
+`......ข้าเพียงแต่ถูกผนึกวิญญาณของแม่มดตนนั้นไว้ในร่างนี้เท่านั้นเอง" `
 `"......?" `
-`There was definitely something odd about her. `
-`Beyond just being cut off from the world, `
-`it seemed she truly believed that magic exists. `
-`I think she talked about lots of weird things, but I don't remember the details. `
-`All I thought was that... `
-`this might be a person to be pitied. `
-`She was unable to leave this mansion of her own free will, a prisoner without even realizing it. `
-`...And she didn't know anything about the outside world, didn't even understand who she was. `
-`...She probably vaguely realized that she was to be pitied. `
-`But since she didn't know anything, she seemed incapable of recognizing her own unhappiness. `
-`Long ago, when I told Nee-san that I felt sorry for a bird in a cage, she said this: `
-`"A bird that only knows about the inside of the cage doesn't long for the outside". `
-`But this wasn't a bird. `
-`She really was a person. `
-`Even if she'd never been outside the cage, she understood that there was more to the world. `
-`So, `
-`......I invited her. `
-`"Do you want to try... `
-`...going outside the fence?" `
-`"......Th-There really aren't any wolves?" `
-`"There aren't. `
-`You'll definitely be safe." `
+`เธอเป็นคนที่น่าพิศวงจริงๆ `
+`ไม่เพียงแต่ไม่ประสีประสาต่อโลกเท่านั้น `
+`แต่ดูเหมือนเธอจะเชื่อว่าสิ่งที่เรียกว่าเวทมนตร์นั้นมีอยู่จริง `
+`รู้สึกเหมือนจะได้ยินเรื่องราวแปลกประหลาดมากมาย แต่ฉันก็จำรายละเอียดไม่ได้แล้วล่ะ `
+`สิ่งที่ฉันคิดในตอนนั้นมีเพียงแค่... `
+`......คนผู้นี้ อาจเป็นคนที่น่าสงสารก็ได้ `
+`เธอไม่สามารถก้าวออกจากคฤหาสน์หลังนี้ได้ด้วยความตั้งใจของตน เป็นนักโทษที่ไม่รู้ตัวเสียด้วยซ้ำ `
+`......และยังไม่รู้อะไรเกี่ยวกับโลกภายนอกเลย แม้กระทั่งว่าตนเองเป็นใครก็ยังไม่เข้าใจ `
+`......บางที เธอเองก็คงเข้าใจลางๆ ว่าตนเองช่างน่าเวทนา `
+`แต่เพราะไม่รู้อะไรเลยแม้แต่น้อย จึงดูเหมือนจะไม่รู้ตัวเสียด้วยซ้ำว่านั่นคือความทุกข์ `
+`ในอดีต ตอนที่ฉันบอกพี่ว่าสงสารนกน้อยในกรง พี่เคยพูดแบบนี้สินะ `
+`"นกที่รู้จักแต่นกในกรงน่ะ ไม่ถวิลหาโลกภายนอกหรอก" `
+`แต่ว่า เธอไม่ใช่นก `
+`เธอเป็นมนุษย์จริงๆ `
+`ต่อให้อยู่แต่ในกรง เธอก็เข้าใจว่านั่นไม่ใช่ทั้งหมดของโลกใบนี้ `
+`เพราะฉะนั้น `
+`.........ฉันจึงเอ่ยชวน `
+`"ออกไปข้างนอกรั้ว... `
+`...ลองดูไหมคะ?" `
+`".........ม-ไม่มีหมาป่าอยู่จริงๆ หรือ" `
+`"ไม่มีหรอกค่ะ `
+`ปลอดภัยแน่นอนค่ะ" `
 `"............ `
-`...I want to leave. `
-`But the gate is always closed." `
-`"There's the place I came in through. `
-`It's got a crack you can slip through." `
-`"...If we go through there, will there be a world outside?" `
-`"Yes." `
-`".........There really aren't any wolves?" `
-`"*giggle* `
-`Right, there aren't any." `
+`...อยากออกไป `
+`แต่ว่าประตูปิดอยู่ตลอดเลย" `
+`"มีตรงที่ฉันมุดเข้ามาอยู่ค่ะ `
+`มีช่องว่างที่พอมุดผ่านได้อยู่นะคะ" `
+`"...หากผ่านตรงนั้นไป จะมีโลกภายนอกอยู่รึ" `
+`"ค่ะ" `
+`"……………………ไม่มีหมาป่าอยู่จริงๆ รึ?" `
+`"คิก `
+`ใช่ค่ะ ไม่มีหรอกนะ" `
 `"............" `
-`I'd only planned on inviting her to go on a short walk, `
-`...but she kept looking over her shoulder at the mansion, as though she was seriously worrying over the decision. `
-`Then, I learned what she was preparing herself for. `
-`"......I...have had enough of this place. `
-`...I want to go...outside. `
-`And I want to know...who I am, what's happening in this world, `
-`...and why I was born." `
-`I didn't know what her life had been like before then. `
-`It was probably something she couldn't express easily. `
-`If it was harsh, she just had to say she wanted to escape. `
-`If it was sweet, she just had to say she'd stay. `
-`For example, `
-`maybe it was like how a hot fireplace on a winter day makes the air get thicker and thicker, giving you a headache... `
-`Even though you know you shouldn't keep things the way they are, you still need courage to open the window and be tormented by the cold wind... `
-`She was starting to realize that she couldn't stay there forever. `
-`She was starting to realize that she had to go outside someday. `
-`But, since she didn't know about the outside world, `
-`she must have needed courage to take that unspeakable first step outside... `
-`And despite that, she had made her decision. `
-`She'd voiced her decision to go outside, a decision she was probably making for the first time in her life. `
-`...I hesitated for a moment. `
-`Father had decided that she should live here. `
-`She was like Father's beloved bird in a cage. `
-`If I just let her escape, `
-`...Father might scold me harshly... `
-`"I want to see." `
-`"......Hmm? `
-`See what?" `
-`"I want to see...a zoo." `
-`".........Ah." `
-`I was just a little surprised when she finally gave me a gentle smile. `
-`Could that have been... `
-`a farsightedness brought about by her decision to venture out from her cage? `
-`It was a smile so gentle, I couldn't imagine that it had come from that once dark face... `
-`"...When I speak with you, I keep hearing about things I don't know. `
-`...I don't even know about this thing called school, nor do I know about zoos. `
-`I don't know about movie theaters. `
-`I don't know about amusement parks. `
-`......And I feel, from the bottom of my heart, that I want to know about those things. `
-`...Will you take me to see them?" `
-`"Huh? ...Y-Yes." `
-`...I was nervous about how I could keep it a secret from Father, `
-`...but her face looked so happy, so I went along with her and nodded. `
-`But she seemed not to notice the meaning behind my vague smile. `
-`She seemed to believe that I'd really take her to all those places. `
-`She was pure and genuine. `
-`...She'd probably never been tricked by anyone. `
-`No, ...maybe it's better to say that she'd never learned how to doubt. `
-`Her smile was somehow radiant...and yet pathetic. `
-`...I wanted to find a way to grant her modest wish. `
-`"I...have had enough of {f:5:Beatrice}. `
-`I want to know who I am. `
-`I want to start out as a new human, not {f:5:Beatrice}. `
-`So, I want you to take me away from here. `
-`......I don't need tea anymore. `
-`I don't need this dress. `
-`I won't meet with Kinzo again. `
-`...Please, take me from here, `
-`Rosa." `
-`However, that responsibility was one that a child like me couldn't hope to fully bear. `
-`Still, when I saw her serious gaze, `
-`along with that brilliant smile that made it look as though a possessing spirit had left her, `
-`...I could feel a little courage start to rise up inside me. `
-`This was definitely something that would get me into a lot of trouble. `
-`...And yet, it was definitely the right thing to do. `
-`......I'll take her out. `
-`...but I'll take her away from here. `
-`Of course, I won't be able to talk to Father, and not Mother either. `
-`......Should I talk to Onii-sama or Onee-sama? `
-`No, what about that reliable Genji-san... `
-`or, that's right, what about Kumasawa-san, to whom I can always talk when I'm in trouble. `
-`I'm sure they'll be able to do something. `
-`Anyway, for now, I'll take her out of here. `
-`This was already a place she didn't want to be. `
-`...So, I took her to the crack in the fence and led her outside. `
-`She was all nervous, checking to make sure there were no wolves around, `
-`but once that fear disappeared, `
-`even just walking around this dense forest seemed to be fun somehow. `
-`Every time she found something, she'd ask me about it. `
-`And they were all really trivial things. `
-`...What's that flower? `
-`What's that leaf? `
-`And that sound? `
-`And that smell? `
-`It really was like the inside of that fence had been her entire world. `
-`So, now that she'd traveled beyond the limits of her world...... `
-`...It's strange. `
-`When I first saw her, I really thought she was the witch herself, relaxing inside the witch's mansion. `
-`But now, it was different. `
-`Or actually, the complete opposite. `
-`...She'd left a world she'd believed to be finite...and was overjoyed at the realization that the world was endless, something she'd never thought of before. `
-`So everything she saw was new. `
-`...It was almost as though she was the one who had been thrown into a fairy tale. `
-`If she was Alice, then I felt almost like a rabbit holding a watch... `
-`To her, it was probably a really fun walk, filled to the brim with excitement. `
-`...But I was actually at a loss at what to do. `
-`...After all, I walked randomly to get there. `
-`Of course I didn't know the way back to our mansion. `
-`There were no lights in the forest, and I hadn't brought a flashlight. `
-`I realized it would be terrible if it got dark while we were still like this...and grew impatient. `
-`She was too innocent, `
-`and apparently, she couldn't understand at all how frightening it would be to face the night inside the forest. `
-`But I was the one who brought her outside. `
-`...I had to take responsiblity somehow and resolve this situation. `
-`So, I had a thought. `
-`...Let's go out to the ocean for now. `
-`If we then follow the beach around, we should eventually make it back to the mansion. `
-`However, that was much more of a problem than I'd imagined. `
-`...I didn't have a map or a compass. `
-`There was no way I could walk in a straight line through an uncultivated forest, and I immediately lost my sense of direction. `
-`I already had no clue which trail I had come by...and was completely lost... `
-`At this rate, night would definitely fall before I had a clue where to walk. `
-`But this was no time to cry. `
-`After all, that woman following behind me was so innocent and having so much fun. `
-`...So, I definitely had to lead the way through this forest, `
-`for the sake of her smile as well. `
-`Gritting my teeth so that she didn't see me looking troubled, `
-`I pushed my way through the woods, advancing down a path that wasn't a path. `
-`Then, after going through various troubles, I fortunately managed reach the ocean... `
-`At that time, I still didn't even have a clue where I was on the island, `
-`but for the time being, I was just a little reassured, realizing that if I just went around this way, I would surely be able to return to the mansion. `
-`However, though I had reached the ocean, we were at the top of a rock cliff. `
-`The beach was far below us. `
-`I was tired from walking around the forest for so long, `
-`so I figured that an open area, even a rocky beach, would probably be much easier to walk in. `
-`So, I suggested that we go down that rocky cliff somehow. `
-`...It looked pretty dangerous, but I figured there was no other way. `
-`However, {f:5:Beatrice} agreed to my plan without any doubts. `
-`...Even though she was probably older than me, `
-`...she meekly obeyed, almost as though she were some kind of chick who thought I was her mother. `
-`I searched to see if there was some part of the cliff I'd be able to get down. `
-`...Then, I found a place where the cliff had fallen over and made a slope. `
-`...It looked a little dangerous, `
-`but if I went down using both hands and both legs, like I was crawling, I thought it'd probably be okay. `
-`"...Let's go down here. `
-`It'll be dangerous if we aren't careful, `
-`but if we go down to the beach and walk along it, I don't think we'll have to worry about being lost anymore." `
-`"Indeed. `
-`If that's what you're doing, I'll go too. `
-`Even getting lost is fun for me. `
-`Quite amusing." `
-`......She really had no sense of danger. `
-`There was probably no doubt that she'd lived a life without discomfort. `
-`Even though she knew it would get dark when night fell, `
-`she couldn't imagine how dangerous the inside of a forest could be without a light. `
-`Furthermore, it seemed that she couldn't grasp at all how dangerous it might be if she fell from the cliff. `
-`I warned her repeatedly to be careful. `
-`I cautiously examined our potential route down. `
-`...It seemed to be...quite a long drop. `
-`I think it might've been about 10 meters down. `
-`If you looked at it from the bottom up, it would probably have looked shorter than the roof of the mansion. `
-`But looking from the top, it felt almost like staring down from the observation room on Tokyo Tower. `
-`But {f:5:Beatrice} still appeared to be completely without fear. `
-`...It felt as though she had never even been taught that high places were dangerous. `
-`...No, maybe she believed that she was a witch... `
-`and that she could fly, so there wasn't any need to worry. `
-`"Please be careful. `
-`...We're...pretty high up." `
-`"Indeed. `
-`I shall be careful. `
-`It looks like we can get to the ocean if we go down. `
-`Is there an aquarium there?" `
-`"No, there aren't any aquariums on this island. `
-`But there should be lots of fish in the sea." `
-`"I see. `
-`So there are fish. `
-`Are there...umm, whales and dolphins and penguins, like you talked about?" `
-`"No, you'd have to go to an aquarium for those. `
-`...And you'd have to leave this island to find an aquarium." `
-`"Is that so? `
-`...Well, I'm looking forward to it. `
-`What kind of fish are whales?" `
-`"Umm, ...they're really big fish...huh, aren't they mammals? `
-`And they spit seawater into the air." `
-`"Hoh. `
-`And dolphins?" `
-`"Umm, they're really smart fish, and...oh, weren't they also mammals? `
-`They're really smart and can be taught tricks and stuff." `
-`"Hohhoh. `
-`Then what about penguins?" `
-`"Umm, ...uh, weren't they birds...?" `
-`"What's going on? `
-`We're talking about aquariums, but none of these things seem to be fish..." `
-`"Ummm, uhhh... `
-`Well, um, there aren't just fish. It's full of all kinds of things that live in the ocean." `
-`"Hohhoh. `
-`I really am looking forward to that... `
-`......nn-" `
+`ฉันคิดแค่ว่าจะชวนเธอออกไปเดินเล่นนิดๆ หน่อยๆ แท้ๆ `
+`...แต่เธอกลับเหลียวมองคฤหาสน์อยู่หลายหน ราวกับกำลังลังเลอย่างจริงจัง `
+`แล้วฉันก็ได้รู้ถึงความหมายของการเตรียมใจนั้น `
+`"……………ข้าไม่อยากอยู่ที่นี่อีกแล้ว `
+`……อยากออกไปข้างนอก `
+`แล้วก็อยากรู้ว่าตัวข้าคือใคร โลกใบนี้เป็นอย่างไร `
+`…และข้าเกิดมาเพื่อสิ่งใดกันแน่" `
+`ฉันไม่รู้ว่าเธอเคยใช้ชีวิตแบบไหนอยู่ที่นี่ `
+`และสำหรับเธอแล้ว มันคงเป็นเรื่องที่ไม่สามารถบรรยายออกมาได้ด้วยคำพูดเพียงคำเดียว `
+`หากมันทรมาน ก็แค่บอกสักคำว่าอยากหนีไปจากที่นี่ `
+`หากมันหอมหวาน ก็แค่บอกสักคำว่าจะยังอยู่ที่นี่ต่อไป `
+`ถ้าจะให้เปรียบเทียบ `
+`ก็คงเหมือนกับเตาผิงอันอบอุ่นในวันฤดูหนาวที่ค่อยๆ ทำให้อากาศอับทึบจนชวนให้ปวดหัวกระมัง...? `
+`แม้จะรู้แก่ใจว่าคงอยู่เช่นนี้ตลอดไปไม่ได้ แต่การจะเปิดหน้าต่างออกไปรับลมหนาวเหน็บที่เชือดเฉือนร่างกาย ก็ยังต้องอาศัยความกล้าอยู่ดี... `
+`เธอเริ่มรู้สึกตัวแล้วว่าจะอยู่ที่นี่ตลอดไปไม่ได้ `
+`เริ่มรู้สึกตัวแล้วว่าสักวันหนึ่งจะต้องออกไปสู่โลกภายนอก `
+`ทว่า สำหรับเธอผู้ไม่รู้อะไรเกี่ยวกับโลกภายนอกเลย `
+`ก้าวแรกที่จะเหยียบย่างออกไปคงต้องใช้ความกล้าหาญมหาศาลเกินกว่าจะจินตนาการได้เป็นแน่... `
+`ถึงกระนั้น เธอก็ยังตัดสินใจ `
+`เธอเอ่ยปากบอกว่าอยากออกไปข้างนอก เป็นการตัดสินใจที่ต้องเป็นครั้งแรกในชีวิตอย่างแน่นอน `
+`...ฉันเกิดความสับสนขึ้นมานิดหน่อย `
+`ท่านพ่อเป็นคนกำหนดให้เธอต้องอาศัยอยู่ที่นี่ `
+`หากจะเปรียบเทียบ เธอคงเป็นเหมือนนกน้อยในกรงขังที่ท่านพ่อรักใคร่เอ็นดู `
+`ถ้าฉันปล่อยให้เธอหนีไปตามอำเภอใจ `
+`……ฉันจะต้องโดนท่านพ่อดุอย่างหนักหรือเปล่านะ... `
+`"อยากเห็น" `
+`"………เอ๊ะ? `
+`เห็นอะไรเหรอคะ?" `
+`"ข้าอยากเห็น...สวนสัตว์" `
+`"…………………อ๊ะ" `
+`ในที่สุดเธอก็เผยรอยยิ้มอันอ่อนโยนอย่างยิ่งออกมาให้เห็น ฉันจึงเผลอประหลาดใจไปนิดหน่อย `
+`นั่นอาจเป็นเพราะ... `
+`…การปล่อยวางอันเกิดจากการเตรียมใจที่จะโบยบินออกจากกรงขังแล้วหรือเปล่านะ? `
+`มันเป็นรอยยิ้มที่อ่อนโยนจนแทบไม่อยากเชื่อว่าจะมาจากสีหน้าอันมืดมนก่อนหน้านี้เลย... `
+`"……พอได้คุยกับเจ้า ก็มีแต่เรื่องที่ข้าไม่เคยรู้เต็มไปหมด `
+`…ข้าไม่เข้าใจสิ่งที่เรียกว่าโรงเรียน และไม่รู้จักสวนสัตว์ด้วย `
+`โรงภาพยนตร์ก็ไม่รู้จัก `
+`สวนสนุกก็ไม่รู้จักเช่นกัน `
+`………และข้าก็อยากรู้เรื่องเหล่านั้นจากก้นบึ้งของหัวใจ `
+`…เจ้าจะพาข้าไปที่นั่นได้หรือไม่?" `
+`"เอ๊ะ……อ-อื้ม" `
+`…แม้จะเกิดความสงสัยขึ้นมาว่าจะทำยังไงโดยไม่ให้ท่านพ่อรู้ `
+`…แต่เพราะเธอดูยิ้มแย้มดีใจถึงเพียงนั้น ฉันจึงเผลอเออออพยักหน้าตามไป `
+`ทว่า เธอดูจะไม่เข้าใจความหมายเบื้องหลังรอยยิ้มอันคลุมเครือของฉันเลย `
+`ดูเหมือนเธอจะเชื่อว่าถ้าออกไปจากที่นี่แล้ว ฉันจะพาเธอไปสถานที่เหล่านั้นจริงๆ `
+`ช่างไร้เดียงสาและบริสุทธิ์เหลือเกิน `
+`……คงไม่เคยถูกใครหลอกมาก่อนเลยสินะ `
+`ไม่สิ……หรือควรจะพูดว่า ไม่เคยมีใครสอนให้รู้จักระแวงสงสัยกันแน่นะ `
+`รอยยิ้มนั้นช่างดูเจิดจ้าอย่างน่าประหลาด แต่ขณะเดียวกันก็น่าเวทนายิ่งนัก `
+`…ฉันอยากจะทำตามความปรารถนาเล็กๆ น้อยๆ ของเธอให้เป็นจริงขึ้นมาให้ได้ `
+`"ข้า...ไม่อยากเป็น{f:5:เบียทริเช่}อีกต่อไปแล้ว `
+`ข้าอยากรู้ว่าตัวเองเป็นใครกันแน่ `
+`อยากเริ่มต้นเป็นมนุษย์คนใหม่ ที่ไม่ใช่{f:5:เบียทริเช่} `
+`เพราะฉะนั้น พาข้าออกไปจากที่นี่ที `
+`………ชาฝรั่งก็ไม่ต้องการอีกแล้ว `
+`ชุดกระโปรงนี้ก็ไม่ต้องการ `
+`และจะไม่พบกับคินโซอีกเป็นครั้งที่สอง `
+`……ได้โปรดพาข้าออกไปจากที่นี่เถิดนะ `
+`โรซ่า" `
+`แต่นั่นเป็นความรับผิดชอบที่เด็กอย่างฉันยังไม่มีทางแบกรับไว้ได้เลย `
+`ทว่า เมื่อได้เห็นแววตาอันจริงจังของเธอ `
+`…กับรอยยิ้มอันสดใสราวกับสิ่งที่สิงสู่อยู่หลุดพ้นไปแล้ว `
+`……ฉันก็รู้สึกได้ถึงความกล้าเล็กๆ ที่เริ่มผุดขึ้นมาในใจ `
+`เรื่องนี้จะต้องโดนเอ็ดอย่างหนักแน่ๆ `
+`……แต่ฉันก็มั่นใจว่านี่คือสิ่งที่ถูกต้องอย่างแน่นอน `
+`แม้จะไม่รู้ว่าจะเป็นอย่างไรต่อไปก็เถอะ…… `
+`……พาเธอออกไปกันเถอะ `
+`เรื่องนี้คงไปปรึกษาท่านพ่อไม่ได้อยู่แล้ว แม้แต่ท่านแม่ก็คงไม่ได้เช่นกัน `
+`………ควรปรึกษาท่านพี่ หรือพี่สาวดีนะ? `
+`อืมม์ จะเป็นคุณเก็นจิที่พึ่งพาได้ดี `
+`…หรือว่าคุณคุมาซาวะที่คอยรับฟังเวลาที่ฉันลำบากใจเสมอดีล่ะ `
+`พวกเขาจะต้องช่วยหาทางออกให้ได้แน่ๆ `
+`ตอนนี้เอาเป็นว่า พาเธอออกไปจากที่นี่ก่อนเถอะ `
+`เพราะสำหรับเธอแล้ว ที่นี่ไม่ใช่สถานที่ที่ปรารถนาอีกต่อไป `
+`……แล้วฉันก็พาเธอออกไปข้างนอก ผ่านช่องว่างของรั้วนั้น `
+`เธอดูกล้าๆ กลัวๆ คอยระแวงว่าจะมีหมาป่าอยู่หรือเปล่า `
+`แต่พอความหวาดกลัวนั้นจางหายไป `
+`แค่เพียงได้เดินไปในป่าทึบ เธอก็ดูลำพองใจอย่างบอกไม่ถูก `
+`ทุกครั้งที่พบเจออะไร เธอก็จะเอ่ยถามฉันไปเสียหมด `
+`และสิ่งเหล่านั้นก็ล้วนเป็นเพียงเรื่องเล็กๆ น้อยๆ เท่านั้น `
+`……ดอกไม้นั่นคืออะไร? `
+`ใบไม้นั่นคืออะไร? `
+`เสียงนั่นล่ะ? `
+`กลิ่นนั่นล่ะ? `
+`สำหรับเธอแล้ว... โลกเพียงใบเดียวที่มีอยู่ก็คือภายในรั้วนั้นจริงๆ สินะ `
+`ดังนั้น สำหรับเธอที่ได้ก้าวออกมานอกโลกใบเดิมแล้วล่ะก็………… `
+`……มันน่าประหลาดดีนะ `
+`ตอนแรกที่ฉันเห็นเธอ ฉันคิดว่าเธอเป็นแม่มดตัวจริงที่กำลังพักผ่อนอย่างสบายอารมณ์อยู่ในคฤหาสน์ของแม่มดเสียอีก `
+`แต่ตอนนี้ไม่ใช่แล้ว `
+`กลับตรงกันข้ามโดยสิ้นเชิง `
+`……เธอได้ก้าวออกมานอกโลกที่เคยเชื่อว่ามีขอบเขตจำกัด และเปี่ยมล้นไปด้วยความปีติยินดีที่เพิ่งได้รับรู้เป็นครั้งแรกว่าโลกใบนี้ไร้ที่สิ้นสุด `
+`ทุกสิ่งทุกอย่างที่ผ่านเข้ามาในสายตาจึงล้วนแปลกใหม่ `
+`……ราวกับว่าตัวเธอต่างหากที่หลงเข้ามาในดินแดนแห่งเทพนิยาย `
+`หากเธอคืออลิซ ฉันก็คงรู้สึกเหมือนตัวเองเป็นกระต่ายถือนาฬิกาพกกระมังนะ…… `
+`สำหรับเธอแล้ว มันคงเป็นการเดินเล่นที่แสนสนุกและเต็มไปด้วยความตื่นตาตื่นใจเป็นแน่ `
+`…แต่ความจริงแล้ว ตัวฉันกลับกำลังจนปัญญาอยู่แท้ๆ `
+`……เพราะว่า ฉันเดินสุ่มสี่สุ่มห้ามาจนถึงที่นี่ `
+`ดังนั้น ฉันจึงไม่มีทางรู้ทางกลับคฤหาสน์ได้เลย `
+`ในป่าไม่มีแสงไฟ และฉันก็ไม่ได้พกไฟฉายมาด้วย `
+`พอนึกได้ว่าถ้ามืดลงทั้งอย่างนี้คงเป็นเรื่องใหญ่แน่ ฉันก็เริ่มร้อนใจ `
+`เธอนั้นไร้เดียงสาเกินไป `
+`ดูเหมือนเธอจะไม่เข้าใจเลยสักนิด ว่าการต้องเผชิญกับกลางคืนในป่านั้นน่ากลัวเพียงใด `
+`แต่คนที่พาเธอออกมาข้างนอกคือฉัน `
+`…ฉันต้องรับผิดชอบและคลี่คลายสถานการณ์นี้ให้ได้ `
+`ฉันก็เลยคิด `
+`……ว่าก่อนอื่นมุ่งหน้าออกสู่ทะเลกันเถอะ `
+`แล้วถ้าเลียบชายฝั่งไปเรื่อยๆ สักพักต้องกลับไปถึงคฤหาสน์ได้อย่างแน่นอน `
+`ทว่า นั่นกลับเป็นเรื่องยากลำบากกว่าที่คิดไว้มาก `
+`…ก็ฉันไม่มีทั้งแผนที่และเข็มทิศนี่นา `
+`ป่าดงดิบย่อมไม่มีทางเดินเป็นเส้นตรงได้ และฉันก็สูญเสียการรับรู้ทิศทางไปในทันที `
+`เส้นทางที่ตัวเองเดินผ่านมาคือทางไหน ฉันไม่รู้เรื่องเลยสักนิด และหลงทางไปโดยสิ้นเชิง… `
+`ถ้าเป็นแบบนี้ต่อไป คงต้องตกอยู่ในความมืดมิดโดยที่ไม่รู้กระทั่งว่ากำลังเดินอยู่ที่ไหนเป็นแน่ `
+`แต่จะมามัวคร่ำครวญไม่ได้ `
+`ก็เธอน่ะ เดินตามหลังมาอย่างสนุกสนานและไร้เดียงสาถึงเพียงนี้ `
+`…เพราะอย่างนั้นเอง เพื่อรอยยิ้มของเธอ `
+`ฉันจึงต้องนำทางพาเธอออกไปนอกป่าแห่งนี้ให้จงได้ `
+`ฉันกัดฟันแน่นเพื่อไม่ให้เธอเห็นสีหน้าทุกข์ใจ `
+`พลางแหวกแนวไม้และก้าวไปตามทางที่ไร้ซึ่งหนทาง `
+`แล้วหลังจากผ่านความยากลำบากสารพัด ในที่สุดก็โชคดีที่ออกมาจนถึงทะเลได้… `
+`ตอนนั้นฉันยังไม่รู้เลยว่าตัวเองอยู่ตรงส่วนไหนของเกาะ `
+`แต่พอรู้ว่าอย่างน้อยถ้ามุ่งไปตามทางนี้ จะต้องกลับไปคฤหาสน์ได้แน่ๆ ก็ทำให้โล่งใจขึ้นมานิดหน่อย `
+`ทว่า ถึงจะบอกว่าออกมาถึงทะเล แต่พวกเรากลับยืนอยู่บนหน้าผาหิน `
+`ชายหาดอยู่ลึกลงไปข้างล่างมาก `
+`ฉันเหนื่อยล้าจากการเดินในป่ามาตลอด `
+`เลยคิดว่าถึงจะเป็นหาดหิน แต่พื้นที่โล่งกว้างคงจะเดินได้ง่ายกว่ากันเยอะ `
+`ฉันก็เลยเสนอไปว่า ให้หาทางปีนลงหน้าผาหินนี้กันเถอะ `
+`…ถึงจะดูอันตรายอยู่บ้าง แต่ฉันก็คิดว่าคงไม่มีหนทางอื่นแล้ว `
+`แต่{f:5:เบียทริเช่}กลับพยักหน้ารับข้อเสนอของฉันโดยไม่มีความคลางแคลงใจแม้แต่น้อย `
+`……ทั้งที่อายุน่าจะมากกว่าฉันแท้ๆ `
+`…แต่เธอกลับยอมเชื่อฟังอย่างว่าง่าย ราวกับลูกเป็ดตัวน้อยที่เชื่อหมดใจว่าฉันเป็นแม่นก `
+`ฉันมองหาจุดที่พอจะปีนลงหน้าผาหินไปได้ `
+`…แล้วก็พบจุดที่หน้าผาพังทลายลงจนกลายเป็นทางลาด `
+`……ถึงจะดูอันตรายไปสักหน่อย `
+`แต่ถ้าใช้ทั้งสองมือสองเท้าค่อยๆ คลานลงไป ก็น่าจะพอไหว `
+`"……ลงไปตรงนี้กันเถอะค่ะ `
+`ถ้าไม่ระวังก็อันตรายอยู่หรอก `
+`แต่ถ้าลงไปถึงชายหาดแล้วเดินเลียบไปเรื่อยๆ คิดว่าคงไม่ต้องหลงทางอีกแล้วล่ะค่ะ" `
+`"ถูกต้องแล้ว `
+`หากโรซ่าจะทำเช่นนั้น ข้าก็จะทำตาม `
+`การที่ว่าหลงทางนั่น ข้าก็ว่าสนุกดีนะ `
+`ช่างเพลิดเพลินยิ่งนัก" `
+`………เธอไม่มีความรู้สึกระแวดระวังภัยเลยแม้แต่น้อย `
+`คงใช้ชีวิตมาอย่างสุขสบายไร้กังวลอย่างไม่ต้องสงสัย `
+`แม้จะรู้ว่าพอถึงเวลากลางคืนแล้วจะมืด `
+`แต่เธอก็จินตนาการไม่ออกเลยว่า การอยู่ในป่าที่ปราศจากแสงไฟนั้นอันตรายถึงเพียงไหน `
+`นอกจากนั้น เธอก็ดูเหมือนจะจินตนาการไม่ออกเลยเช่นกันว่า หากพลัดตกลงไปจากหน้าผาจะอันตรายขนาดไหน `
+`ฉันเตือนเธอซ้ำแล้วซ้ำเล่า `
+`พลางหยั่งดูจุดที่จะปีนลงไปอย่างระมัดระวัง `
+`…ความสูงนั้น……ดูสูงเอาการทีเดียว `
+`คิดว่าน่าจะสักประมาณ 10 เมตรได้ `
+`ถ้ามองจากด้านล่างขึ้นไป อาจจะดูเตี้ยกว่าหลังคาคฤหาสน์เสียด้วยซ้ำ `
+`แต่เมื่อมองลงไปจากข้างบน มันให้ความรู้สึกราวกับกำลังก้มมองลงมาจากจุดชมวิวของโตเกียวทาวเวอร์ `
+`ทว่า {f:5:เบียทริเช่}ก็ยังคงไม่มีท่าทีหวาดกลัวเลยสักนิด `
+`…ราวกับว่าเธอไม่เคยได้รับการสั่งสอนกระทั่งว่าที่สูงนั้นอันตราย `
+`……หรือไม่ก็ บางทีเธออาจจะเชื่อว่าตัวเองเป็นแม่มด `
+`และเชื่อจริงๆ ว่าตนเองบินได้ จึงไม่ต้องกังวลอะไร `
+`"ระวังตัวด้วยนะคะ `
+`…มันค่อนข้างสูงทีเดียว" `
+`"ถูกต้องแล้ว `
+`ข้าจะระวัง `
+`พอลงไปข้างล่างก็มีทะเลสินะ `
+`ที่นั่นมีพิพิธภัณฑ์สัตว์น้ำหรือเปล่า" `
+`"เปล่าค่ะ บนเกาะนี้ไม่มีพิพิธภัณฑ์สัตว์น้ำหรอกค่ะ `
+`แต่คิดว่าในทะเลน่าจะมีปลาอยู่เยอะแยะเลยล่ะค่ะ" `
+`"อย่างนั้นรึ `
+`มีปลาอยู่สินะ `
+`แล้วมีเจ้าพวกที่เจ้าเล่าให้ฟัง… เอิ่ม วาฬ โลมา หรือเพนกวินอะไรพวกนั้นด้วยหรือไม่" `
+`"เปล่าค่ะ ของพวกนั้นต้องไปดูที่พิพิธภัณฑ์สัตว์น้ำถึงจะมี `
+`……พิพิธภัณฑ์สัตว์น้ำต้องออกไปนอกเกาะเท่านั้นถึงจะมีนะคะ" `
+`"เช่นนั้นดอกรึ `
+`……แต่น่าสนุกจริงเชียว `
+`วาฬนี่เป็นปลาแบบใดกัน" `
+`"เอ่อ… เป็นปลาที่ตัวใหญ่มากๆ เอ๊ะ สัตว์เลี้ยงลูกด้วยนมหรือเปล่านะ? `
+`แล้วก็พ่นน้ำทะเลขึ้นฟ้าได้ด้วยค่ะ" `
+`"โฮ่ `
+`เช่นนั้นโลมาเล่า" `
+`"เอ่อ เป็นปลาที่ฉลาดมาก แล้วก็… เอ๊ะ นี่ก็สัตว์เลี้ยงลูกด้วยนมหรือเปล่านะ? `
+`ฉลาดมากๆ จนฝึกให้แสดงโชว์ได้ด้วยล่ะค่ะ" `
+`"โฮะโฮ่ `
+`แล้วเพนกวินเล่า เป็นอย่างไร" `
+`"เอ่อ… เอ๊ะ อันนี้น่าจะเป็นสัตว์ปีกหรือเปล่านะ…" `
+`"อะไรกัน `
+`ทั้งที่เป็นพิพิธภัณฑ์สัตว์น้ำ แต่ฟังดูไม่มีตัวไหนเป็นปลาเลยสักนิดนี่?" `
+`"เอ่อคือว่า… `
+`ก็ แบบว่า ไม่ได้มีแค่ปลาอย่างเดียว แต่มีสิ่งมีชีวิตใต้ทะเลหลากหลายชนิดอยู่เต็มไปหมดเลยล่ะค่ะ" `
+`"โฮะโฮ่ `
+`นั่นฟังดูน่าตื่นเต้นยิ่งนัก `
+`………อึ-" `
 `{a:c: `
-`Wa, hyaa.} `
-`She let out what might've been a funny, `
-`...rushed and short cry... `
-`no, it was probably a scream. `
-`It came right out of the blue. `
-`...Her body separated from the cliff...and silently fell. `
-`I immediately wanted to say something to her. `
-`I wanted to say "Didn't I tell you to be more careful?!" `
-`...It was the thought of a child. `
-`It was how a child immediately gets mad when something bad happens, trying to find an excuse to show it wasn't their fault. `
-`Of course, I said it out loud. `
-`Are you okay? `
-`Didn't I warn you over and over...? `
-`".........So, `
-`...she fell from the cliff, `
-`...and then what?" `
+`หวา ฮย๊า} `
+`เธอส่งเสียงที่หากฟังดูก็อาจจะขบขัน `
+`…เป็นเสียงร้องสั้นๆ อันตื่นตระหนก… `
+`…ไม่สิ บางทีนั่นอาจจะเป็นเสียงกรีดร้องก็ได้ `
+`เธอส่งเสียงเช่นนั้นออกมาอย่างกะทันหัน `
+`……ร่างของเธอหลุดออกจากหน้าผาหิน… แล้วร่วงหล่นลงไปอย่างเงียบงัน `
+`ในทันใดนั้นฉันก็คิดอยากจะพูดออกไป `
+`อยากจะบอกว่า "ก็บอกแล้วไงคะว่าให้ระวัง!" ออกไป `
+`……เป็นความคิดแบบเด็กๆ สินะ `
+`ข้อแก้ตัวที่พอมีเรื่องเกิดขึ้น ก็รีบโมโหใส่ทันทีเพื่อแสดงให้เห็นว่าตนเองไม่ได้มีความผิด `
+`และแน่นอนว่า ฉันเองก็พูดมันออกไป `
+`ไม่เป็นไรใช่ไหม? `
+`ก็เตือนขนาดนั้นแล้วแท้ๆ... `
+`".........แล้ว `
+`...ตกลงไปจากหน้าผา `
+`...แล้วเป็นยังไงต่อล่ะ" `
 `"........." `
-`"...What happened to her, `
-`...Rosa?" `
-`Rosa fell silent. `
-`...Her gaze dropped to her feet, ...as though she were seeing through the floor into some disgusting memory... `
-`"She...died, didn't she...?" `
-`Eva's brutal words were the ones Rosa had most wanted to avoid. `
-`And when she was hit with them, ...she screamed in resignation. `
-`"Yes, she died!! `
-`It was a rocky beach, with lots of sharp, dangerous rocks exposed!! `
-`Her eyes were still open, and an incredible amount of blood kept pouring out, ...quickly spreading out until it looked like a red carpet...! `
-`I spoke to her, shook her!! `
-`But she refused to respond, not even a blink...no, she wouldn't even close her eyelids!! `
-`It was my fault! `
-`She was wearing a dress, remember?! `
-`Even though I knew her outfit was difficult to move in, I said we should go down the cliff!! `
-`She was incredibly innocent, so she obeyed what I said without any doubts...!!" `
-`"...How long do you plan on remaining dead? `
-`Open your eyes already. `
-`Darn you, turning into a lump of meat all by yourself while I'm gone." `
-`"I was just flirting with your ass nee-chan friends. `
-`...More importantly, what the heck's going on here?" `
-`"Well, `
-`as you can see, `
-`...I missed my footing, fell down, `
-`{i:and died}." `
-`"What the hell...? `
-`......Even though you showed up as the 19th person, `
-`...you were already dead...?" `
-`"Don't mess with me, that's impossible...! `
-`Aunt Rosa was a kid, and she was panicked. `
-`And it's not like a doctor was there. `
-`She probably just mistakenly thought you were dead, and you were probably...umm...alive and pretending to be dead or something. `
-`Isn't that right?!" `
-`It can't be true. `
-`She's got to be alive. `
-`Otherwise, how can she be here...?! `
-`...The kid-aged Aunt Rosa shook {f:5:Beatrice}'s body, crying. `
-`I stared into that face too, `
-`......but her eyes were still open, and it really was a corpse. `
-`...I wanted to dodge the issue by saying something vague, like "she must be playing dead", `
-`...but no matter how I looked at it, it didn't look fake at all, ...it really did look like she was dead... `
-`{f:5:Beatrice} had fallen upside down from a cliff of that height, `
-`...and her head had smashed against the pointed tip of those sharp rocks. `
-`............You would die, wouldn't you, `
-`after landing on those rocks... `
-`from that height... `
-`But I couldn't accept it... `
-`No matter how dead she looked, ...she had to be alive...! `
-`Then, she went on to become this damn irritating witch! `
-`That makes all the inconsistencies fit. `
-`Grandfather must have kept her confined constantly in a hidden mansion. `
-`Then, to take revenge for that, `
-`...she committed several atrocious murders! `
-`Aunt Rosa probably just mistakenly thought she was dead. `
-`But she was actually alive, and as soon as Aunt Rosa left, would miraculously breathe again. `
-`...Then, she somehow lived on until today...and opened the curtain on her revenge drama. `
-`Otherwise, the facts don't fit together!! `
-`"...I won't let you trick me so easily. `
-`Can you repeat it in red?! `
-`That she's certainly dead!! `
-`She has to be alive, right?! `
-`It's obvious!!" `
-`"How does that look alive to you? `
-`{p:1:It's definitely dead}!" `
-`"............Nnngggggg..." `
-`My theory that the 19th person was Grandfather's mistress, a human {f:5:Beatrice}, had been defeated. `
-`...I had planned to strike back from a defensive position, but... `
-`"...Then, ...who are you? `
-`You just died, right?! `
-`Don't tell me you revived yourself with magic?!" `
-`"*cackle*cackle* `
-`I've already explained that, have I not? `
-`...The "me" lying over there definitely possesses my soul, `
-`but that body's nothing more than a cage of flesh tying me to the physical world. `
-`This is how that cage of flesh was broken. `
-`...Do you understand what that means?" `
-`"......I don't have a clue anymore. `
-`...Keep having fun with your witch girl tricks. `
-`I'll listen to that in place of a snack! `
-`What the...it's empty. `
-`Hey, could I get some more black tea?" `
-`"*cackle*cackle*! `
-`Ronove, `
-`our guest would like some tea." `
-`When Beato clapped her hands, Ronove appeared. `
-`...Butlers sure are convenient. `
-`"A refill, you say? `
-`Certainly. `
-`How much shall I pour you?" `
-`"Well, I've got more than enough snacks. `
-`Half will be fine." `
-`"Even so, filling it to the brim is the English custom." `
-`Even though just enough to wet my throat would have been fine, he filled it to the top. `
-`I turned my back to Beato, sipping it in silence... `
-`"Hey, ...open your eyes...!! `
-`{f:5:Beatrice}...!!" `
-`Rosa shook me... `
-`...no, shook the corpse that had once been me. `
-`I watched over her from a short distance away. `
-`Ah, ...so I fell from there and died... `
-`For a while, I believed that was true. `
-`...I saw Rosa spend a long time beside my corpse, then watched her as she ran away. `
-`...Eventually, I realized that I was a different individual from that corpse... `
-`".........That's right. `
-`I am...me. `
-`...So, I've finally managed to escape from Kinzo's bonds..." `
-`Eventually, I felt the memory returning... `
-`The fact that I was an Endless Witch who had lived for one thousand years. `
-`Then, I remembered that I'd been summoned by Kinzo, and that I'd been imprisoned by him for a long time... `
-`While being imprisoned in a cage of flesh, I completely lost my memory as a witch. `
-`However, thanks to Rosa, if you could say that... `
-`...Thanks to my accidental death, I'd now finally regained my self... `
-`"...Rosa, `
-`you probably regret bringing about my death. `
-`But I should be thanking you. `
-`*cackle*cackle*...!" `
-`I couldn't see Rosa anymore. `
-`Did she go to call a doctor, or was she so terrified that she ran away? `
-`...It no longer matters. `
-`That soulless shell no longer has any value. `
-`And yet, ...I'm so frail now. `
-`Even this glorious midday sun is agony to me. `
-`I destroyed my human form. `
-`Then, I changed it into several gold butterflies. `
-`...Yes, with my magical power as frail as it is now, this form is easier to maintain. `
-`To escape even a little from the light of the sun, I rode the wind and gently flew up the side of the cliff. `
-`It will probably be a bit cooler in the forest. `
-`Anyway, I'll take some time to recuperate and regain my former power. `
-`...As I ponder how to make Kinzo pay up all he owes me. `
-`Dancing alone through the air, I looked down at the shore one more time. `
-`On the rocky shore...lay the figure of what had once been me, ...the figure I would eventually regain. `
-`To regain the form of that physical body I had thrown away, `
-`...it would probably take more than one hundred, two hundred days. `
-`...And it might require one thousand days, or perhaps even more. `
-`However, I am the Endless Witch. `
-`The Golden Witch who has lived for one thousand years. `
-`Waiting any countable number of days would be no problem. `
-`*cackle*cackle* Oh, Kinzo. `
-`Regret that you are not here now. `
-`No longer will you be able to capture me. `
-`...*cackle*cackle*! `
-`"......And then, you changed into gold butterflies, hid in the forest, and waited for your magical power to be restored? Is that what you're saying?" `
-`"That is correct. `
-`I take this form to sneer at you, but most of the time, it is easier magically for me to keep my form as gold butterflies." `
-`"Hey, feel free to take a load off and stick to whatever's easiest. `
-`I wouldn't mind not having to hear your irritating laugh." `
-`"*cackle*cackle* `
-`When I turned into butterflies and slipped into the forest, it was already no longer possible for Kinzo to find me. `
-`...However, Kinzo was not dismayed. `
-`Still, he was not immediately able to prepare a way to catch me." `
-`"So, he first moved to prevent me from leaving this island... `
-`and to keep me from regaining my power. `
-`......My, my. At any rate, Kinzo's spitefulness was unimaginable. `
-`...It was pretty tough to be loved by someone like that. `
-`*cackle*cackle*!" `
-`"He found a way to keep you from leaving after you turned into butterflies? `
-`What, did he put a bug net around the entire forest?" `
-`"Indeed. `
-`A magical one. `
-`......Didn't you know? `
-`On the sea in front of the harbor is a reef...upon which sits a small shrine of Eastern magic." `
-`"...Ah, that. `
-`It was gone by this year, though. `
-`It was a small shrine built long ago by a shugenja, right?" `
-`"From the very beginning, Rokkenjima has been an island enveloped by a distortion. `
-`It attracts things of magical power and other related creatures. `
-`...Milady herself is one of them. `
-`How about some more tea?" `
-`"*cackle*cackle*, please. `
-`...They brought harm to humans and probably left several eerie legends in their wake. `
-`That small shrine was built in ancient times by an Eastern magician who heard of them. `
-`A long time passed, and that power was lost. `
-`By repairing it, Kinzo restored this island's barrier...and once again bound me to the island." `
-`"...Can Eastern magic work on a Western witch like you?" `
-`"Normally, the affinity would be poor. `
-`However, for the purpose of sealing me here, it may have been quite convenient in a way." `
-`"If it was Western magic, I would have had some knowledge. `
-`For any barrier, there would have been some measures I could have taken. `
-`But Eastern magic is outside my area of expertise. `
-`It was as if I had been given chopsticks instead of a spoon for some soup that I wanted to drink." `
-`"In a space dominated by Eastern magic, Western magic loses much of its power. `
-`Even if she were given one thousand days to regain her strength, `
-`she would have to wait many, many more." `
-`"...So you're saying it took you 20 years to regain your power, and now you've revived, as we can all see?" `
-`"Those were horribly long years... `
-`I spent many days in the form of gold butterflies, found Kinzo's mansion, and watched over him every day. `
-`I lived through those days with no means to enjoy myself except to ponder how I would get back at him." `
-`"...That period of 20 years was fortunate for me. `
-`Kinzo tried to use all sorts of magic to find and capture me, but each failed. `
-`There's a limit to how many miracles a single human can bring about. `
-`Even simply holding me captive for that long had been a miracle far above his place. `
-`It would be unthinkable for me to be captured like that multiple times." `
-`"......Grandfather said something in the previous game. `
-`It was something like...magic lies in a miracle of probability." `
-`"Indeed. `
-`As Kinzo was searching for a hidden art to capture me again, he stumbled upon that. `
-`......Then, he finally worked out the ceremony involving the offering of 13 people as sacrifices to revive me again." `
-`"13 people...as sacrifices..." `
-`"That is the witch's epitaph. `
-`A song of sacrifices. `
-`...Six people on the first twilight. `
-`Two people on the second. `
-`And then five more people on the fourth through eight twilights. `
-`A forbidden ceremony, involving the offering of a total of 13 people as sacrifices... `
-`Those sacrifices were to be chosen randomly, and the one who held the ceremony, Kinzo himself, was no exception." `
-`"Dumbass... `
-`Are you saying that all the gruesome murders on this island were a weird ceremony?!!" `
-`I'd had a vague idea that this might be the case... `
-`But I couldn't just hear that it was true from a witch and a demon and say "Oh, really?" and accept it! `
-`"There are 18 people on Rokkenjima. `
-`13 are offered as sacrifices, five are left alive. `
-`Then I revive. `
-`...In other words, the odds that Kinzo will be able to meet me again are probably around one in three. `
-`He bet his own life on those odds, `
-`wishing for a reunion with me for the last bit of his remaining life." `
-`"......You're saying he gathered our family for the sake of that joke of a ceremony?! `
-`Don't fuck with me!! `
-`Don't say stuff like that, damn it!!" `
-`"It was all set out in our contract from the beginning. `
-`When Kinzo's life ended, `
-`all the gold I lent him and all of the assets he created would be given to me. `
-`...Yes, Kinzo did stab me in the back quite brutally, `
-`but looking back now, it was a rare and precious time during my thousand years of life. `
-`After all, boredom is my natural enemy. `
-`To Kinzo, who offered me a chance to run away from that for several decades... `
-`yes, you could say I owe him for that." `
-`"I decided to go along with Kinzo's game. `
-`So, to start, Kinzo returns the Ushiromiya Family Head's Ring to me. `
-`It was my gold that revived the family, after all. `
-`......Then, 13 people are chosen at random to be sacrifices. `
-`While that happens, you all run about, `
-`showing me all kinds of human interactions as you try to oppose me, and entertaining me greatly. `
-`Yes, I truly have taken a liking to this game of Kinzo's! `
-`*cackle*cackle*." `
-`"Aaaaaaaaaahh!! `
-`I definitely won't believe in that kind of magic story! `
-`......Then who are you?! `
-`You fell off a cliff and died, dammit! `
-`Your soul slipped out, became butterflies, and went to the forest? `
-`That's all a load of bullshit!!" `
-`"But you're here! `
-`Who are you?!! `
-`Aren't you the 19th person?!" `
-`"That is true, I am the 19th person. `
-`*cackle*cackle*! `
-`But it's useless, right? `
-`It's all useless!!" `
+`"...เธอคนนั้นเป็นยังไงบ้าง `
+`...โรซ่า?" `
+`โรซ่าเงียบงัน `
+`...เธอทอดสายตาลงต่ำที่ปลายเท้า ...ราวกับกำลังมองทะลุพื้นไปยังความทรงจำอันน่าขยะแขยงบางอย่าง... `
+`"ตาย...แล้วสินะ...?" `
+`คำพูดอันแสนโหดร้ายของเอวาเป็นถ้อยคำที่โรซ่าอยากหลีกเลี่ยงมากที่สุด `
+`และเมื่อถูกตอกย้ำด้วยคำนั้น ...เธอก็ตะโกนออกมาราวกับยอมจำนน `
+`"ใช่ ตายแล้วค่ะ!! `
+`ก็ที่นั่นเป็นหาดหินนี่คะ มีหินแหลมคมอันตรายโผล่ขึ้นมาเต็มไปหมด!! `
+`ตาก็ยังเบิกกว้าง เลือดทะลักออกมามากมายจน...กลายเป็นพรมสีแดงฉานแผ่ออกไปทันที...! `
+`ฉันเรียกเธอแล้ว เขย่าตัวเธอแล้ว!! `
+`แต่เธอไม่ตอบเลยแม้แต่น้อย อย่าว่าแต่กะพริบตาเลย...ไม่สิ แม้แต่จะหลับตาก็ยังไม่ทำด้วยซ้ำ!! `
+`ฉันผิดเองค่ะ! `
+`เธอใส่ชุดกระโปรงอยู่นะคะ?! `
+`ทั้งที่รู้ว่าใส่ชุดที่เคลื่อนไหวลำบากขนาดนั้น แต่ฉันก็ยังบอกให้ปีนลงหน้าผาไปอีก!! `
+`เธอเป็นคนซื่อมาก ก็เลยทำตามที่ฉันบอกโดยไม่นึกสงสัยอะไรเลยแม้แต่นิดเดียว...!!" `
+`"...เจ้ากะจะนอนตายไปถึงเมื่อไหร่กัน `
+`ลืมตาได้เสียที `
+`ให้ตายสิ กลายสภาพเป็นก้อนเนื้อตามใจชอบในที่ที่ข้าไม่รู้ไม่เห็นเสียได้" `
+`"ฉันก็แค่นัวเนียอยู่กับสาวต้นขาแถวๆ บ้านเธอแค่นั้นเองเว้ย `
+`...ช่างเรื่องนั้นเถอะ นี่มันหมายความว่าไงวะเนี่ย" `
+`"อืม `
+`ก็อย่างที่เห็น `
+`...ข้าก้าวพลาดตกลงไป `
+`{i:แล้วก็ตาย}" `
+`"ว่าไงนะ... `
+`......ทั้งที่โผล่มาในฐานะบุคคลที่ 19 แท้ๆ `
+`...แต่ตายไปแล้วเนี่ยนะ...?" `
+`"อย่ามาล้อเล่นน่า จะเป็นงั้นไปได้ไงวะ...! `
+`น้าโรซ่าตอนนั้นยังเด็กแถมยังลนลานอีกต่างหาก `
+`แล้วก็ไม่ได้มีหมออยู่ด้วยสักหน่อย `
+`คงแค่เข้าใจผิดไปเองว่าตาย แล้วเธอก็คง...เอ่อ...แกล้งตายหรือสลบไปทั้งที่ยังรอดอยู่ต่างหาก `
+`ใช่มั้ยล่ะ?!" `
+`มันไม่มีทางเป็นอย่างนั้นหรอก `
+`ยังไงยัยนี่ก็ต้องรอดอยู่แล้ว `
+`ไม่งั้นยัยนี่จะมาอยู่ที่นี่ได้ยังไงกันเล่า...! `
+`...น้าโรซ่าในวัยเด็กกำลังเขย่าร่างของ{f:5:เบียทริเช่}ทั้งน้ำตา `
+`ผมเองก็ชะโงกหน้าเข้าไปดูเหมือนกัน `
+`............แต่ดวงตาคู่นั้นยังเบิกค้างอยู่ มันคือศพจริงๆ ชัดๆ `
+`...ผมอยากจะกลบเกลื่อนด้วยข้ออ้างคลุมเครืออย่าง 'คงแค่สลบไปแหง' `
+`...แต่ไม่ว่าจะมองยังไง ก็ไม่เหมือนแกล้งเลยสักนิด ...ดูยังไงก็เหมือนตายไปแล้วจริงๆ... `
+`{f:5:เบียทริเช่}ตกลงมาจากความสูงขนาดนั้นของหน้าผาเอาหัวดิ่งลง `
+`...แล้วศีรษะก็กระแทกเข้ากับปลายแหลมของหินพวกนั้นอย่างจัง `
+`............มันก็ต้องตายสิฟะ `
+`...ตกลงบนหินแบบนั้น `
+`...จากความสูงขนาดนั้นเนี่ย... `
+`แต่ผมยอมรับไม่ได้หรอก... `
+`ต่อให้ดูเหมือนตายแค่ไหน ...ยัยนี่ก็ต้องยังมีชีวิตอยู่สิ...! `
+`แล้วจากนั้นก็กลายมาเป็นยัยแม่มดเวรชวนหงุดหงิดคนนี้! `
+`ถ้าเป็นแบบนั้น ทุกอย่างก็ลงล็อก `
+`ยัยนี่ต้องถูกคุณปู่กักขังไว้ในคฤหาสน์ลับมาโดยตลอดแน่ๆ `
+`แล้วก็วางแผนแก้แค้นเพื่อชำระความแค้นนั้น `
+`...จนก่อเหตุฆาตกรรมโหดเหี้ยมขึ้นมาตั้งหลายครั้ง! `
+`น้าโรซ่าคงคิดไปเองว่าเธอตายแล้ว `
+`แต่ความจริงยังรอดอยู่ แล้วพอน้าโรซ่าจากไป ก็ฟื้นคืนชีพขึ้นมาอย่างปาฏิหาริย์ `
+`...แล้วก็รอดชีวิตมาจนถึงทุกวันนี้ และเปิดฉากละครล้างแค้นขึ้น `
+`ไม่งั้นเรื่องราวมันจะไม่ลงรอยกันสิโว้ย!! `
+`"...ไม่ยอมให้หลอกง่ายๆ หรอกน่า `
+`ทวนคำด้วยสีแดงได้มั้ยล่ะ?! `
+`ว่ายัยนั่นตายไปแล้วแน่นอนน่ะ!! `
+`ยังไงก็ยังรอดอยู่ใช่มั้ยล่ะ?! `
+`มันเห็นๆ กันอยู่!!" `
+`"สภาพแบบนั้นมันดูมีชีวิตตรงไหนกันเล่า `
+`{p:1:ตายแล้วอย่างไม่ต้องสงสัย}!" `
+`"............หนูวววววว..." `
+`สมมติฐานของผมที่ว่าบุคคลที่ 19 คือเมียเก็บของคุณปู่ และเป็นมนุษย์ที่ชื่อ{f:5:เบียทริเช่} พังทลายลง `
+`...ทั้งที่กะว่าจะพลิกจากฝ่ายตั้งรับกลับมาเป็นฝ่ายโต้กลับแท้ๆ แต่ว่า... `
+`"...งั้น ...เธอเป็นใครกันแน่วะ `
+`ก็เพิ่งตายไปเมื่อกี้ไม่ใช่รึไงเล่า! `
+`คงไม่ได้จะบอกว่าฟื้นขึ้นมาด้วยเวทมนตร์หรอกนะ?!" `
+`"คุ-คุ-คุ `
+`ข้าอธิบายไปแล้วมิใช่หรือ `
+`..."ตัวข้า" ที่นอนแน่นิ่งอยู่ตรงนั้น มีวิญญาณเป็นของข้าจริงอยู่หรอก `
+`แต่ร่างกายนั้นก็เป็นเพียงกรงขังเนื้อหนังที่เหนี่ยวรั้งข้าไว้กับโลกมนุษย์เท่านั้น `
+`และกรงขังเนื้อหนังนั่น ก็พังทลายลงเช่นนี้แล้ว `
+`...เข้าใจความหมายของมันหรือไม่?" `
+`"......ไม่เข้าใจสักกะนิดแล้วเว้ย `
+`...อยากจะเพลิดเพลินกับบทสาวน้อยแม่มดก็ตามสบายเถอะ `
+`เดี๋ยวฉันนั่งฟังแกล้มของว่างให้เอง! `
+`อะไรกัน... หมดแล้วเรอะ `
+`เฮ้ย ขอชาฝรั่งเพิ่มหน่อยสิ" `
+`"คุ-คุ-คุ! `
+`โรโนเว่ `
+`แขกของเราต้องการชา" `
+`เมื่อเบียโตะปรบมือดังแปะ โรโนเว่ก็ปรากฏกายขึ้น `
+`...พ่อบ้านนี่มันสะดวกชะมัด `
+`"ขอเติมชาหรือขอรับ `
+`รับทราบขอรับ `
+`จะให้รินสักเท่าใดดีขอรับ?" `
+`"เดี๋ยวของว่างคงจัดเต็มมาอยู่แล้ว `
+`ขอแค่ครึ่งเดียวก็พอเว้ย" `
+`"ถึงกระนั้น การรินให้ปริ่มถ้วยก็เป็นธรรมเนียมแบบอังกฤษนะขอรับ" `
+`ทั้งที่แค่พอให้คอชุ่มก็พอแล้วแท้ๆ แต่เขากลับรินชาฝรั่งให้จนล้นปรี่ `
+`ผมหันหลังให้เบียโตะ แล้วจิบชาเงียบๆ... `
+`"นี่... ลืมตาสิ...!! `
+`{f:5:เบียทริเช่}...!!" `
+`โรซ่าเขย่าตัวฉัน... `
+`............ไม่สิ กำลังเขย่าร่างไร้วิญญาณที่ครั้งหนึ่งเคยเป็นตัวฉัน `
+`ฉันยืนเฝ้ามองภาพนั้นอยู่ห่างออกไปเล็กน้อย `
+`อา... ฉันพลัดตกลงมาจากตรงนั้นแล้วตายสินะ......... `
+`ฉันเชื่อเช่นนั้นอยู่ชั่วขณะหนึ่ง `
+`...แล้วหลังจากเฝ้าดูโรซ่าที่อยู่ข้างซากศพนั้นเนิ่นนานจนกระทั่งวิ่งหนีไป `
+`......ในที่สุด ตัวฉันก็ตระหนักได้ว่าตนเองเป็นตัวตนที่มีจิตวิญญาณแยกต่างหากจากซากศพตรงนั้น... `
+`"..................อย่างนี้นี่เอง `
+`ข้าคือ......ตัวข้าสินะ `
+`...ในที่สุด ก็หลุดพ้นจากพันธนาการของคินโซได้แล้วรึ..." `
+`ฉันเริ่มรู้สึกว่าความทรงจำค่อยๆ หวนกลับมาในที่สุด... `
+`ว่าแท้จริงแล้วตัวฉันคือแม่มดแห่งนิรันดร์ผู้มีชีวิตอยู่มานับพันปี `
+`และระลึกได้ว่าตนเองถูกคินโซอัญเชิญมา แล้วตกเป็นนักโทษคุมขังอยู่เป็นเวลายาวนาน... `
+`ตลอดเวลาที่ถูกกักขังอยู่ในกรงขังแห่งเนื้อหนัง ความทรงจำในฐานะแม่มดของข้าได้สูญหายไปจนหมดสิ้น `
+`ทว่า จะเรียกว่าเป็นเพราะโรซ่าก็คงได้ `
+`เพราะการตายจากอุบัติเหตุนั้น ทำให้บัดนี้ ข้าได้ตัวตนกลับคืนมาในที่สุด...... `
+`"......โรซ่า `
+`เจ้าคงกำลังนึกเสียใจที่ทำให้ข้าต้องตายอยู่ล่ะสิ `
+`แต่สำหรับข้าแล้ว แทบอยากจะขอบใจเจ้าด้วยซ้ำไป `
+`คุ-คุ-คุ-คุ...!" `
+`มองไม่เห็นร่างของโรซ่าอีกแล้ว `
+`เธอไปตามหมอมา หรือว่าหวาดกลัวจนอยากหนีไปให้พ้นจากที่นี่กันแน่นะ `
+`...มาถึงตอนนี้ จะเป็นอย่างไรก็ช่าง `
+`เปลือกนอกที่ไร้วิญญาณนั้น บัดนี้ไม่มีคุณค่าใดๆ อีกต่อไปแล้ว `
+`แต่ถึงกระนั้น...... ตัวฉันในยามนี้ช่างเปราะบางเหลือเกิน `
+`แม้กระทั่งแสงแดดอันอบอุ่นยามกลางวัน ก็ยังเป็นความทรมานสำหรับตัวฉันในตอนนี้ `
+`ฉันสลายร่างมนุษย์ทิ้งไป `
+`แล้วเปลี่ยนร่างกลายเป็นผีเสื้อทองคำหลายตัว `
+`......อืม ด้วยพลังเวทอันอ่อนแรงของฉันในยามนี้ ร่างประมาณนี้ยังรักษาง่ายเสียกว่า `
+`และเพื่อหลบเลี่ยงแสงตะวันแม้เพียงน้อยนิด ฉันจึงล่องลอยไปตามสายลม ข้ามหน้าผาหินไปอย่างแผ่วเบา `
+`หากอยู่ในป่าคงจะเย็นกว่านี้สักหน่อย `
+`เอาเป็นว่า ค่อยๆ ใช้เวลารักษาตัวเพื่อฟื้นฟูพลังเดิมกลับมาเสียก่อน `
+`......พลางขบคิดไปด้วยว่าจะเอาคืนหนี้แค้นที่สะสมมาทั้งหมดจากคินโซอย่างไรดี `
+`ขณะร่ายรำอยู่กลางเวหา ฉันก็ก้มมองลงไปยังชายฝั่งอีกเพียงครั้งเดียว `
+`บนหาดหินนั้น มีร่างในอดีตของข้า...... และร่างที่ในไม่ช้าข้าจะช่วงชิงกลับคืนมา ทอดกายนิ่งอยู่ `
+`การที่ข้าผู้ละทิ้งกายเนื้อจะนำร่างนั้นกลับคืนมา `
+`...คงไม่พ้นต้องใช้เวลามากกว่าร้อยวัน สองร้อยวัน `
+`...คงต้องใช้เวลาเป็นพันวัน หรืออาจจะยิ่งกว่านั้นเสียด้วยซ้ำ `
+`แต่ว่า ข้าคือแม่มดแห่งนิรันดร์ `
+`แม่มดทองคำผู้มีชีวิตข้ามผ่านพันปี `
+`การรอคอยวันเวลาที่ยังนับจำนวนได้เช่นนั้น เป็นเรื่องง่ายดายยิ่งนัก `
+`คุ-คุ-คุ คินโซเอ๋ย `
+`จงเสียใจที่ไม่ได้อยู่ที่นี่ในตอนนี้เถิด `
+`เจ้าจะไม่สามารถจับตัวข้าได้อีกต่อไปแล้ว `
+`...คุ-คุ-คุ-คุ! `
+`".........แล้วเธอจะบอกว่า พอกลายร่างเป็นผีเสื้อทองคำ ก็ไปแอบในป่าเพื่อรอพลังเวทฟื้นตัวงั้นเหรอ?" `
+`"เป็นเช่นนั้นแหละ `
+`ที่ข้าใช้ร่างนี้ก็เพื่อหัวเราะเยาะเจ้านั่นแหละ แต่โดยมากแล้ว การคงสภาพเป็นเหล่าผีเสื้อสีทองจะใช้พลังเวทน้อยกว่า" `
+`"ไม่ต้องฝืนหรอก อยู่ในสภาพที่สบายตัวไปเถอะน่า `
+`จะได้ไม่ต้องมาทนฟังเสียงหัวเราะชวนหงุดหงิดนั่นด้วย" `
+`"คุ-คุ-คุ `
+`การจะตามหาตัวข้าที่แปลงกายเป็นผีเสื้อและแฝงตัวเข้าไปในป่านั้น เป็นไปไม่ได้สำหรับคินโซอีกต่อไปแล้ว `
+`......แต่ว่า คินโซเองก็ไม่ได้อยู่เฉยๆ หรอกนะ `
+`ทว่า วิธีการที่จะจับตัวข้าได้นั้นไม่อาจเตรียมการได้ทันที" `
+`"ด้วยเหตุนั้น อย่างแรกเขาจึงต้องลงมือทันทีเพื่อหาวิธีไม่ให้ข้าหนีไปจากเกาะนี้ได้... `
+`และเพื่อไม่ให้ข้าฟื้นคืนพลังกลับมาได้ยังไงล่ะ `
+`.........ให้ตายสิ ไม่ว่าจะอย่างไร ความพยาบาทอาฆาตของคินโซเนี่ย เกินกว่าจะจินตนาการได้จริงๆ `
+`...การถูกคนพรรค์นั้นหลงรัก มันก็ทรมานเอาเรื่องอยู่นะ `
+`คุ-คุ-คุ!" `
+`"วิธีไม่ให้เธอหนีไปได้หลังจากกลายเป็นผีเสื้อเนี่ยนะ? `
+`อะไรกัน ไปกางมุ้งครอบป่าทั้งป่าไว้รึไง?" `
+`"ถูกต้องแล้ว `
+`เขาทำสิ่งนั้นด้วยเวทมนตร์น่ะสิ `
+`.........เจ้ารู้หรือไม่เล่า? `
+`ว่ากลางทะเลนอกท่าเทียบเรือมีแนวปะการังหินลอยเด่นอยู่ และที่นั่นมีศาลเจ้าแห่งศาสตร์เวทมนตร์ตะวันออกตั้งอยู่ด้วย" `
+`"......อ๋อ ไอ้นั่นน่ะเหรอ `
+`แต่ปีนี้มันหายไปแล้วนี่นา `
+`ศาลเจ้าที่เห็นว่าพวกนักพรตสร้างไว้สมัยก่อนใช่ไหมล่ะ?" `
+`"แต่เดิมนั้น เกาะร็อกเค็นจิมะเป็นเกาะที่มีความบิดเบี้ยวอยู่แล้วขอรับ `
+`มันจะดึงดูดตัวตนเชิงเวทมนตร์และสิ่งมีชีวิตจำพวกเดียวกันเข้ามา `
+`......คุณหนูเองก็คงเป็นหนึ่งในนั้นด้วยกระมังขอรับ `
+`รับชาเพิ่มอีกสักหน่อยไหมขอรับ?" `
+`"คุ-คุ-คุ ขอดื่มหน่อยเถิด `
+`......สิ่งเหล่านั้นได้สร้างความเดือดร้อนแก่มนุษย์ และคงได้ทิ้งตำนานอันน่าขนลุกไว้มากมายเป็นแน่ `
+`จอมเวทตะวันออกที่ได้ยินเรื่องราวนั้น จึงได้สร้างศาลเจ้านั่นขึ้นมาในยุคโบราณ `
+`เมื่อกาลเวลาผ่านไปเนิ่นนาน พลังนั้นก็เสื่อมสลายไป `
+`คินโซจึงฟื้นฟูมันขึ้นมาเพื่อปลุกปราการเวทของเกาะให้กลับมาทำงาน แล้วพันธนาการข้าไว้กับเกาะนี้อีกครั้ง" `
+`"......แม่มดตะวันตกอย่างเธอ เวทมนตร์ตะวันออกมันจะได้ผลด้วยเหรอวะ" `
+`"ตามหลักแล้วมันไม่ค่อยเข้ากันหรอก `
+`แต่สำหรับเป้าหมายที่ต้องการกักขังข้าไว้แล้ว จะว่าไปมันก็สะดวกดีในแง่หนึ่งล่ะนะ" `
+`"หากเป็นศาสตร์เวทตะวันตก ข้าก็ยังพอมีความรู้อยู่บ้าง `
+`ไม่ว่าจะเป็นปราการเวทแบบไหน ข้าก็คงพอหาทางรับมือได้ `
+`แต่ศาสตร์เวทตะวันออกมันอยู่นอกเหนือความเชี่ยวชาญของข้า `
+`มันเหมือนกับเวลาที่ข้าจะซดซุป แต่กลับได้ตะเกียบมาแทนช้อนนั่นแหละ" `
+`"ในพื้นที่ซึ่งถูกศาสตร์เวทตะวันออกครอบงำอย่างเข้มข้นนั้น เวทมนตร์ตะวันตกจะสูญเสียพลังไปอย่างมากขอรับ `
+`เวลาที่ต้องใช้ฟื้นฟูพลังซึ่งเดิมทีคงกินเวลาราวพันวันอยู่แล้ว `
+`จึงต้องใช้เวลายืดยาวออกไปอีกนานแสนนานขอรับ" `
+`"......งั้นจะบอกว่าต้องใช้เวลาราวๆ 20 ปีเพื่อฟื้นฟูพลังเวท จนฟื้นคืนชีพกลับมาอย่างที่เห็นอยู่นี่น่ะเหรอ" `
+`"เป็นวันเวลาอันยาวนานและทุกข์ทรมานยิ่งนัก... `
+`ข้าใช้ชีวิตอยู่หลายวันในร่างของผีเสื้อทองคำ คอยตามหาคฤหาสน์ของคินโซ และเฝ้ามองชีวิตประจำวันของหมอนั่นเรื่อยมา `
+`ข้ามีชีวิตอยู่โดยมีความเพลิดเพลินเพียงอย่างเดียวในแต่ละวัน คือการขบคิดว่าจะเอาคืนมันอย่างไรดี" `
+`"...สิ่งที่นับเป็นโชคดีสำหรับข้าตลอด 20 ปีนั้น `
+`คือการที่คินโซล้มเหลวไม่เป็นท่าในศาสตร์ลับทุกแขนงที่ใช้ตามหาและจับตัวข้ากระมัง `
+`ปาฏิหาริย์ที่มนุษย์สร้างขึ้นได้มีอยู่จำกัดนัก `
+`แค่สามารถจับตัวข้าไว้ได้นานขนาดนั้น ก็เป็นปาฏิหาริย์ที่เกินตัวมากพออยู่แล้ว `
+`หากให้โดนจับซ้ำแล้วซ้ำเล่าแบบนั้นอีก ข้าคงทนไม่ไหวหรอกนะ" `
+`".........คุณปู่เคยพูดเอาไว้ในเกมนัดก่อนนู้นนี่นะ `
+`ประมาณว่า... เวทมนตร์สถิตอยู่ในปาฏิหาริย์ทางความน่าจะเป็น อะไรเทือกนั้นแหละ" `
+`"ถูกต้องแล้ว `
+`ในระหว่างที่คินโซเสาะหาศาสตร์ลับเพื่อจับตัวข้าอีกครั้ง เขาก็ค้นพบความจริงข้อนั้นเข้า `
+`...............และในที่สุด เขาก็คิดค้นพิธีกรรมที่จะชุบชีวิตข้าขึ้นมาอีกครั้ง โดยการสังเวยเครื่องเซ่น 13 คนขึ้นมาได้สำเร็จ" `
+`"เครื่องเซ่นสังเวย...... 13 คน..." `
+`"นั่นคือจารึกของแม่มดขอรับ `
+`เป็นบทเพลงแห่งเครื่องสังเวย `
+`……หกคนในราตรีที่หนึ่ง `
+`สองคนในราตรีที่สอง `
+`และอีกห้าคนตั้งแต่ราตรีที่สี่จนถึงราตรีที่แปด `
+`พิธีกรรมต้องห้ามที่ต้องสังเวยเครื่องบูชารวม 13 คน... `
+`เครื่องสังเวยเหล่านั้นถูกเลือกขึ้นมาแบบสุ่ม และตัวคินโซเองผู้ดำเนินพิธีกรรมก็ไม่ได้รับการยกเว้นขอรับ" `
+`"ไอ้บ้าเอ๊ย... `
+`จะบอกว่าการฆาตกรรมสยดสยองทั้งหมดที่เกิดขึ้นบนเกาะนี้ เป็นพิธีกรรมพิลึกกึกกือเนี่ยนะโว้ย!!" `
+`ผมเองก็เคยคิดอยู่ลางๆ ว่าอาจมีความเป็นไปได้แบบนั้น... `
+`แต่พอโดนแม่มดกับปีศาจมาบอกว่านั่นคือความจริง ใครจะไปยอมพยักหน้า เออออห่อหมกเชื่อลงได้เล่า! `
+`"บนเกาะร็อกเค็นจิมะมีอยู่ 18 คน `
+`13 คนจะถูกนำไปเป็นเครื่องสังเวย และเหลือรอดเพียง 5 คน `
+`จากนั้นข้าก็จะฟื้นคืนชีพ `
+`……กล่าวคือ โอกาสที่คินโซจะได้พบกับข้าอีกครั้ง มีราวๆ หนึ่งในสามสินะ `
+`เขาเดิมพันชีวิตตัวเองกับความน่าจะเป็นนั้น `
+`และปรารถนาที่จะได้พบข้าอีกครา ในช่วงเวลาเสี้ยวสุดท้ายของชีวิตที่เหลืออยู่เพียงน้อยนิด" `
+`"......เพื่อพิธีกรรมไร้สาระพรรค์นั้น เลยเรียกรวมพวกเราคนในตระกูลมาเนี่ยนะ?! `
+`ล้อเล่นบ้าอะไรกันวะ!! `
+`อย่ามาพูดจาเพ้อเจ้อน่า ให้ตายสิ!!" `
+`"แต่แรกก็เป็นไปตามพันธสัญญาแล้วนี่ `
+`เมื่อชีวิตของคินโซสิ้นสุดลง `
+`ทั้งทองคำที่ให้ยืมและทรัพย์สมบัติทั้งหมดที่คินโซสร้างขึ้น ข้าจะเป็นผู้ริบคืนมา `
+`……แม้คินโซจะทำให้ข้าต้องเจ็บช้ำน้ำใจสารพัดสารพันก็เถอะ `
+`แต่พอมองย้อนกลับไปในยามนี้ นับว่าเป็นช่วงเวลาอันหาได้ยากยิ่งในรอบพันปีของข้าเลยทีเดียว `
+`เพราะศัตรูตัวฉกาจของแม่มดคือความเบื่อหน่ายอย่างไรเล่า `
+`สำหรับคินโซผู้มอบเวลาหลายสิบปีให้ข้าได้หลีกหนีจากสิ่งนั้น... `
+`นั่นสินะ จะถือว่าข้าติดหนี้บุญคุณเขาเรื่องนั้นด้วยก็คงได้" `
+`"ข้าจึงตัดสินใจเข้าร่วมเล่นเกมของคินโซ `
+`และก่อนอื่น คินโซต้องคืนแหวนประมุขตระกูลอุชิโรมิยะให้แก่ข้า `
+`เพราะตระกูลนี้ฟื้นฟูขึ้นมาได้ด้วยทองคำของข้าอย่างไรเล่า `
+`………แล้วจากนั้น ก็เลือกเครื่องสังเวย 13 คนตามแต่อารมณ์ `
+`และในระหว่างนั้น การที่พวกเจ้าวิ่งพล่านวุ่นวาย `
+`แสดงภาพสะท้อนแห่งมนุษย์อันหลากหลายในการพยายามต่อกรกับข้า ก็ช่างเป็นเรื่องที่หรรษาอย่างยิ่งสำหรับข้า `
+`ข้าถูกใจเกมนี้ของคินโซจริงเทียว! `
+`คุ-คุ-คุ" `
+`"อา~~~~!! `
+`เรื่องเวทมนตร์พรรค์นั้นน่ะ ฉันไม่มีวันเชื่อเด็ดขาดเว้ย! `
+`……งั้นแกเป็นใครกันแน่ฟะ! `
+`แกตกหน้าผาตายไปแล้วไม่ใช่เรอะวะ! `
+`วิญญาณหลุดลอยกลายเป็นผีเสื้อบินเข้าป่าไปงั้นเหรอ? `
+`เรื่องเพ้อเจ้อแบบนั้นมันจะมีได้ยังไงกันเล่า!!" `
+`"แต่แกก็อยู่ตรงนี้! `
+`แกเป็นใครกันแน่ฮะ!! `
+`แกนี่แหละคือบุคคลที่ 19 ไม่ใช่รึไงวะ?!" `
+`"นั่นสินะ ข้านี่แหละคงเป็นบุคคลที่ 19 กระมัง `
+`คุ-คุ-คุ! `
+`แต่เปล่าประโยชน์น่ารู้ไหม? `
+`เปล่าประโยชน์สิ้นดี!!" `
 `" `
-`{p:1:There are no more than 18 humans on this Rokkenjima}!" `
-`"Wha......what did you saaaaaaay...?! `
-`So you're saying...that the "X" in the 18+X doesn't exist?! `
-`Are you saying the piece I took...the X...doesn't exist?!" `
-`"Pu ku ku ku... `
-`That is what this means. `
-`My condolences. `
-`...Still, you do move fast, Milady. `
-`And I thought you'd let him flounder about before spinning everything around at the end. `
-`Well then, Battler-sama, would some more tea be agreeable?" `
-`"I-I don't need it, damn it!! `
-`I don't believe it! `
-`The culprit can't be one of the 18! `
-`Then what are you, and why are you here?!! `
-`If the 19th person doesn't exist, then are you saying you're one of the 18 in disguise?!" `
-`"*cackle*cackle*! `
-`Perhaps you are castling. `
-`Though reluctantly, you are doubting one of the 18 people as your last way out. `
-`......However, it will be difficult for me from here on out. `
-`If you choose to stop caring about propriety, `
-`you could prepare a culprit freely amid 18 people! `
-`Making you reach checkmate `
-`by evading those 18 pieces... `
-`...will be truly difficult." `
-`"As if I'd do that!! `
-`I won't suspect any of the 18! `
-`I don't want to suspect people!! `
-`Have I really been cornered here again...?! `
-`Damn it, damn it, damn it!!" `
-`"It looks like we're finally approaching the end, in the third round of this game of ours. `
-`You've nowhere to run anymore, right? `
-`*cackle*cackle*! `
-`You don't want to suspect any of those beloved people in the 18, do you? Were you trying to hide that from me? `
-`Then why do you refuse me?" `
-`"They say you should play the opening like a book, the middle game like a magician, `
-`and the endgame like a machine. `
-`I'll corner you from here on. `
-`Slowly, carefully, ...surely. `
-`Or, on the other hand, would it be better if I pressed you all at once, which might suit your style more?" `
-`"Yes, that should fit you well, let's do that. `
-`I'm now fully aware of the sorts of attacks you're weakest against! `
-`*cackle*cackle*cackle* Hihihihihihihihihihi!!" `
+`{p:1:บนเกาะร็อกเค็นจิมะนี้ ไม่มีมนุษย์เกิน 18 คน}!" `
+`"อะ……ว่าไงนะ~~~~...?! `
+`งั้นก็แปลว่าใน 18 คน + X น่ะ……ไม่มี X อยู่จริงงั้นเหรอวะ?! `
+`จะบอกว่าหมากที่ฉันหยิบมา……ตัว X นั่น……ไม่มีอยู่จริงงั้นเรอะ~~~~?!" `
+`"ปุ-คุคุคุ... `
+`ความหมายก็ตามนั้นขอรับ `
+`ขอแสดงความเสียใจด้วยจริงเชียว `
+`…แต่คุณหนูก็ลงมือเร็วจังเลยนะครับ `
+`กระผมคิดว่าจะปล่อยให้ดิ้นรนไปอีกสักนิด แล้วค่อยพลิกสถานการณ์ในตอนท้ายเสียอีก `
+`เอาล่ะ คุณแบทเลอร์ รับชาเพิ่มอีกสักหน่อยไหมขอรับ?" `
+`"ม-ไม่เอาเว้ย ไอ้บ้าเอ๊ย!! `
+`ฉันไม่เชื่อหรอก! `
+`คนร้ายจะไปอยู่ใน 18 คนนั้นได้ยังไงกัน! `
+`ถ้างั้นแกเป็นใคร แล้วทำไมถึงมาอยู่ที่นี่ได้วะ!! `
+`ถ้าบุคคลที่ 19 ไม่มีอยู่จริง จะบอกว่าแกคือใครสักคนใน 18 คนปลอมตัวมางั้นเรอะ?!" `
+`"คุ-คุ-คุ! `
+`สำหรับเจ้านั้น แม้จะไม่เต็มใจนัก `
+`แต่การสงสัยใครสักคนใน 18 คน ก็คงเป็นทางหนีสุดท้าย หรือก็คือการแคสลิงสินะ `
+`………ทว่า จากนี้ไปสำหรับข้าแล้วคงยากน่าดู `
+`หากเจ้าเลือกที่จะทิ้งความน่าอายไปเสีย `
+`เจ้าก็สามารถปั้นคนใดคนหนึ่งจากทั้ง 18 คนให้กลายเป็นคนร้ายได้อย่างอิสระเลยนี่! `
+`การจะฝ่าหมากทั้ง 18 คนนั้นไป `
+`เพื่อให้เจ้ายอมรับข้าแล้วนำไปสู่การเช็คเมต... `
+`………เป็นเรื่องที่ยากเย็นจริงแท้" `
+`"ใครมันจะไปทำเรื่องแบบนั้นกันวะ!! `
+`ฉันไม่สงสัยใครใน 18 คนทั้งนั้นแหละ! `
+`ไม่อยากสงสัยใครเลยสักคน!! `
+`นี่ฉันโดนต้อนมาจนมุมแบบนี้อีกแล้วงั้นเหรอ...?! `
+`บัดซบเอ๊ย โธ่เว้ย โธ่เว้ย!!" `
+`"เกมระหว่างข้ากับเจ้าที่ดำเนินมาถึงรอบที่สามนี้ ในที่สุดก็ใกล้ถึงช่วงท้ายกระดานแล้วมิใช่หรือ `
+`ไม่มีทางให้หนีแล้วนะรู้ไหม? `
+`คุ-คุ-คุ! `
+`เจ้าไม่อยากสงสัยใครใน 18 คนที่แสนรักเหล่านั้นใช่ไหมล่ะ? ข้าจะยอมรับเคราะห์แทนให้เอาไหม? `
+`แล้วไยจึงยังปฏิเสธข้าอยู่อีกเล่า?" `
+`"เขาว่ากันว่า ช่วงต้นกระดานให้เดินอย่างตำรา ช่วงกลางกระดานให้เดินอย่างนักมายากล `
+`และช่วงท้ายกระดานให้เดินดั่งเครื่องจักร `
+`จากนี้ข้าจะต้อนเจ้าจนมุมล่ะนะ `
+`ทีละช้าๆ อย่างพิถีพิถัน...และแน่นอน `
+`หรือไม่ก็ รุกไล่เจ้าอย่างรวดเร็วรวดเดียวให้สมกับเป็นเจ้า จะดีกว่าไหมนะ?" `
+`"นั่นสินะ แบบนั้นคงเหมาะกับเจ้า เอาตามนั้นก็แล้วกัน `
+`ข้ารู้แจ้งหมดแล้วล่ะ ว่าเจ้าอ่อนแอต่อการบุกโจมตีแบบไหน! `
+`คุ-คุ-คุ-คุ ฮิฮิฮิฮิฮิฮิฮิฮิฮิ!!" `

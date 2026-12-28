@@ -1,452 +1,452 @@
-`A monotonous electronic sound kept on repeating. `
-`The room was colored with hygienic tones...in other words, an emotionless white. `
-`...It was a room at a certain university hospital. `
-`Neither her doctors nor the person herself had any doubts that this room, `
-`which had a price so high that no commoner could afford to spend a single night there, would be the last room she ever saw... `
-`Was the person on the bed... `
-`...Eva? `
-`Even if someone told you that was so, she was unbelievably aged and worn out. `
-`The well-built man in a suit waiting in the corner near the door was having a whispered conversation through an intercom with someone outside. `
-`...He was a guard protecting Eva's person. `
-`After telling the person on the other end of the intercom to wait, he approached Eva's bed. `
-`...Eva had been awake for a short while. `
-`...However, she stared at a single point in empty space, as though her mind was not in the same place. `
-`"...Ange ({p:0:縝寿})-san has arrived in the lobby below. `
-`Should we let her pass?" `
+`เสียงอิเล็กทรอนิกส์อันซ้ำซากดังสะท้อนต่อเนื่องไม่หยุด `
+`สีขาวอันไร้อารมณ์ความรู้สึกที่เรียกกันว่าความถูกสุขอนามัย คือโทนหลักของห้องแห่งนี้ `
+`...ที่นั่นคือห้องพักผู้ป่วยของโรงพยาบาลมหาวิทยาลัยแห่งหนึ่ง `
+`ห้องพักส่วนตัวที่ค่าเตียงต่อหนึ่งคืนแพงจนสามัญชนไม่มีทางจ่ายไหวแห่งนี้ `
+`จะเป็นห้องสุดท้ายในชีวิตของเธอ ทั้งตัวแพทย์และตัวเธอเองต่างก็ไม่คลางแคลงใจ... `
+`คนที่อยู่บนเตียงนั้น `
+`............คือเอวาจริงหรือ `
+`หากไม่มีใครบอกไว้ ก็แทบไม่อยากเชื่อเลยว่าเธอจะแก่ชราและซูบเซียวได้ถึงเพียงนี้ `
+`ชายร่างกำยำในชุดสูทที่ยืนคุมอยู่ข้างประตูกำลังคุยกับคนภายนอกด้วยเสียงแผ่วเบาผ่านอินเตอร์คอม `
+`...เขาคือบอดี้การ์ดที่คอยคุ้มกันความปลอดภัยรอบตัวเอวา `
+`พอสั่งให้คู่สายในอินเตอร์คอมรออยู่ตรงนั้นแล้ว เขาก็เดินเข้าไปหาเอวาที่เตียง `
+`...เอวารู้สึกตัวตื่นอยู่แล้วตั้งแต่เมื่อครู่ `
+`......ทว่า เธอกลับเอาแต่จ้องจุดหนึ่งในความว่างเปล่าเขม็ง ราวกับสติสัมปชัญญะไม่ได้อยู่ตรงนี้ `
+`"......คุณแองจ์ ({p:0:縝寿}) มาถึงล็อบบี้ข้างล่างแล้วครับ `
+`จะให้เชิญขึ้นมาเลยไหมครับ" `
 `"............" `
-`For a long time, Eva didn't answer. `
-`However, bit by bit, her eyes began to regain their focus, and she gave a small nod, indicating that she didn't mind if they called Ange. `
-`...It had been Eva who called her. `
-`And she was right on time. `
-`By this point, Eva would refuse anyone who wanted a meeting without an appointment. `
-`The room was dark, even though it was still light outside, ...because the curtains were always closed. `
-`...There was always one guard waiting in the room, and three more waiting in the corridor and the lobby. `
-`They were all there to protect Eva's person... `
-`Eventually, there was the sound of a knock. `
-`Also, there was a message from the intercom that the guest's body check had been completed with no problems. `
-`The door was unlocked, then opened, `
-`......and a high school aged girl was standing there. `
-`"Chairman, `
-`Ange-san has arrived." `
-`Eva reacted and turned her face towards the guest. `
-`However, instead of reacting to the guard's call, maybe it would be better to say that she reacted to the smell of Ange's makeup. `
-`...After being shut up in this room for so long, Eva was sensitive to even small changes in smell. `
+`เอวาไม่ตอบอยู่ชั่วครู่ `
+`แต่เมื่อแววตาค่อยๆ กลับมามีจุดโฟกัส เธอก็พยักหน้าเล็กน้อยเป็นสัญญาณว่าให้เรียกขึ้นมาได้ `
+`...คนที่เรียกมาก็คือตัวเอวาเอง `
+`และเวลาก็ตรงเผง `
+`เอวาในยามนี้ หากไม่มีการนัดหมายล่วงหน้า จะปฏิเสธการขอเข้าพบของทุกคน `
+`สาเหตุที่ห้องสลัวทั้งที่ข้างนอกยังสว่าง เป็นเพราะปิดม่านเอาไว้สนิทตลอดเวลา `
+`...ในห้องมีคนคอยเฝ้าอยู่คนหนึ่งเสมอ และตรงโถงทางเดินกับล็อบบี้ก็ยังมีบอดี้การ์ดอีกสามคนคอยระวังภัย `
+`ทั้งหมดนั้นล้วนมีไว้เพื่อปกป้องความปลอดภัยของเอวา... `
+`ในที่สุดก็มีเสียงเคาะประตูดังขึ้น `
+`จากนั้นก็มีข้อความแจ้งผ่านอินเตอร์คอมว่าตรวจค้นร่างกายผู้มาเยือนเรียบร้อยแล้วและไม่มีปัญหาใดๆ `
+`พอปลดล็อกแล้วเปิดประตูออก `
+`.........ตรงนั้นก็ปรากฏร่างของเด็กสาววัยราวๆ มัธยมปลาย `
+`"ท่านประธานครับ `
+`คุณแองจ์มาถึงแล้วครับ" `
+`เอวามีปฏิกิริยาตอบรับและหันหน้าไปยังผู้มาเยือน `
+`ทว่า แทนที่จะบอกว่าตอบรับเสียงเรียกของบอดี้การ์ด น่าจะพูดว่าเธอตอบสนองต่อกลิ่นเครื่องสำอางของแองจ์เสียมากกว่า `
+`......เอวาขังตัวเองอยู่ในห้องนี้นานมาก จึงไวต่อการเปลี่ยนแปลงของกลิ่นแม้เพียงเล็กน้อย `
 `"............ `
-`So you came, `
-`...Ange." `
-`"...I came. `
-`You did call me." `
-`On Eva's face, there was no trace of a person warmly welcoming their niece. `
-`...And on Ange's face, you couldn't see the expression of one pleased to meet with their aunt. `
-`Eva waved her arm, which had grown as thin as a withered branch, and motioned for the guard to leave. `
-`The guard bowed silently and went out into the hall. `
-`"...It's not only stuffy, but dark too. `
-`Why don't you have the curtains opened...?" `
-`"......Is your plan for that hit man you hired to shoot me through the window...?" `
-`"......I wish I could get hired to assassinate you. `
-`All I'd have to do is relax at home for a month and the job would take care of itself." `
-`"...Heheheheh, hahhahhahhahha..." `
-`Their discussion was quite morbid for an aunt and niece. `
-`...However, they didn't look like they were joking. `
-`...At the very least, Eva believed that someone was after her life. `
-`All of the Ushiromiya family's massive fortune had come into the possession of Ushiromiya Eva. `
-`...It was said that this fortune also included the 10 tons of hidden gold that Ushiromiya Kinzo was rumored to have hidden. `
-`While this vast wealth lay in Eva's cunning, sly, and suspicious hands, no one was able to complain, `
-`...but it was rumored that as soon as it was passed on to Ange, who was no more than a young girl, certain people were plotting to snatch it away. `
-`By now, Eva and Ange were Kinzo's only descendants. `
-`...If Eva died, all of the wealth would go to Ange. `
-`...And if Ange were then to be killed as well, `
-`...that wealth would go to the family of Ange's mother, Kyrie. `
-`In this sense, not only Eva, but Ange as well, `
-`...were in a position where it wouldn't be odd at all for their life to be targeted by some unknown person. `
-`...And Eva had hated Ange for a long time. `
-`This was because she knew that, after losing her only precious son, George, `
-`...the inheritor of her own wealth would be none other than the girl who had been absent at that family conference 12 years ago, `
-`and who had survived. `
-`Eva shunned Ange, disliked her, and even hated her. `
-`She isolated Ange in a special school and separated her from the youth and happiness normal people have, trying to keep her as a pet until death. `
-`...However, Eva had succumbed to an incurable illness, `
-`and ironically, ...her remaining life was estimated to be the same as Kinzo's had been at that family conference 12 years ago. `
-`Both Eva and Ange...hated each other. `
-`Even though they were each other's last blood relatives, ...they hated each other so much that they hoped the other would die quickly... `
-`"......And? `
-`Why did you go to all the trouble of calling for me...?" `
-`"...I don't have much time left. `
-`...These quack doctors still can't detect any of the poison that's filling me up. `
-`......I know. `
-`I'm sure it's some secret assassination drug used by those Soviet KGBs. `
-`...Ooh, I'm gonna be killed, I'm gonna be killed...!! `
-`Isn't that great?! Very soon, I will die, which will surely be quite a load off your back...!" `
+`มาแล้วสินะ `
+`......แองจ์" `
+`"......มาแล้วสิ `
+`ก็ป้าเรียกมานี่" `
+`บนใบหน้าของเอวาไม่มีวี่แววของความยินดีที่ได้ต้อนรับหลานสาวเลยแม้แต่น้อย `
+`...และบนใบหน้าของแองจ์เอง ก็ไม่ปรากฏสีหน้าดีใจที่ได้พบหน้าป้าเช่นกัน `
+`เอวาโบกแขนที่ลีบเล็กราวกับกิ่งไม้แห้ง ส่งสัญญาณให้บอดี้การ์ดออกไป `
+`บอดี้การ์ดค้อมศีรษะให้เงียบๆ แล้วเดินออกไปยังโถงทางเดิน `
+`"......นอกจากจะมืดแล้วอากาศยังแย่ชะมัด `
+`เปิดม่านบ้างจะเป็นไรไป...?" `
+`"............ถ้าทำอย่างนั้น มือสังหารที่แกจ้างมาจะได้ส่องยิงฉันผ่านหน้าต่างสินะจ๊ะ......?" `
+`".........ถ้าเป็นงานลอบสังหารป้าล่ะก็ ฉันขอรับไว้เองดีกว่า `
+`แค่นอนเล่นสบายๆ อยู่บ้านสักเดือนเดียว งานก็คงเสร็จไปเองแล้วล่ะ" `
+`"...หึๆๆๆ ฮ่าๆๆๆๆๆ......" `
+`ทั้งสองสนทนากันด้วยเรื่องที่ชวนขนหัวลุกเกินกว่าจะเป็นบทสนทนาระหว่างป้ากับหลาน `
+`...ทว่า ต่างฝ่ายต่างก็ไม่มีทีท่าเหมือนกำลังพูดเล่น `
+`......อย่างน้อยที่สุด เอวาก็เชื่อสนิทใจว่ามีคนกำลังจ้องเอาชีวิตของเธออยู่ `
+`ทรัพย์สมบัติมหาศาลของตระกูลอุชิโรมิยะ ทั้งหมดนั้นตกมาอยู่ในการครอบครองของอุชิโรมิยะ เอวา แต่เพียงผู้เดียว `
+`...มีเสียงเล่าลือกันว่า ทรัพย์สินนั้นรวมไปถึงทองคำลับ 10 ตันที่อุชิโรมิยะ คินโซ ซุกซ่อนเอาไว้ด้วย `
+`ยามที่ทรัพย์สมบัติอันมหาศาลนั้นอยู่ในมือของเอวาผู้เจนจัด เจ้าเล่ห์ และขี้ระแวง ย่อมไม่มีใครทำอะไรได้ `
+`......แต่ก็มีข่าวลือว่ามีพวกที่หมายตาจะฉกฉวยมันไปตามใจชอบทันทีที่ตกทอดไปยังแองจ์ซึ่งเป็นเพียงเด็กสาวไม่ประสีประสา `
+`ในยามนี้ ทายาทผู้สืบสายเลือดของคินโซเหลือเพียงเอวากับแองจ์แค่สองคนเท่านั้น `
+`......หากเอวาตาย ทรัพย์สมบัติทั้งหมดก็จะตกเป็นของแองจ์ `
+`...และหากแองจ์ถูกฆ่าตายตามไปอีกคน `
+`......ทรัพย์สมบัตินั้นก็จะตกทอดไปยังตระกูลเดิมของคิริเอะ ผู้เป็นแม่ของแองจ์ `
+`ในแง่นี้ จึงไม่ใช่แค่เอวา แต่ตัวแองจ์เอง `
+`...ก็ตกอยู่ในฐานะที่พร้อมจะถูกใครบางคนที่ไม่รู้หัวนอนปลายเท้าหมายเอาชีวิตได้ทุกเมื่อเช่นกัน `
+`......และเอวา ก็เกลียดชังแองจ์มาอย่างยาวนาน `
+`เพราะหลังจากสูญเสียจอร์จ บุตรชายคนเดียวผู้เป็นที่รักยิ่งไป `
+`......เธอก็ได้รู้ว่าผู้ที่จะมาสืบทอดมรดกของตนเอง มีเพียงเด็กสาวคนนี้ที่ขาดการประชุมเครือญาติในวันนั้นเมื่อ 12 ปีก่อน `
+`จนรอดชีวิตมาได้เท่านั้น `
+`เอวาชิงชัง รังเกียจ และถึงขั้นเคียดแค้นแองจ์ `
+`เธอขังแองจ์ไว้ในโรงเรียนพิเศษ ตัดขาดจากความสุขและชีวิตวัยรุ่นอย่างคนทั่วไป หมายจะกักขังชุบเลี้ยงไปจนตาย `
+`......ทว่า เอวากลับล้มป่วยด้วยโรคร้ายที่ไม่อาจรักษา `
+`และช่างน่าขันที่เวลาที่เหลืออยู่ในชีวิตของเธอ... กลับกลายเป็นระยะเวลาเท่ากับที่คินโซเคยได้รับการประกาศไว้ในการประชุมเครือญาติเมื่อ 12 ปีก่อนไม่ผิดเพี้ยน... `
+`ทั้งเอวาและแองจ์... ต่างก็เคียดแค้นชิงชังกันและกัน `
+`ทั้งที่เป็นสายเลือดคนสุดท้ายของกันและกัน... แต่กลับเคียดแค้นจนภาวนาให้อีกฝ่ายรีบๆ ตายไปเสีย... `
+`".........แล้วไงล่ะ `
+`อุตส่าห์เรียกมานี่มีธุระอะไร...?" `
+`"......ฉันอยู่ได้อีกไม่นานแล้วล่ะ `
+`......พวกหมอเถื่อนพวกนี้ จนป่านนี้ยังตรวจไม่พบด้วยซ้ำว่ายาพิษที่ฉันโดนวางคืออะไร `
+`.........แต่ฉันรู้นะ `
+`ต้องเป็นยาพิษสังหารลับที่องค์กรข่าวกรองของบางประเทศเคยใช้แน่นอนย่ะ `
+`…อา ฉันกำลังจะถูกฆ่าแล้ว ถูกฆ่าแล้ว...!! `
+`ดีใจล่ะสิ อีกเดี๋ยวฉันก็จะตายแล้ว พอถึงตอนนั้นเธอคงสะใจน่าดูเลยสินะจ๊ะ...！" `
 `"............ `
-`...What a pitiable person." `
-`This always happened. `
-`...They immediately deviated from the main topic, distorting it into a more unsettling discussion. `
-`Eva, who was absolutely paranoid, believed that someone was always after her life. `
-`And in actual fact, after inheriting the vast wealth of the Ushiromiya family, `
-`she had used wild methods just like Kinzo had done in the past, repeatedly making money by any means necessary and creating many enemies along the way. `
-`With a massive supply of capital, she had plotted to aggressively buy businesses that were starting to have rapid growth, `
-`making them buy it back at a high price under the guise of reconciliation. `
-`...Ironically, it was the same type of action that her husband's company had been hit with 12 years ago... `
-`She had repeated this constantly for 12 years. `
-`...She had also earned a lot of hatred. `
-`If her husband had heard of this from beyond the grave, he might have defended her, saying that the loneliness from losing her family fueled her actions. `
-`...However, of all the people who knew her now, none would defend her. `
-`For some time, Eva eloquently spoke of how her life was being targeted, `
-`listing off names of people who hated her, `
-`and sneering at the fact that she still hadn't been killed. `
-`Even though Ange heard her own name included in that list, `
-`there was no particular change in her expression, and she waited indifferently for Eva to tire herself out... `
-`"......You see, `
-`...I really hate `
-`you." `
-`"I'm honored. `
-`Same here." `
-`"......I built this future for George's sake. `
-`...To think that it would be snatched away by you. `
-`...To think that it would be stolen away by Rudolf's daughter... `
-`......I can't bear it. `
-`......To think that not only will I not leave a child, `
-`...without even leaving behind a child... `
-`......That, `
-`...I cannot forgive......!" `
-`"...If only you'd just give all of your fortune to charity. `
-`What about all those religious people you used to go so far out of your way to find?" `
-`"......*cackle*cackle*! `
-`They all say the same thing. `
-`...My excessive wealth has become a burden to me. `
-`And they always say something about how I need to give it up and cleanse myself. `
-`...Ahhahahahahahahahaha! `
-`Then I thought of something. `
-`I stopped donating!" `
-`For a time, Eva had searched for the founders of several strange and new religious cults, perhaps seeking peace in her heart. `
-`...But they gave her heart no relief, `
-`and if anything, they ended up increasing her paranoia further... `
-`"......If you have too much money, why don't you start buying up thoroughbreds and make some corned beef?" `
-`"I've thought of something even more interesting. `
-`...*cackle*cackle*cackle*cackle*! `
-`I've worried over it a lot. `
-`What could I do to make things horrible for you?" `
-`"...I thought about killing you. `
-`I also thought about erasing all of my wealth, leaving you penniless, and selling you off to a slave trader or something. `
-`Wouldn't that be wonderful? `
-`You'd have your arms and legs chopped off and be forced to take customers until you died. `
-`Aaah, that would be so wonderful, `
-`*cackle*cackle*cackle*!!" `
-`"......Is this fun for you?" `
-`"Oh yes, it is. `
-`It's fun to scare you, `
-`...but very soon, I will die. `
-`...So I thought about how I might continue to cause you pain even after my death. `
-`......And then, ...*cackle*cackle*!! `
-`It was surprisingly simple. `
-`...I called you because I wanted to talk about it." `
-`".........I have midterms coming up. `
-`Keep it brief." `
-`"...I have decided. `
-`I will have you inherit all of my fortune." `
+`...น่าเวทนาจริงนะ" `
+`เป็นแบบนี้ทุกครั้ง `
+`......เฉไฉออกนอกเรื่องทันควัน แล้วบิดเบือนกลายไปเป็นเรื่องชวนขนลุก `
+`เอวาซึ่งมีความหวาดระแวงพองโตอยู่ในอก เชื่อเสมอว่าตนเองกำลังถูกจ้องเอาชีวิตอยู่ตลอดเวลา `
+`อันที่จริง หลังจากที่เธอได้รับมรดกเป็นทรัพย์สมบัติมหาศาลของตระกูลอุชิโรมิยะ `
+`เธอก็ใช้วิธีการอันดิบเถื่อนแบบเดียวกับที่คินโซเคยทำในอดีต หาเงินโดยไม่เลือกวิธีซ้ำแล้วซ้ำเล่า จนสร้างศัตรูไว้มากมาย `
+`เธอใช้เงินทุนมหาศาลเข้ากว้านซื้อกิจการที่เพิ่งเริ่มเติบโตอย่างก้าวกระโดดแบบรุกคืบไม่ยั้ง `
+`แล้วบังคับให้พวกเขาซื้อคืนไปในราคาสูงลิ่วโดยอ้างว่าเป็นการยุติข้อพิพาท `
+`......ซึ่งช่างตลกร้าย ที่มันเป็นภาพสะท้อนของการกระทำแบบเดียวกับที่บริษัทของสามีเธอเคยโดนเล่นงานเมื่อ 12 ปีก่อน... `
+`ตลอด 12 ปีที่ผ่านมา เธอเอาแต่ทำเรื่องพรรค์นั้นซ้ำไปซ้ำมา `
+`......ความแค้นที่สั่งสมไว้ก็กองสูงท่วมหัว `
+`หากสามีที่อยู่อีกภพได้รับรู้เรื่องนี้ เขาอาจจะช่วยแก้ต่างให้ว่ามันเป็นเพียงภาพสะท้อนจากความเหงาที่ต้องสูญเสียครอบครัวไปก็ได้ `
+`......ทว่า ในบรรดาคนที่รู้จักเธอในยามนี้ ไม่มีใครคิดจะช่วยออกหน้าแก้ต่างให้เธอสักคนเดียว `
+`เอวาพร่ำพูดถึงเรื่องที่มีคนคอยจ้องจะเอาชีวิตเธออย่างออกรสออกชาติอยู่พักหนึ่ง `
+`ไล่ชื่อของคนที่น่าจะเคียดแค้นเธอออกมาทีละคน `
+`แล้วก็หัวเราะเยาะเย้ยที่ตนเองยังไม่ถูกฆ่าตายเสียที `
+`แม้ว่าแองจ์จะได้ยินชื่อของตนเองรวมอยู่ในนั้นด้วย `
+`แต่เธอก็ไม่ได้เปลี่ยนสีหน้าแต่อย่างใด ได้แต่รออย่างเฉยชาให้อีกฝ่ายพูดจนเหนื่อยไปเอง... `
+`".........ฉันน่ะนะ `
+`............เกลียดชังนักล่ะ `
+`คนอย่างแกน่ะ" `
+`"เป็นเกียรติจัง `
+`ฉันเองก็เหมือนกัน" `
+`".........อนาคตนี้ฉันสร้างขึ้นมาเพื่อจอร์จ `
+`...แต่กลับต้องถูกแกชุบมือเปิบไป `
+`...คิดไม่ถึงเลยว่าจะต้องมาถูกลูกสาวของรูดอล์ฟแย่งชิงไป... `
+`.........ฉันเจ็บใจเหลือเกิน `
+`......นอกจากจะไม่มีลูกเหลือไว้ `
+`...แม้แต่สมบัติก็ยังต้องถูกแย่งไปอีก... `
+`.........เรื่องนั้นน่ะ `
+`...ฉันไม่มีวันยกโทษให้หรอก............!" `
+`"......ถ้างั้นก็ยกสมบัติทั้งหมดบริจาคไปสิ `
+`แล้วพวกกลุ่มศาสนาที่อุตส่าห์ดั้นด้นไปหามากลืนหายไปไหนหมดแล้วล่ะ" `
+`"............คุ-คุ-คุ-คุ-คุ! `
+`พวกนั้นก็พูดเหมือนกันหมดนั่นแหละ `
+`...บอกว่าสมบัติที่มีมากเกินไปกลายเป็นภาระของฉัน `
+`แล้วก็มักจะพล่ามว่าเพราะงั้นถึงต้องนำมามอบให้เพื่อชำระล้างให้บริสุทธิ์ `
+`...อะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า! `
+`ฉันก็เลยคิดขึ้นมาได้น่ะสิ `
+`ฉันก็เลยเลิกบริจาคซะเลยไงล่ะ!" `
+`อยู่ช่วงหนึ่ง เอวาเชื้อเชิญบรรดาเจ้าลัทธิประหลาดๆ ของศาสนาเกิดใหม่เข้ามามากมาย ราวกับกำลังแสวงหาความสงบในจิตใจ `
+`...ทว่าท้ายที่สุด คนพวกนั้นก็ไม่อาจมอบการเยียวยาใดๆ ให้แก่หัวใจของเธอได้ `
+`หนำซ้ำยังส่งผลให้ความหวาดระแวงยิ่งพองโตขึ้นไปอีก... `
+`".........ถ้าเงินมันเหลือมากนัก ทำไมไม่กว้านซื้อพวกม้าพันธุ์แท้มาทำเนื้อเค็มกระป๋องซะล่ะ" `
+`"ฉันคิดเรื่องที่น่าสนใจกว่านั้นออกแล้วล่ะ `
+`...คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ! `
+`ฉันกลัดกลุ้มคิดอยู่สารพัด `
+`ว่าจะทำยังไงถึงจะทำให้เธอต้องเจอเรื่องเลวร้ายที่สุดได้" `
+`"...ฉันเคยคิดแม้กระทั่งจะฆ่าเธอทิ้งซะ `
+`หรือไม่อย่างนั้น ก็คิดจะผลาญทรัพย์สินทั้งหมดให้สิ้นซาก ทำให้เธอไม่เหลือแม้แต่สตางค์แดงเดียวแล้วเฉดหัวไล่ออกจากตระกูลอุชิโรมิยะไปซะ `
+`วิเศษไปเลยใช่ไหมล่ะ? `
+`คุณหนูผู้ได้รับการเลี้ยงดูมาอย่างสูงส่ง ต้องลงไปคลานคุ้ยกินขนมปังเน่ากับน้ำโคลนน่ะ `
+`อา แบบนั้นมันก็ช่างวิเศษจริงๆ เชียว `
+`คุ-คุ-คุ-คุ-คุ-คุ!!" `
+`"............สนุกมากไหม?" `
+`"สนุกสิ `
+`การทำให้เธอหวาดกลัวน่ะนะ... `
+`...แต่อีกไม่นานฉันก็คงจะตายแล้ว `
+`...ฉันก็เลยคิดว่าจะทำยังไงให้เธอทรมานต่อไปได้แม้หลังจากที่ฉันตายไปแล้ว `
+`.........แล้วพอคิดดู... คุ-คุ-คุ-คุ! `
+`มันกลับเป็นเรื่องที่เรียบง่ายอย่างไม่น่าเชื่อ `
+`...ฉันอยากจะบอกเรื่องนี้กับเธอ ก็เลยเรียกตัวมายังไงล่ะ" `
+`"..................ใกล้จะสอบกลางภาคแล้วด้วยสิ `
+`พูดให้มันสั้นๆ หน่อย" `
+`"...สำหรับเธอน่ะ `
+`ฉันตัดสินใจแล้วว่าจะให้เธอรับสืบทอดมรดกทั้งหมดไป" `
 `"............ `
-`...Oh?" `
-`"Not only that, `
-`...but I decided that until the very day I die, `
-`...I'll expand that fortune as much as I can, inflating it to massive proportions before having you inherit all of it. `
-`...*cackle*cackle* Can you even imagine what that would be like...?" `
-`"...I don't get it. `
-`Because it's stupid." `
-`"Ehhehhehheh, *cackle*cackle*cackle*cackle*!! `
-`That's right, you don't get it, do you...?! `
-`Look forward to it, it really is fun, being rich...! `
-`Every day, youkai from across Japan come to play." `
-`"From now on, your entire life will be followed by talk shows and weekly magazines. `
-`The media will criticize me no matter what I do or don't do! `
-`If I donate, they'll attack me for being bourgeois, and if I hesitate, I'll be abused as a miser. `
-`Oh, every day really is wonderful, you see? `
-`I decided it'd be great let you have that kind of life, when you're so young and have so much ahead of you. `
-`Doesn't that sound absolutely wonderful?" `
-`"......Looks like the public's opinion of all you've done was spot on." `
-`"*cackle*cackle*cackle*!! `
-`Too true, yes, that is too true. `
-`...Go ahead, abuse me as much as you want. `
-`Soon, you will face that same criticism. `
-`...Japanese culture dictates that good people live in honorable poverty, while the wealthy should just die. `
-`No matter what you do or do not do, you will eventually be lifted up as a symbol of envy and hate across Japan. `
-`...*cackle*cackle*cackle*!" `
-`"I wonder how twisted your life will become after living that way... `
-`You have no allies! `
-`No one will listen to your worries. `
-`Abusing you will become a public sport. `
-`And no one can stop that!" `
-`"Oh, Ange! `
-`Ehheheheheheh, `
-`oh, I'm really looking forward to it. `
-`...I wonder how you will live your life...and how you'll end it...! `
-`Enjoy to the fullest a life of being unable to trust anyone in the world, being unable to love anyone, being unable to talk with anyone...!! `
-`I'll be patiently waiting for you to take that story of hardship down with you into hell. `
-`Heheheheh, `
-`ahahhahahahahahahaha, `
-`wa-hhahhahhahhahhahhhahahahahahahahahahhahha, `
-`gkk, `
-`*cough*cough*, `
-`ghah!!" `
-`Her insane laughter turned into a painful cough. `
-`Without changing her expression in the slightest, looking completely unconcerned, `
-`...Ange stared at the only survivor of Rokkenjima. `
-`Perhaps because he found the violent coughing suspicious, the guard gave a short knock on the door and rushed in at the same time. `
-`Ange glanced at him, wordlessly making it clear that she didn't intend to move a step from where she was. `
-`...Ange was prepared for some kind of trap to frame her in Eva's death. `
-`However, that was fortunately a needless fear. `
-`As the guard rubbed Eva's back, he poured hot water from a thermos into a mug. `
-`As he did, Eva kept coughing, apparently in pain. `
-`Ange figured that this was probably the last she'd see of the Rokkenjima Witch's final days. `
-`Eventually, the coughing subsided, and Eva regained her normal breathing. `
-`...However, the glittering madness inside her eyes hadn't subsided in the slightest. `
-`"*cackle*cackle*cackle*cackle*cackle*cackle*!! `
-`Now, I will give to you... `
-`that cursed mass of gold and the Ushiromiya Family Headship, `
-`...as well as... `
-`...the name of the Golden Witch, {f:5:Beatrice}. `
-`......Enjoy the insane, twisted rest of your life, fitting for the name of the witch...!" `
-`"I don't need that. `
-`More importantly, tell me. `
-`...On that day, what happened on Rokkenjima? `
-`......I don't believe it was an accident. `
-`Tell me the truth about what happened that day, and why Father and Mother and Nii-san died...!!" `
-`"*cackle*cackle*...! `
-`Oh, yes, that is the best way I have to harass you, isn't it? `
-`...What happened on that day? `
-`What happened on this day in 1986...? `
-`...You want to know what they said before they died, riiight...?" `
-`"I won't tell yoooooouu, `
-`aaahhhyahhyahhyahhyah!! `
-`I'll leave behind the cursed gold! `
-`But you know what? I'll take the truth you seek with me to hell...! `
-`That's the best way I can torment you!!" `
-`"Oh, are you mad? `
-`If you want to hear it so much, try going to hell and asking your family there! `
-`In that case, you'd better die right now, right?! `
-`Ahhahahahahaha, if only you'd just give up and die right now!! `
-`Waaahhahahahahahahahahahahahahahahahahahahahahahahahahahaha!!" `
-`That laugh continued until she started coughing again. `
-`And that cough did not subside until she started moaning and going into convulsions... `
-`October 4, 1986. `
-`On Rokkenjima, the Ushiromiya family's customary...and final family conference was held. `
-`And on the next day, October 5... `
-`"An extremely unfortunate accident" occurred, and the Ushiromiya family was wiped out. `
-`"Fortunately", Ushiromiya Eva escaped from that... `
-`and inherited almost all of the Ushiromiya family's fortune. `
-`However, due to the many turbulent rumors surrounding the Ushiromiya family, the way Eva acted afterwards, `
-`and her unnatural actions "at the time of the unfortunate accident", the public was in an uproar over whether this might have been a conspiracy to get all of the inheritance for herself. `
-`Under pressure from the public, prosecutors repeatedly tried to investigate the matter, `
-`and the media began tracing the outline of a conspiracy they called the Rokkenjima Suspicion, `
-`but in the end, they weren't even able to find proof that this "unfortunate accident" was a crime. `
-`However, because the media continued to give the impression that the Rokkenjima Suspicion was a conspiracy of Eva's, `
-`public opinion began to believe that she was the true culprit. `
-`...Of course, that was also influenced by the bad impression caused by all that easily-condemnable, overbearing financial activity, `
-`which she had carried out using that vast wealth. `
-`Every time she did something and the rumors started spreading, the media would bring back the Rokkenjima Suspicion, `
-`blaming the criminal justice system by saying that she was the true culprit, and that the only reason she hadn't been arrested was because even the police had been bribed. `
-`So the impression that she was a great villain grew stronger and stronger... `
-`Her heart eventually degenerated, `
-`...and ironically, it began to transfigure her into the kind of human that the public expected... `
-`By now, Eva had no one she could trust...and no family. `
-`...After her beloved husband passed away, the talk shows occasionally mentioned his company, `
-`saying that it was run recklessly, while criticizing and disgracing its former accomplishments. `
-`Even her beloved son, George, `
-`was dramatized as the stereotypical "rich, lazy son" that the public expected, `
-`...and no one even wanted to know what a simple and honest character he had possessed. `
-`...As to how much all of this hurt Eva and ran her to ruin, ...no one cared. `
-`The public was only interested out of curiosity... `
-`about how a super-rich evil woman who killed her whole family lived her pitiful later years. `
-`So that happened more and more, `
-`...and eventually... `
-`...Eva's personality was transfigured until people started calling her a lunatic... `
-`It was said that this sometimes reminded her of her father, whom she had once admired, in his later years, `
-`and that she laughed at herself with scorn... `
-`And, on the day of that final family conference... `
-`Because Ushiromiya Rudolf's daughter, Ange, had been sick and had stayed with her mother's family, she had not participated. `
-`At the age of 6, she had lost her family and had gained Eva as her guardian. `
-`Since Ange had become Eva's only blood relative, `
-`Eva "took very good care of her". `
-`She had imposing guards surrounding Ange's person at all times, to prevent her from coming to harm. `
-`...Ange had even her right to play with friends, to come home from school together, and to enjoy the seasons together...stolen away. `
-`"So that she can live a full and pleasant school life", `
-`Eva had sent Ange to an elegant boarding school that took care of her every need, completely isolating her from the world. `
-`She didn't even know the popular songs that girls her age might hum. `
-`She was never given a chance to enjoy window shopping with her friends or stuffing her mouth with crepes, `
-`...much less an encounter with a member of the opposite sex to make her heart throb. `
-`Ange did not have a single friend. `
-`If anyone carelessly acted friendly with Ange, they would be scolded by the guards, or else the teachers. `
-`...All of them were strictly ordered not to let shabby humans approach the daughter of the esteemed Ushiromiya family. `
-`During that time, the talk shows were always mentioning Ushiromiya Eva, always spreading rumors about her countless financial misdeeds. `
-`...Those who knew who her "daughter" was naturally began to keep their distance. `
-`...Even now, she was called a witch at school, and anytime something bad happened, `
-`even if there was no proof, it would be whispered—whispered as though if were absolute truth—that she had imposed her will on the school staff. `
-`The environment makes the person. `
-`By now, she had a heart as wild as those around her feared. `
-`...No one trusted her, so she never bothered to believe in anyone. `
-`No one loved her, so she never even tried to love. `
-`And when Eva caught an incurable illness on top of all this, `
-`it was whispered that this too was a conspiracy, and this time, Ange was set up as the mastermind... `
-`Everyone whispered that the daughters of witches are witches too. `
-`Even the talk shows and the weekly magazines whispered that. `
-`...So Ange, too, `
-`accepted it as though it was definitely... `
-`no, `
-`as though it was obviously true. `
-`Therefore, since she already believed that she was a witch, `
-`when she heard that the name of the Golden Witch was being turned over to her, she only felt like saying "You just figured that out now?" `
-`However, she was at least sure of one thing. `
-`This title of witch that she had inherited...would definitely never be inherited by anyone else. `
-`She would be the last Head of the Ushiromiya Family, and the last lonely...Golden Witch... `
-`Ange could be seen on the roof of a skyscraper. `
-`Compared to the winds of the world that had beaten down upon her until now, this strong, cold wind was warm and pleasant. `
-`Below her lay a beautiful nighttime scene, and a dazzling river of red and white lights. `
-`It was supposed to be clear out that night. `
-`...So there really should have been countless stars stretching out over the sky. `
-`...However, the light from the ground was too bright, so you couldn't see them at all. `
-`...Ange couldn't help but think that what she truly sought must lie in that unseen starlight. `
-`The world of reality below her looked so far away from here. `
-`...She could imagine that this place was the closest to the world she really should be in. `
-`......There was only one thing that Ange cursed. `
-`Why had she not been able to go to that family conference, on that day 12 years ago? `
-`Even though, if she had gone, it would probably have been possible for her to stay with her family forever. `
-`...Lately, ...she'd been dreaming about her family over and over again. `
-`The person I was 12 years ago calls out frantically, urging them not to go to the family conference. `
-`But both Dad and Mom are too far away, and my hand won't reach them. `
-`Battler nii-san always loved me a lot, and he'd always pat my head, `
-`......but even though it looks like that hand's about to touch me, even it does not reach. `
-`For some reason, I started having that dream over and over. `
-`...Every time I had that the same dream, `
-`I uselessly tried to stretch out my hand even more forcefully, over and over and over. `
-`Even if only Battler nii-san had lived... `
-`......Then, perhaps, we'd at least be able to support each other in my cold and lonely reality. `
-`But his hand never reaches me. `
-`Even if I climb to the roof of this tall building, `
-`...I'm so far away from all of them. `
-`...A mysterious girl appears in my dreams and urges me. `
-`She urges me to find the truth of what happened 12 years ago. `
+`...เหรอ?" `
+`"มิหนำซ้ำนะ `
+`...จนกระทั่งวันสุดท้ายก่อนที่ฉันจะตาย `
+`...ฉันตั้งใจว่าจะเพิ่มพูนทรัพย์สินพวกนั้นไปเรื่อยๆ ให้มันพองโตขึ้นจนมหาศาล แล้วค่อยยกให้เธอรับสืบทอดไปทั้งหมด `
+`...คุ-คุ-คุ-คุ พอนึกภาพออกหรือยังล่ะว่ามันจะหมายความว่ายังไง...?" `
+`"......ไม่เข้าใจหรอก `
+`เพราะมันงี่เง่าไงล่ะ" `
+`"อุฟุฟุฟุ คุ-คุ-คุ-คุ-คุ-คุ!! `
+`นั่นสินะ เธอคงไม่เข้าใจหรอกมั้ง...! `
+`ตั้งตารอไว้ให้ดีเถอะ การเป็นคนรวยน่ะมันสนุกจริงๆ เชียวล่ะ...! `
+`ทุกๆ วันจะมีพวกภูตผีปีศาจจากทั่วญี่ปุ่นแวะเวียนมาหาตั้งแต่เช้าจรดค่ำเลยล่ะ" `
+`"จากนี้ไป ชีวิตส่วนตัวของแกจะมีรายการวาไรตี้กับนิตยสารรายสัปดาห์คอยแอบส่องให้หมด `
+`ไม่ว่าแกจะทำอะไรหรือไม่ทำอะไร สื่อมวลชนก็จะก่นด่าแกอย่างแน่นอน! `
+`ถ้าบริจาคก็จะถูกตราหน้าว่าเป็นพวกนายทุนน่ารังเกียจ พอตระหนี่ถี่เหนียวเข้าหน่อยก็จะถูกด่าว่าเป็นคนขี้เหนียว `
+`อา ช่างเป็นทุกๆ วันที่วิเศษไปเลยว่าไหมล่ะ? `
+`ฉันถึงได้คิดขึ้นมาไงล่ะ ว่าจะเชิญเธอที่มีอนาคตอีกยาวไกลและยังเยาว์วัย ให้เข้ามาอยู่ในวันคืนเหล่านั้นด้วย `
+`วิเศษไปเลยจริงๆ ใช่ไหมล่ะ?" `
+`".........นั่นก็แค่การประเมินอันถูกต้องตามความเป็นจริงของสังคมที่มีต่อสิ่งต่างๆ ที่แกทำมาไม่ใช่เหรอ" `
+`"คุ-คุ-คุ-คุ-คุ!! `
+`นั่นสินะ ก็คงจะเป็นอย่างนั้นล่ะมั้ง `
+`...เอาสิ อยากจะด่าว่าฉันเท่าไหร่ก็ตามสบายเลย `
+`แล้วการประเมินนั่นน่ะ แกจะต้องเป็นคนแบกรับมันต่อไปไงล่ะ `
+`...วัฒนธรรมของญี่ปุ่นน่ะ คนจนผู้ซื่อสัตย์คือคนดี ส่วนคนรวยก็ไปตายซะ `
+`ไม่ช้าก็เร็ว ไม่ว่าแกจะทำอะไรหรือไม่ทำอะไร แกก็จะถูกยกขึ้นไปเชิดชูให้เป็นสัญลักษณ์แห่งความริษยาและความเกลียดชังจากคนทั่วญี่ปุ่น `
+`"...คุ-คุ-คุ-คุ-คุ! `
+`ชีวิตหลังจากนี้ของเธอที่ต้องใช้ชีวิตอยู่ท่ามกลางเรื่องแบบนั้น มันจะบิดเบี้ยวได้ขนาดไหนกันเชียวนะ...?" `
+`แกจะไม่มีพวกพ้องแม้แต่คนเดียว! `
+`ไม่มีใครคอยรับฟังความทุกข์ใจของแกทั้งนั้น `
+`การก่นด่าเธอกลายเป็นกีฬาที่ทำได้อย่างเปิดเผย `
+`และจะไม่มีใครหยุดยั้งเรื่องนั้นได้เลย!" `
+`"อา แองจ์! `
+`อุฟุฟุฟุฟุฟุฟุฟุ `
+`อา ช่างน่าตั้งตารอจริงๆ `
+`...แกจะใช้ชีวิตแบบไหน แล้วจะจบมันลงยังไงกันนะ...! `
+`จงไปลิ้มรสชาติของชีวิตที่ไม่สามารถเชื่อใจใครในโลก ไม่สามารถรักใคร และไม่มีใครให้พูดคุยด้วยให้เต็มคราบไปเลยสิ...!! `
+`ฉันจะนั่งรออย่างสบายอารมณ์ คอยดูเธอหอบเอาเรื่องราวความทุกข์ยากพวกนั้นตกนรกตามลงมานะ `
+`อุฟุฟุฟุ `
+`อะฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า `
+`วาฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า `
+`กั่ก `
+`แค่กๆ `
+`กั่ก!!" `
+`เสียงหัวเราะราวกับคนเสียสติแปรเปลี่ยนเป็นเสียงไออย่างทรมาน `
+`แองจ์ไม่แม้แต่จะเปลี่ยนสีหน้า เธอเพียงแค่มองดูด้วยสายตาเรียบเฉย `
+`......จ้องมองไปยังผู้รอดชีวิตเพียงหนึ่งเดียวของเกาะร็อกเค็นจิมะ `
+`บอดี้การ์ดคงรู้สึกสงสัยในเสียงไอสำลัก จึงเคาะประตูสั้นๆ พร้อมกับพุ่งพรวดเข้ามาทันที `
+`แองจ์ปรายตามองอย่างเย็นชา เป็นการแสดงออกโดยไม่เอ่ยคำว่าตนเองไม่ได้ขยับจากตรงนี้เลยแม้แต่ก้าวเดียว `
+`......แองจ์เตรียมใจไว้แม้กระทั่งว่า นี่อาจจะเป็นกับดักอะไรสักอย่างเพื่อป้ายความผิดฐานฆ่าเอวาให้ตนเอง `
+`ทว่ายังโชคดีที่นั่นเป็นเพียงความกังวลไปเอง `
+`บอดี้การ์ดลูบหลังให้เอวา พลางรินน้ำอุ่นจากกระติกเก็บความร้อนใส่แก้วมัค `
+`ในระหว่างนั้น เอวาก็ยังคงไอโขลกๆ อย่างทรมานไม่หยุด `
+`แองจ์คิดว่านี่คงเป็นภาพวาระสุดท้ายของแม่มดแห่งเกาะร็อกเค็นจิมะที่ตนจะได้เห็นเป็นครั้งสุดท้ายแล้วกระมัง `
+`ในที่สุด หลังจากได้จิบน้ำให้คอชุ่มชื้น เธอก็ปรับลมหายใจให้เป็นปกติได้ `
+`...ทว่าความบ้าคลั่งอันเป็นประกายวาววับในดวงตานั้น กลับไม่ได้ลดลงเลยแม้แต่น้อย `
+`"คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ-คุ!! `
+`เอาละ ฉันจะมอบให้เธอ... `
+`ทองคำมหาศาลต้องคำสาปนั่น กับตำแหน่งประมุขตระกูลอุชิโรมิยะ `
+`...รวมถึง... `
+`นามของแม่มดทองคำ {f:5:เบียทริเช่} `
+`............จงไปสนุกกับชีวิตที่บิดเบี้ยวและบ้าคลั่ง ให้สมกับนามของแม่มดซะเถอะ...!" `
+`"ของพรรค์นั้นฉันไม่ต้องการหรอก `
+`บอกมาดีกว่า `
+`......วันนั้น บนเกาะร็อกเค็นจิมะมันเกิดอะไรขึ้นกันแน่ `
+`.........ฉันไม่เชื่อหรอกว่ามันเป็นอุบัติเหตุ `
+`บอกความจริงมาสิ ว่าวันนั้นเกิดอะไรขึ้น ทำไมพ่อ แม่ แล้วก็พี่ถึงต้องตาย......!!" `
+`"คุ-คุ-คุ-คุ-คุ...! `
+`อ้า นั่นคือการกลั่นแกล้งที่ดีที่สุดเลยสินะ? `
+`......วันนั้นเกิดอะไรขึ้นงั้นเหรอ? `
+`วันนี้ของปี 1986 เกิดอะไรขึ้นกันแน่นะ...? `
+`......อยากรู้ใช่ไหมล่ะ ว่าสามคนนั้นทิ้งคำพูดอะไรไว้ก่อนตาย...ฮ้าาา...?" `
+`"ไม่บอกหรอกย้าาาา `
+`อ๊าฮ่าฮ่าฮ่าฮ่า!! `
+`ทองคำต้องคำสาปน่ะจะทิ้งไว้ให้! `
+`แต่รู้อะไรไหม ความจริงที่แกปรารถนาน่ะ ฉันจะหอบมันลงนรกไปด้วย...! `
+`นั่นแหละคือการกลั่นแกล้งที่ดีที่สุดที่ฉันจะทำกับแกได้ยังไงล่ะ!!" `
+`"เจ็บใจล่ะสิ? `
+`ถ้าอยากรู้นัก ก็ลองลงนรกไปถามครอบครัวแกดูสิ! `
+`ถ้าอย่างนั้น แกก็ต้องรีบตายซะเดี๋ยวนี้เลยไม่ใช่เหรอ?! `
+`อ๊ะฮ่าฮ่าฮ่าฮ่า ถ้ายอมแพ้แล้วตายไปซะตอนนี้ก็สิ้นเรื่องแล้วแท้ๆ ฮึ?! `
+`วาฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่าฮ่า!!" `
+`เสียงหัวเราะนั้นดำเนินต่อไป จนกระทั่งเธอเริ่มสำลักไออีกครั้ง `
+`และอาการไอนั้นก็ไม่สงบลง จนกระทั่งเธอเริ่มครางและชักกระตุก...... `
+`วันที่ 4 ตุลาคม ปี 1986 `
+`บนเกาะร็อกเค็นจิมะ การประชุมเครือญาติที่เป็นธรรมเนียมปฏิบัติ...และเป็นครั้งสุดท้ายของตระกูลอุชิโรมิยะได้จัดขึ้น `
+`และในวันถัดมา วันที่ 5 ตุลาคม `
+`"อุบัติเหตุอันเคราะห์ร้ายยิ่ง" ก็บังเกิดขึ้น ตระกูลอุชิโรมิยะพินาศสิ้น `
+`อุชิโรมิยะ เอวา รอดชีวิตจากเรื่องนี้มาได้ "ด้วยความโชคดี"... `
+`และกลายเป็นผู้รับมรดกทรัพย์สินแทบทั้งหมดของตระกูลอุชิโรมิยะ `
+`ทว่า ด้วยข่าวลือชวนหวาดระแวงมากมายรอบตัวตระกูลอุชิโรมิยะ พฤติกรรมของเอวาหลังจากนั้น `
+`รวมถึงการกระทำอันผิดธรรมชาติ "ณ ช่วงเวลาที่เกิดอุบัติเหตุอันเคราะห์ร้าย" ส่งผลให้สังคมฮือฮาว่านี่อาจเป็นแผนสมคบคิดเพื่อฮุบมรดกไว้แต่เพียงผู้เดียว `
+`อัยการพยายามเข้าสืบสวนคดีอยู่หลายครั้งตามแรงกดดันจากสังคม `
+`และสื่อมวลชนก็ตั้งชื่อให้ว่า ข้อกังขาเกาะร็อกเค็นจิมะ พร้อมกับค่อยๆ วาดเค้าโครงของแผนสมคบคิดออกมา `
+`แต่สุดท้ายแล้ว พวกเขาก็ไม่อาจหาหลักฐานที่พิสูจน์ได้ว่า "อุบัติเหตุอันเคราะห์ร้าย" นี้เป็นอาชญากรรม `
+`อย่างไรก็ตาม สื่อมวลชนยังคงปั่นกระแสให้ภาพของข้อกังขาเกาะร็อกเค็นจิมะเป็นแผนการร้ายของเอวาเรื่อยมา `
+`จนสังคมปักใจเชื่อไปแล้วว่าเธอนี่แหละคือคนร้ายตัวจริง `
+`...แน่นอนว่าส่วนหนึ่งเป็นผลมาจากความประทับใจแง่ลบ จากการบริหารจัดการทรัพย์สินมหาศาลหลังจากนั้นของเธอ `
+`ซึ่งเป็นการทำกิจกรรมทางเศรษฐกิจแบบกวาดต้อนเผด็จการ จนมักถูกสังคมประณามอย่างหนัก `
+`ทุกครั้งที่เธอทำอะไรสักอย่างจนตกเป็นขี้ปากผู้คน รายการทอล์กโชว์ก็จะขุดคุ้ยเรื่องข้อกังขาเกาะร็อกเค็นจิมะขึ้นมาใหม่ `
+`แล้วประณามกระบวนการยุติธรรมว่าเธอคือคนร้าย และที่จับกุมไม่ได้ก็เพราะกระทั่งตำรวจเองก็ยังถูกติดสินบน `
+`ภาพลักษณ์ว่าเธอเป็นทรชนตัวร้ายจึงยิ่งฝังแน่นขึ้นเรื่อยๆ... `
+`ในที่สุด จิตใจของเธอก็เสื่อมทรามลง `
+`...และน่าขันที่มันเริ่มแปรเปลี่ยนเธอ ให้กลายเป็นมนุษย์แบบที่สังคมคาดหวังเอาไว้... `
+`เวลานี้ เอวาไม่มีทั้งมิตรสหายที่เปิดใจให้ได้ หรือแม้กระทั่งครอบครัว `
+`......ฮิเดโยชิ ผู้เป็นสามีสุดที่รักก็ล่วงลับไปแล้ว รายการทอล์กโชว์มักหยิบบริษัทของเขาขึ้นมาพูดถึงเป็นครั้งคราว `
+`โดยกล่าวหาว่าบริหารงานอย่างหักโหมบุ่มบ่าม ทั้งยังวิพากษ์วิจารณ์และเหยียบย่ำความสำเร็จในอดีตนั้นจนแปดเปื้อน `
+`แม้กระทั่ง จอร์จ ลูกชายคนเดียวสุดที่รัก `
+`ก็ยังถูกแต่งเติมให้กลายเป็นภาพจำแบบที่สังคมต้องการ นั่นคือ "ลูกคนรวยจอมเสเพล" `
+`...ไม่มีใครคิดจะรับรู้เลยว่าแท้จริงแล้ว เขาเป็นคนเรียบง่ายและซื่อตรงเพียงใด `
+`...เรื่องเหล่านั้นสร้างบาดแผลและกัดกร่อนจิตใจเอวาไปมากเท่าใด ...ไม่มีใครสนใจทั้งสิ้น `
+`สังคมเพียงแค่ใคร่รู้ด้วยความสอดรู้สอดเห็นเท่านั้น... `
+`ว่าหญิงโฉดผู้กลายมาเป็นมหาเศรษฐีด้วยการฆ่าล้างโคตร จะมีบั้นปลายชีวิตที่น่าสมเพชเพียงใด `
+`เพราะฉะนั้น มันจึงถลำลึกขึ้นเรื่อยๆ `
+`...และในท้ายที่สุด... `
+`...นิสัยใจคอของเอวาก็แปรเปลี่ยนไป จนผู้คนต่างตราหน้าว่าเป็นคนวิปลาส...... `
+`ว่ากันว่าในบางครั้ง เธอก็ตระหนักได้ว่าบั้นปลายชีวิตของคินโซ ผู้เป็นพ่อที่เธอเคยชื่นชมนั้นก็เป็นเช่นนี้ไม่ผิดเพี้ยน `
+`แล้วเธอก็หัวเราะเยาะสมเพชตัวเอง... `
+`และในวันที่มีการประชุมเครือญาติครั้งสุดท้ายนั้น `
+`แองจ์ บุตรสาวของอุชิโรมิยะ รูดอล์ฟ ไม่ได้เข้าร่วม เนื่องจากป่วยและถูกฝากไว้ที่บ้านเดิมของมารดา `
+`เธอผู้มีอายุเพียง 6 ขวบในเวลานั้น ต้องสูญเสียครอบครัวไป และได้เอวามาเป็นผู้ปกครอง `
+`เอวาจึงได้ "ดูแลทะนุถนอม" แองจ์ `
+`ผู้เป็นญาติร่วมสายเลือดเพียงคนเดียวที่เหลืออยู่อย่างดี `
+`เพื่อไม่ให้เธอต้องเผชิญกับอันตรายใดๆ จึงมีบอดี้การ์ดคอยคุ้มกันตัวเธออย่างแน่นหนาอยู่ตลอดเวลา `
+`......สิทธิ์ในการเล่นกับเพื่อน การเดินไปโรงเรียนและกลับบ้านด้วยกัน หรือแม้กระทั่งการได้สัมผัสความงามของฤดูกาลทั้งสี่...ล้วนถูกพรากไปจากเธอ `
+`"เพื่อให้มีชีวิตความเป็นอยู่ที่สุขสบาย และใช้ชีวิตในโรงเรียนได้อย่างเต็มที่" `
+`เธอจึงถูกส่งไปยังโรงเรียนประจำอันทรงเกียรติที่ได้รับการปรนนิบัติทุกอย่าง และถูกตัดขาดจากโลกภายนอกอย่างสิ้นเชิง `
+`แม้แต่เพลงฮิตที่เด็กสาวรุ่นราวคราวเดียวกันฮัมติดปาก เธอยังไม่รู้จัก `
+`เธอไม่เคยมีโอกาสได้เดินดูของตามหน้าร้านกับเพื่อนๆ หรือเคี้ยวเครปจนแก้มตุ่ย `
+`ยิ่งเรื่องการได้พบพานกับเพศตรงข้ามจนหัวใจเต้นระรัวนั้น...ไม่เคยมีโอกาสได้สัมผัสเลยสักครั้ง `
+`แองจ์ไม่มีเพื่อนแม้แต่คนเดียว `
+`หากใครเผลอเข้ามาสนิทสนมกับแองจ์โดยไม่ระวัง ก็จะถูกผู้คุ้มกัน หรือไม่ก็คุณครูคอยตักเตือน `
+`......พวกเขาทุกคนได้รับคำสั่งเด็ดขาด ว่าห้ามปล่อยให้พวกมนุษย์ชั้นต่ำเข้าใกล้คุณหนูแห่งตระกูลอุชิโรมิยะผู้สูงศักดิ์ `
+`ในช่วงเวลานั้น อุชิโรมิยะ เอวา มักตกเป็นข่าวดังในรายการทอล์กโชว์เสมอ และถูกหยิบยกมาวิพากษ์วิจารณ์เรื่องพฤติกรรมมิชอบทางเศรษฐกิจไม่เว้นแต่ละวัน `
+`......คนรอบข้างที่รู้ว่าเธอเป็น "ลูกสาว" ของหญิงผู้นั้น จึงเริ่มตีตัวออกห่างไปตามธรรมชาติ `
+`...เวลานี้ แม้กระทั่งที่โรงเรียน เธอก็ถูกเรียกว่าเป็นแม่มด และทุกครั้งที่มีเรื่องไม่ดีเกิดขึ้น `
+`ก็จะถูกซุบซิบนินทาราวกับเป็นเรื่องจริง ทั้งที่ไม่มีหลักฐานแม้แต่น้อย ว่าทางโรงเรียนได้จัดฉากตามความประสงค์ของเธอ `
+`สิ่งแวดล้อมหล่อหลอมตัวตน `
+`บัดนี้ จิตใจของเธอได้ด้านชาและเสื่อมทรามลงอย่างที่คนรอบข้างหวาดกลัว `
+`...เธอไม่ยอมเปิดใจให้ใคร และไม่คิดจะเชื่อใจใคร `
+`เธอไม่รักใคร และไม่คิดที่จะรัก `
+`มิหนำซ้ำ พอเอวามาล้มป่วยด้วยโรคที่รักษาไม่หาย `
+`ก็มีข่าวลือเรื่องแผนสมคบคิดแพร่สะพัดขึ้นมาอีก และคราวนี้ แองจ์ก็ถูกยกขึ้นมาเป็นผู้บงการอยู่เบื้องหลัง... `
+`ทุกคนต่างกระซิบกระซาบกันว่า ลูกสาวของแม่มดก็ย่อมเป็นแม่มด `
+`ทั้งรายการทอล์กโชว์และนิตยสารรายสัปดาห์ต่างก็ซุบซิบเช่นนั้น `
+`...ดังนั้น แองจ์เองก็ `
+`ยอมรับมันราวกับว่าเป็นเรื่องจริงแน่นอน... `
+`ไม่สิ `
+`ยอมรับมันไว้ราวกับอย่างไรเสีย มันก็คงเป็นเช่นนั้นอยู่แล้ว `
+`ดังนั้น สำหรับเธอที่เชื่อไปแล้วว่าตนเองคือแม่มด `
+`แม้จะถูกบอกในตอนนี้ว่าจะยกนามของแม่มดทองคำให้ ก็คงรู้สึกเพียงแค่ว่า "ป่านนี้แล้วเพิ่งจะมารู้ตัวหรือไง" `
+`ทว่า อย่างน้อยมีสิ่งหนึ่งที่เธอมั่นใจ `
+`ตำแหน่งแม่มดที่เธอสืบทอดมานี้...คงไม่มีใครได้รับช่วงต่อจากเธออีกแล้วเป็นแน่ `
+`เธอจะเป็นประมุขตระกูลอุชิโรมิยะคนสุดท้าย และเป็นแม่มดทองคำผู้โดดเดี่ยว...คนสุดท้าย...... `
+`ร่างของแองจ์ยืนอยู่บนดาดฟ้าของตึกระฟ้า `
+`ลมที่พัดกระหน่ำอย่างรุนแรงและหนาวเหน็บ หากเทียบกับกระแสลมแห่งสายตาผู้คนในสังคมที่เธอต้องเผชิญมาตลอดแล้ว มันช่างอุ่นสบายจนน่าขัน `
+`เบื้องล่างใต้สายตาเธอคือทิวทัศน์ยามค่ำคืนอันงดงาม และมหานทีแห่งแสงสีแดงขาวที่ส่องประกายระยิบระยับ `
+`คืนนี้น่าจะฟ้าโปร่ง `
+`...ดังนั้นจริงๆ แล้ว บนฟ้าควรจะมีดวงดาวนับไม่ถ้วนแผ่กระจายอยู่ `
+`...ทว่าแสงไฟจากเบื้องล่างสว่างจ้าเกินไป จึงไม่มีทางมองเห็นสิ่งเหล่านั้นได้เลย `
+`...สำหรับแองจ์แล้ว อดคิดไม่ได้ว่าท่ามกลางแสงดาวที่มองไม่เห็นนั่นต่างหาก คือสิ่งที่เธอปรารถนาอย่างแท้จริง `
+`โลกแห่งความเป็นจริงเบื้องล่าง หากมองจากตรงนี้ก็ดูห่างไกลเหลือเกิน `
+`...เธอรู้สึกว่าที่แห่งนี้ น่าจะเป็นสถานที่ที่ใกล้เคียงกับโลกที่เธอควรจะอยู่จริงๆ มากที่สุด `
+`......สิ่งที่แองจ์เคียดแค้นก่นด่านั้นมีเพียงเรื่องเดียว `
+`ทำไมในวันนั้นเมื่อ 12 ปีก่อน ตัวเธอถึงไม่ได้ไปร่วมการประชุมเครือญาติ? `
+`ทั้งที่หากได้ไปด้วยกัน ก็คงจะได้อยู่ร่วมกับครอบครัวตลอดไปแล้วแท้ๆ `
+`...ช่วงนี้...เธอฝันถึงครอบครัวซ้ำแล้วซ้ำเล่า `
+`ตัวฉันเมื่อ 12 ปีก่อนตะโกนเรียกสุดชีวิต อ้อนวอนไม่ให้พวกเขาไปร่วมการประชุมเครือญาติ `
+`แต่ทั้งคุณพ่อและคุณแม่ก็อยู่ไกลเกินไป จนเอื้อมมือไปไม่ถึง `
+`มือของพี่แบทเลอร์ที่เอ็นดูฉันมากและคอยลูบหัวฉันเสมอ, `
+`......ทั้งที่เหมือนจะเอื้อมไปแตะได้อีกแค่นิดเดียวแท้ๆ แต่มือนั้นก็ยังส่งไปไม่ถึง `
+`ด้วยเหตุใดไม่ทราบ ฉันจึงเริ่มฝันแบบนั้นซ้ำๆ `
+`...ทุกครั้งที่ฉันเห็นความฝันเดิม, `
+`ฉันก็พยายามเอื้อมมือออกไปให้แรงขึ้นอีก พยายามอย่างไร้ประโยชน์ซ้ำแล้วซ้ำเล่าในความฝัน `
+`ขอเพียงแค่พี่แบทเลอร์รอดชีวิตอยู่คนเดียวก็ยังดี... `
+`......ถ้าเป็นเช่นนั้น อย่างน้อยในความเป็นจริงอันเหน็บหนาวและโดดเดี่ยวนี้นั้น พวกเราสองคนก็น่าจะคอยประคับประคองกันและกันมีชีวิตต่อไปได้ไม่ใช่หรือ? `
+`แต่มือนั้นก็เอื้อมไม่เคยถึงเลยสักครา `
+`ดังนั้นต่อให้ฉันขึ้นมาบนดาดฟ้าตึกสูงเสียดฟ้าขนาดนี้, `
+`...ฉันก็ยังอยู่ห่างไกลจากทุกคนเหลือเกิน `
+`...เด็กสาวปริศนาที่ปรากฏตัวในความฝันคอยเพรียกหาฉัน `
+`เด็กสาวในความฝันอ้อนวอนให้ฉันเข้าถึงความจริง ว่าเกิดอะไรขึ้นเมื่อ 12 ปีก่อน `
 `"............ `
-`...If only I could learn... `
-`...everything that happened to Father and the rest of them on that day, `
-`......would they come back? `
-`At least one of them...?!" `
-`There was no way... `
-`that anyone would answer that question for her. `
-`I get it. `
-`......In this world, I have no family or friends. `
-`So, `
-`......let's go. `
-`...Let's go home. `
-`...To where my family is. `
-`From the start, ...Ange's figure had been on the outer side of the fence. `
-`The scenery below her eyes was distant, beautiful, and so fantastical that it actually didn't give rise to fear. `
-`If I look down, I'll surely be swallowed up by the world below. `
-`...So I looked up. `
-`Because I wanted to be taken to the world above, the world where my family was. `
-`......Who cares about vast wealth? `
-`Who cares about cursed gold? `
-`Who cares about the Golden Witch, {f:5:Beatrice}? `
-`What I really want, even a mountain of gold couldn't get me... `
-`What I need for that...is to take a single step forward, ...just that little bit of courage. `
-`......At that moment, `
-`...I definitely heard a voice. `
-`It was a voice I knew. `
-`A voice that had...called to me in my dreams for so long... `
-`Before my eyes...in other words, in mid-air above that jet black nighttime scenery... `
-`...There was the figure of the girl I'd seen in my dreams... `
-`She spoke again, with the same voice I'd heard in those dreams. `
-`"......Your assistance is required." `
-`"...My... `
-`...assistance...? `
-`Who needs it...?" `
-`"......Your family needs it. `
-`...Your family has been eternally imprisoned in the span from this day 12 years ago until the following day." `
-`"I-If I save them, `
-`...does that mean my family will come home?!" `
-`When I asked the question I had most wanted to, the girl cruelly stopped talking and hung her head. `
-`"...I cannot promise that. `
-`The enemy is the Golden Witch, {f:5:Beatrice}. `
-`...A mighty opponent. `
-`I cannot oppose her. `
-`...But, another Golden Witch might be able to manage something." `
-`"......I-I don't know...what you're talking about." `
-`"...The only one who can oppose the {f:5:Beatrice} of 1986... `
-`is the final {f:5:Beatrice} of 1998. `
-`......In other words, you. `
-`Ange. `
-`.........{f:5:Ange Beatrice}." `
-`"That witch from 12 years ago... `
-`...took away my family......?" `
-`"That's right. `
-`She is your foe. `
-`......The root cause that always leads to your future of isolation." `
+`...ถ้าหากฉันได้รู้ว่า... `
+`...เกิดอะไรขึ้นกับพวกคุณพ่อในวันนั้นล่ะก็, `
+`......พวกเขาจะกลับมาหาฉันไหม? `
+`อย่างน้อยใครสักคนก็ยังดี...!" `
+`ต่อคำพูดนั้น, `
+`...ย่อมไม่มีผู้ใดตอบกลับมา `
+`ฉันรู้อยู่แล้ว `
+`......ในโลกนี้ ไม่เหลือทั้งครอบครัวหรือเพื่อนฝูงของฉันอีกต่อไปแล้ว `
+`เพราะฉะนั้น, `
+`......ไปกันเถอะ `
+`...กลับกันเถอะ `
+`......ไปยังที่ที่ครอบครัวอยู่ `
+`ร่างของแองจ์...ก้าวข้ามรั้วออกไปตั้งแต่แรกแล้ว `
+`ทัศนียภาพเบื้องล่างนั้นห่างไกล งดงาม ชวนฝันเสียจนไม่ได้ชวนให้รู้สึกหวาดกลัวเลยแม้แต่น้อย `
+`ถ้ามองลงไปข้างล่าง ฉันคงจะถูกพาตัวไปยังโลกเบื้องล่างเป็นแน่ `
+`...ฉันจึงแหงนหน้ามองขึ้นไป `
+`เพราะฉันอยากให้พาตัวไปยังโลกเบื้องบน โลกที่มีครอบครัวของฉันอยู่ `
+`......ทรัพย์สมบัติมหาศาลอะไรกันล่ะ `
+`ทองคำต้องคำสาปอะไรกัน `
+`แม่มดทองคำ{f:5:เบียทริเช่}อะไรกันเล่า `
+`สิ่งที่ฉันต้องการจริงๆ นั้น ต่อให้มีทองคำกองพะเนินเป็นภูเขาก็ไม่อาจคว้ามาได้... `
+`สิ่งจำเป็นสำหรับเรื่องนั้น...คือความกล้าเพียงแค่นิดเดียว เพื่อก้าวไปข้างหน้าหนึ่งก้าว `
+`......ในตอนนั้นเอง `
+`...ฉันได้ยินเสียงอย่างชัดเจน `
+`เสียงนั้น ฉันรู้จักดี `
+`เสียงที่...คอยเรียกฉันในความฝันมาตลอด... `
+`ตรงหน้าของฉัน...หรือก็คือกลางเวหาท่ามกลางความมืดมิดและแสงสียามราตรี... `
+`...ร่างของเด็กสาวคนนั้นที่ฉันเคยเห็นในความฝัน ปรากฏอยู่ตรงนั้น... `
+`เธอพูดขึ้นอีกครั้ง ด้วยน้ำเสียงเดียวกับที่เคยได้ยินในความฝัน `
+`".........ต้องการความช่วยเหลือจากเธอ" `
+`"...ความช่วยเหลือ... `
+`......ของฉันเหรอ......? `
+`ใครกันที่ต้องการ......?" `
+`".........ครอบครัวของเธอไงล่ะ `
+`...ครอบครัวของเธอ ถูกขังไว้ในช่วงเวลาระหว่างวันนี้เมื่อ 12 ปีก่อนจนถึงวันรุ่งขึ้นชั่วนิรันดร์" `
+`"ถ-ถ้าช่วยพวกเขาไว้ได้ `
+`......ครอบครัวของฉันจะกลับมาเหรอ?!" `
+`เมื่อฉันเอ่ยถามสิ่งที่อยากรู้ที่สุดออกไป เด็กสาวก็ตัดบทอย่างเลือดเย็น แล้วก้มหน้าลง `
+`"...เรื่องนั้นฉันสัญญาไม่ได้หรอกนะ `
+`ศัตรูคือแม่มดทองคำ{f:5:เบียทริเช่} `
+`...เป็นคู่ต่อสู้ที่แข็งแกร่ง `
+`ฉันรับมือไม่ไหวหรอก `
+`......แต่ถ้าเป็นแม่มดทองคำเหมือนกัน ก็อาจจะพอทำอะไรได้บ้าง" `
+`"............ม-ไม่เห็นเข้าใจ...ว่าพูดเรื่องอะไรอยู่เลย" `
+`"...คนเพียงคนเดียวที่จะต่อกรกับ{f:5:เบียทริเช่}แห่งปี 1986 ได้... `
+`ก็คือ{f:5:เบียทริเช่}คนสุดท้ายแห่งปี 1998 เท่านั้น `
+`.........หรือก็คือตัวเธอไงล่ะ `
+`แองจ์ `
+`.........{f:5:แองจ์ เบียทริเช่}" `
+`"แม่มดเมื่อ 12 ปีก่อนนั่น... `
+`......พรากครอบครัวของฉันไปเหรอ.........?" `
+`"ใช่ `
+`เธอคนนั้นคือศัตรูของเธอ `
+`............คือต้นตอที่บีบบังคับให้อนาคตของเธอต้องโดดเดี่ยวอยู่เสมอ" `
 `"............ `
-`......My... `
-`...family's... `
-`...foe." `
-`"...In exchange, I will search for a Fragment with the ideal world that you wish for, a world where your family comes home. `
-`......I make no promises that your desire will be granted. `
-`...{f:5:Beatrice}'s game board in 1986 is quite perfect." `
-`"...I had planned on bringing you that ideal Fragment as a present today, but I still can't find it. `
-`......This is a very firm fate. `
-`I haven't seen the likes of it since the time I fought {f:5:Lambdadelta}." `
+`......ศัตรู... `
+`......ของครอบครัว... `
+`.........ฉัน" `
+`"...สิ่งตอบแทนคือ ฉันจะตามหาเศษเสี้ยวของโลกในอุดมคติที่สุดที่เธอปรารถนา โลกที่ครอบครัวจะกลับมา ให้ก็แล้วกัน `
+`.........แต่สัญญาไม่ได้หรอกนะว่าความหวังจะเป็นจริง `
+`...กระดานเกมแห่งปี 1986 ของ{f:5:เบียทริเช่}มันสมบูรณ์แบบเกินไป" `
+`"...กะว่าจะนำเศษเสี้ยวในอุดมคตินั้นมาเป็นของฝากในวันนี้แท้ๆ แต่จนป่านนี้ก็ยังหาไม่เจอเลย `
+`............เป็นโชคชะตาที่เหนียวแน่นมากทีเดียว `
+`ไม่ได้เจออะไรแบบนี้มาตั้งแต่ตอนสู้กับ{f:5:แลมด้าเดลต้า}แล้วล่ะนะ" `
 `"..................... `
-`I- `
-`I don't know... `
-`what you're talking about." `
-`"......I'm giving you a chance for revenge. `
-`...In exchange, I promise to search for and bring you the happiest resolution among the possibilities you're capable of accepting." `
-`"............Revenge..." `
-`"...It may be a fruitless effort. `
-`Even if you succeed in your revenge, there's no definite proof that your family will return. `
-`Even if you manage to hit a miraculous probability, you may only be able to bring one person back, if that." `
-`...Ange understood the meaning of that dream. `
-`...The dream where it seemed that, with just a little more stretching, her hand might be able to reach at least Battler nii-san. `
-`"A miraculous probability...means it's still higher than zero, right...? `
-`Is it 1%...?" `
-`"...Trying to read any probabilities before the result is useless. `
-`So I cannot tell you that number." `
-`"But it'll definitely be slightly more likely than if I do nothing." `
-`"Yes. `
-`As long as you do not throw that desire of yours away. `
-`But be prepared. `
-`It is extremely close to zero." `
+`ม- `
+`......ไม่เห็นเข้าใจ... `
+`ว่าเธอพูดเรื่องอะไรอยู่เลย" `
+`".........ฉันจะมอบโอกาสแก้แค้นให้เธอ `
+`...แลกกับการที่ฉันสัญญาว่าจะตามหาและนำจุดจบที่มีความสุขที่สุด ในบรรดาความเป็นไปได้ที่เธอจะยอมรับได้มาให้" `
+`"...........................การแก้แค้น......" `
+`"...อาจจะเหนื่อยเปล่าก็ได้นะ `
+`ถึงต่อให้แก้แค้นสำเร็จ ก็ไม่มีหลักประกันแน่ชัดหรอกว่าครอบครัวจะกลับมา `
+`ด้วยความน่าจะเป็นระดับปาฏิหาริย์ อย่างเก่งก็ไม่รู้ว่าจะพาใครกลับมาได้สักคนหรือเปล่าด้วยซ้ำ" `
+`...แองจ์เข้าใจความหมายของความฝันนั้นแล้ว `
+`...ความฝันที่เหมือนว่า หากเอื้อมออกไปอีกแค่นิดเดียว ก็น่าจะส่งมือไปถึงอย่างน้อยก็พี่แบทเลอร์ `
+`"ความน่าจะเป็นระดับปาฏิหาริย์...ก็ยังสูงกว่าศูนย์ไม่ใช่เหรอ...? `
+`สัก 1% ได้ไหม...?" `
+`"......ตัวเลขความเป็นไปได้ทั้งมวลล้วนไร้ค่าเมื่ออยู่ต่อหน้าผลลัพธ์ `
+`เพราะงั้นฉันถึงบอกตัวเลขนั้นกับเธอไม่ได้" `
+`"แต่ก็ยังมีโอกาสมากกว่าการที่ฉันไม่ทำอะไรเลยแน่นอน" `
+`"ใช่ `
+`ตราบใดที่เธอยังไม่ทิ้งความหวัง `
+`...แต่ก็เตรียมใจไว้ด้วยล่ะ `
+`มันใกล้เคียงกับศูนย์อย่างไร้ขีดจำกัด" `
 `"......... `
-`Okay. `
-`I'll take you up on that offer." `
-`"...Are you sure? `
-`You probably won't be able to return here again." `
-`"This isn't the world I'm supposed to be in. `
-`...I'll find the world I am supposed to be in myself. `
-`Tell me your name." `
-`"The Witch of Miracles, {f:5:Bernkastel}. `
-`And by that name, `
-`I acknowledge you as the Golden Witch, {f:5:Ange Beatrice}. `
-`...As of now, you are a true witch." `
-`The instant she proclaimed that I was a witch... `
-`...I felt dizzy, as though something inside me had changed drastically. `
-`At that time, I heard a *clunk*. `
-`...It was the sound of the door that opened to the staircase to the roof. `
-`It was Aunt Eva's guards. `
-`...They're only "guards" in name. Aren't they the cage that wraps the tightest around me, shutting me in? `
-`They saw that I was already on the other side of the fence and dashed forward, horrified. `
-`"20, we've found the target. `
-`Requesting backup on the roof." `
-`"Ange-san...! `
-`We were looking for you! `
-`It's dangerous there, so quickly, come this way!" `
-`"......What's that?" `
-`"...My fan club. `
-`...I'm pretty popular." `
-`"No point in getting caught. `
-`......Let's go." `
-`Looking annoyed, {f:5:Bernkastel} turned on her heels. `
-`...In the jet black sky. `
-`Watching that perfectly casual gesture, I followed her as though it was completely normal. `
-`"Ange-san!!! `
-`Wait! `
-`Don't be hasty, look ooooooooooouuuut!!" `
-`"Aaah, it's useless, it's all useless. `
-`Well then, <see you again> next time. `
-`Please send a limo to get me. `
-`'Cause everyone else will be there too. `
-`See you." `
+`เอาสิ `
+`ฉันรับข้อเสนอนั้น" `
+`"......แน่ใจแล้วนะ? `
+`คงจะไม่ได้กลับมาที่นี่เป็นครั้งที่สองอีกแล้วล่ะนะ" `
+`"ที่นี่ไม่ใช่โลกที่ฉันควรจะอยู่หรอก `
+`......และโลกที่ฉันควรจะอยู่ ฉันจะเป็นคนตามหาด้วยตัวเอง `
+`บอกชื่อของเธอมาสิ" `
+`"แม่มดแห่งปาฏิหาริย์ {f:5:เบิร์นคัสเทล} `
+`และในนามของฉัน `
+`ขอยอมรับเธอในฐานะแม่มดทองคำ {f:5:แองจ์ เบียทริเช่} `
+`......บัดนี้ เธอคือแม่มดที่แท้จริงแล้วล่ะ" `
+`ชั่วพริบตาที่เธอประกาศว่าฉันคือแม่มด... `
+`...ฉันรู้สึกวิงเวียน ราวกับบางสิ่งในตัวได้เปลี่ยนแปลงไปอย่างมหาศาล `
+`ตอนนั้นเอง ฉันได้ยินเสียงกระแทกดังปัง `
+`...เป็นเสียงเปิดประตูห้องบันไดที่ทอดสู่ดาดฟ้า `
+`พวกบอดี้การ์ดของป้าเอวานั่นเอง `
+`...คำว่า "คุ้มกัน" ก็แค่ชื่อ แท้จริงแล้วพวกเขาก็คือกรงขังที่อยู่ใกล้ตัวที่สุด ซึ่งคอยกักขังฉันไว้ไม่ใช่หรือไง `
+`เมื่อเห็นว่าฉันข้ามรั้วออกไปแล้ว พวกเขาก็พากันวิ่งตรงเข้ามาอย่างตื่นตระหนก `
+`"สองศูนย์ พบเป้าหมายแล้ว `
+`ขอกำลังเสริมที่ดาดฟ้าด่วน" `
+`"คุณแองจ์...! `
+`ตามหาอยู่เลยครับ! `
+`ตรงนั้นมันอันตราย รีบมาทางนี้เร็วเข้า!" `
+`".........อะไรน่ะ นั่น?" `
+`"......แฟนคลับน่ะ `
+`...ฉันค่อนข้างเนื้อหอมน่ะนะ" `
+`"ก็ไม่มีความจำเป็นต้องให้ถูกจับได้นี่นะ `
+`.........ไปกันเถอะ" `
+`{f:5:เบิร์นคัสเทล}หมุนตัวกลับ พลางพูดด้วยท่าทางเหมือนรำคาญเต็มทน `
+`...กลางเวหาอันมืดมิดสนิท `
+`เพราะเป็นอากัปกิริยาที่ดูเป็นธรรมชาติถึงเพียงนั้น ฉันจึงก้าวตามไปราวกับเป็นเรื่องธรรมดาเช่นกัน `
+`"คุณแองจ์!!! `
+`รอก่อน! `
+`อย่าเพิ่งวู่วาม อันตรายนะคร้าบบบบบบบ!!" `
+`"อ่า ไม่ได้เรื่องเลย ไม่ได้เรื่องเอาซะเลย `
+`งั้นไว้เจอกันนะ <see you again> `
+`ช่วยส่งลีมูซีนมารับด้วยล่ะ `
+`เพราะทุกคนจะมาด้วยกันหมด `
+`ไปนะ" `

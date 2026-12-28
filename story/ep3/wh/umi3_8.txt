@@ -1,648 +1,648 @@
-`There would've been no way to tell that morning had come without opening a window and looking up at the cloudy sky, which had become a tiny bit lighter. `
-`It wasn't a refreshing morning. `
-`All that could be heard was the sound of the rain, which hadn't stopped falling since last night, and the howl of the wind... `
-`"...It's hard to imagine that it's morning. `
-`This horrible weather speaks for our hearts." `
-`"Hey, it could be worse. `
-`At least it's just rain and not spears falling from the sky." `
-`"Wahhaha. `
-`Whether it's rain or spears, it's comin' down with a bang. `
-`......Is it already 6:00? `
-`Fuaaaaaa... `
-`Isn't this enough? `
-`After this, we've got no measures we can take 'til the mystery 19th person, {f:5:Beatrice}, makes her move." `
-`"True. `
-`...However, I believe we have anticipated every trick they might use against us." `
-`"That's right. `
-`As long as a traitor doesn't appear among the siblings, we should be able to deal with most situations." `
-`"...Haven't we talked about this enough? `
-`We've stayed up all night. `
-`...I'm tired." `
-`"You're right. `
-`How about taking a little rest after eating breakfast?" `
-`"...A good plan. `
-`Staying up all night is trying at our age." `
-`As they all stretched, they enjoyed this unrefreshing morning as best they could. `
-`"I'll go wash my face or something. `
-`I probably look horrible." `
+`หากต้องการรู้ว่าเช้ามาเยือนหรือยัง ก็คงทำได้เพียงเปิดม่านแล้วแหงนมองท้องฟ้าขมุกขมัวที่สว่างขึ้นเพียงเล็กน้อยเท่านั้น `
+`มันไม่ใช่เช้าอันสดชื่นเลย `
+`มีเพียงเสียงสายฝนที่กระหน่ำไม่หยุดตั้งแต่เมื่อคืน และเสียงลมคำรามเท่านั้นที่แว่วมา... `
+`"......แทบไม่อยากเชื่อเลยว่าเป็นเวลาเช้าแล้ว `
+`สภาพอากาศเลวร้ายที่สะท้อนใจของพวกเราตรงเผงเลยนะ" `
+`"ถ้างั้นก็ถือว่าสงบเรียบร้อยดีออก `
+`ถึงฝนจะตก แต่ตราบใดที่หอกยังไม่ตกลงมาด้วยก็ยังดีกว่าเยอะล่ะน่า" `
+`"ว่าฮ่าฮ่า `
+`ไม่ว่าฝนจะตกหรือหอกจะหล่น ก็เข้ามาให้เต็มที่เลย แบบนั้นสินะ `
+`.........6 โมงแล้วเรอะเนี่ย `
+`ฮาวววว... `
+`เท่านี้ก็น่าจะพอแล้วมั้ง `
+`หลังจากนี้ ถ้าบุคคลที่ 19 ปริศนาอย่าง{f:5:เบียทริเช่}ไม่เริ่มเคลื่อนไหว เราก็ทำอะไรไม่ได้อยู่ดีแหละนะ" `
+`"ก็ตามนั้นแหละ `
+`......แต่แผนการส่วนใหญ่ที่ฝ่ายนั้นจะใช้เล่นงานเรา พวกเราก็น่าจะคาดการณ์ไว้หมดแล้ว" `
+`"นั่นสินะ `
+`ขอแค่ในหมู่พี่น้องไม่มีคนทรยศโผล่มา พวกเราก็น่าจะรับมือได้เกือบทุกสถานการณ์แหละย่ะ" `
+`"......พวกเราพอแค่นี้ก่อนดีไหมคะ? `
+`สุดท้ายก็อยู่โต้รุ่งกันจนได้สินะ `
+`...ง่วงจังเลยค่ะ" `
+`"นั่นสินะคะ `
+`ถ้าทานมื้อเช้าเสร็จแล้ว ลองพักผ่อนสักหน่อยดีไหมคะ?" `
+`"...เป็นข้อเสนอที่ดี `
+`อายุขนาดนี้การอยู่โต้รุ่งมันชักจะไม่ไหวเอานะ" `
+`ทุกคนต่างบิดขี้เกียจ พลางดื่มด่ำกับเช้าอันไม่สดชื่นนี้เท่าที่จะทำได้ `
+`"ไปล้างหน้าล้างตาสักหน่อยดีกว่าเว้ย `
+`สภาพหน้าตาคงดูไม่ได้แหงๆ" `
 `".........? `
-`What is that awful stench?" `
-`As soon as they exited into the corridor, Kyrie openly made a disgusted expression. `
-`"...What is it?" `
-`"Hey, don't you smell something awful...?" `
-`"......Nnn. `
-`...What is this stench? `
-`I can't stand it..." `
-`After hearing those complaints, everyone stuck their heads out into the corridor. `
-`...The stench was faint, but once people started commenting on it, it was clearly noticeable. `
-`Each of them went into the corridor, relying on their own sense of smell to tell them where this strange odor was coming from... `
-`"What in the world could it be? `
-`Let us have Genji deal with it. `
-`I believe he should already have arrived in the servant room to begin the morning preparations." `
-`"Indeed, please do. `
-`At the very least, it's difficult to imagine `
-`Gohda making a breakfast that would cause such an odor..." `
-`Rudolf and the others searched for the source of the smell...and determined that it was coming from underground, `
-`from the boiler room. `
-`But the door was locked, and they couldn't check inside. `
-`At the same time, when Natsuhi's group was on its way to search for someone in the servant room, they noticed something strange near the parlor. `
-`"...What is this...?!" `
-`"Wh-What a horrible prank... `
-`Who would do something like this...?" `
-`On the door to the parlor, drawn in a paint that looked like blood, was a strange... `
-`thing that looked like a magic circle. `
-`"There's no one in the kitchen yet. `
-`...Wh-What is...that?" `
-`Eva's group, who'd thought the smell might be coming from the kitchen, `
-`had returned after confirming that no one was there and that preparations for breakfast had not yet begun. `
-`...Then, they noticed the change to the parlor. `
-`"It's useless, the boiler room's locked. `
-`Wouldn't that be bad if something went wrong with the boiler? `
-`Has anyone spotted a servant?" `
+`กลิ่นเหม็นรุนแรงอะไรเนี่ย" `
+`ทันทีที่ก้าวออกไปตรงโถงทางเดิน คิริเอะก็แสดงสีหน้ารังเกียจออกมาอย่างชัดเจน `
+`"...มีอะไรหรือคะ?" `
+`"นี่ ไม่ได้กลิ่นเหม็นแปลกๆ บ้างเหรอ...?" `
+`".........หืม `
+`...กลิ่นอะไรกันล่ะเนี่ย `
+`ทนไม่ไหวจริงๆ นะเนี่ย..." `
+`พอมีคนเอะอะขึ้นมา ทุกคนจึงชะโงกหน้าออกไปดูที่โถงทางเดินว่าเกิดอะไรขึ้น `
+`...มันเป็นกลิ่นจางๆ แต่พอเริ่มมีคนทักว่าเหม็น ก็รับรู้ได้อย่างชัดเจนทันที `
+`พวกเขาต่างก้าวออกไปยังโถงทางเดินโดยอาศัยประสาทรับกลิ่นของตัวเองเพื่อดูว่ากลิ่นประหลาดนั้นลอยมาจากไหน... `
+`"เกิดเรื่องอะไรขึ้นกันแน่คะ `
+`ให้เก็นจิไปจัดการเถอะค่ะ `
+`ป่านนี้น่าจะมาถึงห้องคนรับใช้เพื่อเตรียมการสำหรับมื้อเช้าแล้วอย่างแน่นอนค่ะ" `
+`"อืม วานด้วยนะ `
+`อย่างน้อยก็คงไม่ใช่คนอย่างโกดะ `
+`ที่จะทำอาหารเช้าจนส่งกลิ่นแบบนี้ออกมาหรอกนะ..." `
+`พวกรูดอล์ฟตามหาต้นตอของกลิ่น...จนระบุได้ว่ามันลอยมาจากชั้นใต้ดิน `
+`จากห้องหม้อต้มน้ำนั่นเอง `
+`ทว่าประตูกลับลงกลอนอยู่ จึงไม่สามารถตรวจดูด้านในได้ `
+`ขณะเดียวกัน ระหว่างที่พวกนัตสึฮิกำลังมุ่งหน้าไปยังห้องคนรับใช้เพื่อตามหาใครสักคน พวกเธอก็สังเกตเห็นความผิดปกติที่ห้องรับแขก `
+`"......นี่มันอะไรกันคะเนี่ย...!" `
+`"ก-การแกล้งกันบ้าๆ อะไรเนี่ย... `
+`ใครทำเรื่องแบบนี้กัน...?" `
+`บนบานประตูห้องรับแขก มีสิ่งประหลาดที่วาดด้วยสีแดงชวนขนลุกซึ่งชวนให้นึกถึงคราบเลือด... `
+`สิ่งที่มีลักษณะคล้ายกับวงเวทมนตร์ `
+`"ในห้องครัวยังไม่มีใครมาเลยสักคนนะ `
+`......น-นั่นมัน อะไรกันน่ะ" `
+`พวกเอวาที่คิดว่ากลิ่นอาจมาจากห้องครัว `
+`ได้กลับมาหลังจากยืนยันแล้วว่าไม่มีใครอยู่ และการเตรียมอาหารเช้าก็ยังไม่เริ่มขึ้น `
+`......แล้วพวกเธอก็สังเกตเห็นความผิดปกติที่ห้องรับแขก `
+`"ไม่ได้การแฮะ ห้องหม้อต้มน้ำล็อกอยู่ `
+`ถ้าเป็นเพราะหม้อต้มน้ำเสียหรืออะไรทำนองนั้นมันจะไม่แย่เอาเรอะ? `
+`มีใครเจอคนรับใช้บ้างไหม?" `
 `"......! `
-`Is one of those vulgar scribbles here too? `
-`There was another one on the door to the boiler room." `
-`"What's that?! `
-`This creepy scribble isn't just here, but it's in other places too?! `
-`Haha, you don't think this is the witch of the forest {f:5:Beatrice}'s declaration of war, do ya?" `
-`Hideyoshi tried to make fun of it, but staring at this creepy magic circle while listening to the wind and rain really made it seem like a message from a witch. `
-`...The dripping, bright-red paint made one think of blood, which made it even creepier. `
-`Hideyoshi tried to open the door, but it had been locked. `
-`...As a general rule, the parlor wasn't locked. `
-`Someone had gone out of their way to lock it. `
-`"...What does this mean...? `
-`Could it be that, while we were talking in the dining hall, someone secretly left this scribble? `
-`On the doors to the parlor and the boiler room?" `
-`"...I'm sure the servants are behind this. `
-`We were together the whole time. `
-`We all have alibis. `
-`...They probably received some strange order from Father and pulled this prank." `
-`"......And there's also the case yesterday with Maria-chan's letter. `
-`It's really easy to suspect that the servants are acting on Dad's orders and planning something. `
-`...Anyway, where is everyone? `
-`They can't be playing hide and seek. `
-`Let's look for them." `
-`"B-Before that, I'm worried about the children. `
-`They are safe, right? `
-`I'll go and check, and while I'm there, I'll see if there aren't any servants there." `
-`"Then let's split up. `
-`While you go to the guesthouse to see how the brats are doing, we'll investigate inside the mansion." `
-`"......I don't want to think about it, `
-`but maybe these creepy magic circles aren't just in the places we've found them already." `
-`"...We might be wrapped up in some bizarre game of Father's. `
-`...I will go to him and hear the situation. `
-`...Though, I doubt he'll obediently listen to me." `
-`The adults split up. `
-`As a result, they confirmed that the four children were safe in the so-called cousins' room, on the second floor of the guesthouse. `
-`They had apparently stayed up late last night playing. `
-`All of them were snoring loudly, so Rosa decided not to wake them. `
-`Furthermore, Nanjo, who had returned early the previous night to rest, was also safe. `
-`It seemed he believed in the phrase "early to bed, early to rise" and had awoken refreshed. `
-`During that time, Kyrie and Hideyoshi searched for the servants. `
-`But they didn't find them. `
-`...The servant room in the guesthouse was also empty. `
-`"...The children are safe. `
-`They all stayed up too late last night." `
-`"The servant room is empty. `
-`I looked at the shift chart, and the mornin' shift begins at 6:00. `
-`They should've started workin' by now..." `
-`"The nap room is also empty. `
-`There were signs that a futon had been slept in, but it wasn't warm." `
-`"Hey, ...isn't everyone's reasonin' right on this? `
-`...This is probably a game Father set up. `
-`He must've left those creepy scribbles and hid himself somewhere, `
-`tryin' to make us do somethin'." `
-`"...Are you saying he's trying to see who's fit to succeed his wealth and the Headship? `
-`...Isn't that a bit..." `
-`"No... `
-`...It might not be strange if Father was behind something like that." `
-`"After all, Father loves doing things on a big scale. `
-`...This might've been a finely-tuned plan startin' as far back as when the epitaph was hung in the hall." `
-`"...In that case, I wonder if they'll give us an announcement of the game or some explanation of it. `
-`...It certainly would be nice if an envelope with the crest, like the one handed to Maria-chan, were to appear." `
-`"......That's right. `
-`Maybe Nii-san and the rest have found something like that in the mansion." `
-`"Doctor Nanjo, `
-`have you heard anythin' about this?" `
-`"...M-My apologies, I have no idea what is going on. `
-`And yet...yes, certainly, `
-`I could easily imagine Kinzo-san planning something on a big scale." `
-`"...Shouldn't we go back to the mansion for now? `
-`Maybe they found somethin' over there." `
-`"If I won't be in the way, I shall go too." `
-`"I-I'll stay here. `
-`...The children are sleeping upstairs. `
-`We don't know what's happening. `
-`We cannot leave them alone." `
-`"...That's right. `
-`I'll stay with Rosa-san and watch over the place. `
-`Would you tell that to my husband?" `
-`Rosa and Kyrie remained in the guesthouse. `
-`Hideyoshi went with Nanjo and returned again to the mansion. `
-`At the same time, in the mansion... `
-`In a way that was hard to believe, ...or maybe we should say in a way that gave him a bad feeling... `
-`Rudolf's prediction was spot on. `
-`...The same magic circle graffiti that had been drawn on the doors to the boiler room and the parlor...had been found in multiple places throughout the mansion. `
-`"Aniki...! `
-`How's Dad?" `
-`"It was no use. `
-`I received no response. `
-`I tried putting my ear against the door, but I couldn't sense anyone." `
-`"...There's no sign of any of the servants. `
-`...Where in the world did they disappear to...?" `
-`"This isn't funny. `
-`Father and the servants are hiding, and there are strange magic circles all over the mansion. `
-`...What in the world is happening...?!" `
-`There weren't only magic circles on the door to the boiler room and the door to the parlor. `
-`There were two on the second floor... `
-`and one on the third floor, for a total of five. `
-`They were all the same magic circle, and all of the doors had been locked, so they couldn't check inside the rooms. `
-`"...Anyway, let's do something about the boiler room first. `
-`It'd be bad if something broke down and caught fire or exploded. `
-`...So we need the key." `
-`"It should be in the key box in the servant room." `
-`They fished through that key box. `
-`Because each of the servants carried their master keys around, those weren't kept there. `
-`However, all of the individual keys should have been there. `
-`"......I can't believe they managed to fit so many keys in there." `
-`"...It isn't here. `
-`No matter how much we look, the key to the boiler room isn't here." `
-`"Look, Aneki. `
-`...Only the keys to the rooms with those magic circles drawn on them... `
-`are totally missing." `
-`"...It's true. `
-`...How bothersome..." `
-`"It's as though someone didn't want us to go into the rooms with the magic circles. `
-`...No, they went to all the trouble of making those magic circles obvious, so maybe they wanted us to enter..." `
-`"I think it's the latter. `
-`...This isn't a movie, so breaking down the door is probably impossible. `
-`Smashing a window might do the trick though." `
-`For a while, Krauss pondered over whether this situation really called for smashing a window. `
-`At that time, Hideyoshi and Nanjo returned. `
-`There was nothing strange in the guesthouse, and the children were safe. `
-`They told the others that Rosa and Kyrie had stayed to watch over the place. `
-`"Good morning. `
-`...I heard that something strange has happened." `
-`"Good morning, Doctor Nanjo. `
-`...I apologize for waking you so early in the morning." `
-`"What is it? `
-`Did you find a letter or somethin'? `
-`I was sure you'd have found somethin' like that by now..." `
-`"...You're right. `
-`I also believe this to be a massive joke or game of Father's... `
-`But if that's the case, there should be some letter telling us about it. `
-`Like the letter that was given to Maria-chan." `
-`"What if Maria-chan's letter actually was the announcement, telling us that the game was on? `
-`The rules of the game, "try solving the riddle of the epitaph", have already been made clear." `
-`"Then what might the five magic circles we found in the mansion represent? `
-`...And the missing servants?" `
-`"...Natsuhi nee-san, `
-`how many servants were there today in total...?" `
-`"Huh? `
-`......Genji, Gohda... `
-`...five of them, but why?" `
-`"...So, there are five servants. `
-`There are also five magic circles. `
-`...It's probably a coincidence, but I don't like it." `
-`"...Nii-san, `
-`let's break a window. `
-`We should check and see what's inside." `
-`"......We have no choice. `
-`Do it neatly." `
-`Krauss made his decision and gave permission to smash a window. `
-`And he decided that the first room they would break into should be the parlor on the first floor, where the windows would be easiest to reach. `
-`They had hoped to peek in through the window, `
-`but the curtains were down, so they couldn't see inside. `
-`Rudolf wandered around the garden, trying to find something that would be good for smashing the window. `
-`Eventually, he found a rock bigger than a fist and came back. `
-`"You don't have to smash the whole thing. `
-`Just open it enough so you can reach the lock." `
-`"Don't get your hopes up, okay?" `
-`Rudolf raised the rock and hit the glass with it several times. `
-`Eventually, he succeeded in opening a hole big enough that he could unlock it from the outside. `
-`...Covering his hand with a handkerchief, he stuck his hand through that hole...and cautiously unlocked it. `
-`"We should probably cover it with packing tape later. `
-`The rain'll get blown in." `
-`When he suddenly opened the window, the wind and rain made the curtain dance around violently. `
-`That curtain was blown to the side. `
-`...They could see into the parlor they knew well. `
-`They were a little relieved. `
-`...They'd thought there might be another bizarre magic circle inside the room, `
-`or possibly the traces of some creepy ceremony. `
-`In any event, they didn't want to hang around out in the rain, `
-`so the six of them: Krauss, Natsuhi, Eva, Hideyoshi, Rudolf, and Nanjo, entered the parlor as a group. `
-`"...It seems...that nothing in particular has changed..." `
-`"......Nn-" `
-`"Wh-What's wrong, Shannon...?!" `
-`"Wait, wait, are you okay?! `
-`What happened to you?!" `
-`"Blood, blood!! `
-`D-D-Doctor Nanjo, take a look at this!!" `
-`"Hey, Shannon-chan! `
-`Are you okay?! `
-`Answer me!" `
-`"Y-You mustn't shake her... `
-`I will examine her condition now..." `
-`She had been in the shadow of the sofa, so they hadn't noticed her until they'd entered the room. `
-`Shannon was lying on the floor, her chest stained bright-red with blood... `
-`"He-y, `
-`Battleeer, where are yoooou? `
-`Look, look, Shannon's corpse has turned up, seeee? `
-`I won't bully you anymore, so come out." `
-`"...Hmmmm? `
-`Oh, there you are. `
-`What are you doing, clutching at your head in a place like that?" `
+`รอยขีดเขียนรสนิยมต่ำนั่น มีตรงนี้ด้วยเหรอ? `
+`ที่ประตูห้องหม้อต้มน้ำก็มีเหมือนกันนะ" `
+`"ว่าไงนะ?! `
+`รอยขีดเขียนชวนขนลุกนี่ไม่ได้มีแค่ตรงนี้ แต่ที่อื่นก็มีด้วยเรอะ?! `
+`ฮะๆ คงไม่ใช่การประกาศสงครามของแม่มดแห่งพงไพร {f:5:เบียทริเช่} หรอกใช่ไหมเนี่ย" `
+`ฮิเดโยชิพยายามพูดติดตลก แต่วงเวทมนตร์อันน่าขนลุกที่จ้องมองพลางฟังเสียงลมฝนไปด้วยนั้น ดูราวกับเป็นสารจากแม่มดจริงๆ `
+`...หยดสีแดงฉานที่หยดติ๋งๆ ชวนให้นึกถึงเลือดได้อย่างง่ายดาย ยิ่งขับเน้นความน่าขนพองสยองเกล้าให้เด่นชัดขึ้นไปอีก `
+`ฮิเดโยชิลองพยายามเปิดประตูดู แต่ประตูกลับถูกลงกลอนไว้ `
+`...ตามหลักการแล้ว ห้องรับแขกจะไม่เคยถูกล็อก `
+`มีใครบางคนจงใจปิดล็อกเอาไว้ `
+`"......นี่มันหมายความว่ายังไงกันคะ...? `
+`เป็นไปได้ไหมว่า ระหว่างที่พวกเรากำลังคุยกันอยู่ในห้องอาหาร มีใครบางคนแอบมาทิ้งรอยขีดเขียนพวกนี้เอาไว้? `
+`ทั้งบนประตูห้องรับแขกและประตูห้องหม้อต้มน้ำเนี่ยนะ?" `
+`"...ยังไงก็ฝีมือพวกคนรับใช้อยู่แล้วล่ะย่ะ `
+`พวกเราอยู่ด้วยกันตลอดเวลานี่นา `
+`ทุกคนมีที่อยู่ยืนยันหมด `
+`......คงจะได้รับคำสั่งประหลาดอะไรมาจากท่านพ่อ แล้วก็มาแกล้งเล่นแผลงๆ แบบนี้แหละ" `
+`".........ถ้ารวมเรื่องจดหมายของมาเรียจังเมื่อวานเข้าไปด้วยล่ะก็นะ `
+`ก็มีเหตุผลเพียงพอให้สงสัยได้ว่าพวกคนรับใช้ทำตามคำสั่งตาแก่แล้ววางแผนอะไรบางอย่างกันอยู่ `
+`...ว่าแต่นี่ ทุกคนไปมุดหัวอยู่ที่ไหนกันหมดวะ? `
+`คงไม่ได้กำลังเล่นซ่อนแอบกันอยู่หรอกนะ `
+`ไปตามหากันเถอะ" `
+`"...แต่ก่อนหน้านั้น ฉันเป็นห่วงพวกเด็กๆ มากกว่าค่ะ `
+`พวกเขาปลอดภัยดีใช่ไหมคะ? `
+`ฉันจะไปดูให้แน่ใจ แล้วถือโอกาสดูด้วยเลยว่ามีพวกคนรับใช้อยู่ที่เกสต์เฮาส์บ้างหรือเปล่า" `
+`"งั้นก็แยกย้ายกัน `
+`ระหว่างที่เธอไปดูพวกเด็กๆ ที่เกสต์เฮาส์ พวกเราจะลองตรวจค้นข้างในคฤหาสน์ดู" `
+`".........ถึงจะไม่อยากคิดก็เถอะ `
+`แต่รอยขีดเขียนชวนขนลุกพวกนี้ อาจจะไม่ได้มีอยู่แค่นี้ก็ได้" `
+`"......พวกเราอาจจะกำลังถูกดึงเข้าไปพัวพันกับเกมประหลาดของท่านพ่อก็ได้นะ `
+`...ฉันจะลองไปหาท่านพ่อ แล้วสอบถามเรื่องราวดู `
+`......ก็นะ คงไม่คิดหรอกว่าท่านจะยอมคุยด้วยดีๆ แต่ก็ต้องลองดู" `
+`พวกผู้ใหญ่จึงแยกย้ายกันทำหน้าที่ `
+`ผลปรากฏว่า ที่ชั้นสองของเกสต์เฮาส์ ในห้องที่เรียกกันทั่วไปว่าห้องลูกพี่ลูกน้องนั้น เด็กทั้งสี่คนยังคงปลอดภัยดี `
+`ดูเหมือนเมื่อคืนจะนอนดึกมากเพราะมัวแต่นั่งเล่นกัน `
+`ทั้งสี่คนต่างนอนกรนเสียงดังสนั่น โรซ่าจึงตัดสินใจไม่ปลุกพวกเขา `
+`นอกจากนี้ นันโจซึ่งกลับมาพักผ่อนตั้งแต่หัวค่ำของเมื่อวานก็ปลอดภัยเช่นกัน `
+`ดูเหมือนเขาจะยึดคตินอนแต่หัวค่ำตื่นแต่เช้า จึงต้อนรับยามเช้าด้วยความสดชื่น `
+`ในระหว่างนั้น คิริเอะกับฮิเดโยชิก็ออกตามหาพวกคนรับใช้ `
+`ทว่ากลับหาไม่พบเลยสักคน `
+`...ห้องคนรับใช้ในเกสต์เฮาส์ก็ว่างเปล่าเช่นกัน `
+`"......พวกเด็กๆ ปลอดภัยดีค่ะ `
+`ทุกคนนอนดึกกันเกินไปหน่อยน่ะค่ะ" `
+`"ห้องคนรับใช้ว่างเปล่าเลยล่ะ `
+`...ดูตารางเวรแล้ว กะเช้ามันต้องเริ่มตั้งแต่ 6 โมงนะ `
+`ป่านนี้น่าจะออกมาทำงานกันได้แล้วแท้ๆ..." `
+`"ห้องพักเวรก็ว่างเปล่าเหมือนกันค่ะ `
+`มีรอยเพิ่งลุกออกจากฟูกอยู่หรอก แต่ฟูกไม่เหลือไออุ่นแล้วนะ" `
+`"นี่... หรือสิ่งที่พวกพี่เคราส์เดากันไว้จะถูกเผงล่ะเนี่ย `
+`......คงเป็นเกมที่ท่านพ่อสั่งจัดฉากขึ้นมาแน่ๆ `
+`ทิ้งรอยขีดเขียนชวนขนลุกนั่นไว้ แล้วก็แอบไปซ่อนตัวที่ไหนสักแห่ง `
+`เพื่อจะให้พวกเราทำอะไรสักอย่างเป็นแน่แท้เลยล่ะ" `
+`"......หมายความว่าจะลองเชิงดูว่าใครคู่ควรที่จะสืบทอดมรดกและตำแหน่งผู้นำตระกูลอย่างนั้นเหรอคะ? `
+`...ถึงยังไง แบบนั้นมันก็..." `
+`"ไม่หรอกค่ะ... `
+`...ถ้าเป็นท่านพ่อ อาจจะทำเรื่องแบบนั้นขึ้นมาจริงๆ ก็ได้นะ" `
+`"ก็นะ ท่านพ่อชอบเล่นอะไรใหญ่โตอยู่แล้วนี่นา `
+`......อาจจะเป็นแผนการที่ซุ่มคิดมาอย่างดีตั้งแต่ตอนที่เอาศิลาจารึกนั่นมาแขวนไว้ที่ห้องโถงใหญ่เลยก็ได้นะ" `
+`"...ถ้าอย่างนั้น ก็น่าจะมีประกาศเริ่มเกม หรือไม่ก็คำอธิบายเรื่องเกมบ้างสิคะ `
+`......น่าจะมีซองจดหมายประทับตราตระกูลโผล่ออกมาเหมือนกับที่ส่งให้มาเรียจังบ้างแท้ๆ" `
+`"............นั่นสินะ `
+`ไม่แน่ว่าพวกพี่ๆ ที่คฤหาสน์อาจจะเจออะไรแบบนั้นแล้วก็ได้นะ" `
+`"หมอนันโจครับ `
+`พอจะรู้อะไรบ้างหรือเปล่าครับ" `
+`"......ต-ต้องขออภัยด้วยครับ ทางผมเองก็ไม่เข้าใจอะไรเลยสักนิด `
+`เพียงแต่... นั่นสินะครับ `
+`เรื่องที่คุณคินโซจะวางแผนเล่นอะไรใหญ่โตขึ้นมา ผมเองก็นึกภาพออกได้ไม่ยากเลยล่ะครับ" `
+`"...พวกเรากลับไปที่คฤหาสน์กันสักรอบก่อนดีไหม `
+`ทางนู้นอาจจะเจออะไรบ้างแล้วก็ได้นะ" `
+`"ถ้าไม่เป็นการรบกวน ผมขอไปด้วยคนแล้วกันครับ" `
+`"ด-ดิฉันจะขออยู่ที่นี่ค่ะ `
+`...พวกมาเรียนอนหลับอยู่ข้างบน `
+`เราไม่รู้เลยด้วยว่าเกิดอะไรขึ้นบ้าง `
+`จะทิ้งพวกเด็กๆ ไว้ตามลำพังไม่ได้หรอกค่ะ" `
+`"......นั่นสินะคะ `
+`ฉันจะอยู่เฝ้าที่นี่เป็นเพื่อนคุณโรซ่าด้วยอีกคนค่ะ `
+`ช่วยฝากบอกสามีฉันตามนี้ทีได้ไหมคะ" `
+`โรซ่ากับคิริเอะจึงอยู่โยงที่เกสต์เฮาส์ `
+`ส่วนฮิเดโยชิก็พานันโจกลับไปยังคฤหาสน์อีกครั้ง `
+`ในขณะเดียวกัน ทางฝั่งคฤหาสน์... `
+`เรื่องที่ไม่น่าเชื่อ... หรือควรจะบอกว่าเป็นไปตามลางสังหรณ์อันเลวร้ายดีล่ะ... `
+`ลางสังหรณ์ของรูดอล์ฟดันแม่นยำขึ้นมาจริงๆ `
+`...เพราะรอยขีดเขียนรูปวงเวทมนตร์แบบเดียวกับที่วาดไว้บนประตูห้องรับแขกและประตูห้องหม้อต้มน้ำนั้น ถูกพบในจุดอื่นทั่วคฤหาสน์อีกหลายแห่ง `
+`"พี่ใหญ่...! `
+`ทางตาแก่เป็นไงบ้าง?" `
+`"เปล่าเลย ไม่ได้การ `
+`ไม่มีเสียงตอบรับอะไรเลย `
+`ลองแนบหูกับประตูดูก็แล้ว แต่ไม่รู้สึกถึงการมีอยู่ของใครเลยสักนิด" `
+`"...ไม่เห็นแม้แต่เงาของพวกคนรับใช้เลยค่ะ `
+`...หายตัวไปอยู่ที่ไหนกันแน่นะคะ..." `
+`"ตลกไม่ออกเลยนะ `
+`ทั้งท่านพ่อทั้งคนรับใช้พากันหายตัวไป แถมทั่วคฤหาสน์ยังมีแต่วงเวทมนตร์พิลึกพิลั่นเต็มไปหมด `
+`......นี่มันเกิดอะไรขึ้นกันแน่เนี่ย...!" `
+`วงเวทมนตร์ไม่ได้มีอยู่แค่ที่ประตูห้องหม้อต้มน้ำกับประตูห้องรับแขกเท่านั้น `
+`บนประตูชั้นสองมีอีกสองแห่ง `
+`และบนประตูชั้นสามอีกหนึ่งแห่ง รวมทั้งหมดเป็นห้าแห่ง `
+`ทุกแห่งล้วนเป็นวงเวทมนตร์แบบเดียวกัน และทั้งหมดก็ถูกลงกลอนไว้จนไม่สามารถตรวจดูภายในห้องได้ `
+`"...ยังไงซะ ก่อนอื่นก็จัดการห้องหม้อต้มน้ำก่อนเถอะ `
+`ถ้ามันขัดข้องแล้วเกิดไฟไหม้หรือระเบิดขึ้นมาจะเรื่องใหญ่เอา `
+`...พูดยังงี้ก็ต้องใช้กุญแจสินะ" `
+`"น่าจะมีกล่องใส่กุญแจอยู่ในห้องคนรับใช้นะคะ" `
+`พวกเขาจึงไปรื้อค้นกล่องใส่กุญแจในห้องคนรับใช้ `
+`เนื่องจากพวกคนรับใช้จะพกกุญแจมาสเตอร์ติดตัวกันไว้เอง จึงไม่ได้ถูกเก็บไว้ที่นั่น `
+`ทว่า ถ้าเป็นกุญแจเฉพาะของแต่ละห้อง ก็ควรจะมีอยู่ครบทั้งหมด `
+`"............กุญแจเยอะแยะขนาดนี้ อุตส่าห์ยัดเข้าไปได้แน่นเอี้ยดเชียวนะ" `
+`"...ไม่มี `
+`หาตั้งกี่รอบก็หากุญแจห้องหม้อต้มน้ำไม่เจอย่ะ" `
+`"ดูสิ พี่เอวา `
+`......มีเฉพาะกุญแจของห้องที่วาดวงเวทมนตร์นั่นเท่านั้น... `
+`ที่แหว่งหายไปอย่างหมดจดเลยว่ะ" `
+`"......จริงด้วยค่ะ `
+`...แบบนี้ลำบากแล้วสิคะ......" `
+`"ราวกับไม่อยากให้พวกเราเข้าไปในห้องที่มีวงเวทมนตร์ยังไงยังงั้นแหละ `
+`......ไม่สิ อุตส่าห์ใช้วงเวทมนตร์สะดุดตาขนาดนี้ หรืออยากให้เข้าไปกันแน่นะ...?" `
+`"ฉันว่าน่าจะเป็นอย่างหลังมากกว่าว่ะ `
+`...ไม่ใช่ในหนังซะหน่อย จะให้พังประตูเข้าไปคงเป็นไปไม่ได้หรอก `
+`แต่ถ้าทุบหน้าต่างก็อาจพอทำอะไรได้บ้างล่ะนะ" `
+`เคราส์สับสนไปชั่วขณะ ว่าสถานการณ์มันถึงขั้นจำเป็นต้องทุบหน้าต่างแล้วหรือยัง `
+`ขณะนั้นเอง ฮิเดโยชิกับนันโจก็กลับมา `
+`ที่เกสต์เฮาส์ไม่มีอะไรผิดปกติ และพวกเด็กๆ ก็ปลอดภัยดี `
+`พร้อมทั้งบอกว่าโรซ่ากับคิริเอะอยู่โยงเฝ้าที่นั่น `
+`"อรุณสวัสดิ์ครับ `
+`...ได้ยินว่าเกิดเรื่องประหลาดขึ้นงั้นหรือครับ" `
+`"อรุณสวัสดิ์ครับ หมอนันโจ `
+`...ต้องขออภัยด้วยนะครับที่ทำให้ต้องตื่นตั้งแต่เช้าตรู่เช่นนี้" `
+`"เป็นไงบ้างล่ะ `
+`พวกจดหมายอะไรเทือกนั้นยังไม่เจอกันอีกเหรอ? `
+`ฉันก็นึกว่าป่านนี้คงเจออะไรแบบนั้นแล้วซะอีกนะ..." `
+`"......นั่นสิคะ `
+`ฉันเองก็เชื่อว่านี่คงเป็นมุกตลกครั้งใหญ่ของท่านพ่อ หรือไม่ก็เกมอะไรสักอย่างเหมือนกัน... `
+`แต่ถ้าเป็นงั้นจริง มันก็ต้องมีจดหมายมาบอกเรื่องนั้นสิคะ `
+`เหมือนอย่างจดหมายที่ให้มาเรียจังนั่นไงล่ะ" `
+`"ประกาศเริ่มเกม มันอาจจะเป็นจดหมายของมาเรียจังฉบับนั้นเองก็ได้ไม่ใช่เหรอ? `
+`เนื้อหาของเกมก็ระบุไว้ชัดเจนแล้วนี่ว่า ให้ลองไขปริศนาของจารึกดูน่ะ" `
+`"ถ้าอย่างนั้น วงเวทมนตร์ตั้งห้าแห่งที่เจอในคฤหาสน์นี่มันหมายความว่ายังไงกันล่ะ `
+`...แล้วเรื่องคนรับใช้ที่หายหน้าไปอีกล่ะ?" `
+`"......พี่นัตสึฮิ `
+`วันนี้มีคนรับใช้อยู่ทั้งหมดกี่คนกันแน่นะคะ...?" `
+`"เอ๊ะ? `
+`......เก็นจิ โกดะ... `
+`...ห้าคนพอดี มีอะไรหรือเปล่าคะ?" `
+`"...คนรับใช้ห้าคน `
+`วงเวทมนตร์ก็มีห้าวรสารเหมือนกันงั้นสิ `
+`...ถึงอาจจะเป็นแค่เรื่องบังเอิญ แต่ตะขิดตะขวงใจชะมัด" `
+`"...พี่ `
+`ทุบกระจกหน้าต่างกันเถอะ `
+`เราต้องตรวจดูข้างในนะ" `
+`"............ช่วยไม่ได้สินะ `
+`รบกวนทำเรียบร้อยๆ หน่อยแล้วกัน" `
+`เคราส์ตัดสินใจและอนุญาตให้ทุบหน้าต่าง `
+`และห้องแรกที่เลือกทุบเข้าไป ก็คือห้องรับแขกชั้นหนึ่งซึ่งอ้อมไปถึงหน้าต่างได้ง่ายที่สุด `
+`แม้จะหวังว่าจะมองลอดหน้าต่างเข้าไปดูข้างในได้ `
+`แต่เพราะมีม่านปิดอยู่ จึงไม่อาจล่วงรู้สภาพข้างในได้เลย `
+`รูดอล์ฟเดินวนไปมารอบสวน เพื่อหาของเหมาะๆ ที่พอจะใช้ทุบกระจกได้ `
+`ในที่สุดเขาก็เจอก้อนหินขนาดใหญ่กว่ากำปั้นแล้วเดินกลับมา `
+`"ไม่ต้องทุบจนแหลกหมดทั้งบานหรอกนะ `
+`เปิดช่องแค่พอเอื้อมมือไปปลดล็อกได้ก็พอแล้ว" `
+`"อาจทำได้ไม่เนียนอย่างที่หวังไว้เท่าไรหรอกนะเว้ย?" `
+`รูดอล์ฟเงื้อหินขึ้นแล้วกระหน่ำทุบลงบนกระจกซ้ำๆ `
+`ไม่นาน เขาก็เจาะรูได้คล่องแคล่วพอที่จะเอื้อมปลดล็อกกลอนจากข้างนอกได้ `
+`...รูดอล์ฟใช้ผ้าเช็ดหน้ารองมือกันบาด สอดมือเข้าไปในรูนั้น แล้วปลดล็อกอย่างระมัดระวัง `
+`"เดี๋ยวค่อยเอาเทปกาวมาแปะปิดไว้ละกัน `
+`ไม่งั้นฝนได้สาดเข้ามาหมดแน่" `
+`พอเปิดหน้าต่างออกเสียงดังกร๊าง ลมและฝนก็พัดม่านสะบัดรุนแรง `
+`เขาปัดม่านไปด้านข้าง `
+`...ตรงนั้นคือห้องรับแขกที่พวกเขาคุ้นเคยดี `
+`ทุกคนรู้สึกโล่งอกขึ้นมาเล็กน้อย `
+`......เพราะคิดไปว่า ในห้องอาจจะมีวงเวทมนตร์ประหลาด `
+`หรือไม่ก็เกลื่อนไปด้วยร่องรอยพิธีกรรมชวนขนลุก `
+`อย่างไรก็ตาม ไม่มีใครอยากยืนตากฝนอยู่ตรงนี้นานๆ `
+`ทั้งหกคน อันได้แก่ เคราส์ นัตสึฮิ เอวา ฮิเดโยชิ รูดอล์ฟ และนันโจ จึงทยอยเดินเข้าไปในห้องรับแขก `
+`"...ดูเหมือนว่า...จะไม่มีอะไรผิดปกติเป็นพิเศษสินะครับ..." `
+`".........อึก" `
+`"ป-เป็นอะไรไปน่ะ ชาน่อน...?!" `
+`"เดี๋ยวสิ เป็นอะไรหรือเปล่าเนี่ย?! `
+`เกิดอะไรขึ้นกับเธอน่ะ?!" `
+`"เลือด เลือดนี่หว่า!! `
+`ห-ห-หมอนันโจ มาดูทางนี้ทีครับ!!" `
+`"เฮ้ย ชาน่อนจัง! `
+`เป็นอะไรหรือเปล่า?! `
+`ตอบหน่อยสิ!" `
+`"ย-อย่าไปเขย่าตัวเธอนะครับ... `
+`เดี๋ยวผมจะตรวจอาการดูเดี๋ยวนี้แหละ..." `
+`เพราะเธออยู่หลังเงาของโซฟา จึงไม่มีใครสังเกตเห็นจนกระทั่งเดินเข้ามาในห้อง `
+`ตรงนั้นมีชาน่อนนอนทอดกายอยู่ บริเวณหน้าอกย้อมไปด้วยสีแดงฉานของโลหิต...... `
+`"ฮ้า~ย `
+`แบทเลอร์~ อยู่หนายเอ่ย~? `
+`ดูสิดู ศพของชาน่อนโผล่มาแล้วน้า~~~? `
+`ไม่แกล้งแล้วน่า ออกมาเถอะ" `
+`"...หือออ? `
+`โอ๊ะ อยู่นั่นเอง `
+`ไปนั่งกุมหัวทำอะไรอยู่ตรงนั้นล่ะนั่น" `
 `"............" `
-`Battler was crouching under the table, holding his head... `
-`His pitiful figure made it plainly clear that he didn't want to see anything, didn't want to hear anything... `
-`Had he heard {f:5:Beatrice}'s sneering voice? `
-`...Could he not hear, or was he pretending that he couldn't hear? `
-`In any event, it was clear that he'd closed up his heart like a shell... `
-`"Pu ku ku ku... `
-`...Perhaps you tormented him too much, Milady. `
-`After showing him all that and demanding a counterargument, `
-`I can understand why'd he want to mope around." `
-`"Hey, Battleeer. `
-`If you can't argue back, then resign, okay? `
-`It's your turn. `
-`If you don't make some move or pass... `
-`or else give up, we won't get anywhere." `
-`"............et." `
-`"...Huh? `
-`What's that? `
-`I can't hear you?" `
-`"I said BE QUIET!! `
-`Aaaah, shut up, shut uuuuuuuuuuuup!! `
-`A witch? Magic?! `
-`Why don't you just do whatever you want?! I don't believe, I don't believe any of it, `
-`dammit, dammit, dammit, dammit!!" `
-`"Don't talk to me, don't show me anything, disappear, disappear, just disappear!! `
-`Don't get that annoying face near meeeeeeeeeeeeeeeeee!!!" `
+`แบทเลอร์กุมศีรษะฟุบหน้าลงกับโต๊ะ... `
+`เป็นสภาพที่ชวนเวทนาซึ่งสื่อความตั้งใจอย่างชัดแจ้งว่า ไม่อยากมองและไม่อยากได้ยินอะไรทั้งสิ้น... `
+`เขาได้ยินเสียงเย้ยหยันของ{f:5:เบียทริเช่}บ้างหรือไม่ `
+`...ไม่อาจรู้ได้เลยว่าเขาไม่ได้ยิน หรือแกล้งทำเป็นไม่ได้ยินกันแน่ `
+`ทว่า ที่แน่ๆ คือเขาปิดผนึกหัวใจแน่นราวกับฝาหอยไปเสียแล้ว... `
+`"ปุ-คุคุคุ... `
+`...คุณหนูคงจะแกล้งเขาหนักมือไปหน่อยกระมังขอรับ `
+`แสดงให้เห็นถึงขนาดนั้นแล้วยังเค้นเอาคำโต้แย้งอีก `
+`เป็นธรรมดาที่จะอยากหม่นหมองเก็บตัวแบบนั้นขอรับ" `
+`"นี่ แบทเลอร์~ `
+`ถ้าไม่มีคำโต้แย้งล่ะก็ ขอยอมแพ้ทีสิ? `
+`ตาเจ้าเดินแล้วนะ `
+`ถ้าไม่เดินหมากหรือข้ามตาไปเสีย... `
+`หรือไม่ก็ยอมแพ้ไปซะ เรื่องมันก็ไม่เดินหน้ากันพอดี" `
+`"............เงียบ" `
+`"...เอ๊ะ? `
+`อะไรนะ? `
+`ไม่ได้ยินเลยน้า?" `
+`"บอกให้หุบปากไงเล่าโว้ย!! `
+`อา หนวกหู หนวกหูโว้ยยยยยยยยยยย!! `
+`แม่มดอะไร เวทมนตร์อะไรกันวะ! `
+`อยากทำอะไรตามใจชอบก็ทำไปสิฟะ ฉันไม่เชื่อ ไม่เชื่ออะไรทั้งนั้นแล้ว `
+`บัดซบ บัดซบ บัดซบ บัดซบเอ๊ย!!" `
+`"อย่ามาคุยกับฉัน อย่าเอาอะไรมาให้ดูทั้งนั้น ไสหัวไป หายไปซะ หายหัวไปเดี๋ยวนี้เลย!! `
+`อย่าเอาหน้ากวนประสาทนั่นเข้ามาใกล้นะโว้ยยยยยยยยยยยยยยย!!!" `
 `".........!" `
-`{f:5:Beatrice} winced reflecively at Battler's sudden rage. `
-`"...E-Even if you say that... `
-`If you don't finish your turn, then my turn won't come. `
-`In fact, I'm the one asking you to stop boring me..." `
-`"Who cares, be quiet, shut uuup!! `
-`Who cares about your game?! `
-`I won't go along with iiiiit!! `
-`If your turn won't come until mine's finished, then just wait for all eternity!! `
-`Aaaah, I don't know, I don't know, I don't get it!! `
-`I won't accept witches or magic, I won't accept something that screwed up!! `
-`Uuooooooooooohhh, I said don't talk to meeeeeeeeeeeeeeeeeeee!!!" `
-`...I don't know what's what anymore. `
-`After being shown something that screwed up, how could I resist...? `
-`I wandered aimlessly through the rose garden. `
-`...It was raining and windy, but that didn't mean my body got wet. `
-`...There was just a feeling of isolation as I wandered amidst the wind and rain without an umbrella. `
-`".........Maybe... `
-`I lost in that person's game a long time ago." `
-`...Actually, didn't we already have a clear winner and loser in the last game? `
-`After all, I surrendered for a time. `
-`That's why the world was tinted with witches and magic. `
-`...Right now, Rokkenjima is a different world, where witches stride around openly and fire off strange spells. `
-`...It isn't a matter of accepting it or denying it. `
-`Maybe I mistakenly assumed that I was playing a game on an even footing with Beato. `
-`Maybe I was already defeated in the last game, ...and this is just the signing ceremony of my surrender. `
-`A minute ago, a terrible battle unfolded in this rose garden. `
-`I saw it with my own eyes. `
-`I kicked the ground. `
-`...Obviously, the ground was hard. `
-`And water from a puddle splashed. `
-`Several towers had split this ground, sprouting like high-rise buildings. `
-`...The more I kicked this ground, `
-`......the more it felt like that couldn't possibly have happened. `
-`But, for that very reason, I couldn't explain it with anything other than magic anymore... `
-`"...If it was a closed room with a key shut up inside, `
-`I'd know it was probably an extension of stuff you often see in detective novels." `
-`"...But that...? `
-`That big flashy thing...? `
-`Damn it......" `
-`"......It seems my disciple has caused you much trouble." `
-`"...Huh? `
-`......It's you..." `
-`Someone suddenly spoke to me, so I turned around, `
-`...and in the rose garden arbor... `
-`...was the Predecessor {f:5:Beatrice}, whom {f:5:Beatrice} had supposedly defeated a short while ago. `
-`"......I was sure you'd died. `
-`So, you survived." `
-`"No, I did die. `
-`...Now, I am nothing more than a defeated chess piece loitering outside the chessboard." `
-`"You're Beato's teacher, right? `
-`So, in other words, you're a witch too." `
-`"...Yes, that is correct." `
-`"Tch. `
-`So basically, `
-`...that means witches really do exist? `
-`And the only one who can defeat her...isn't me. `
-`That'd be you, since you can use awesome magic, right? `
-`...I'm just useless now. `
-`There's nothing I can do anymore..." `
-`"......Oh, my. `
-`Have you surrendered completely?" `
-`"What do you mean, surrender?! `
-`How am I supposed to explain that?! `
-`Towers sprouting and falling!! `
-`Huge giants holding shields and throwing spears!" `
-`"Aaah, just remembering it makes me feel like I'm going insane! We're way past the point of trying to reason this all out, aren't we?!! `
-`We've left the level of tricks and things that can be explained with human culprits!! `
-`Aaaaaaaaaaahh, damn it, damn it, damn it, damn it!!" `
-`"Calm yourself. `
-`...I am nothing more than a piece on that child's game board. `
-`After being removed from that board, I am no longer a being capable of doing anything. `
-`But you are that child's opponent. `
-`As long as you do not give up on your own, you will always have the power to strike back." `
-`"Shut up! `
-`Weren't you also reciting strange spells and summoning towers and spears?!! `
-`What do you mean, strike back?! `
-`Are you saying you'll teach me magic too, and make me take part in that massive magic battle?!!" `
-`"...If you wish, `
-`I could teach you a bit about magic." `
-`"Oh, just what I wanted! `
-`Please, give me some awesome magic to smash through her chest in one blow...!! `
-`Hah, don't screw with me!" `
-`"I hear that in Japanese magic, there is a ceremony used to pray for rain. `
-`Do you know of it?" `
-`"A rain ceremony? `
-`That thing where you throw stuff into a fire and dance as an offering? `
-`...That's not magic. `
-`They say that the fire causes an updraft, which makes rain clouds gather. `
-`That's supposed to be an accepted scientific phenomenon." `
-`"Oh? `
-`...I believed it to be a form of Eastern magic, `
-`but is that not the case? `
-`I believed people offered sacred fire to the heavens, as well as a dance of respect, `
-`so that your entreaty for rain would reach the hearts of the gods." `
-`"Maybe people did that long ago. `
-`But most occult things like that have a scientific explanation." `
-`"Why do things burn? `
-`Isn't that because phlogiston is contained in the material?" `
-`"...No, things burn because of a chemical reaction. `
-`Lavoisier abolished the phlogiston theory." `
-`"Why does heat transfer through objects? `
-`Isn't that because caloric is contained in the material?" `
-`"...I'm pretty sure that was abolished by Joule. `
-`Heat is energy, not a substance." `
-`"You have studied well. `
-`Your knowledge is accurate." `
-`"...It's just some trivia." `
-`"Phlogiston, caloric, and eventually ether and god's love. `
-`...All are powerless before a scientific explanation. `
-`In the past, I was told that an apple falling from a tree `
-`was thanks to god's love, so that humans would be given food." `
-`"So, even gravity is the love of god? `
-`...Well, that's probably the remnants from the period when religion rather than science was used to explain everything." `
-`"That is correct. `
-`In the past, humans called the limits of their knowledge... `
-`...no, ignorance itself, magic. `
-`...Like the rain ceremony we were just talking about." `
-`"Did the people of ancient times realize that there was a scientific explanation, `
-`that fire gave rise to heat to cause updrafts that summoned clouds? `
-`Even without understanding these things, they at least knew the result." `
-`"...That probably happened a lot. `
-`That stuff called "knowledge of the ancestors". `
-`Even without understanding the reason, through long experience, they knew that they'd achieve results. `
-`...Phenomena whose principles they didn't understand were probably the same as magic to them." `
-`Like this person just said, ancient people who didn't understand those principles probably believed that, `
-`through the rain ceremony, their wishes would reach the heavens and make rain fall. `
-`To them, that was certainly magic. `
-`As long as they didn't understand updrafts... `
-`"If you push an electrical switch, a light turns on. `
-`...Children do not know the scientific principles behind why a lightbulb lights up, `
-`they only know the result when they push the switch. `
-`If they obtain such a result without knowing the principles, doesn't that make it magic to them?" `
-`"......That's pretty interesting. `
-`...Well, logically, that's true. `
-`...For example, I don't have a clue why the Braun tubes in a TV show a picture. `
-`Still, I think it's totally normal to see things shown on a TV. `
-`Even if I don't understand the principles behind Braun tubes, I at least know that "If I push the switch, I can watch TV". `
-`...It's exactly the same as having a rain ceremony without understanding updrafts. `
-`...In other words, if I don't know the principles, even TV is the same as magic... `
-`or even magic itself, I guess." `
-`"Do you know the structure of Braun tubes? `
-`Have you ever taken one apart and looked inside?" `
-`"...Nope. `
-`I think I read about it in a book or something once, but it was complicated and I didn't have a clue. `
-`I think that when electrons hit a fluorescent material, it creates luminescence or something like that..." `
-`"That book lied. `
-`Actually, there are small people called gremlins shut up inside the Braun tubes, `
-`and they do their work with magic." `
-`"Huh?! `
-`Don't be stupid, there's no way that's true...!" `
-`"How can you deny it, if you have never looked inside a Braun tube?" `
-`"...I've never looked inside, but I can say for sure that small people like that definitely don't exist!" `
-`"Since there are no Braun tubes here, that is impossible to prove." `
-`"Y-Yeah, it's impossible to prove right now, `
-`...but later, I can take apart a TV somewhere and show you, and instantly win the argument!" `
-`"So, put another way, `
-`my "magical theory" that gremlins are shut up inside the Braun tubes and display the picture with magic... `
-`is impossible to disprove until we can verify the contents of a Braun tube, correct?" `
-`"......Erk, `
-`......what the hell, is this one of those? `
-`Are you trying to say it's a "Devil's Proof"? `
-`That's a favorite trick of you witches." `
-`"A "Devil's Proof" is a bit of sophistry, one that takes advantage of the fact that negative facts are impossible to prove. `
-`However, it's different from my Braun tubes metaphor. `
-`That could be resolved simply by taking apart a single television." `
-`"...You're right. `
-`It isn't really a "Devil's Proof"." `
-`"You have proposed a scientific theory, and I have proposed a magical one. `
-`...One of those is the truth. `
-`And which one it is can be ascertained the moment you look inside a Braun tube. `
-`However, until the instant that happens, we cannot deny each other's theories." `
-`"So, even though only one truth exists, `
-`until you look into the Braun tube, you can have two conflicting truths existing at the same time. `
-`...You have a realm in which two truths can exist simultaneously, even though there must be only one truth in existence." `
-`Is the cat in the box alive or dead? `
-`If you open the box, you will learn the answer. `
-`You will learn the truth. `
-`However, until you open the box, you can claim that the cat is alive, and you can also claim that it is dead. `
-`Both claims are the "correct" truth according to the people making them, `
-`and even though the two sides are in conflict, neither can win the argument as long as the box remains unopened. `
-`In other words, two truths can exist at the same time. `
-`Even though there can only be one cat in the box, `
-`it is packed with a living cat and a dead cat, forming a strange separate world. `
-`That is what Rokkenjima is now. `
-`...This island is now a different world where a scientific theory and a magical one can exist at the same time. `
-`...To a resident of the world of science such as yourself, `
-`at a glance, it may feel as though this island had been sucked into a world of magic. `
-`That might not be wrong, but it is not accurate. `
-`Strictly speaking, it has been moved from the world of science to the gap between that world and the world of magic. `
-`So, at a glance, it appears to you as though the world is tilted towards the magical side. `
-`...But, in reality, this island is now in a perfectly impartial position with relation to those two opposing worlds. `
-`"...I don't really get it... `
-`The gap between reality and magic? `
-`A perfectly impartial world? `
-`How's that? `
-`Hasn't pretty much everything that's happened been totally not in my favor...?!" `
-`"Then perhaps you could think of it this way. `
-`This is a trial. `
-`Think of it as a court where you and {f:5:Beatrice} are laying out opposing claims. `
-`Call it a Braun tube trial." `
-`"Your opponent claims that there are tiny people inside the Braun tubes, `
-`explaining one thing after another, `
-`talking about the lives of these tiny people, what they look like, what type of magical power they have. `
-`...And what do you do?" `
-`"...Well, I study in a library and argue back by explaining how Braun tubes are constructed." `
-`"At this moment, both your claim and that child's claim exist in the court at the same time. `
-`...If you find your opponent's claim convincing, `
-`it might sound like truth to you. It might look like truth to you. `
-`{i:That is exactly what you saw}." `
+`{f:5:เบียทริเช่}ถึงกับผงะถอยโดยไม่รู้ตัวเมื่อเจออารมณ์เดือดดาลอย่างกะทันหันของแบทเลอร์ `
+`"...ถ-ถึงเจ้าจะพูดอย่างนั้นก็เถอะ? `
+`หากตาของเจ้ายังไม่จบ ตาของข้าก็ยังมาไม่ถึง `
+`ข้าต่างหากที่อยากบอกว่าอย่าทำให้ข้าต้องเบื่อนักสิ..." `
+`"ใครจะสนวะ หุบปากไป หนวกหูโว้ยยยย!! `
+`เกมของแกใครจะไปสนกันวะ `
+`ใครมันจะไปเล่นด้วยฟะะะะะะ!! `
+`ถ้าตาฉันไม่จบแล้วตาแกไม่มาถึงละก็ แกก็นั่งรอไปชั่วกัปชั่วกัลป์เลยไป๊!! `
+`อา ไม่รู้ ไม่สน ไม่เข้าใจอะไรทั้งนั้นแล้วโว้ย!! `
+`แม่มดหรือเวทมนตร์อะไรฉันก็ไม่ยอมรับ เรื่องพรรค์นั้นฉันไม่มีวันยอมรับเด็ดขาด!! `
+`อุโอรรรรรรรรรรรรร บอกว่าอย่ามาคุยกับฉันไงเล่าโว้ยยยยยยยยยยยยยยย!!!" `
+`...ไม่เข้าใจอะไรอีกต่อไปแล้ว `
+`พอได้เห็นเรื่องไร้สาระพรรค์นั้นเข้าไป จะให้เอาอะไรไปขัดขืนได้อีกล่ะ... `
+`ผมเดินเหม่อลอยไปตามสวนกุหลาบ `
+`...แม้ฝนจะตกและลมพัดกระหน่ำ แต่ก็ไม่ได้ทำให้ร่างกายผมเปียกปอนแต่อย่างใด `
+`...ทว่า มีเพียงความรู้สึกเวิ้งว้างอ้างว้างราวกับยืนอยู่กลางพายุฝนโดยไร้ร่มกำบังเท่านั้น `
+`".........บางทีตัวฉัน `
+`...อาจจะแพ้ในเกมของยัยนั่นไปตั้งนานแล้วก็ได้" `
+`...ความจริงแล้ว ในเกมรอบก่อน ผลแพ้ชนะมันก็ชี้ขาดชัดเจนไปแล้วไม่ใช่หรือไง `
+`เพราะอย่างไรเสีย ผมก็เคยยอมจำนนไปแล้วครั้งหนึ่ง `
+`โลกใบนี้จึงได้ถูกย้อมไปด้วยแม่มดและเวทมนตร์ `
+`……ตอนนี้บนเกาะร็อกเค็นจิมะ กลายเป็นต่างโลกที่แม่มดเดินกันอย่างเปิดเผย และยิงเวทมนตร์ประหลาดใส่กันตู้มต้ามไปแล้ว `
+`…มันไม่ได้อยู่ในขั้นที่จะยอมรับหรือปฏิเสธได้อีกต่อไป `
+`ฉันอาจจะเข้าใจผิดไปเองว่ากำลังเล่นเกมอย่างสูสีกับเบียโตะอยู่ `
+`ฉันอาจจะพ่ายแพ้ไปตั้งแต่เกมก่อนแล้ว… และนี่ก็คงเป็นเพียงพิธีลงนามยอมจำนนเท่านั้น `
+`เมื่อครู่นี้ การต่อสู้สุดสะพรึงได้เปิดฉากขึ้นในสวนกุหลาบแห่งนี้ `
+`ฉันได้เห็นมันกับตาตัวเอง `
+`ฉันเตะพื้นดิน `
+`……มันแข็งเป็นธรรมดาอยู่แล้ว `
+`และแอ่งน้ำก็สาดกระเซ็น `
+`หอคอยที่เหมือนตึกระฟ้าผุดขึ้นมาหลายต้นโดยแยกพื้นดินนี้ออกแท้ๆ `
+`……ยิ่งเตะพื้นดินแบบนี้เท่าไหร่ `
+`………ก็ยิ่งรู้สึกได้ว่าเรื่องพรรค์นั้นไม่มีทางเกิดขึ้นจริง `
+`แต่เพราะอย่างนั้นนั่นแหละ มันถึงอธิบายเป็นอื่นไม่ได้นอกจากเวทมนตร์อีกแล้ว…… `
+`"……ถ้าเป็นเรื่องแบบห้องปิดตายที่มีกุญแจถูกขังอยู่ข้างใน `
+`ฉันก็ยังเข้าใจได้ว่าคงเป็นแค่แนวสืบสวนทั่วไป" `
+`"……แต่ว่า……ไอ้นั่นน่ะนะ… `
+`ไอ้ที่ระเบิดตูมตามแบบนั้นน่ะ…… `
+`โธ่เว้ยยยย………" `
+`"……………ดูเหมือนว่าลูกศิษย์ของดิฉันจะสร้างความเดือดร้อนให้ไม่น้อยเลยนะคะ" `
+`"…เอ๊ะ? `
+`………เธอมัน…" `
+`จู่ๆ ก็มีคนทัก ฉันจึงหันกลับไป `
+`…และที่ศาลาในสวนกุหลาบ… `
+`……ก็มีร่างของท่านรุ่นก่อน{f:5:เบียทริเช่} ผู้ซึ่งควรจะถูก{f:5:เบียทริเช่}จัดการไปเมื่อครู่นี้ `
+`"………นึกว่าตายไปแล้วซะอีก `
+`ยังมีชีวิตอยู่อีกเหรอ" `
+`"เปล่าหรอกค่ะ ตายไปแล้วล่ะค่ะ `
+`…ตัวดิฉันในตอนนี้ เป็นเพียงหมากที่ถูกกินและมาพักผ่อนอยู่นอกกระดานหมากรุกเท่านั้น" `
+`"เธอเป็นอาจารย์ของเบียโตะสินะ `
+`งั้นก็แปลว่าเธอก็เป็นแม่มดด้วยน่ะสิ" `
+`"……ค่ะ ใช่แล้วล่ะค่ะ" `
+`"เชอะ `
+`งั้นก็แปลว่า `
+`……สรุปว่าแม่มดมีอยู่จริงสินะ? `
+`แล้วคนที่ล้มยัยนั่นได้ก็ไม่ใช่ฉัน `
+`แต่เป็นเธอที่ใช้เวทมนตร์สุดยอดนั่นได้ไม่ใช่หรือไง `
+`…ฉันหมดหน้าที่แล้วล่ะ `
+`ไม่มีอะไรที่ฉันทำได้อีกแล้ว…" `
+`"…………แหมๆ `
+`ยอมจำนนอย่างสิ้นเชิงแล้วหรือคะ?" `
+`"ยอมจำนนอะไรกันเล่า! `
+`แล้วจะให้อธิบายไอ้นั่นยังไงวะ?! `
+`ทั้งหอคอยผุดขึ้นมา ทั้งถล่มลงมา!! `
+`ทั้งยักษ์ตัวเบ้อเริ่มถือโล่แถมยังขว้างหอกอีก!" `
+`"อา นึกถึงแล้วแทบจะเป็นบ้าตาย ไม่ต้องมาสืบสวนหาเรื่องบ้าบออะไรกันแล้วเว้ย!! `
+`มันเลยขอบเขตของทริกหรือทฤษฎีคนร้ายที่เป็นมนุษย์ไปตั้งนานแล้วไม่ใช่เรอะ!! `
+`โธ่เว้ย โธ่เว้ย โธ่เว้ยยยย!!" `
+`"ใจเย็นๆ ก่อนเถิดค่ะ `
+`……ดิฉันเป็นเพียงหมากตัวหนึ่งบนกระดานเกมของเด็กคนนั้น `
+`เมื่อถูกคัดออกนอกกระดานเช่นนี้แล้ว ก็เป็นเพียงตัวตนที่ไม่สามารถทำอะไรได้อีกต่อไป `
+`แต่คุณคือคู่ประลองของเด็กคนนั้น `
+`ตราบใดที่คุณยังไม่ยอมแพ้ไปเอง คุณก็ยังมีพลังที่จะตอบโต้เด็กคนนั้นได้เสมอ" `
+`"หนวกหูเฟ้ย! `
+`เธอก็ร่ายมนตร์ประหลาดเรียกหอคอยกับหอกออกมาเหมือนกันไม่ใช่หรือไงเล่า!! `
+`จะให้ตอบโต้อะไรกันวะ! `
+`จะบอกว่าจะสอนเวทมนตร์ให้ฉัน แล้วให้ฉันไปทำศึกมหาเวทกับยัยนั่นหรือไงฟะ!!" `
+`"……หากคุณปรารถนาเช่นนั้น `
+`ดิฉันจะสอนเศษเสี้ยวแห่งเวทมนตร์ให้คุณสักนิดก็ได้นะคะ" `
+`"เหอะ สมใจอยากเลยสิ! `
+`งั้นช่วยสอนสุดยอดเวทมนตร์ที่ยิงทะลวงอกยัยนั่นในนัดเดียวให้ทีสิ…!! `
+`ฮะ อย่ามาล้อเล่นน่า!" `
+`"ได้ยินว่าในเวทมนตร์ของญี่ปุ่น มีพิธีกรรมขอฝนอยู่ด้วยสินะคะ `
+`คุณรู้จักไหมคะ?" `
+`"ขอฝนเนี่ยนะ? `
+`ไอ้ที่สุมไฟแรงๆ แล้วร่ายรำถวายเพื่ออธิษฐานขอฝนนั่นน่ะเหรอ? `
+`……นั่นมันไม่ใช่เวทมนตร์สักหน่อย `
+`เขาบอกว่าไฟทำให้เกิดกระแสลมลอยขึ้น จนเมฆฝนรวมตัวกันต่างหาก `
+`มันเป็นปรากฏการณ์ทางวิทยาศาสตร์ชัดๆ เลยนะ" `
+`"แหม `
+`…ดิฉันเชื่อว่าเป็นเวทมนตร์ตะวันออกอย่างหนึ่งเสียอีก `
+`ไม่ใช่เวทมนตร์หรอกหรือคะ `
+`ดิฉันเคยเชื่อว่าการถวายเพลิงศักดิ์สิทธิ์สู่ฟากฟ้า และถวายการร่ายรำด้วยความเคารพ `
+`จะทำให้คำวิงวอนขอฝนส่งไปถึงพระทัยของเหล่าทวยเทพเสียอีกนะคะ" `
+`"คนสมัยโบราณกาลก็คงคิดงั้นแหละ `
+`แต่เรื่องลี้ลับพวกนั้น ส่วนใหญ่ก็อธิบายได้ด้วยวิทยาศาสตร์ทั้งนั้นแหละ" `
+`"ทำไมวัตถุถึงเผาไหม้ได้หรือคะ? `
+`ไม่ใช่เพราะมีฟลอจิสตันอยู่ในสสารหรอกหรือคะ?" `
+`"……ไม่ใช่สักหน่อย ที่วัตถุเผาไหม้มันคือปฏิกิริยาออกซิเดชันต่างหาก `
+`ทฤษฎีฟลอจิสตันน่ะลาวัวซีเยหักล้างไปแล้วนะ" `
+`"ทำไมความร้อนถึงส่งผ่านวัตถุได้หรือคะ? `
+`ไม่ใช่เพราะมีคาลอริกอยู่ในสสารหรอกหรือคะ?" `
+`"……เรื่องนั้นจำได้ว่าจูลก็หักล้างไปแล้วเหมือนกันนะ `
+`ความร้อนคือพลังงาน ไม่ใช่สสารสักหน่อย" `
+`"ศึกษามาดีจังเลยนะคะ `
+`เป็นความรู้ที่ถูกต้องแล้วล่ะค่ะ" `
+`"…ก็แค่เกร็ดความรู้รอบตัวระดับทั่วๆ ไปน่า" `
+`"ทั้งฟลอจิสตัน ทั้งคาลอริก ท้ายที่สุดแล้วแม้แต่อีเธอร์หรือความรักของพระผู้เป็นเจ้า `
+`……ต่างก็ไร้พลังต่อหน้าคำอธิบายทางวิทยาศาสตร์สินะคะ `
+`ในอดีต ดิฉันเคยได้ยินมาว่าการที่แอปเปิลร่วงหล่นจากต้นนั้น `
+`ก็เพราะความรักของพระเจ้า เพื่อมอบอาหารให้แก่มวลมนุษย์" `
+`"แม้แต่แรงโน้มถ่วงก็เป็นความรักของพระเจ้าเนี่ยนะ? `
+`…ก็นะ คงเป็นร่องรอยจากยุคสมัยที่ศาสนาใช้อธิบายสรรพสิ่งแทนวิทยาศาสตร์ล่ะมั้ง" `
+`"ถูกต้องแล้วล่ะค่ะ `
+`ในอดีต มนุษยชาติเคยเรียกขีดจำกัดแห่งความรู้ของตน… `
+`……ไม่สิ เรียกความไม่รู้นั้นว่า เวทมนตร์ `
+`…อย่างเรื่องพิธีขอฝนเมื่อครู่นี้ ก็คงใช่เลยทีเดียว" `
+`"คนโบราณรู้ไหมคะว่าเรื่องนี้มีคำอธิบายทางวิทยาศาสตร์ `
+`ไฟทำให้เกิดความร้อน จนเกิดกระแสลมยกตัวและเรียกเมฆมาได้? `
+`ถึงจะไม่เข้าใจ แต่ก็รู้เพียงผลลัพธ์ว่าจะเกิดเรื่องเช่นนั้นขึ้น" `
+`"……แบบนั้นก็คงมีอยู่บ่อยๆ ล่ะนะ `
+`สิ่งที่เรียกว่า "ภูมิปัญญาของคนรุ่นก่อน" น่ะนะ `
+`ถึงจะไม่เข้าใจเหตุผล แต่จากประสบการณ์อันยาวนาน พวกเขาก็รู้ว่าทำแล้วจะได้ผลลัพธ์แบบนั้น `
+`...ปรากฏการณ์ที่เข้าใจหลักการไม่ได้ สำหรับพวกเขาก็คงไม่ต่างอะไรกับเวทมนตร์หรอกนะ" `
+`อย่างที่หมอนี่เพิ่งพูดไป คนโบราณที่ไม่เข้าใจหลักการ `
+`คงเชื่อว่าพิธีขอฝนทำให้ความปรารถนาส่งไปถึงสรวงสวรรค์แล้วบันดาลให้ฝนตกลงมา `
+`สำหรับพวกเขาแล้ว นั่นคือเวทมนตร์อย่างไม่ต้องสงสัย `
+`ตราบใดที่ยังไม่เข้าใจสิ่งที่เรียกว่ามวลอากาศลอยตัว... `
+`"ถ้ากดสวิตช์ไฟ แสงสว่างก็จะติด `
+`......เด็กๆ ไม่รู้หลักการทางวิทยาศาสตร์ว่าทำไมหลอดไฟถึงเปล่งแสง `
+`พวกเขารู้เพียงแค่ผลลัพธ์แล้วจึงกดสวิตช์ `
+`หากได้ผลลัพธ์มาโดยไม่รู้หลักการ นั่นไม่ใช่ "เวทมนตร์" สำหรับพวกเขาหรอกหรือคะ?" `
+`"............เป็นเรื่องที่น่าสนใจดีนะ `
+`...ก็นะ ถ้าว่ากันตามตรรกะแล้วก็ใช่ `
+`...อย่างพวกฉันเองก็ไม่เข้าใจเหตุผลเลยสักนิดว่าทำไมภาพถึงปรากฏบนหลอดภาพโทรทัศน์ได้ `
+`แต่ก็คิดว่าเป็นเรื่องธรรมดาที่มีภาพฉายบนจอทีวี `
+`ถึงไม่รู้หลักการของหลอดภาพ แต่อย่างน้อยก็รู้ว่า "ถ้ากดสวิตช์ก็จะดูทีวีได้" `
+`...ไม่ต่างอะไรกับการทำพิธีขอฝนโดยไม่เข้าใจเรื่องมวลอากาศลอยตัวเลยสักนิด `
+`......พูดง่ายๆ คือถ้าไม่รู้หลักการ ทีวีก็ไม่ต่างจาก 'เวทมนตร์' `
+`ไม่สิ จะบอกว่าเป็นตัวเวทมนตร์เองเลยก็คงได้สินะ" `
+`"คุณรู้หรือเปล่าคะว่าโครงสร้างของหลอดภาพเป็นอย่างไร? `
+`เคยรื้อออกมาดูข้างในไหมคะ?" `
+`"...ไม่เคยเว้ย `
+`เหมือนจะเคยอ่านเจอโครงสร้างมันในหนังสือหรืออะไรสักอย่างอยู่หรอก แต่ยากจนไม่เข้าใจเลยสักนิด `
+`รู้สึกว่าพออิเล็กตรอนชนกับสารเรืองแสงแล้วจะเปล่งแสงหรืออะไรทำนองนั้นแหละ..." `
+`"นั่นเป็นหนังสือปลอมค่ะ `
+`ความจริงแล้ว ข้างในหลอดภาพมีภูตตัวน้อยที่เรียกว่าเกรมลินถูกขังอยู่ `
+`และพวกมันก็ทำงานด้วยเวทมนตร์ต่างหากล่ะคะ" `
+`"หาาา?! `
+`อย่าพูดอะไรบ้าๆ น่า เรื่องแบบนั้นจะเป็นไปได้ยังไงกันเล่า...!" `
+`"ทั้งที่ไม่เคยแอบมองดูข้างในหลอดภาพ แล้วทำไมถึงปฏิเสธล่ะคะ?" `
+`"...ถึงจะไม่เคยดูข้างใน แต่ฉันยืนยันได้เลยว่าภูตพรรค์นั้นไม่มีอยู่จริงแน่นอน!" `
+`"ในเมื่อที่นี่ไม่มีหลอดภาพ การพิสูจน์ให้เห็นจริงย่อมเป็นไปไม่ได้ค่ะ" `
+`"ก-ก็จริงว่า ณ วินาทีนี้มันพิสูจน์ไม่ได้ `
+`...แต่เดี๋ยวถ้าเอาทีวีที่ไหนสักเครื่องมาชำแหละให้ดู ก็ตอกหน้าหงายได้ทันทีอยู่แล้ว!" `
+`"นั่นหมายความว่า `
+`'ทฤษฎีเวทมนตร์' ของดิฉันที่ว่ามีเกรมลินถูกขังอยู่ในหลอดภาพและฉายภาพด้วยเวทมนตร์นั้น... `
+`ย่อมไม่อาจปฏิเสธได้จนกว่าจะได้ตรวจสอบสิ่งที่อยู่ข้างในหลอดภาพ ถูกต้องไหมคะ?" `
+`".........อึก `
+`.........อะไรกัน จะเล่นไม้นั้นเรอะ? `
+`คิดจะบอกว่ามันคือ 'การพิสูจน์ของปีศาจ' งั้นสิ? `
+`มุกเด็ดของพวกเธอที่เป็นแม่มดเลยนี่หว่า" `
+`"'การพิสูจน์ของปีศาจ' เป็นการเล่นลิ้นที่ฉวยโอกาสจากข้อเท็จจริงเชิงปฏิเสธซึ่งไม่อาจพิสูจน์ได้ค่ะ `
+`แต่เรื่องหลอดภาพเมื่อครู่นี้แตกต่างกัน `
+`เพียงแค่รื้อทีวีสักเครื่องเดียวก็จบเรื่องแล้วแท้ๆ" `
+`"...ก็จริงแฮะ `
+`มันต่างจาก 'การพิสูจน์ของปีศาจ' จริงๆ นั่นแหละ" `
+`"คำอธิบายทางวิทยาศาสตร์ที่คุณเสนอ กับคำอธิบายทางเวทมนตร์ที่ดิฉันเสนอ `
+`...อันใดอันหนึ่งในนั้นคือความจริงค่ะ `
+`และสิ่งนั้นจะถูกกำหนดให้แน่ชัดเมื่อได้ชะโงกดูข้างในหลอดภาพ `
+`ทว่า จนกว่าจะถึงวินาทีที่จะได้ตรวจดูนั้น พวกเราต่างไม่อาจปฏิเสธทฤษฎีของอีกฝ่ายได้ค่ะ" `
+`"กล่าวคือ ทั้งที่ความจริงมีเพียงหนึ่งเดียว `
+`แต่จนกว่าจะถึงวินาทีก่อนแอบมองเข้าไปในหลอดภาพ ความจริงสองประการที่ขัดแย้งกันกลับสามารถดำรงอยู่พร้อมกันได้ `
+`......มิติต่างโลกที่ความจริงซึ่งควรจะมีเพียงหนึ่ง กลับดำรงอยู่พร้อมกันได้ถึงสองสิ่ง" `
+`แมวในกล่อง เป็นหรือตายกันแน่? `
+`ถ้าเปิดกล่องออกก็จะรู้คำตอบ `
+`จะได้รู้ความจริง `
+`ทว่า จนกว่าจะเปิดกล่อง ย่อมสามารถอ้างได้ทั้งว่าแมวยังมีชีวิตอยู่ หรือแมวตายไปแล้ว `
+`สำหรับผู้ที่กล่าวอ้าง ทั้งสองสิ่งล้วนเป็นความจริงที่ "ถูกต้อง" ตามมุมมองของพวกเขา `
+`และแม้ทั้งสองฝ่ายจะขัดแย้งกัน แต่ตราบใดที่ยังไม่เปิดกล่อง ก็ไม่อาจหักล้างฝ่ายตรงข้ามได้ `
+`กล่าวคือ ความจริงสามารถดำรงอยู่พร้อมกันได้ถึงสองสิ่ง `
+`ทั้งที่เป็นกล่องซึ่งจุแมวได้เพียงตัวเดียว `
+`แต่กลับยัดแมวที่ยังมีชีวิตกับแมวที่ตายแล้วสองตัวไว้ด้วยกัน โลกต่างมิติอันแปลกประหลาด `
+`นี่แหละคือเกาะร็อกเค็นจิมะในยามนี้ `
+`......เกาะแห่งนี้ในยามนี้ คือโลกต่างมิติที่ทฤษฎีวิทยาศาสตร์กับทฤษฎีเวทมนตร์สามารถดำรงอยู่พร้อมกันได้ `
+`...สำหรับคุณซึ่งเป็นผู้อยู่อาศัยในโลกแห่งวิทยาศาสตร์ `
+`เผินๆ อาจรู้สึกราวกับว่าเกาะแห่งนี้ได้ถูกกลืนกินเข้าไปในโลกแห่งเวทมนตร์ `
+`นั่นอาจจะถูก แต่ก็ไม่ถูกต้องนัก `
+`หากว่ากันอย่างเคร่งครัด มันได้เคลื่อนจากโลกแห่งวิทยาศาสตร์มาอยู่กึ่งกลางระหว่างโลกแห่งวิทยาศาสตร์กับเวทมนตร์ต่างหาก `
+`ดังนั้น คุณจึงเห็นเผินๆ ราวกับว่าโลกกำลังเอียงไปทางฝั่งเวทมนตร์ `
+`......ทว่าแท้จริงแล้ว เกาะแห่งนี้ในยามนี้กำลังอยู่ในจุดที่ยุติธรรมอย่างยิ่งสำหรับโลกสองใบที่ขัดแย้งกัน `
+`"...ไม่ค่อยเข้าใจเท่าไหร่แฮะ... `
+`กึ่งกลางระหว่างความเป็นจริงกับเวทมนตร์? `
+`โลกที่ยุติธรรมอย่างยิ่ง? `
+`ตรงไหนกันฟะ `
+`มีแต่เรื่องที่ทำให้ฉันเสียเปรียบอย่างท่วมท้นทั้งนั้นเลยไม่ใช่เรอะ...!" `
+`"ถ้าเช่นนั้น ลองคิดแบบนี้ดูสิคะ `
+`นี่คือการพิจารณาคดีค่ะ `
+`ลองคิดว่าเป็นศาลที่คุณกับ{f:5:เบียทริเช่}กำลังหยิบยกข้ออ้างที่ขัดแย้งกันขึ้นมาสู้กันสิคะ `
+`จะเรียกว่าการพิจารณาคดีหลอดภาพก็ได้" `
+`"เด็กคนนั้นอ้างว่ามีภูตตัวน้อยอยู่ในหลอดภาพ `
+`และอธิบายออกมาเรื่อยๆ `
+`ว่าภูตที่อยู่ข้างในนั้นมีระบบนิเวศแบบไหน รูปร่างหน้าตาเป็นอย่างไร และมีพลังเวทแบบไหน `
+`......แล้วคุณล่ะคะ?" `
+`"...ก็คงไปศึกษาค้นคว้าในห้องสมุด แล้วเอาโครงสร้างของหลอดภาพมาอธิบายโต้กลับล่ะนะ" `
+`"ณ วินาทีนี้ ทั้งข้ออ้างของคุณและข้ออ้างของเด็กคนนั้นจึงดำรงอยู่พร้อมกันในศาลค่ะ `
+`......หากคุณยอมรับฟังข้ออ้างของเด็กคนนั้น `
+`มันอาจจะฟังดูเหมือนเป็นความจริงขึ้นมา หรืออาจจะมองเห็นเป็นความจริงขึ้นมาก็ได้ `
+`{i:นั่นคือสิ่งที่คุณเพิ่งได้ประจักษ์มาอย่างชัดเจนค่ะ}" `
 `"............" `
-`"At this moment, on Rokkenjima, witches and magic certainly may exist as truth. `
-`...However, until the moment that the cat's box is opened, that world is an uncertain wave function. `
-`The entire situation can be explained by both sides at the same time. `
-`However, there is one truth." `
-`"That set of truths shrinks with observation, `
-`and countless truths are weeded out to become one truth. `
-`It is like when, in court, `
-`the judge hands down his judgement. `
-`The two truths from the prosecutor's and the defense's claims... `
-`are reduced in number by the judgement and become one." `
-`"......To say it in your words, `
-`...this island right now is the world right before looking into a Braun tube, right...? `
-`Therefore, the science theory and the magic theory cannot be denied. `
-`And since they cannot be denied-" `
-`"Both can exist as truth. `
-`Therefore, both witches and magic can exist. `
-`...However, at the same time, your opinion of denial also exists as truth." `
-`"......It is a world where two conflicting things can exist at once. `
-`And, it is a world where conflicting truths cannot disprove each other. `
-`......Have you managed to understand...?" `
-`".........In other words, `
-`...no matter how much awesome magic Beato shows me, `
-`...it's only a claim of a "magical theory", and it doesn't disprove my position." `
-`"So, 'no matter what kind of magic Beato shows me in this world, `
-`it cannot become proof that magic exists'." `
-`"That's right. `
-`That child might even try to explain an apple falling from a tree with magic, `
-`perhaps by shaking her staff and magically plucking the apple, `
-`then claiming to be the thing that made it drop down to the earth." `
-`"However, that would be nothing more than another claim. `
-`None of your opponent's claims can prevent you from making yours. `
-`...In that sense, this world is quite "impartial" to both sides." `
-`"......I...get it... `
-`...Still, `
-`by that argument, if I show a sound argument with my "science theory", `
-`and it collides head on with her "magic theory", I also can't win against her. `
-`On top of that, the final judgement won't come until we peek into the Braun tube." `
-`"......Where is the Braun tube in this world? `
-`...Because it exists, there should be no reason for us to argue. `
-`...Why don't we just get along and peek into the Braun tube?" `
-`"If there really is a tiny person in there, it's my complete loss. `
-`Otherwise, it's my victory. `
-`...Why do we have to hold this debate without looking into the Braun tube?" `
-`"That itself is the "game" you are being challenged to. `
-`Maybe, instead of a court, I should use chess as an example. `
-`There, victory and loss are not determined by a judge. `
-`You who fight will decide it yourselves." `
-`"...Can you win an argument with an opponent in a screwed up world, where multiple truths can exist at the same time?" `
-`"In actual fact, didn't you lose an argument and surrender like this...?" `
-`".........Heh. `
-`...Heheheh." `
-`"That is all the advice I can give you now. `
-`If you wish, I can occasionally offer you counsel." `
-`"...Sure. `
-`Thanks, that really helps. `
-`...I'll avenge you." `
-`"Hohohoh, thank you. `
-`I look forward to it." `
-`"What's your name?" `
-`"...{f:5:Beatrice} used to be my name, but now that I have surrendered it, I do not have a name. `
-`......So, I shall take a temporary name. `
-`...{f:5:Virgilius}. `
-`...No, `
-`how about {f:5:Virgilia}?" `
-`"{f:5:Virgilia}. `
-`Like Valkyria? `
-`Wasn't that a name for goddesses that show up in myths?" `
-`"No. `
-`It means the guide who leads the way to {f:5:Beatrice}. `
-`...I will guide you to that child, who waits at the summit of Mount Purgatory. `
-`It ought to be a fitting name for such a guide." `
-`"Who would've guessed I'd accept help from a witch when I'm trying to deny witches. `
-`...I see. `
-`If this is a contradictory world where different claims can exist at the same time, I guess that's cool. `
-`...Ihihi, it's almost funny." `
-`"I am borrowing that child's words, but you truly are like a phoenix. `
-`...Your will to fight has already been revived. `
-`...Come, if your heart is prepared, return to your opponent, `
-`...return to the chessboard where that child is seated. `
-`...I look forward to seeing how far you can fight with my disciple." `
-`"Yeah, watch it. `
-`......I won't listen to her babbling anymore. `
-`I'll coolly fight to the end. `
-`I definitely won't get provoked by her any longer." `
-`"Then let us return. `
-`To the seat of the battle." `
-`"...O-Oh, Battler...! `
-`Where did you run off to? `
-`*cackle*! `
-`And I thought losers never came back for more." `
-`"...Sorry to keep you waiting. `
-`I've cooled my head a little." `
-`"And? `
-`Did you think of a response to that pleasant, thrilling, refreshing, highly acclaimed, wonderful fantasy battle between Teacher and meeeeeeee? `
-`Isn't that impossible to explain without fantasy? `
-`Hihhyahhahahahahahahahahahahahaah?!" `
-`"...Milady, `
-`didn't you just promise to be kind and act more gracefully?" `
-`"Ahhyahahahahaha, oh no, oh no. `
-`I just got in such a good mood when I saw Battler's face, you see? `
-`Look, look, look, how are you gonna respond to that battle just now, Battler? `
-`Hmmmmmm?" `
+`"ณ วินาทีนี้บนเกาะร็อกเค็นจิมะ แม่มดและเวทมนตร์อาจจะดำรงอยู่จริงในฐานะความจริงก็เป็นได้ `
+`...ทว่า นั่นคือโลกแห่งฟังก์ชันคลื่นอันไม่แน่นอนจนกว่าจะถึงวินาทีที่กล่องของแมวจะถูกเปิดออก `
+`ทุกสถานะสามารถอธิบายได้พร้อมๆ กัน `
+`แต่ความจริงมีเพียงหนึ่งเดียวค่ะ" `
+`"มันจะยุบตัวลงจากการถูกสังเกตการณ์ `
+`และความจริงนับไม่ถ้วนจะถูกคัดออกจนเหลือเพียงความจริงหนึ่งเดียว `
+`หากเปรียบกับในศาล `
+`นี่ก็คงคล้ายกับการทำหน้าที่ตัดสินคดีของผู้พิพากษา `
+`ความจริงสองประการที่ฝ่ายอัยการและฝ่ายจำเลยต่างกล่าวอ้าง... `
+`จะยุบตัวลงด้วยคำพิพากษาและกลายเป็นหนึ่งเดียวค่ะ" `
+`".........ถ้าจะยืมคำพูดของเธอมาใช้ สรุปก็คือ `
+`......เกาะแห่งนี้ในตอนนี้ คือโลกในวินาทีก่อนที่จะได้ชะโงกดูข้างในหลอดภาพ สินะ...? `
+`เพราะงั้น ทั้งทฤษฎีวิทยาศาสตร์ทั้งทฤษฎีเวทมนตร์ก็เลยปฏิเสธไม่ได้ทั้งคู่ `
+`...การที่ปฏิเสธไม่ได้ นั่นก็หมายความว่า—" `
+`"ทั้งสองอย่างสามารถดำรงอยู่ได้ในฐานะความจริงค่ะ `
+`ดังนั้นจึงมีความเป็นไปได้ที่ทั้งแม่มดและเวทมนตร์จะดำรงอยู่ `
+`...แต่ในเวลาเดียวกัน ความเห็นของคุณที่ปฏิเสธสิ่งเหล่านั้น ก็ดำรงอยู่พร้อมกันในฐานะความจริงได้เช่นกันค่ะ" `
+`".........โลกที่สองสิ่งที่ขัดแย้งกัน สามารถดำรงอยู่ได้พร้อมกัน `
+`และเป็นโลกที่ความจริงซึ่งขัดแย้งกัน ไม่อาจนำมาใช้เป็นเหตุผลเพื่อปฏิเสธอิกฝ่ายได้ `
+`.........พอจะเข้าใจขึ้นมาบ้างหรือยังคะ...?" `
+`"............นั่นสินะ `
+`...ไม่ว่าเบียโตะจะสำแดงเวทมนตร์สุดยอดแค่ไหนให้ฉันเห็น `
+`...นั่นก็เป็นเพียงการอ้าง 'ทฤษฎีเวทมนตร์' เท่านั้น ไม่นับเป็นการปฏิเสธฉันเลยสักนิด" `
+`"งั้นก็หมายความว่า 'ไม่ว่าเบียโตะจะสำแดงเวทมนตร์แบบไหนให้ฉันเห็น `
+`ในโลกนี้ สิ่งนั้นก็ไม่อาจนำมาเป็นหลักฐานว่าเวทมนตร์มีอยู่จริงได้' สินะ" `
+`"ถูกต้องแล้วค่ะ `
+`เด็กคนนั้นอาจพยายามอธิบายแม้กระทั่งการที่แอปเปิลร่วงจากต้นด้วยเวทมนตร์ `
+`เด็กคนนั้นอาจมองเผินๆ เหมือนกวัดแกว่งคทาแล้วเด็ดแอปเปิลด้วยเวทมนตร์ `
+`แล้ว 'อ้าง' ว่าตนเองเป็นผู้ทำให้มันร่วงหล่นลงสู่พื้นดินก็เป็นได้" `
+`"ทว่านั่น ก็เป็นเพียงข้ออ้างหนึ่งของเด็กคนนั้นเท่านั้นเองค่ะ `
+`ไม่ว่าเด็กคนนั้นจะอ้างอะไร ก็ไม่อาจปฏิเสธโอกาสที่คุณจะโต้แย้งได้ `
+`...ในแง่นั้น โลกนี้จึง 'ยุติธรรม' ต่อทั้งสองฝ่ายอย่างยิ่งค่ะ" `
+`"......อย่างนี้นี่เองสินะ... `
+`...แต่ก็นะ `
+`ถ้าว่าตามตรรกะนั้น ต่อให้ฉันยกเหตุผลที่ถูกต้องด้วย 'ทฤษฎีวิทยาศาสตร์' ขึ้นมา `
+`มันก็แค่ชนเข้ากับ 'ทฤษฎีเวทมนตร์' ของยัยนั่นตรงๆ ฉันก็ลบล้างยัยนั่นไม่ได้อยู่ดี `
+`แถมคำตัดสินชี้ขาด ก็จะไม่มีวันเกิดขึ้นจนกว่าเราจะได้ส่องดูในหลอดภาพด้วย" `
+`"......แล้วหลอดภาพของโลกนี้มันอยู่ที่ไหนล่ะ `
+`...ก็เท่ากับว่าพวกเราไม่จำเป็นต้องมาเถียงกันเลยน่ะสิ `
+`...มันไม่ใช่แค่เรื่องที่พวกเราไปจับมือกันส่องดูข้างในหลอดภาพให้รู้เรื่องหรอกเรอะ?" `
+`"ถ้าข้างในมีภูตจิ๋วอยู่จริงๆ ฉันก็แพ้หมดรูป `
+`ถ้าไม่มี ฉันก็เป็นฝ่ายชนะ `
+`...ทำไมพวกเราถึงต้องมาเปิดศึกวิวาทะกันโดยไม่ยอมส่องดูในหลอดภาพด้วยเล่า?" `
+`"นั่นแหละค่ะ คือ 'เกม' ที่เด็กคนนั้นท้าทายคุณ `
+`แทนที่จะเปรียบกับศาล ควรเปรียบเป็นหมากรุกน่าจะเหมาะกว่านะคะ `
+`ผู้แพ้ชนะไม่ได้ขึ้นอยู่กับการตัดสินของผู้พิพากษา `
+`แต่เป็นตัวพวกคุณที่กำลังต่อสู้กันต่างหากที่เป็นผู้ตัดสิน" `
+`"...ในโลกบ้าบอที่ความจริงดำรงอยู่พร้อมกันได้เนี่ย เราจะไปเถียงลบล้างอีกฝ่ายได้จริงเรอะ?" `
+`"ก็เห็นอยู่ชัดๆ ไม่ใช่หรือคะ ว่าคุณเพิ่งถูกต้อนจนมุมแล้วยอมจำนนอยู่ตรงนี้...?" `
+`".........เหอะ `
+`...เหะๆๆ" `
+`"สิ่งที่ดิฉันชี้แนะคุณได้ในตอนนี้ มีเพียงเท่านี้ค่ะ `
+`หากคุณต้องการ ดิฉันจะคอยให้คำแนะนำแก่คุณเป็นครั้งคราวนะคะ" `
+`"...อืม `
+`ขอบใจนะ ช่วยได้เยอะเลยว่ะ `
+`...แค้นของเธอ ฉันจะช่วยเอาคืนให้เอง" `
+`"โฮ่ะโฮ่ะโฮ่ะ ขอบคุณนะคะ `
+`จะคอยดูนะคะ" `
+`"แล้วเธอชื่ออะไรล่ะ?" `
+`"...{f:5:เบียทริเช่}เคยเป็นนามของดิฉัน แต่เมื่อได้ยกให้ไปแล้ว ตอนนี้จึงไม่มีนามใดๆ ค่ะ `
+`.........ถ้าเช่นนั้น ดิฉันจะขอใช้นามชั่วคราวก็แล้วกัน `
+`...{f:5:เวอร์กิลิอุส} `
+`...ไม่สิ `
+`{f:5:เวอร์กิลเลีย} เป็นอย่างไรบ้างคะ?" `
+`"{f:5:เวอร์กิลเลีย} `
+`วาลคิรีเหรอ? `
+`ชื่อเทพีในตำนานอะไรนั่นหรือเปล่า?" `
+`"ไม่ใช่หรอกค่ะ `
+`หมายถึงผู้นำทางไปสู่{f:5:เบียทริเช่}ต่างหาก `
+`...ดิฉันจะนำทางคุณไปยังเด็กคนนั้นที่เฝ้ารออยู่บนยอดเขาแดนชำระ `
+`คงเป็นชื่อที่เหมาะสมกับผู้นำทางเช่นนั้นสินะคะ" `
+`"คนที่จะปฏิเสธแม่มดอย่างฉัน กลับต้องมายืมมือแม่มดช่วยซะได้ `
+`...เข้าใจล่ะ `
+`ถ้าเป็นโลกที่ย้อนแย้งและคำกล่าวอ้างที่ต่างกันดำรงอยู่ได้พร้อมกันล่ะก็ แบบนี้ก็คงเข้าท่าเหมือนกัน `
+`...อิฮิฮิ ตลกร้ายชะมัด" `
+`"ขอยืมคำพูดของเด็กคนนั้นหน่อยเถอะค่ะ คุณเนี่ยเหมือนนกฟีนิกซ์จริงๆ เลยนะ `
+`...จิตวิญญาณแห่งการต่อสู้ฟื้นคืนกลับมาแล้วสินะคะ `
+`...เอาล่ะ ถ้าเตรียมใจพร้อมแล้ว ก็จงกลับไปหาเด็กคนนั้น `
+`...กลับไปนั่งตรงข้ามกระดานหมากรุกที่เด็กคนนั้นนั่งรออยู่เถิดค่ะ `
+`...ดิฉันจะรอดูนะคะ ว่าคุณจะต่อสู้กับลูกศิษย์ของดิฉันไปได้ไกลสักแค่ไหน" `
+`"เออ คอยดูเถอะ `
+`............ฉันจะไม่ยอมฟังคำละเมอเพ้อเจ้อของยัยนั่นอีกแล้ว `
+`ฉันจะยืนหยัดต่อสู้ในแบบของฉันอย่างเยือกเย็นที่สุด `
+`ไม่มีทางยอมตกหลุมพรางยั่วยุของยัยนั่นอีกเด็ดขาด" `
+`"ถ้าเช่นนั้นก็กลับกันเถิดค่ะ `
+`สู่สมรภูมิแห่งการต่อสู้" `
+`"...โอ๊ะ......โอ้ แบทเลอร์...! `
+`เจ้าหายหัวไปไหนมาเล่า `
+`คุ-คุ-คุ! `
+`ข้านึกว่าหมาขี้แพ้จะไม่กล้าโผล่หัวมาอีกแล้วเสียอีก?" `
+`"...โทษทีที่ให้รอ `
+`ฉันไปทำหัวให้เย็นลงมาน่ะ" `
+`"แล้วยังไงล่ะะะ? `
+`คิดคำตอบต่อศึกแฟนตาซีอันแสนหฤหรรษ์ สะใจ สดชื่น โคตรยอดเยี่ยมปรบมือกึกก้องระหว่างข้ากับท่านอาจารย์ได้รึยังล่ะะะะะ? `
+`เรื่องพรรค์นั้น ถ้าไม่ใช่แฟนตาซีก็อธิบายไม่ได้เลยใช่ไหมเล่าาา? `
+`ฮิเฮียะฮะฮะฮะฮะฮะฮะฮะฮะฮ่าาา?!" `
+`"...คุณหนูขอรับ `
+`เพิ่งจะทรงรับปากว่าจะปฏิบัติตนอย่างสุภาพและสง่างามไปเมื่อครู่นี้เองมิใช่หรือขอรับ?" `
+`"อ๊ะฮ่าฮ่าฮ่าฮ่า แย่จริงเชียวๆ `
+`พอเห็นหน้าแบทเลอร์เข้า มันก็อดอารมณ์ดีขึ้นมาไม่ได้นี่นา? `
+`เอ้าๆๆ แล้วแบทเลอร์ เจ้าจะมีปฏิกิริยาอย่างไรกับการต่อสู้เมื่อครู่นี้กันเล่า? `
+`หืมมม?" `
 `"............ `
-`...Battle? `
-`What battle?" `
-`"...Whaat?" `
-`"In this rose garden, `
-`where do you see those spears, `
-`and towers you made lying around? `
-`......They aren't here, are they? `
-`...In other words, it's just like the inside of a Braun tube." `
-`"...The inside of a Braun tube?? `
-`*cackle* What in the world are you talking about now...?" `
-`"At this very moment, `
-`there's nothing at all in the rose garden. `
-`Towers may have been sprouting with magic until a short while ago. `
-`However, that's only the case until we see what's inside the Braun tube. `
-`...That magical battle is nothing more than your interpretation, your claim. `
-`The fact that there's absolutely nothing to see here now proves it." `
-`"This is how I argue back about that witch's battle just now. `
-`Right now, there isn't anything here, which proves that nothing happened...!" `
+`...ต่อสู้เหรอ? `
+`มีอะไรเกิดขึ้นงั้นเรอะ?" `
+`"...อะไรรึ?" `
+`"ในสวนกุหลาบแห่งนี้น่ะ `
+`มีหอก มีหอคอยที่พวกเธอเสกงอกออกมา `
+`หล่นเกลื่อนกลาดอยู่ที่ไหนกัน `
+`............ไม่เห็นจะมีเลยสักนิดไม่ใช่เรอะ `
+`...พูดง่ายๆ นี่แหละคือสิ่งที่อยู่ข้างในหลอดภาพไงล่ะ" `
+`"...ข้างในหลอดภาพ อย่างนั้นรึ?? `
+`คุ-คุ-คุ คิดจะเริ่มพล่ามเรื่องพิลึกอะไรขึ้นมาอีกล่ะนั่น...?" `
+`"ในตอนนี้ `
+`ไม่มีอะไรอยู่ในสวนกุหลาบเลย `
+`...จนถึงเมื่อกี้อาจจะมีหอคอยงอกขึ้นมาด้วยเวทมนตร์ก็ได้ `
+`แต่นั่นมันก็แค่ตอนก่อนที่จะได้เห็นข้างในหลอดภาพเท่านั้น `
+`......ศึกเวทมนตร์นั่นก็เป็นแค่การตีความ เป็นแค่ข้ออ้างของเธอ `
+`การที่ตอนนี้ที่นี่ไม่มีอะไรเลย นั่นแหละคือหลักฐาน" `
+`"ฉันขอโต้แย้งเรื่องการต่อสู้ของแม่มดเมื่อกี้แบบนี้ `
+`การที่ตอนนี้ที่นี่ไม่มีอะไรเลย ย่อมเป็นหลักฐานว่าไม่มีอะไรเกิดขึ้นทั้งนั้น...!" `
 `"......... `
-`...Hahaha, hahahahaha! `
-`Come now, of course I can't make a huge mess when it's only the first twilight, and I am rather fond of that rose garden, you see? `
-`To prevent any damage, I had the fight occur inside a barrier. `
-`So it's only natural that it wouldn't have any influence on reality." `
-`"...That's your claim? `
-`Well, I guess that works." `
-`"However! `
-`At this point in time, there is nothing in the rose garden. `
-`So nothing stands in the way of my claim that there was no magic done here!!" `
-`"W-Wait, wait, can you deny my magic with a mess like that?! `
-`It is impossible to prove that magic "does not exist"! `
-`It's a "Devil's Proof"!!" `
-`"At this point in time, this garden is the truth! `
-`The instant you look inside, the tiny people inside the Braun tube will vanish. `
-`And there are no traces of magic here at all! `
-`So that battle between you witches "did not take place"!!" `
-`"Wh- `
-`What the... `
-`Th-that counter...?! `
-`That power, `
-`...c-could it be...?!" `
-`"...Have you forgotten, Milady? `
-`It is the Multi-layered Worlds Reduction Technique. `
-`The power of a Finite Witch, the counter to the power of an Endless Witch. `
-`Only an Endless Witch can perceive it, and it is most effective against such a witch." `
-`"Sch-Schrodinger's cat box?! `
-`......Th-That old hag of a witch... What an uncalled-for hint!!" `
-`"We've lost time. `
-`Including the five servants and Grandfather, there are six corpses! `
-`Let me check the scene. `
-`I've been trudging along wasting time. `
-`From now on, I'll speed things up, okay?" `
-`"Take a seat, {f:5:Beatrice}!! `
-`It's finally the first twilight, isn't it? Let's start the real thing. `
-`Show me what you've got!!!" `
+`......ฮะๆ ฮ่าๆๆๆๆ! `
+`นี่แน่ะ ข้าจะไปอาละวาดใหญ่โตตั้งแต่ราตรีแรกได้อย่างไรกัน อีกอย่างข้าเองก็ค่อนข้างถูกใจสวนกุหลาบแห่งนี้ด้วยนะ? `
+`เพื่อไม่ให้เกิดความเสียหาย ข้าจึงต่อสู้ภายในปราการเวทต่างหาก `
+`เพราะฉะนั้น ย่อมเป็นธรรมดาอยู่แล้วที่มันจะไม่ส่งผลกระทบใดๆ ต่อโลกแห่งความเป็นจริง" `
+`"......นั่นคือ "ข้ออ้าง" ของเธอสินะ? `
+`เออ จะว่าอย่างนั้นก็ได้แหละ" `
+`"แต่ว่านะ! `
+`ในตอนนี้ไม่มีอะไรอยู่ในสวนกุหลาบ `
+`เพราะงั้นมันจึงไม่ได้ขัดขวางข้ออ้างของฉันที่ว่าไม่มีเวทมนตร์อะไรทั้งนั้นเลยสักนิดเดียว!!" `
+`"ด-เดี๋ยวสิ ใช้ตรรกะพรรค์นั้นมาปฏิเสธเวทมนตร์ของข้าได้ด้วยรึ?! `
+`การจะพิสูจน์ว่าเวทมนตร์ "ไม่มีอยู่จริง" น่ะเป็นไปไม่ได้! `
+`มันคือ "การพิสูจน์ของปีศาจ" เชียวนะ!!" `
+`"สวนกุหลาบในตอนนี้นี่แหละคือความจริง! `
+`ทันทีที่ชะโงกหน้าเข้าไปดู ภูตข้างในหลอดภาพก็ระเหยหายไปแล้ว `
+`แล้วที่นี่ก็ไม่มีร่องรอยเวทมนตร์อะไรสักอย่าง! `
+`เพราะงั้นศึกแม่มดของพวกเธอ "ไม่ได้เกิดขึ้นจริง" เว้ย!!" `
+`"อ- `
+`......อะไรกัน `
+`ห-หมากแก้ตานั้นมัน......?! `
+`พลังนั่น, `
+`...ร-หรือว่าจะเป็น...?!" `
+`"...ทรงลืมไปแล้วหรือขอรับ คุณหนู `
+`นั่นคือวิชาบีบอัดพหุพิภพขอรับ `
+`พลังของแม่มดแห่งความจำกัด ซึ่งเป็นขั้วตรงข้ามกับพลังของแม่มดแห่งนิรันดร์ `
+`มีเพียงแม่มดแห่งนิรันดร์เท่านั้นที่หยั่งรู้ได้ และมันส่งผลร้ายแรงที่สุดต่อแม่มดแห่งนิรันดร์ขอรับ" `
+`"ก-"กล่องแมวของชเรอดิงเงอร์" รึ?! `
+`.........อ-......นังแม่มดแก่คนนั้น... ชี้โพรงให้กระรอกไม่เข้าเรื่อง!!" `
+`"เสียเวลาไปเยอะแล้ว `
+`คนรับใช้ 5 คนกับท่านปู่ รวมแล้วศพ 6 ศพ! `
+`ขอตรวจสอบสถานการณ์หน่อยเถอะ `
+`ฉันมัวแต่อืดอาดยืดเยื้อจนเสียเวลาไปเปล่าๆ `
+`จากนี้ไปจะเดินหน้าให้เร็วขึ้นล่ะนะ?" `
+`"นั่งลงซะ {f:5:เบียทริเช่}!! `
+`ในที่สุดก็ถึงราตรีแรกแล้วนี่ ของจริงเริ่มขึ้นแล้วเว้ย `
+`ดาหน้าเข้ามาเลยสิวะ!!!" `

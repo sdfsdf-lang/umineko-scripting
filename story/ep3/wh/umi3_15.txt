@@ -1,876 +1,876 @@
-`...30 minutes had already passed since Rudolf's group had left the guesthouse. `
-`By any measure, their return was too late. `
-`...And Krauss and Natsuhi, who waited by the entrance, were reaching the limits of their patience. `
-`The chain was set on the door. `
-`That was a precaution in the event that Rudolf's group was attacked and the master key stolen from them. `
-`For that reason, they needed to wait by the entrance like this for the others to return... `
-`"...They really are too late. `
-`Don't you think something might have happened to them...?" `
-`"......Indeed..." `
-`Krauss glanced between his watch and the door, struggling to keep his composure. `
-`"If...something happened to prevent them from returning..." `
-`"...A terrible thought, but it seems we should ready ourselves for that possibility. `
-`...So, it really was too reckless after all." `
-`"Th-That is what I said...! `
-`Why did they go outside when they knew it was this dangerous...?! `
-`How foolish! `
-`Why go outside, even though Rosa-san had just been attacked...?!!" `
-`"......Nothing will come of saying that now. `
-`...At any rate, there are now three adults in the guesthouse. `
-`Me, you, `
-`...and Eva, who's asleep with a high fever." `
-`At that time, the forceful sound of a door being opened came from the hallway, and they heard Eva's panicked voice. `
-`...That voice kept calling out Hideyoshi's name. `
-`...It seemed as though she'd had a bad dream or something due to her fever...and was calling for her husband. `
-`"Eva-san, `
-`...what is it, are you okay...?" `
-`"...Wh-Where is my husband?! `
-`My husband isn't here!! `
-`Even though he promised that he'd stay with me the whole time! `
-`Even though he promised that he'd grasp my hand the whole time!!" `
-`...Krauss was struck dumb by this attitude of hers, which she had never shown in front of him before, but Natsuhi understood her feelings. `
-`"...C-Calm down... `
-`Hideyoshi-san is with Rudolf-san and Kyrie-san, and they're outside right now." `
-`"Outside?!?! `
-`Wh-Wh-Why, `
-`why did he go outside, `
-`after he promised that he'd stay with me the whole time?! `
-`You mustn't go outside, the witch is outside, you mustn't go, you'll be killed!! `
-`Waaaaaaaaaaaaaaaaaaaahhh...!!" `
-`"...Eva, calm yourself. `
-`...Hideyoshi-san returned to the mansion with Rudolf and Kyrie-san." `
-`"Why did he have to go to the mansion?!! `
-`Why did he go outside, even though it's safe here?!! `
-`Why did he go back to the mansion?!!" `
+`...เวลาก็ล่วงเลยไปกว่า 30 นาทีแล้ว นับตั้งแต่พวกรูดอล์ฟออกจากเกสต์เฮาส์ไป `
+`ไม่ว่าจะมองอย่างไร ก็ถือว่ากลับมาช้าเกินไปแล้ว `
+`...ความร้อนใจของเคราส์กับนัตสึฮิที่เฝ้ารออยู่ตรงโถงทางเข้าก็พุ่งขึ้นมาจนถึงขีดจำกัด `
+`โซ่คล้องประตูถูกเกี่ยวเอาไว้ `
+`นั่นเป็นมาตรการป้องกัน เผื่อในกรณีที่พวกรูดอล์ฟถูกจู่โจมและโดนชิงกุญแจมาสเตอร์ไป `
+`ด้วยเหตุนี้ จึงจำเป็นต้องมารอการกลับมาของพวกเขาอยู่ตรงโถงทางเข้าเช่นนี้... `
+`"......ช้าเกินไปแล้วจริงๆ ค่ะ `
+`หรือว่าจะเกิดอะไรขึ้นกับพวกเขากันแน่...?" `
+`"............อืม..." `
+`เคราส์มองสลับระหว่างนาฬิกากับประตู พยายามอย่างยิ่งที่จะรักษาท่าทีสุขุมเอาไว้ `
+`"หากว่า...มีเรื่องอะไรที่ทำให้พวกเขาไม่สามารถกลับมาได้ขึ้นมาจริงๆ แล้วละก็......" `
+`"...แม้จะเป็นการคาดเดาที่ทำใจยาก แต่คงต้องเริ่มเตรียมใจรับความเป็นไปได้นั้นไว้แล้วล่ะ `
+`......การกระทำนั่น มันประมาทเกินไปจริงๆ" `
+`"ด-ดิฉันก็บอกไปแบบนั้นแล้วนี่คะ...! `
+`ทั้งที่รู้อยู่แก่ใจว่าข้างนอกอันตรายขนาดนั้น ทำไมถึงยังออกไปกันอีก...! `
+`ช่างโง่เขลาเหลือเกินค่ะ! `
+`ทั้งที่คุณโรซ่าเพิ่งจะโดนเล่นงานแท้ๆ ทำไมถึงออกไปข้างนอกกันอีกล่ะคะ...!!" `
+`".........พูดตอนนี้ไปก็ช่วยอะไรไม่ได้แล้วล่ะ `
+`...ยังไงก็ตาม ตอนนี้ผู้ใหญ่ในเกสต์เฮาส์เหลือแค่สามคน `
+`ฉัน นัตสึฮิ `
+`......แล้วก็มีแค่เอวาที่นอนซมด้วยพิษไข้สูงอยู่เท่านั้น" `
+`ตอนนั้นเอง ก็มีเสียงเปิดประตูดังลั่นมาจากทางเดิน พร้อมกับเสียงกรีดร้องอย่างตื่นตระหนกของเอวา `
+`...เสียงนั้นตะโกนเรียกชื่อของฮิเดโยชิไม่หยุด `
+`......ดูเหมือนว่าเธอจะเพ้อจากพิษไข้สูง หรือไม่ก็ฝันร้ายอะไรบางอย่าง...จนละเมอเรียกชื่อสามีออกมา `
+`"คุณเอวา... `
+`เกิดอะไรขึ้นหรือคะ เป็นอะไรหรือเปล่า...?" `
+`"ค...คนของฉันอยู่ไหนน่ะ?! `
+`คนของฉันไม่อยู่นี่!! `
+`ทั้งที่สัญญากันแล้วว่าจะอยู่ด้วยกันตลอดเวลาแท้ๆ! `
+`ทั้งที่สัญญากันแล้วว่าจะคอยจับมือฉันไว้ตลอดเวลาแท้ๆ ทำไมกันล่ะ!!" `
+`...เคราส์ยืนอึ้งกับท่าทางแบบนั้นที่เธอไม่มีทางแสดงให้เขาเห็นเด็ดขาด แต่นัตสึฮิกลับเข้าใจความรู้สึกของเธอเป็นอย่างดี `
+`"......จ-ใจเย็นๆ ก่อนนะคะ... `
+`คุณฮิเดโยชิไปกับพวกคุณรูดอล์ฟ ตอนนี้ออกไปข้างนอกอยู่ค่ะ" `
+`"ออกไปข้างนอกเนี่ยนะ?!!? `
+`ท-ท-ทำไมกันล่ะ `
+`ทั้งที่เขาสัญญากับฉันว่าจะอยู่ด้วยกันตลอดเวลาแท้ๆ `
+`ทำไมถึงออกไปข้างนอกแบบนั้นกันล่ะ?! `
+`ออกไปข้างนอกไม่ได้นะ ข้างนอกมีแม่มดอยู่ ออกไปไม่ได้ ไม่อย่างนั้นจะโดนฆ่าเอานะ!! `
+`หวาาาาาาาาาาาาาาาาา...!!" `
+`"...เอวา ใจเย็นๆ ก่อนสิ `
+`......คุณฮิเดโยชิกลับไปที่คฤหาสน์พร้อมกับรูดอล์ฟและคุณคิริเอะน่ะ" `
+`"ทำไมต้องไปที่คฤหาสน์ด้วยล่ะ!! `
+`ทั้งที่อยู่ที่นี่ก็ปลอดภัยแท้ๆ ทำไมถึงปล่อยให้ออกไปข้างนอกกันล่ะ!! `
+`ทำไมถึงต้องกลับไปที่คฤหาสน์ด้วยเล่า!!" `
 `"............ `
-`...They went to get enough food to last until tomorrow. `
-`...Hideyoshi-san was worried about your health...and said that was partly why he wanted to go..." `
-`"When will they come back?! `
-`When will they come back?! `
-`Don't go outside, don't go to the rose garden, don't go to the mansion!! `
-`The witch is there, the Golden Witch is walking about! `
-`If she finds you, you'll be killed, you'll definitely be killed!! `
-`When will my husband come back?!" `
-`"......They left here thirty minutes ago. `
-`We are waiting for their return." `
-`"Th-Thirty minutes ago?! `
-`Isn't that strange? Why would it take so much time for them to go to the mansion to get food and come back?! `
-`And why are you two just standing around here?! `
-`We have to go get them!! `
-`We have to hurry to where they are!! `
-`Eeeeeeeeeeeekkk!!" `
-`Eva probably had quite a nightmare. `
-`...And, because it had continued even after she woke up, she could no longer hide her panic. `
-`Natsuhi tried calming her down, but all it did was make Eva's emotions explode even more. `
-`...Maybe they heard that disturbance. `
-`Battler and the kids, who had supposedly been on the second floor, were peeking their faces through the crack of the lobby door. `
-`Krauss, Natsuhi, Eva. `
-`And Battler, George, Jessica, Nanjo. `
-`...Everyone in the guesthouse had gathered by the entrance...and understood the current situation. `
-`"I agree with Mother. `
-`We should go to check on Father and the rest." `
-`"Yeah, that's right. `
-`It's even possible that their load's too heavy and they're having trouble carrying it. `
-`They should welcome some extra hands." `
-`"...Th-This happened right after Rosa-san was attacked. `
-`...This may have been a secondary disaster connected to that. `
-`We should act with caution here and..." `
-`"Don't be a fool!! `
-`What do you mean, caution?! `
-`Are you saying we should let my husband die, even though he might be begging for help?! `
-`I'm going to look, and the cowards can stay here!!" `
-`Looking agitated, Eva raised her gun. `
-`Judging by her face, it would be useless for anyone to try and stop her. `
-`...George, who realized that first, raised his head. `
-`"I'll go as well. `
-`You will too, right, Battler-kun? `
-`The more people, the better...!" `
-`"S-Sure!! `
-`Aunt Eva, we're coming even if you tell us not to." `
-`"...I-I'm coming too...! `
-`I can't be the only one to hide in a safe place...!" `
-`"Jessica, you must not go outside!! `
-`Stay here with me. `
-`Got it?!" `
-`It was like they were implying that those three had already been killed anyway, so going outside would be pointless. `
-`Natsuhi realized that Eva felt like her heart had been gouged out, but she spoke out strongly as Jessica's mother. `
-`".........You're right. `
-`That should be fine. `
-`Let's have Nii-san's family keep an eye on the guesthouse. `
-`This is a problem for my family and Battler-kun's. `
-`And I wonder if Doctor Nanjo would mind coming too. `
-`Just in case." `
-`"......In the hall of the mansion, Battler, Eva, George, and Nanjo... `
-`found the corpses of Rudolf, Kyrie, and Hideyoshi." `
-`"......The fourth through sixth twilights? `
-`Then, the corpses were pierced through the forehead, chest, and stomach with those demon stakes?" `
-`"Yes. `
-`...The demon stakes were buried into them: one in Rudolf's forehead, `
-`one in Hideyoshi's chest, `
-`and one in Kyrie's stomach." `
-`"The disorder of the clothing on all three suggests that they were fighting or running away. `
-`Since the three corpses were not found right next to each other, it is hypothesized that after coming into contact with the culprit, they attempted some form of resistance." `
-`"......And they had stakes in the forehead, chest, and stomach. `
-`...Horrible, just like usual..." `
+`......ตกลงกันว่าจะไปเอาเสบียงสำหรับวันพรุ่งนี้น่ะ `
+`...คุณฮิเดโยชิเป็นห่วงอาการป่วยของเธอ ก็เลยบอกว่าจะไปเพื่อการนั้นด้วย..." `
+`"แล้วจะกลับมาเมื่อไหร่ล่ะ?! `
+`เมื่อไหร่จะกลับมากันเล่า?! `
+`ไปข้างนอกไม่ได้นะ สวนกุหลาบก็ไม่ได้ คฤหาสน์ก็ไม่ได้ทั้งนั้น!! `
+`แม่มดอยู่ที่นั่น แม่มดทองคำกำลังเดินเพ่นพ่านอยู่! `
+`ถ้าโดนเจอเข้าจะถูกฆ่านะ โดนฆ่าตายแน่ๆ!! `
+`คนของฉันจะกลับมาเมื่อไหร่กันล่ะ?!" `
+`".........พวกเขาออกจากที่นี่ไปเมื่อ 30 นาทีก่อนค่ะ `
+`พวกเราเองก็กำลังรอการกลับมาอยู่ค่ะ" `
+`"ส...30 นาทีเหรอ?! `
+`แบบนั้นมันแปลกแล้วไม่ใช่เหรอ แค่ไปเอาเสบียงที่คฤหาสน์แล้วกลับมา ทำไมถึงต้องใช้เวลานานขนาดนั้นด้วยล่ะ?! `
+`แล้วทำไมพวกเธอถึงมัวมายืนเหม่อกันอยู่ที่นี่ล่ะยะ?! `
+`ต้องไปรับสิ!! `
+`ต้องรีบไปหาคนคนนั้นเดี๋ยวนี้!! `
+`ฮี๊~~~~~~!!" `
+`เอวาคงจะได้เห็นฝันร้ายที่เลวร้ายอย่างเหลือเกิน `
+`...และเมื่อลืมตาตื่นขึ้นมาแล้วพบว่ามันยังคงดำเนินอยู่ เธอก็ไม่อาจซ่อนความเสียสติเอาไว้ได้อีกต่อไป `
+`นัตสึฮิพยายามจะทำให้เธอสงบลง ทว่ากลับยิ่งทำให้เปลวอารมณ์ของเอวาระเบิดออกมามากขึ้นไปอีก `
+`......คงจะได้ยินเสียงเอะอะโวยวายนั้นกันแล้วกระมัง `
+`ประตูห้องโถงแง้มออกเป็นช่องแคบๆ แล้วพวกแบทเลอร์ที่น่าจะอยู่บนชั้นสองก็ชะโงกหน้าออกมามอง `
+`เคราส์, นัตสึฮิ, เอวา `
+`และแบทเลอร์, จอร์จ, เจสสิก้า, นันโจ `
+`...ทุกคนในเกสต์เฮาส์มารวมตัวกันที่โถงทางเข้า และเข้าใจสถานการณ์ที่เป็นอยู่เรียบร้อยแล้ว `
+`"ผมเห็นด้วยกับความเห็นของคุณแม่นะ `
+`พวกเราควรจะไปดูพวกคุณพ่อหน่อยดีกว่า" `
+`"อ่า นั่นสิ `
+`อาจจะเพราะขนของเยอะจนเสียเวลาก็ได้นี่หว่า `
+`มีคนไปช่วยเพิ่มคงจะดีกว่าอยู่แล้ว" `
+`"......น-นี่มันเพิ่งจะหลังจากที่คุณโรซ่าโดนเล่นงานเองนะขอรับ `
+`...มีความเป็นไปได้ว่าอาจจะเกิดภัยต่อเนื่องตามมา `
+`ตรงนี้เราควรจะรอบคอบเข้าไว้ก่อนสักหน่อย..." `
+`"อย่ามาพูดบ้าๆ นะ!! `
+`รอบคอบอะไรของนายกันยะ?! `
+`จะบอกให้ปล่อยสามีฉันที่อาจจะกำลังร้องขอความช่วยเหลือให้ตายไปงั้นเหรอ?! `
+`ฉันจะไปดูเอง พวกคนขี้ขลาดก็รออยู่ที่นี่ไปสิ!!" `
+`เอวายกปืนขึ้นมาด้วยท่าทางกระวนกระวายใจ `
+`เมื่อดูจากสีหน้าของเธอแล้ว คงไม่มีใครสามารถห้ามปรามได้อีกต่อไป `
+`...จอร์จที่สังเกตเห็นเรื่องนั้นเป็นคนแรกเงยหน้าขึ้นมา `
+`"ผมไปด้วยครับ `
+`แบทเลอร์คุงก็จะไปด้วยใช่ไหม? `
+`คนเยอะกว่าย่อมดีกว่าอยู่แล้ว...!" `
+`"อ-โอ้!! `
+`ป้าเอวา ถึงจะบอกว่าอย่าตามไป ฉันก็จะตามไปอยู่ดีนั่นแหละ" `
+`"...ช-ฉันก็จะไปด้วย...! `
+`จะให้ฉันหลบอยู่ในที่ปลอดภัยคนเดียวได้ยังไงกันเล่า...!" `
+`"เจสสิก้า ลูกห้ามออกไปข้างนอกเด็ดขาดนะคะ!! `
+`อยู่กับแม่ที่นี่แหละค่ะ `
+`เข้าใจไหมคะ?!" `
+`นั่นแทบจะไม่ต่างอะไรกับการสื่อเป็นนัยเลยว่า ถึงอย่างไรสามคนนั้นก็คงถูกฆ่าไปแล้ว การออกไปข้างนอกจึงไร้ความหมาย `
+`นัตสึฮิเองก็รู้ดีว่าคำพูดนั้นเชือดเฉือนหัวใจของเอวาอย่างรุนแรง แต่ในฐานะแม่ของเจสสิก้า เธอก็จำเป็นต้องเอ่ยคำนั้นออกมาอย่างเด็ดขาด `
+`"...............นั่นสินะ `
+`เอาแบบนั้นก็คงดีเหมือนกัน `
+`ครอบครัวของพี่เคราส์น่ะ อยู่เฝ้าเกสต์เฮาส์ไปเถอะ `
+`นี่มันเป็นปัญหาของครอบครัวฉัน กับครอบครัวของแบทเลอร์คุง `
+`แล้วก็ ช่วยให้หมอนันโจตามไปด้วยอีกคนจะได้ไหมนะ `
+`เผื่อว่าจะมีเหตุฉุกเฉินอะไรขึ้นมาน่ะจ๊ะ" `
+`"......ที่โถงคฤหาสน์ ทั้งสี่คน อันได้แก่ แบทเลอร์, เอวา, จอร์จ และนันโจ... `
+`ได้พบศพของรูดอล์ฟ, คิริเอะ และฮิเดโยชิ รวมสามคนค่ะ" `
+`".........หมายความว่าเป็นราตรีที่สี่ถึงหกงั้นเหรอ? `
+`งั้นที่ศพ ก็มีหมุดปีศาจนั่นปักอยู่ที่หน้าผาก อก แล้วก็ท้องเหรอ?" `
+`"ค่ะ `
+`......ที่หน้าผากของรูดอล์ฟหนึ่งเล่ม `
+`ที่อกของฮิเดโยชิหนึ่งเล่ม `
+`และที่หน้าท้องของคิริเอะอีกหนึ่งเล่ม มีหมุดปีศาจตอกฝังอยู่ค่ะ" `
+`"ทั้งสามคนมีร่องรอยเสื้อผ้าหลุดลุ่ยอันส่อว่าน่าจะมีการต่อสู้ขัดขืนหรือวิ่งหนี `
+`ศพทั้งสามไม่ได้นอนอยู่ติดกัน จึงสันนิษฐานได้ว่าหลังจากเผชิญหน้ากับคนร้ายแล้ว พวกเขาได้พยายามขัดขืนในระดับหนึ่งค่ะ" `
+`".........โดนหมุดปักหน้าผาก อก แล้วก็ท้องงั้นเรอะ `
+`......สยดสยองไม่เปลี่ยนเลยนะ..." `
 `"............" `
-`Even though Ronove knew it would be superfluous, he contemplated telling Battler the truth. `
-`...Normally, the witch would have killed them in a much, much more horrible way. `
-`...The corpses had been left in this manner only because Beato had suggested to the witch that she show restraint. `
-`The new witch, thinking it would fit well enough as long as she gouged them with stakes, `
-`...would probably have just stuck a stake into a lump of meat that wasn't even shaped like a Human. `
-`Rosa's and Maria's corpses were a particularly striking example. `
-`...If they'd been killed as the Golden Witch had wished, just how gruesome would the corpses have been? `
-`Beato had changed that into the "still better" kind of killing Battler had mentioned earlier. `
-`Wanting to have Beato's small bit of thoughtfulness appreciated, he thought of telling Battler about this. `
-`...But judging by Battler's eyes, that might do more harm than good. `
-`To humans, the gap between being alive and being dead is very large. `
-`Saying that she'd given them better deaths might have made it possible for a demon to understand her feelings and pardon her, `
-`but there was no way a Human would be so accepting. `
-`Understanding this, Ronove remained silent despite knowing of Beato's modest efforts... `
-`"Just like usual, let's start by checking whether the corpses are dead. `
-`...Ronove, please declare it in red." `
+`แม้โรโนเว่จะรู้ดีว่ามันเกินจำเป็น แต่เขาก็คิดว่าควรบอกความจริงกับแบทเลอร์หรือไม่ `
+`...อันที่จริงแล้ว แม่มดผู้นั้นได้สังหารพวกเขาอย่างโหดเหี้ยมทารุณยิ่งกว่านี้มากนัก `
+`......ที่สภาพศพจบลงเพียงเท่านี้ ก็เพราะเบียโตะเป็นฝ่ายเสนอแนะให้แม่มดผู้นั้นยับยั้งชั่งใจไว้ `
+`แม่มดคนใหม่ผู้โหดเหี้ยมตนนั้น คิดเพียงแค่ว่าขอให้สอดคล้องกับการควักเฉือนด้วยหมุดก็พอแล้ว `
+`......อาจถึงขั้นปักหมุดลงไปบนก้อนเนื้อที่ไม่เหลือเค้าโครงร่างของมนุษย์เลยด้วยซ้ำ `
+`ศพของโรซ่ากับมาเรียเป็นตัวอย่างที่เห็นได้ชัดเป็นพิเศษ `
+`...หากถูกฆ่าตามที่แม่มดทองคำปรารถนาแล้วละก็ ศพจะเผยสภาพน่าสยดสยองเพียงใดกันหนอ `
+`เบียโตะได้เปลี่ยนวิธีนั้นให้กลายเป็นการฆ่าแบบ "ยังพอทน" ตามที่แบทเลอร์ว่าไว้ `
+`เพราะอยากให้ความใส่ใจอันน้อยนิดของเบียโตะได้รับการยอมรับ เขาจึงคิดจะบอกเรื่องนี้กับแบทเลอร์ `
+`...ทว่า สำหรับแบทเลอร์แล้ว เรื่องพรรค์นั้นคงแทบไม่ต่างกันเลย `
+`สำหรับมนุษย์แล้ว เส้นแบ่งระหว่างความเป็นกับความตายนั้นห่างไกลกันเหลือเกิน `
+`การจะบอกว่าเปลี่ยนมาใช้วิธีตายที่ดูดีขึ้นแล้ว จึงขอให้เข้าใจความรู้สึกของคุณหนูบ้างนั้น `
+`แม้ปีศาจอาจพอผ่อนปรนให้ได้ แต่สำหรับ...มนุษย์แล้ว ไม่มีทางยอมรับได้เป็นอันขาด `
+`เมื่อตระหนักถึงจุดนั้น โรโนเว่จึงจำใจเงียบงัน ทั้งที่รู้ถึงความพยายามอันน้อยนิดของเบียโตะอยู่เต็มอก... `
+`"เหมือนอย่างเคย ขอเริ่มจากการยืนยันการตายของศพก่อนเลยละกัน `
+`......โรโนเว่ วานประกาศด้วยสีแดงที" `
 `"............" `
-`"Hey, can't you hear me? `
-`...Please declare it in red. `
-`Repeat it. `
-`"Rudolf, Kyrie, and Hideyoshi are dead"." `
-`"......My apologies. `
-`Allow me to decline from repeating that." `
-`"The hell...? `
-`What are you planning, all of a sudden...?" `
-`By now, proclaiming that the victims were dead in red was almost a given in this battle. `
-`Refusing to do that was almost like losing by default. `
-`...So when Ronove refused as part of his first move, Battler was dumbfounded. `
-`"My apologies. `
-`As of this moment, I relinquish my position as Milady's representative. `
-`...Accordingly, "I" cannot repeat that in red. `
-`...The only one qualified to repeat that...is Milady." `
+`"เฮ้ย ไม่ได้ยินรึไง? `
+`...วานประกาศด้วยสีแดงที `
+`ขอให้ทวนคำ `
+`"รูดอล์ฟ, คิริเอะ และฮิเดโยชิ ทั้งสามคนเสียชีวิตแล้ว"" `
+`"............ต้องขออภัยด้วยขอรับ `
+`กระผมขอปฏิเสธการทวนคำขอรับ" `
+`"ว่าไงนะ...? `
+`จู่ๆ คิดจะทำอะไรของแก..." `
+`ณ ตอนนี้ การประกาศยืนยันการตายของเหยื่อด้วยความจริงสีแดงแทบจะเป็นข้อตกลงเบื้องต้นในการต่อสู้ของพวกเขาไปแล้ว `
+`การปฏิเสธสิ่งนั้น แทบจะเทียบเท่ากับการยอมแพ้ไปเปล่าๆ `
+`...ดังนั้น การที่โรโนเว่ปฏิเสธตั้งแต่ตาแรกนี้ จึงทำให้แบทเลอร์ถึงกับอึ้งไปเล็กน้อย `
+`"ต้องขออภัยด้วยขอรับ `
+`นับแต่บัดนี้เป็นต้นไป กระผมขอสละสิทธิ์การเป็นตัวแทนของคุณหนูขอรับ `
+`...ด้วยเหตุนี้ 'ตัวกระผม' จึงไม่สามารถทวนคำนั้นด้วยสีแดงได้ `
+`......ผู้ที่มีสิทธิ์ทวนคำนั้นได้...มีเพียงคุณหนูแต่เพียงผู้เดียวเท่านั้นขอรับ" `
 `"........." `
-`"...His point is a valid one. `
-`Ronove is only a representative for Beato's side. `
-`...If he steps down from that position, and if you will not accept Beato as an opponent, `
-`...a new representative must be named." `
-`"...No new representative exists. `
-`...Please, Battler-sama. `
-`Please accept Milady as your game partner once more." `
-`"......Sorry, `
-`but that's advice I can't listen to. `
-`...I definitely won't accept that unpleasant, cruel bastard as my opponent. `
-`...My refusal to accept her is why I can't step down from this game." `
-`"As to her being unpleasant, I apologize in Milady's stead. `
-`Allow me to pledge that Milady will not undertake such unpleasant actions again." `
+`"...เป็นเหตุผลที่ถูกต้องแล้วค่ะ `
+`โรโนเว่เป็นเพียงตัวแทนของฝั่งเบียโตะเท่านั้น `
+`......หากโรโนเว่สละหน้าที่ตัวแทน และแบทเลอร์คุงยังไม่ยอมรับเบียโตะเป็นคู่ประลองละก็ `
+`...ก็จำเป็นต้องตั้งตัวแทนคนใหม่ขึ้นมาค่ะ" `
+`"......ไม่มีตัวแทนคนใหม่หรอกขอรับ `
+`......ได้โปรดเถิดขอรับ ท่านแบทเลอร์ `
+`ได้โปรดยอมรับคุณหนูเป็นคู่ต่อสู้ในกระดานนี้อีกครั้งด้วยเถิดขอรับ" `
+`"............โทษทีว่ะ `
+`แต่ข้อเสนอนั่นฉันรับฟังไม่ได้หรอก `
+`......ไอ้ตัวบัดซบที่โหดเหี้ยมไม่น่าอภิรมย์พรรค์นั้น ฉันไม่มีทางยอมรับให้เป็นคู่ต่อสู้เด็ดขาด `
+`...และเพื่อไม่ยอมรับมัน ฉันถึงไม่ยอมถอนตัวจากเกมนี้ไงล่ะ" `
+`"เรื่องความไม่น่าอภิรมย์นั้น กระผมขอกราบขออภัยแทนคุณหนูด้วยขอรับ `
+`อีกทั้งกระผมจะให้คุณหนูให้คำมั่นว่าจะไม่แสดงวาจาและการกระทำที่ไม่น่าอภิรมย์เช่นนั้นอีกเป็นครั้งที่สองขอรับ" `
 `"......... `
-`...I wonder about that." `
-`"...Battler-kun, `
-`I also want to apologize as that child's teacher. `
-`I'll give that child a good talking to, so please offer your forgiveness just this once." `
-`"...Hey, hey, enough of that. `
-`You're making it sound like I'm the bad guy. `
-`...And no matter how much you guys apologize, it won't reach my ears. `
-`...If Beato can say that from her own lips, `
-`......well, I might listen to her." `
-`"......Understood. `
-`If that is your only condition for acknowledging your opponent again, let us have that child apologize. `
-`......Ronove, `
-`call for that child. `
-`Will that be all right, Battler-kun...?" `
-`"......Sheesh. `
-`...Do whatever you want. `
-`Still, don't expect me to forgive her. `
-`...Go get that irritating witch." `
-`"...You have my thanks, Battler-sama. `
-`...I shall summon her here. `
-`...Milady, Battler-sama is calling for you." `
-`After a few heartbeats, gold butterflies gathered together in midair and created Beato's form. `
-`...It was a much more docile appearance than the one's she'd made before. `
-`"......Did you call, Ronove?" `
-`"...I believe you heard. `
-`...Is there something you have to say, from your own lips...?" `
+`......จะจริงเร้อ" `
+`"...แบทเลอร์คุง `
+`...ในฐานะอาจารย์ของเด็กคนนั้น ดิฉันเองก็ขออภัยด้วยเช่นกันค่ะ `
+`ดิฉันจะว่ากล่าวตักเตือนให้ดี เพราะฉะนั้นได้โปรดยกโทษให้สักครั้งเถอะนะคะ" `
+`"......เฮ้ยๆ พอทีเถอะน่า `
+`พูดซะยังกะฉันเป็นตัวร้ายงั้นแหละ `
+`...อีกอย่าง ต่อให้พวกเธอจะมาพูดขอโทษสักกี่คำ มันก็ไม่เข้าหูฉันหรอก `
+`......แต่ถ้าเบียโตะยอมเอ่ยปากพูดออกมาเองละก็ `
+`............ก็ใช่ว่าจะไม่ยอมฟังหรอกนะ" `
+`"............เข้าใจแล้วค่ะ `
+`หากนั่นเป็นเงื่อนไขเดียวที่จะยอมรับเด็กคนนั้นอีกครั้งละก็ ดิฉันจะให้เด็กคนนั้นกล่าวขอโทษเองค่ะ `
+`.........โรโนเว่ `
+`ไปเรียกเด็กคนนั้นมาทีสิ `
+`คงไม่ขัดข้องนะคะ แบทเลอร์คุง...?" `
+`"............เชอะ `
+`...อยากทำอะไรก็ทำเถอะ `
+`แต่ไม่ต้องมาหวังว่าฉันจะยกโทษให้หรอกนะ `
+`......ไปพามาสิ แม่มดชวนหงุดหงิดนั่นน่ะ" `
+`"...ขอบพระคุณมากขอรับ ท่านแบทเลอร์ `
+`.........กระผมจะเรียกมาเดี๋ยวนี้ขอรับ `
+`......คุณหนูขอรับ ท่านแบทเลอร์เรียกหาขอรับ" `
+`หลังจากผ่านไปชั่วไม่กี่จังหวะหัวใจเต้น ผีเสื้อทองคำก็บินมารวมตัวกันกลางอากาศว่างเปล่า ก่อร่างขึ้นเป็นร่างของเบียโตะ `
+`...เมื่อเทียบกับการปรากฏตัวของเธอก่อนหน้านี้แล้ว ดูเรียบร้อยสงบเสงี่ยมลงไปไม่น้อยทีเดียว `
+`"......เรียกข้าหรือ โรโนเว่" `
+`"...คงได้ยินเรื่องทั้งหมดแล้วสินะคะ `
+`......มีอะไรอยากจะพูดจากปากของเธอเองบ้างไหมคะ...?" `
 `"............" `
 `"............" `
-`It looked as though Beato shrunk slightly under Battler's cold gaze. `
-`Several times, Beato made an effort to get the words out of her mouth, but that didn't work so well, `
-`...and she was just as awkward as someone trying to light a match during a freezing winter with icy hands... `
-`Even as she did that, the game board was advancing... `
-`In the hall, they had just found the corpses of the new victims and had broken down crying... `
-`"......Dad, `
-`...Kyrie-san, `
-`...oooooooooooooooooohhhh, `
-`...nnngaaaaaaaaaaaahhhh..." `
-`"Dear, ...deeeaar, ...whaaaaaaaaaaaaaaaaaaaaaaaahhhhh...!!" `
-`"...Mother, `
-`...hang in there... `
-`...Even for me it's... `
-`...so crushing... `
-`...so sad...!!" `
-`".........They probably died instantly. `
-`...I'm sure that, even if we had arrived immediately after they fell, it would have been too late..." `
-`"No, that's wrong!! `
-`They were definitely alive!! `
-`His chest was stabbed with something like this...! `
-`My husband must have died in extreme pain...!! `
-`If we had come faster, ...surely they would've been saved! `
-`They would definitely have been saved!! `
-`Uuuuuwaaaaaaaaaaaaaaaahhh..." `
-`"...It must be tough...for you too, Battler-kun, ......but stay strong..." `
-`"......I'm okay, ...it's okay, Aniki... `
-`Let me cry just a little bit longer... `
-`...I've got it the best... `
-`I should be the least sad...! `
-`So if you let me cry just a little longer, ...I'll be fine..." `
-`"That isn't true... `
-`...I can understand how much it must hurt your heart to have lost both parents... `
-`...I still have Mother. `
-`...That's much better than what you're going through, Battler-kun..." `
-`"No, that's wrong!! `
-`It's got to be toughest for you, George-aniki... `
-`...I understand, Aniki... `
-`...In this group, ...you're the saddest...and the one who has it toughest!! `
-`I understand that, `
-`...so I can't keep on sobbing like this...!! `
-`Aaaaaaaaaaaggghhhh!!" `
-`"...Why...do you say it's toughest for me...?" `
-`"To me, Dad and Kyrie-san...were people I'd eventually split up with when I grew up and became independent. `
-`Since they're parents, it was fated that they'd die before their kids. `
-`...It just happened a little early, that's all...!" `
-`"......But it's different for you, Aniki. `
-`You didn't just lose your parents, who would've parted ways with you eventually. `
-`...You also lost Shannon-chan, `
-`...someone you should've spent the rest of your life with...!!" `
+`ดูเหมือนว่าเบียโตะคนนั้นจะหดตัวลีบลงเล็กน้อยเมื่ออยู่ต่อหน้าสายตาอันเย็นชาของแบทเลอร์ `
+`เบียโตะพยายามจะเปล่งคำพูดออกจากปากอยู่หลายหน ทว่าก็ไม่อาจทำได้โดยง่าย `
+`......เงอะงะงุ่มง่ามราวกับคนที่พยายามจุดไม้ขีดด้วยนิ้วอันแข็งชาในฤดูหนาวอันเยือกแข็ง... `
+`แม้ในระหว่างนั้นเอง กระดานเกมก็ยังคงดำเนินต่อไป... `
+`ที่โถงคฤหาสน์ พวกเขาเพิ่งพบศพของเหยื่อรายใหม่และกำลังทรุดตัวร่ำไห้... `
+`"......พ่อ `
+`......คุณคิริเอะ... `
+`...โฮ~~~~~~~~~~... `
+`โฮ~~~~~~~~~~..." `
+`"คุณคะ...คุณคะ~~~~...ฮือ~~~~~~~~~~~~~...!!" `
+`"...แม่ครับ `
+`......ทำใจดีๆ ไว้นะครับ... `
+`......ผมเองก็... `
+`......เจ็บใจเหลือเกิน `
+`......เสียใจเหลือเกิน......!!" `
+`"..................คงจะเสียชีวิตในทันทีครับ `
+`...ต่อให้พวกเรามาถึงที่นี่ในทันทีหลังจากที่พวกเขาล้มลง ก็คงจะไม่ทันการอย่างแน่นอนครับ..." `
+`"ไม่จริง ไม่ใช่หรอกนะ!! `
+`ต้องยังมีชีวิตอยู่แน่ๆ!! `
+`โดนของพรรค์นี้เสียบอกเนี่ยนะ...! `
+`สามีฉันต้องทรมานทุรนทุรายจนขาดใจตายแน่ๆ...!! `
+`ถ้าเรามาให้เร็วกว่านี้...ก็คงรอดแล้ว! `
+`ต้องรอดแน่ๆ สิ!! `
+`ฮืออออออออออออ..." `
+`"...แบทเลอร์คุงเอง...ก็คงทรมานเหมือนกัน......แต่ทำใจดีๆ ไว้นะ..." `
+`"......ไม่เป็นไรหรอก...ไม่เป็นไรน่า พี่... `
+`...ขอฉันร้องไห้อีกแค่นิดเดียวเถอะ... `
+`...ฉันน่ะยังดีที่สุดแล้ว... `
+`ฉันควรจะเศร้าน้อยที่สุดด้วยซ้ำ...! `
+`เพราะงั้นขอร้องไห้อีกแค่นิดเดียว...เดี๋ยวก็ไม่เป็นไรแล้ว..." `
+`"ไม่จริงหรอก... `
+`...ความเจ็บปวดในใจที่ต้องสูญเสียพ่อแม่ไปทั้งสองคนน่ะ พี่เข้าใจดีนะ... `
+`...พี่ยังมีแม่อยู่ `
+`...ยังดีกว่าที่แบทเลอร์คุงเจออยู่ตั้งเยอะ..." `
+`"ไม่ใช่เลยสักนิดเว้ย!! `
+`พี่จอร์จนั่นแหละที่ต้องทรมานที่สุด... `
+`...ฉันรู้น่า พี่... `
+`...พี่จอร์จต่างหาก...ที่ทั้งเศร้าและทรมานที่สุดในพวกเราแล้ว!! `
+`ฉันเข้าใจเรื่องนั้นดี... `
+`เพราะงั้นฉันถึงจะมามัวร้องไห้ฟูมฟายไปมากกว่านี้ไม่ได้แล้วไงเล่า...!! `
+`โฮ~~~~!!" `
+`"...ทำไม...ถึงบอกว่าพี่ทรมานกว่าล่ะ..." `
+`"สำหรับฉัน ทั้งพ่อทั้งคุณคิริเอะ...พอโตขึ้นจนยืนด้วยลำแข้งตัวเองได้ สักวันก็ต้องแยกย้ายจากกันอยู่แล้ว `
+`ในเมื่อเป็นพ่อแม่ ชะตากรรมมันก็ต้องตายก่อนลูกอยู่แล้วนี่หว่า `
+`...มันก็แค่มาถึงเร็วขึ้นนิดหน่อยเท่านั้นแหละน่า...!" `
+`"......แต่พี่น่ะไม่เหมือนกันนะ `
+`ไม่ใช่แค่พ่อแม่ที่สักวันจะต้องจากกัน `
+`.........แต่ทั้งที่ควรจะได้ใช้ชีวิตร่วมกันไปตลอดต่อจากนี้ `
+`............พี่กลับต้องมาเสียชาน่อนจังไปด้วยไม่ใช่เหรอไงเล่า...!!" `
 `"............" `
-`"You can't value human lives differently. `
-`Whether it's a baby or an old person, they should all be respected the same...! `
-`...But still, the more life that person has ahead of them, `
-`...the longer the future you're building together is, ......the sadder the fact of their death is...!!" `
-`"Aniki, you were engaged to Shannon-chan, right? `
-`You promised that you'd build a life and a home together in the future, right?! `
-`......Compared to how huge that future was, ...compared to how huge that happiness was, `
-`...stuff like my pain doesn't even come close...!!" `
-`"......So you should be allowed to cry much, much more, Aniki...!! `
-`And yet, ...just because you act like a big brother to us cousins, `
-`......you force yourself to act like you're so calm...!" `
-`"......Stop it, ...Battler-kun." `
-`George was trying to make a calm smile. `
-`...But already, ......he couldn't stop a single hot tear from leaving a streak down his face. `
-`"...There's no way I wouldn't... `
-`...be sad, right...? `
-`......Together with Shannon, I painted a picture of many futures in my mind. `
-`We talked of dreams that couldn't all come true even if we lived a hundred years. `
-`...Of those dreams, `
-`even the very first one, `
-`......having her move into my family register, could not be granted, `
-`......so there's no way I wouldn't... `
-`...be sad, right......?" `
-`"Compared to that, I...I...!! `
-`Like I said, I have no right to cry any more! `
-`When even you're struggling to hold it in, I have no right to shed any more tears!!" `
-`"...We're the same. `
-`...We both feel the same sadness from losing those close to us. `
-`......So there's no rule that says you can't shed any more tears than me, Battler-kun." `
-`"......And, `
-`...for me too, ...there's no rule...that says I have to hold back my tears any longer, is there?" `
-`"...Aniki, ...Anikii...!!! `
-`Aaaaaaaaahhhhhh!!" `
-`"Shannon, the one who shared my dreams for the future, is dead. `
-`Father's dead too. `
-`......It's so sad, ...so sad... `
-`...Aaaaaaaaaaaaaaaaaaahhhhhh!!" `
-`As Battler and George hugged each other tightly, they cried a waterfall of tears over each other's shoulders for the people who had been so precious to them... `
-`"......Do you understand why I said that George-aniki has it the toughest...?" `
-`"...I-I was listening, so I understand. `
-`...Your sadness is proportional to the length of time you would have been able to spend with that person afterwards..." `
-`"...Of course, you can't calculate it just like that though. `
-`......We Humans aren't like you witches. `
-`...From the time we receive life to the moment we die, we live within that limited period as strongly as we can manage." `
-`"......I can't forgive anyone who makes light of that. `
-`...And I definitely can't forgive anyone who sneers at people and toys with them. `
-`...A person like you, whose very concept of death is all screwed up, probably can't understand that." `
+`"ชีวิตคนเรามันไม่มีน้ำหนักต่างกันหรอก `
+`ไม่ว่าชีวิตทารกหรือคนแก่ มันก็มีค่าเท่ากันทั้งนั้นแหละ...! `
+`......แต่ว่านะ ยิ่งชีวิตหลังจากนั้นเหลือยาวนานแค่ไหน `
+`...ยิ่งอนาคตที่จะสร้างร่วมกันยาวนานเท่าไหร่ ............ความตายนั้นมันก็ยิ่งน่าเศร้าไม่ใช่เหรอไงเล่า......!!" `
+`"พี่หมั้นกับชาน่อนจังแล้วใช่ไหมล่ะ? `
+`สัญญากันแล้วว่าจะสร้างครอบครัวและใช้ชีวิตจากนี้ไปด้วยกันไม่ใช่เหรอไง?! `
+`.........เมื่อเทียบกับอนาคตอันยิ่งใหญ่นั่น...เทียบกับความสุขอันมหาศาลนั่นแล้ว `
+`...ความเจ็บปวดพรรค์ฉันมันเทียบไม่ติดเลยสักนิด...!!" `
+`".........เพราะงั้น พี่ย่อมมีสิทธิ์ที่จะร้องไห้ให้มากกว่านี้อีกเยอะแท้ๆ...!! `
+`ทั้งอย่างนั้น...แค่เพราะเป็นพี่ใหญ่ในหมู่พวกเราลูกพี่ลูกน้อง `
+`.........ก็เลยต้องฝืนทำเป็นสุขุมเนี่ยนะ......!!" `
+`"............พอเถอะ...แบทเลอร์คุง" `
+`จอร์จตั้งใจจะปั้นยิ้มอย่างเยือกเย็น `
+`......ทว่า บัดนี้ .........ไม่อาจหยุดหยาดน้ำตาร้อนผ่าวที่ไหลรินเป็นทางลงมาได้อีกแล้ว `
+`"...มันจะไม่มีทาง... `
+`.........เศร้าได้ยังไงกันเล่า... `
+`.........พี่วาดฝันถึงอนาคตมากมายร่วมกับชาน่อน `
+`เราคุยกันถึงความฝันที่ต่อให้อยู่ไปร้อยปีก็คงทำไม่หมดด้วยซ้ำ `
+`...แต่ความฝันเหล่านั้น `
+`แม้แต่ข้อแรกสุด `
+`............แค่อยากจดทะเบียนสมรสด้วยกันยังทำไม่สำเร็จเลย `
+`.........แล้วมันจะไม่มีทาง... `
+`............เศร้าได้ยังไงกันเล่า........." `
+`"เทียบกับเรื่องนั้นแล้วคนอย่างฉัน...คนอย่างฉันน่ะ...!! `
+`ฉันถึงบอกไงว่าไม่มีสิทธิ์จะมาร้องไห้อีกแล้ว! `
+`ขนาดพี่ยังอดกลั้นไว้ แล้วฉันจะมีสิทธิ์หลั่งน้ำตาไปมากกว่านี้ได้ยังไงกันเล่า!!" `
+`"...เหมือนกันนั่นแหละ `
+`...พอสูญเสียคนสำคัญไป มันก็เศร้าเหมือนกันทั้งพี่ทั้งแบทเลอร์คุงนั่นแหละนะ `
+`.........เพราะงั้น มันไม่มีกฎข้อไหนบอกสักหน่อยว่าแบทเลอร์คุงห้ามร้องไห้มากกว่าพี่น่ะ" `
+`".........แล้วก็ `
+`...ตัวพี่เอง...ก็ไม่มีกฎข้อไหน...บอกว่าต้องกลั้นน้ำตาไว้อีกต่อไปแล้วเหมือนกันนี่เนอะ" `
+`"...พี่...พี่คร้าบ...!!! `
+`โฮ~~~~!!" `
+`"ชาน่อนที่เคยวาดฝันถึงอนาคตด้วยกันตายไปแล้ว `
+`พ่อก็ตายไปแล้วเหมือนกัน `
+`.........เศร้าเหลือเกิน......เศร้าเหลือเกินนะ... `
+`......ฮืออออออออออออออออออ!!" `
+`แบทเลอร์กับจอร์จต่างกอดกันแน่น ต่างคนต่างหลั่งน้ำตาราวกับสายน้ำตกข้ามไหล่ของกันและกัน เพื่ออาลัยให้แก่บุคคลอันเป็นที่รักยิ่งของตน... `
+`"............เข้าใจหรือยังล่ะ ว่าทำไมฉันถึงบอกว่าพี่จอร์จน่ะทรมานที่สุด...?" `
+`"...ขะ...ฟังอยู่หรอกถึงได้เข้าใจ `
+`...ที่บอกว่าความโศกเศร้าจะแปรผันตามช่วงเวลาที่จะได้ใช้ชีวิตร่วมกันหลังจากนี้น่ะสินะ..." `
+`"...แน่นอนว่า มันไม่ได้วัดกันแค่เรื่องนั้นหรอกนะ `
+`.........พวกเรามนุษย์น่ะ ไม่เหมือนพวกแกที่เป็นแม่มด `
+`...ตั้งแต่เกิดมาจนกระทั่งตาย ในช่วงเวลาที่มีจำกัดนั้น พวกเราต่างมีชีวิตอยู่อย่างสุดกำลังเท่าที่มี" `
+`".........ฉันให้อภัยคนที่เหยียบย่ำสิ่งนั้นไม่ได้ `
+`...ยิ่งคนที่หัวเราะเยาะแล้วเอามาล้อเล่นด้วยแล้วเนี่ย ยิ่งไม่มีวันยกโทษให้เด็ดขาด `
+`...คนอย่างแกที่แม้แต่มโนทัศน์เรื่องความตายก็ยังวิปริต คงไม่มีวันเข้าใจหรอก" `
 `"............" `
-`"...I'm not just mad because of the length of time they would've lived afterwards. `
-`It's...sneering at the lives of people living with all they've got... `
-`That's what I can't forgive the most." `
-`"George-aniki lived his life by recklessly doing his best. `
-`...He must have approached this day with a grim resolve to marry Shannon-chan no matter the challenges. `
-`...That's completely different from me, since I was happy just to be able to meet my cousins after a long while." `
-`"...B-But still..." `
-`"Beato. `
-`For now, stay silent and listen." `
-`"......I-Indeed." `
-`"......In a way, I understand your point. `
-`...You say you need to continue murdering according to the epitaph for your own resurrection." `
-`"...So, considering your circumstances, `
-`...I can just barely bring myself to understand your murders. `
-`...Because to you, it's a necessary course of action. `
-`...But that means all unnecessary actions you take beyond that...are due to your meaningless and brutal tastes." `
-`"...In other words, if killing the six people for the first twilight was a "necessary action" for you, `
-`...then all that show of crushing their faces and splitting their stomachs and stuffing them full of sweets was completely unnecessary, `
-`and caused by nothing more than your brutal hobby. `
-`......That's an aspect of you that I definitely cannot forgive." `
-`"......I-Indeed..." `
-`"When you saw Aunt Rosa getting repeatedly killed in that horrible way, `
-`...you apparently said something like `
-`"If they're going to be brought back to life in the end anyway, it doesn't matter how they're killed." `
-`I heard from {f:5:Virgilia}." `
-`".........That was... `
-`...well, `
-`...umm......" `
-`"That idea that you can kill them as many times as you want, as long as you bring them back to life in the end... `
-`Isn't that a completely unnecessary action, with no purpose other than to toy around with someone's life?" `
-`"......If you're going to kill, do it instantly! `
-`Don't toy with them!! `
-`If you won't kill them, then don't bully them!! `
-`You're taking advantage of the fact that you can do as you will with people's lives, and you've forgotten the sanctity of life. `
-`So I can't accept or acknowledge you...! `
-`I definitely can't accept as my opponent a person who doesn't know the value of a life...or the sadness felt when lives are lost!" `
-`"......That is why the Endless Magic is known as a black art. `
-`...The Endless Witch has no concept of limitations. `
-`...She has no concept of the limitations and losses caused by breaking and killing." `
-`"...For that reason, Endless Witches sometimes start playing by jumping over the gap between life and death `
-`like it's a game. `
-`......That is a very, very frightening thing. `
-`So as an Endless Witch, and by my own choosing, `
-`{i:I never reached your level}." `
-`It was something {f:5:Virgilia} had been trying to tell Beato for a long time. `
-`But Beato had been too young to obediently listen to those words. `
-`She had been too wild. `
-`...She had been possessed by that detestable pleasure. `
-`"...I have been told not to break vases. `
-`...But that's why I wanted to break them. `
-`......Then I gained the Endless Magic. `
-`...When I knew that I could fix them back to normal no matter how badly I broke them, `
-`...I was surprised at how fun it could be to break a vase..." `
-`"That is what's known as the forbidden honey. `
-`People are not captivated by what's inside. `
-`They are captivated by the sealed lock. `
-`......It is truly regrettable." `
-`"......I want to ask you, {f:5:Virgilia}. `
-`Why does this thing called the Endless Magic exist? `
-`...For what purpose does it exist in this world?" `
-`"It is not limited to the Endless Magic. `
-`...All magic exists to bring happiness to the human world. `
-`...After everything that has happened, it may be difficult for you to believe, Battler-kun, ...but in order to bring blessings to the human world, `
-`we witches are supposed to become bridges between humans and nonhumans, and that is why we train so hard." `
-`"...How does reviving the dead and torturing them to death over and over again help the human world?" `
-`"When a vase that was an important memento is broken, `
-`if by fixing it, everyone will regain their smiles, I would repair it with magic as many times as necessary. `
-`However, I would not be fixing it in order to break it again. `
-`...I would be reviving it to give humans happiness." `
-`"In that case, `
-`......Beato, `
-`you fail as an Endless Witch." `
-`"............I-Indeed..." `
-`"...There's this thing I've been vaguely thinking about. `
-`......Why do I keep playing this strange game against you?" `
-`"...Maybe this game isn't about making me surrender. `
-`...Maybe it's a test for you to be accepted as an Endless Witch...{i:in the truest sense}." `
-`"...I-I don't know about that. `
-`...The reason I proposed this game to you was...umm...simply as a way to kill time... `
-`There were no ulterior motives at work." `
-`"Just now, I heard the definition of a witch from {f:5:Virgilia}. `
-`By that definition, you, Beato, `
-`are not even a witch. `
-`You're an apprentice who's still in training...and who misunderstands her own power." `
-`"...This was supposed to a fight between a witch and a human. `
-`If you aren't a witch, then you aren't qualified to be my opponent. `
-`......Understand?" `
-`"...You say... `
-`...I am still... `
-`...only an apprentice...? `
-`Then, when will I be accepted as your opponent once again? `
-`...When can we resume this game?" `
-`"......Who knows. `
-`...At the very least, it isn't now. `
-`...When you fully understand what I've said and become a real witch, `
-`...I'll probably accept you as my opponent in this game once more." `
-`"I-I can't understand if you say it so abstractly like that... `
-`Clearly tell me what I should do to earn your forgiveness..." `
-`"No, I've said enough. `
-`You think about the rest. `
-`......That's all I want to say. `
-`...If you can't figure it out, try talking with {f:5:Virgilia} and Ronove. `
-`...A brat like you should start off by listening to what the adults say." `
-`"......{f:5:Virgilia}, `
-`suspend the game for now. `
-`Now that Ronove has stepped down as a representative, `
-`all we can do is wait for Beato to gain the qualifications of a proper opponent." `
-`"...Understood. `
-`...Until Beato has been acknowledged as having earned those qualifications, the game will proceed without an opponent. `
-`Is that all right with you too, Beato?" `
-`"...I-I have no objections. `
-`......I want time...and a place where I can think at a leisurely pace. `
-`...May I leave my seat for that?" `
-`"......Yeah, that's fine." `
-`"...Well then, see you...later." `
-`"Wait. `
-`...Don't make that dejected face." `
-`"............Sorry about that. `
-`Letting everything inside my heart show up on my face is part of my personality. `
-`I cannot deceive." `
-`"Then maybe there's still some hope for you. `
-`......Let me promise you one thing. `
-`In this game with you, I might win, and I might lose. `
-`...If you don't come back, it might be my victory by default." `
-`At that point, Battler stopped talking for a second. `
-`...Then he spoke forcefully. `
-`"......However, I definitely won't be the one to step down. `
-`I definitely won't give you a victory by default. `
-`...I'll keep on waiting here for you to sit there again as my worthy opponent." `
-`"...Battler-sama..." `
-`"......Thank you, `
-`Battler. `
-`...I will definitely...come back and be accepted by you." `
-`After showing a hopeful smile for a very short while, Beato vanished. `
-`...After seeing her expression as she left, Battler was absolutely convinced that her face could tell no lies... `
-`The seven survivors returned to the guesthouse once again. `
-`By now, it was clear that those who went outside would not return alive. `
-`Rudolf's group had gone out with two guns and a master key. `
-`But those had been lost. `
-`It was already clear that those had been stolen by the culprit. `
-`Because the shutters were closed on the windows, they couldn't be opened even if the culprit had a master key. `
-`The front and back doors that led to the outside were all sealed by chains, `
-`and they were further blocked with sofas and tables. `
-`Even if the culprit decided to break in through violent means, it wouldn't be easy for them. `
-`"...At this point, the typhoon may actually be fortunate. `
-`If it were clear outside, it might have been possible for them to set fire to the guesthouse." `
-`"If there wasn't a typhoon in the first place, the boat would have arrived before noon. `
-`That's not much of a silver lining." `
-`"...Eva-san, how do you feel? `
-`Please, try to take it easy." `
-`"Thank you. `
-`...I still feel like I have a fever, but this is no time to complain about that. `
-`...For the children's sake as well, this is no time to be bedridden." `
-`After crying so much in front of Hideyoshi's corpse, `
-`Eva had felt a strong self-awareness of her position as a mother, and her expression conveyed a strong will. `
-`...In actual fact, her fever still hadn't gone down. `
-`And she was aware of that. `
-`If she didn't keep a strong hold on herself, she felt as though the fever would make her mind hazy again. `
-`By this point, the first floor formed a final line of defense set up by Krauss, Natsuhi, and Eva. `
-`The children and the guest, Nanjo, had been strongly warned not to go downstairs without taking great care. `
-`If the culprit used a ladder or something, it probably wouldn't be impossible for them to attack from the second floor. `
-`But it wouldn't be easy for them to break those sturdy shutters from such an insecure position. `
-`The second floor was relatively safe compared to the first. `
-`Battler and George had also wanted to remain on the first floor so that they could fight if the worst happened, but Eva had put a stop to that. `
-`In her mind, George was now the only member of her family. `
-`It seemed that she didn't even want to expose him to the danger of coming downstairs to the first floor. `
-`Krauss and Natsuhi could understand that feeling. `
-`...Also, a great deal of time had passed since the siege began. `
-`In the second floor cousins' room, Battler, George, and Jessica sat dazed... `
-`and didn't even listen to the TV that had been left on. `
-`For a while, Nanjo had been with them and had tried to lend them words of encouragement, `
-`but when he realized that he might actually be having the opposite effect, he hid himself in his own room on the same second floor. `
-`George kept looking dazedly at the photographs inserted in his notebook. `
-`...It was from the time he'd taken a vacation to Okinawa with Shannon. `
-`Shannon's happy smile was contained in those photos. `
-`...George could remember the temperature and the humidity, the warmth and strength of the wind, `
-`and even what he had been talking about with her at the time those photos had been taken...as clearly as though it had been yesterday. `
-`So to George, they weren't simply photos, `
-`but a door to bring back warm memories... `
-`In this room, even though the sound of the typhoon and the TV should have entered George's hearing, `
-`...it was the scenery of Okinawa he had seen with her and her laughing voice that reached his eyes and his ears... `
-`George had strived to be reborn after meeting Shannon. `
-`He had sworn to separate himself from the timid person he had once been, `
-`easily caught up in the atmosphere, unable to refuse a request, and easily used by those around him. `
-`...He had resolved himself to become a strong man who could make her life more joyous. `
-`Therefore. `
-`...If he hadn't met Shannon, `
-`...the man called Ushiromiya George would probably have lived a very different life. `
-`And the George of that different life surely wouldn't have been as excellent a man as he is now. `
-`The person I am now exists for Shannon's sake... `
-`...Now that Shannon is gone, `
-`...why do I exist? `
-`It's completely meaningless, isn't it? `
-`...He felt a deep, deep sadness, as though he himself had become empty. `
-`That feeling must have been tormenting him this whole time. `
-`...However, until Battler mentioned it, he hadn't been aware of the feeling himself. `
-`...He'd finally managed to remember...that it should have been all right for him to cry much, much more. `
-`So he cried. `
-`Just like Battler had, he cried himself dry. `
-`...By now, his eyes were bright red and swollen, and he couldn't cry any more. `
-`So George did his best to change his way of thinking. `
-`He was not meaningless now, ...and he should be grateful to Shannon for giving him such a character. `
-`The dead don't come back to life. `
-`He would have to get over being separated from his most beloved person. `
-`If he were to chase after Shannon and kill himself, she would surely be deeply dejected. `
-`...It worked the other way around, too. `
-`If he had died, and Shannon had chased after him, throwing away her own life, he wouldn't have been able to forgive himself. `
-`...So he chose to surpass his sadness and anger... `
-`...and decided to thank her instead. `
-`After meeting Shannon, she made his days rich and full... `
-`and taught him the meaning of working hard for other people's sakes. `
-`As a result, she had shaped him into the kind of person he had wanted to be. `
-`...He wanted to thank her for that. `
-`He tried to quell his sadness in this way, `
-`but each time he did, he remembered Shannon's smile... `
-`......He understood it logically. `
-`He knew that grieving any more than this would only make her grieve in heaven, `
-`...but that didn't bring a stop to his sadness... `
-`"Why is it... `
-`...that when people die... `
-`it's so sad like this...?" `
-`Battler muttered. `
-`...It was as though he was speaking on behalf of all humans. `
-`His question probably hadn't been directed at anyone, but Jessica answered. `
-`"...It's always sad when you have to say goodbye. `
-`...But when the person's old or there's some time, `
-`...when you know beforehand that it's coming, sooner or later, `
-`that sadness gets spread out over a long period of time. `
-`...When misfortune comes suddenly, it's sad...because you don't even get that time..." `
-`"......I see. `
-`So, if they get sick or something and end up bedridden in a hospital, you might be able to ready yourself for it bit by bit, `
-`...but when it happens suddenly someday, you don't get that luxury." `
-`"...The sadness that's usually spread out over several years...closes in on you all at once. `
-`......That's pretty tough. `
-`...Sometimes, it makes you feel a sadness so deep, it can leave scars for life..." `
-`"...Scars for life, huh?" `
-`"...Like Grandfather's occult hobby. `
-`People say that's what caused it. `
-`...That {f:5:Beatrice}, his mistress, died a long time ago, and he was so sad that he couldn't pull himself together. `
-`...Some people whisper... `
-`that this is why he started sacrificing the rest of his life to occult research, in order to revive the dead." `
-`"If that's true, Grandfather succeeded in that miracle in his last moments. `
-`...The culprit is the revived {f:5:Beatrice}, and Grandfather was reunited with her at the moment he was killed. `
-`Pretty ironic that he revived her, and then got killed by her." `
-`"......Even so, Grandfather probably managed to meet her. `
-`...He gambled half of his life and, even though it was only for a short time, `
-`he was reunited with the woman he wished to see once again." `
-`"...Then he got totally roasted though. `
-`Feels like that result doesn't quite add up to the cost of researching for half his life." `
-`"That's not true. `
-`......Even if it was only for an instant, `
-`...Grandfather must have been happy to be reunited with the woman he loved." `
-`"......And that would be true...even if his crime of going against divine providence was punished by God, `
-`and his body was burnt and sent down to hell, `
-`...even if that reunion only lasted a very short time, right...?" `
-`"George nii-san..." `
-`"...I wouldn't care I met with the wrath of God and had my body burned. `
-`......Even if it was just for a short amount of time, `
-`...if I could revive Shannon again, `
-`.........I would sacrifice the rest of my life to the same research as Grandfather. `
-`...I want to talk with Shannon again, `
-`...even if it's only for five minutes... `
-`...Even one minute would be fine... `
-`...In exchange, ...I wouldn't mind...sacrificing the rest of my life...!" `
-`"......Aniki..." `
-`When Battler and Jessica realized that their pointless discussion was causing George pain, they could do nothing more than shut their mouths... `
-`...George directed his thoughts to Kinzo's life. `
-`He sacrificed half his life to research that no one understood. `
-`...And, on the last day of his life, he revived the person he loved most, `
-`...and probably succeeded in his reunion in his final moments. `
-`George didn't know how much time they'd had together. `
-`...He didn't know if they'd been given an hour...or just five minutes. `
-`However, ...that moment must have been enough to reward him for all those months of research. `
-`...Even though he spent dozens of years to achieve it, that small amount of time was probably more than worth it to him. `
-`Until today, I never believed in the occult or magic or anything. `
-`Somewhere in my heart, `
-`...I even made fun of Grandfather's research, thinking of it as nothing more than a pastime. `
-`However, `
-`...I won't make fun of it anymore. `
-`...No, to the contrary, I'll believe strongly that it's real. `
-`...If the power of belief can create miracles, `
-`I'll probably throw away all of my studies up until today, `
-`spending the rest of my life from today onwards studying magic. `
-`......Give me the power of magic. `
-`...And give me a miracle that'll let me see Shannon again... `
+`"...ไม่ใช่แค่เรื่องระยะเวลาที่จะได้มีชีวิตอยู่ต่อไปเท่านั้นหรอกนะ `
+`...แต่การหัวเราะเยาะชีวิตของคนที่พยายามใช้ชีวิตอย่างสุดกำลัง `
+`นี่ต่างหากล่ะ...คือสิ่งที่ฉันยอมยกโทษให้ไม่ได้ที่สุด" `
+`"พี่จอร์จทุ่มเทสุดกำลังเพื่อใช้ชีวิตของตัวเอง `
+`...เพื่อที่จะได้แต่งงานกับชาน่อนจัง พี่เขาต้องเตรียมใจอย่างเด็ดเดี่ยวถึงเพียงนั้นเพื่อเผชิญหน้ากับวันนี้ `
+`...มันเทียบกันไม่ได้เลยกับคนที่แค่ดีใจระริกระรี้ที่จะได้เจอลูกพี่ลูกน้องหลังไม่ได้เจอกันตั้งนานอย่างฉัน" `
+`"...ตะ...แต่ว่านะ..." `
+`"เบียโตะ `
+`ตอนนี้เงียบแล้วฟังไปก่อนเถอะค่ะ" `
+`"............อึ...อืม" `
+`".........ข้ออ้างของแก ฉันก็พอจะเข้าใจได้ในระดับหนึ่งอยู่หรอก `
+`...แกจะบอกว่าเพื่อการคืนชีพของตัวเอง เลยจำเป็นต้องฆ่าคนตามจารึกประหลาดนั่นต่อไปใช่ไหมล่ะ" `
+`"...เพราะงั้น การฆาตกรรมของแกที่อยู่ภายในขอบเขตนั้น `
+`...ตราบใดที่ยอมรับฟังเหตุผลในฝั่งของแก ฉันก็ยังพอฝืนทำความเข้าใจแบบเส้นยาแดงผ่าแปดได้อยู่ `
+`...เพราะสำหรับแกแล้ว นั่นคือการกระทำที่จำเป็น `
+`...ถ้าอย่างนั้น การกระทำที่ไม่จำเป็นทั้งหมดนอกเหนือจากนั้น...ก็ล้วนมาจากรสนิยมโหดร้ายไร้สาระของแกทั้งสิ้น" `
+`"...พูดอีกอย่างก็คือ ถ้าการฆ่าคน 6 คนในราตรีที่หนึ่งเป็น "การกระทำที่จำเป็น" สำหรับแกละก็ `
+`...การเล่นพิเรนทร์อย่างการทุบใบหน้าจนเละ หรือผ่าท้องยัดขนมเข้าไปจนเต็ม ก็ล้วนเป็นเรื่องที่ไม่จำเป็นอย่างสิ้นเชิง `
+`และเป็นแค่ความชอบอันโหดเหี้ยมของแกเท่านั้น `
+`.........สำหรับเรื่องนี้ของแกน่ะ ฉันไม่มีวันยกโทษให้เด็ดขาด" `
+`"……………………อึ...อืม……" `
+`"ตอนที่แกเห็นน้าโรซ่าถูกฆ่าอย่างทารุณซ้ำแล้วซ้ำเล่า `
+`...ดูเหมือนแกจะพูดทำนองว่า `
+`"'ถึงยังไงสุดท้ายก็ชุบชีวิตขึ้นมาอยู่ดี จะฆ่าแบบไหนก็ช่างสิ' สินะ" `
+`ฉันได้ยินมาจาก{f:5:เวอร์กิลเลีย}แล้วล่ะ" `
+`".........เรื่องนั้นน่ะ... `
+`...คือว่า `
+`...เอ่อ......" `
+`"ความคิดที่ว่าถ้าสุดท้ายชุบชีวิตขึ้นมาได้ จะฆ่ากี่ครั้งก็ไม่เป็นไรเนี่ย... `
+`มันไม่ใช่การกระทำที่ไม่จำเป็นอย่างสิ้นเชิง มีไว้แค่เพื่อปั่นหัวเล่นกับชีวิตคนหรอกเรอะ" `
+`"......ถ้าจะฆ่า ก็ฆ่าให้ตายในดาบเดียวสิวะ! `
+`อย่าเอามาเล่นสนุกสิโว้ย!! `
+`ถ้าไม่ฆ่า ก็อย่าทรมาน!! `
+`แกถือดีว่าตัวเองบงการชีวิตคนได้ตามใจชอบ จนลืมศักดิ์ศรีของชีวิตไปหมดแล้ว `
+`เพราะงั้นฉันถึงยอมรับแกไม่ได้ไงเล่า...! `
+`คนที่ไม่ได้รู้ถึงน้ำหนักของชีวิต แล้วก็ความโศกเศร้าเมื่อสูญเสียมันไปน่ะ ฉันไม่มีทางยอมรับว่าเป็นคู่ต่อสู้เด็ดขาด!" `
+`"......นั่นคือเหตุผลที่เวทมนตร์นิรันดร์ถูกเรียกว่าเป็นวิชาชั่วร้ายค่ะ `
+`...แม่มดแห่งนิรันดร์ไม่มีแนวคิดเรื่องขีดจำกัด `
+`...ไม่มีแนวคิดเรื่องความจำกัดและการสูญสลายอันเกิดจากการทำลายและเข่นฆ่าค่ะ" `
+`"...ด้วยเหตุนี้ แม่มดแห่งนิรันดร์จึงเริ่มเล่นสนุกกับการข้ามไปมาระหว่างความเป็นและความตาย `
+`ราวกับกำลังเล่นกระโดดยางค่ะ `
+`.........นั่นเป็นเรื่องที่น่าสะพรึงกลัวอย่างยิ่งค่ะ `
+`ดังนั้น ในฐานะแม่มดแห่งนิรันดร์ ดิฉันจึงเลือกด้วยตัวเอง `
+`ที่{i:จะไม่ไปถึงระดับของเธอ}ค่ะ" `
+`นั่นเป็นสิ่งที่{f:5:เวอร์กิลเลีย}ตั้งใจจะพร่ำสอนเบียโตะมาโดยตลอด `
+`ทว่า เบียโตะยังเยาว์วัยเกินกว่าจะยอมรับฟังถ้อยคำเหล่านั้นแต่โดยดี `
+`หล่อนเอาแต่ใจเกินไป `
+`...หล่อนถูกความรื่นรมย์อันน่ารังเกียจนั้นครอบงำไปเสียแล้ว `
+`"...ข้าถูกพร่ำบอกมาตลอดว่าห้ามทำแจกันแตก `
+`...แต่เพราะอย่างนั้น สักวันหนึ่งข้าถึงได้ยิ่งอยากลองทำลายมันดู `
+`.........แล้วเมื่อข้าได้รับเวทมนตร์นิรันดร์มา `
+`...ยามที่ได้รู้ว่าไม่ว่าจะทำพังแค่ไหน ก็ซ่อมให้กลับมาเป็นเหมือนเดิมได้เท่าที่ต้องการ `
+`...ข้ายังตกใจเลยว่าการทำลายแจกันมันจะสนุกสนานได้ถึงเพียงนี้..." `
+`"นั่นคือสิ่งที่เรียกว่าน้ำผึ้งต้องห้ามค่ะ `
+`มนุษย์ไม่ได้หลงใหลในสิ่งที่อยู่ข้างใน `
+`แต่หลงใหลในแม่กุญแจที่ปิดผนึกมันไว้ต่างหาก `
+`.........ช่างน่าเวทนายิ่งนักค่ะ" `
+`"......ฉันอยากจะถาม{f:5:เวอร์กิลเลีย}หน่อย `
+`ไอ้สิ่งที่เรียกว่าเวทมนตร์นิรันดร์เนี่ย มันมีอยู่ไปทำไมกัน `
+`...มันมีอยู่บนโลกนี้เพื่ออะไรกันแน่" `
+`"ไม่จำกัดแค่เวทมนตร์นิรันดร์หรอกนะคะ `
+`...เวทมนตร์ทั้งหมดล้วนดำรงอยู่เพื่อนำพาความสุขอันแท้จริงมาสู่โลกมนุษย์ค่ะ `
+`......มาถึงตอนนี้แล้ว คุณแบทเลอร์คงยากที่จะเชื่ออยู่หรอกนะคะ ...แต่เพื่อมอบพรให้แก่โลกมนุษย์ `
+`พวกเราเหล่าแม่มดจึงต้องฝึกฝนตนซ้ำแล้วซ้ำเล่า เพื่อที่จะกลายเป็นสะพานเชื่อมระหว่างมนุษย์กับผู้ที่ไม่ใช่มนุษย์ค่ะ" `
+`"...แล้วการชุบชีวิตคนตายขึ้นมาทรมานให้ตายซ้ำแล้วซ้ำเล่า มันช่วยอะไรโลกมนุษย์ตรงไหนวะ" `
+`"ยามที่แจกันอันเป็นของดูต่างหน้าชิ้นสำคัญแตกสลาย `
+`หากการซ่อมมันขึ้นมาจะช่วยให้ทุกคนกลับมามีรอยยิ้มได้ ดิฉันก็พร้อมจะใช้เวทมนตร์ซ่อมมันกี่ครั้งก็ได้ค่ะ `
+`ทว่า นั่นไม่ใช่การซ่อมเพื่อที่จะทำลายมันอีก `
+`...แต่เป็นการชุบมันขึ้นมาเพื่อมอบความสุขให้แก่มนุษย์ต่างหากค่ะ" `
+`"ถ้าอย่างนั้นล่ะก็ `
+`......เบียโตะ `
+`แกก็สอบตกจากการเป็นแม่มดแห่งนิรันดร์ว่ะ" `
+`"........................อึ...ก..." `
+`"...ตอนนี้ ฉันฉุกคิดอะไรขึ้นมาได้ลอยๆ อย่างหนึ่ง `
+`......ว่าทำไมฉันถึงต้องเล่นเกมพิลึกๆ พรรค์นี้กับแกต่อไปเรื่อยๆ ไม่จบไม่สิ้นด้วย" `
+`"...นี่คงไม่ใช่เกมที่มีไว้เพื่อให้ฉันยอมจำนนหรอก `
+`...แต่มันคือบททดสอบเพื่อให้แกได้รับการยอมรับในฐานะแม่มดแห่งนิรันดร์...{i:ในความหมายที่แท้จริง}ไม่ใช่หรือไงกัน" `
+`"...ขะ...ข้าไม่รู้ด้วยหรอก `
+`...ที่ข้าท้าเล่นเกมกับเจ้านั่นมัน เอ่อ...ก็แค่แก้เบื่อเท่านั้น... `
+`ไม่ได้มีแผนการของใครแอบแฝงอยู่ทั้งนั้นแหละ" `
+`"เมื่อกี้ฉันเพิ่งได้ยินคำนิยามของแม่มดมาจาก{f:5:เวอร์กิลเลีย} `
+`ถ้าว่าตามนั้นล่ะก็ เบียโตะ `
+`แกน่ะยังไม่ใช่แม่มดด้วยซ้ำ `
+`ก็แค่เด็กฝึกหัดที่เข้าใจพลังของตัวเองผิดไประหว่างการฝึกฝนเท่านั้นแหละ" `
+`"...นี่มันควรจะเป็นการต่อสู้ระหว่างแม่มดกับมนุษย์ `
+`ถ้าแกไม่ใช่แม่มด แกก็ไม่มีคุณสมบัติพอที่จะเป็นคู่ต่อสู้ของฉัน `
+`......เข้าใจไหม?" `
+`"...เจ้าจะบอกว่า... `
+`............ข้ายังเป็นแค่... `
+`...เด็กฝึกหัดพรรค์นั้นน่ะหรือ... `
+`ถ้าเช่นนั้น เมื่อใดเล่าที่ข้าจะได้รับการยอมรับว่าเป็นคู่ต่อสู้ของเจ้าอีกครา `
+`...เมื่อใดกันที่เราจะเริ่มเกมนี้กันต่อได้" `
+`"............นั่นสินะ `
+`...อย่างน้อยก็คงไม่ใช่ตอนนี้ `
+`...เมื่อแกเข้าใจเรื่องที่ฉันพูดได้อย่างถ่องแท้ แล้วกลายเป็นแม่มดที่แท้จริงได้เมื่อไหร่ `
+`...เมื่อนั้นฉันคงจะยอมรับแกเป็นคู่ต่อสู้ในเกมนี้อีกครั้งล่ะนะ" `
+`"พ-พูดจาเป็นนามธรรมเยี่ยงนั้นข้าจะไปเข้าใจได้อย่างไร... `
+`บอกมาให้ชัดเจนสิว่าข้าต้องทำเยี่ยงไรจึงจะได้รับการอภัยจากเจ้า..." `
+`"ไม่ล่ะ แค่นี้ก็พอแล้ว `
+`ที่เหลือแกไปคิดเอาเอง `
+`......ที่ฉันอยากพูดก็มีแค่นี้ `
+`...ถ้าคิดไม่ออก ก็ลองไปปรึกษา{f:5:เวอร์กิลเลีย}กับโรโนเว่ดูสิ `
+`...เด็กเมื่อวานซืนอย่างแกน่ะ เริ่มต้นจากการหัดเงี่ยหูฟังคำผู้ใหญ่ซะบ้างเถอะวะ" `
+`"......{f:5:เวอร์กิลเลีย} `
+`พักเกมนี้ไว้ก่อน `
+`ในเมื่อโรโนเว่ถอนตัวจากการเป็นตัวแทนแล้ว `
+`ที่เหลือก็มีแต่ต้องรอให้เบียโตะมีคุณสมบัติที่คู่ควรในฐานะคู่แข่งขันเท่านั้นแหละ" `
+`"...รับทราบค่ะ `
+`...จนกว่าจะยอมรับได้ว่าเบียโตะมีคุณสมบัตินั้นแล้ว เกมจะดำเนินต่อไปโดยไม่มีผู้เล่นฝ่ายตรงข้ามค่ะ `
+`เบียโตะเองก็ตกลงตามนี้สินะคะ?" `
+`"...ม...ไม่มีข้อโต้แย้ง `
+`.........ข้าต้องการเวลา...และสถานที่ที่ข้าจะคิดทบทวนได้อย่างช้าๆ `
+`...ข้าขอตัวออกไปจากตรงนี้ได้หรือไม่" `
+`"......เออ เอาสิ" `
+`"...ถ้าเช่นนั้น แล้วค่อย...พบกันใหม่นะ" `
+`"เดี๋ยวก่อนสิ `
+`...อย่าทำหน้าหงอยแบบนั้นสิวะ" `
+`"............นั่นคงต้องขออภัยด้วย `
+`ข้าเป็นพวกที่ความรู้สึกในใจจะแสดงออกทางสีหน้าจนหมดสิ้น `
+`เสแสร้งไม่เป็นหรอก" `
+`"งั้นก็แปลว่าแกยังพอมีทางกลับตัวกลับใจได้อยู่ล่ะมั้ง `
+`.........ฉันจะสัญญาไว้อย่างหนึ่ง `
+`ในเกมระหว่างฉันกับเธอนี้ ฉันอาจจะชนะ หรืออาจจะแพ้ก็ได้ `
+`...ถ้าเธอไม่กลับมา มันก็อาจจะเป็นการชนะบายของฉันล่ะมั้ง" `
+`ถึงตรงนั้น แบทเลอร์ก็หยุดคำพูดไปครู่หนึ่ง `
+`...แล้วเอ่ยออกมาอย่างหนักแน่น `
+`".........แต่ว่า ฝั่งฉันจะไม่มีวันยอมถอนตัวเด็ดขาด `
+`ฉันจะไม่มีวันยอมให้เธอชนะบายอย่างเด็ดขาด `
+`......ฉันจะรออยู่ตรงนี้ตลอดไป รอจนกว่าเธอจะกลับมานั่งตรงนั้นอีกครั้ง ในฐานะคู่ปรับที่คู่ควรของฉัน" `
+`"...คุณแบทเลอร์..." `
+`"............ขอบใจนะ `
+`แบทเลอร์ `
+`...ข้าจะทำให้เจ้าต้องยอมรับ แล้วกลับมาอย่างแน่นอน" `
+`หลังจากเผยรอยยิ้มที่มีความหวังเพียงชั่วครู่ เบียโตะก็เลือนหายไป `
+`...เมื่อได้เห็นสีหน้าเช่นนั้น แบทเลอร์จึงเชื่อมั่นอย่างยิ่งว่าเธอไม่มีทางโกหกผ่านสีหน้าของตัวเองได้... `
+`ผู้รอดชีวิตทั้ง 7 คนกลับมายังเกสต์เฮาส์อีกครั้ง `
+`บัดนี้เป็นที่กระจ่างแล้วว่า ผู้ที่ออกไปข้างนอกจะไม่มีวันได้กลับมาแบบมีชีวิต `
+`พวกรูดอล์ฟออกไปพร้อมกับปืน 2 กระบอกและกุญแจมาสเตอร์ 1 ดอก `
+`แต่ของพวกนั้นกลับสูญหายไป `
+`เป็นที่แน่ชัดแล้วว่าคนร้ายได้ชิงสิ่งเหล่านั้นไป `
+`เนื่องจากหน้าต่างปิดตายด้วยบานเกล็ดเหล็ก ต่อให้คนร้ายมีกุญแจมาสเตอร์ก็เปิดเข้ามาไม่ได้ `
+`ประตูที่เชื่อมออกไปข้างนอก ทั้งทางเข้าหลักและประตูด้านหลังล้วนถูกคล้องโซ่ปิดไว้อย่างแน่นหนา `
+`อีกทั้งยังนำเฟอร์นิเจอร์อย่างโซฟาและโต๊ะมาขวางกั้นไว้อีกชั้น `
+`ต่อให้คนร้ายคิดจะใช้กำลังบุกเข้ามา ก็คงไม่ง่ายดายนัก `
+`"...พอมองดูตอนนี้ ไต้ฝุ่นอาจเป็นโชคดีเสียด้วยซ้ำ `
+`ถ้าข้างนอกอากาศแจ่มใส ก็อาจมีความเป็นไปได้ที่จะมีคนลอบวางเพลิงเกสต์เฮาส์" `
+`"ถ้าแต่แรกไม่มีไต้ฝุ่น เรือก็คงมาถึงตั้งแต่ช่วงเช้าแล้วย่ะ `
+`จะเรียกว่าเคราะห์ดีในเคราะห์ร้ายได้เต็มปากหรือเปล่ายังไม่รู้เลย" `
+`"...พี่เอวาคะ สภาพร่างกายเป็นอย่างไรบ้าง? `
+`อย่าฝืนตัวเองเลยนะคะ" `
+`"ขอบใจนะ `
+`...ถึงจะยังรู้สึกว่ามีไข้อยู่ แต่ตอนนี้ไม่ใช่เวลาจะมามัวบ่นเรื่องนั้นหรอก `
+`......เพื่อลูกแล้ว ตอนนี้ไม่ใช่เวลาจะมานอนซม" `
+`เอวาที่เคยหลั่งน้ำตามากมายขนาดนั้นต่อหน้าร่างไร้วิญญาณของฮิเดโยชิ `
+`บัดนี้กลับตระหนักในหน้าที่ของความเป็นแม่อย่างแรงกล้า และเผยสีหน้าที่เปี่ยมด้วยความมุ่งมั่นเด็ดเดี่ยว `
+`...ในความเป็นจริงแล้ว พิษไข้ของเธอยังไม่สร่างเลยด้วยซ้ำ `
+`เรื่องนั้นตัวเธอเองก็รู้ดี `
+`หากไม่ฝืนดึงสติไว้ เธอก็รู้สึกได้เลยว่าความพร่าเลือนจากพิษไข้จะย้อนกลับมาเล่นงานอีกครั้ง `
+`ชั้นหนึ่งในยามนี้กลายเป็นแนวป้องกันด่านสุดท้ายโดยเคราส์ นัตสึฮิ และเอวา `
+`พวกเขาได้กำชับพวกเด็กๆ และนันโจซึ่งเป็นแขกอย่างเด็ดขาด ว่าห้ามลงมาที่ชั้นหนึ่งโดยไม่ระวังเป็นอันขาด `
+`หากคนร้ายใช้บันไดหรือสิ่งอื่นช่วย ก็ใช่ว่าจะเป็นไปไม่ได้ที่จะลอบจู่โจมจากชั้นสอง `
+`ทว่า การจะพังบานเกล็ดเหล็กอันแน่นหนาจากที่ยืนอันไม่มั่นคงเช่นนั้น ก็ไม่ใช่เรื่องง่ายเลย `
+`เมื่อเทียบกับชั้นหนึ่งแล้ว ชั้นสองย่อมปลอดภัยกว่า `
+`แม้แบทเลอร์กับจอร์จจะต้องการอยู่เฝ้าที่ชั้นหนึ่งเพื่อช่วยสู้หากเกิดเหตุสุดวิสัย แต่เอวาก็ปัดตกไปในทันที `
+`สำหรับเธอแล้ว จอร์จคือคนในครอบครัวเพียงคนเดียวที่เหลืออยู่ `
+`ดูเหมือนเธอจะไม่อยากให้เขาต้องเสี่ยงภัย แม้กระทั่งเรื่องการก้าวลงมายังชั้นหนึ่ง `
+`ความรู้สึกนั้น แม้แต่สองสามีภรรยาเคราส์ก็เข้าใจได้ดี `
+`......และนับตั้งแต่เริ่มตั้งรับปิดตายอาคาร เวลาที่ไม่ใช่น้อยๆ ก็ได้ล่วงเลยผ่านไป `
+`ในห้องรวมลูกพี่ลูกน้องบนชั้นสอง แบทเลอร์ จอร์จ และเจสสิก้าทั้งสามคนไม่ได้สนใจโทรทัศน์ที่เปิดทิ้งไว้เลย `
+`พวกเขานั่งเหม่อลอยไร้สติอยู่เช่นนั้น `
+`ก่อนหน้านี้นันโจเองก็คอยอยู่เป็นเพื่อนพักใหญ่ และพยายามเอ่ยคำให้กำลังใจพวกเขา `
+`แต่เมื่อตระหนักได้ว่านั่นอาจยิ่งให้ผลตรงกันข้าม เขาจึงปลีกตัวกลับไปยังห้องพักของตนบนชั้นสองเช่นเดียวกัน `
+`จอร์จยังคงเอาแต่นั่งเหม่อมองรูปถ่ายที่สอดไว้ในสมุดพกอยู่อย่างนั้น `
+`......นั่นคือรูปถ่ายเมื่อครั้งที่เขาไปเที่ยวโอกินาวะร่วมกับชาน่อน `
+`รอยยิ้มที่เปี่ยมสุขของชาน่อนถูกบันทึกไว้ในภาพถ่ายเหล่านั้น `
+`......สำหรับจอร์จแล้ว ไม่ว่าจะเป็นอุณหภูมิหรือความชื้น ความอบอุ่นหรือแรงพัดของสายลมในตอนที่ถ่ายภาพเหล่านั้น, `
+`หรือแม้กระทั่งบทสนทนาที่เคยคุยกับเธอ เขาก็ยังจำได้อย่างแจ่มชัดราวกับเพิ่งเกิดขึ้นเมื่อวาน `
+`ดังนั้น สำหรับจอร์จแล้ว สิ่งนี้จึงไม่ใช่เพียงแค่ภาพถ่าย `
+`แต่เป็นประตูบานหนึ่งที่คอยปลุกความทรงจำอันอบอุ่นให้ฟื้นคืนกลับมา... `
+`แม้ว่าในตอนนี้ หูของจอร์จควรจะได้ยินเสียงพายุไต้ฝุ่นและเสียงโทรทัศน์ในห้องนี้อยู่แท้ๆ `
+`...ทว่าสิ่งที่ปรากฏแก่สายตาและแว่วเข้าสู่โสตประสาทของเขา กลับเป็นทิวทัศน์ของโอกินาวะที่ได้ใช้ร่วมกับเธอ และเสียงหัวเราะของเธอ... `
+`การได้พบกับชาน่อน ทำให้จอร์จตั้งใจแน่วแน่ว่าจะต้องเกิดใหม่เป็นคนใหม่ `
+`เขาสาบานว่าจะตัดขาดจากตัวเองที่แสนอ่อนแอ `
+`ซึ่งมักคล้อยตามบรรยากาศรอบข้างได้ง่าย ไม่กล้าปฏิเสธคำขอร้อง และยอมให้คนรอบตัวเอาเปรียบเพื่อความสะดวกเสมอ `
+`...เขาตัดสินใจที่จะกลายเป็นผู้ชายที่เข้มแข็ง เพื่อทำให้ชีวิตของเธอมีความสุขยิ่งขึ้น `
+`เพราะฉะนั้น `
+`...หากไม่ได้พบกับชาน่อน `
+`......ชายที่ชื่ออุชิโรมิยะ จอร์จ ก็คงจะมีชีวิตที่แตกต่างออกไปจากนี้อย่างสิ้นเชิง `
+`และตัวเขาในชีวิตแบบนั้น คงไม่มีทางเป็นผู้ชายที่ยอดเยี่ยมได้เท่ากับตัวเขาในตอนนี้อย่างแน่นอน `
+`ทั้งที่ตัวฉันในตอนนี้ มีชีวิตอยู่เพื่อชาน่อนแท้ๆ `
+`......แต่ถ้าหากชาน่อนคนนั้นไม่อยู่แล้ว `
+`...แล้วฉันจะมีชีวิตอยู่ไปเพื่ออะไรกัน `
+`มันไม่มีความหมายอะไรเลยไม่ใช่เหรอ? `
+`...ความโศกเศร้าอันลึกล้ำราวกับตัวตนของเขาได้ว่างเปล่าลงไป `
+`ความรู้สึกนั้นคงคอยกัดกินจิตใจของเขามาตลอดอย่างไม่ต้องสงสัย `
+`......ทว่า จนกระทั่งแบทเลอร์เอ่ยปากเตือนเมื่อครู่ เขากลับไม่ทันได้รู้ตัวเลย `
+`...ในที่สุดเขาก็เพิ่งนึกขึ้นได้...ว่าตัวเขานั้น จะร้องไห้ให้มากกว่านี้อีกสักเท่าไหร่ก็ย่อมได้ `
+`เขาจึงร้องไห้ `
+`เช่นเดียวกับที่อีกฝ่ายทำ เขาร้องไห้จนน้ำตาเหือดแห้ง `
+`......จนยามนี้ ดวงตาบวมเป่งแดงก่ำ และไม่มีน้ำตาหยดใดไหลรินออกมาได้อีกแล้ว `
+`จอร์จจึงพยายามอย่างยิ่งที่จะปรับเปลี่ยนวิธีคิดของตน `
+`ตัวเขาในยามนี้ไม่ได้ไร้ความหมายแต่อย่างใด... เขาควรจะขอบคุณที่ชาน่อนได้มอบตัวตนเช่นนี้ให้แก่เขา `
+`ชีวิตที่ดับสูญไปแล้วไม่อาจฟื้นคืน `
+`การลาจากกับบุคคลอันเป็นที่รักยิ่งนี้ เขาจำเป็นต้องก้าวผ่านมันไปให้ได้ `
+`หากเขาคิดฆ่าตัวตายตามชาน่อนไป เธอคงจะต้องผิดหวังและเสียใจอย่างสุดซึ้งเป็นแน่ `
+`......ในทางกลับกันก็เช่นเดียวกัน `
+`หากเป็นตัวเขาที่ตายไป แล้วชาน่อนคิดสละชีวิตตนเองเพื่อตามเขาไป เขาก็คงไม่มีวันให้อภัยตัวเองได้ลงคอ `
+`......ดังนั้น เขาจึงเลือกที่จะก้าวข้ามอารมณ์โศกเศร้าหรือเคียดแค้นไปให้ไกล... `
+`.........แล้วตัดสินใจที่จะขอบคุณเธอแทน `
+`ขอบคุณที่ได้พบกับชาน่อน ขอบคุณที่เธอมอบวันเวลาอันเปี่ยมสุขให้... `
+`...และขอบคุณที่สั่งสอนให้เขารู้ซึ้งถึงความหมายของการพยายามเพื่อผู้อื่น `
+`ผลลัพธ์คือ เธอได้มอบตัวตนในแบบที่เขาเคยเฝ้าใฝ่ฝันให้แก่เขา `
+`...เขาคิดจะขอบคุณเธอในเรื่องนั้น `
+`เขาพยายามบรรเทาความโศกเศร้าด้วยวิธีนี้ `
+`ทว่าทุกครั้งที่ทำเช่นนั้น รอยยิ้มของเธอกลับยิ่งฟื้นคืนขึ้นมาในห้วงคำนึง... `
+`.........ตามหลักเหตุผลแล้วเขาก็เข้าใจดี `
+`ทั้งที่เข้าใจว่าการยิ่งเศร้าโศกไปมากกว่านี้ ก็มีแต่จะทำให้เธอที่อยู่บนสวรรค์ต้องพลอยเศร้าใจไปด้วยแท้ๆ `
+`...ทว่าเขากลับไม่อาจหยุดยั้งความเศร้าไว้ได้เลย... `
+`"ทำไมกันนะ... `
+`.........เวลาที่คนเราต้องตายเนี่ย... `
+`......ถึงได้เศร้าขนาดนี้กันนะ..." `
+`แบทเลอร์พึมพำออกมาเบาๆ `
+`...ราวกับว่าเขากำลังพูดแทนมนุษย์ทุกคน `
+`แม้คำถามนั้นจะไม่ได้ถามใครเป็นพิเศษ แต่เจสสิก้าก็เอ่ยตอบ `
+`"...ไม่ว่าจะรูปแบบไหน การจากลามันก็เศร้าเสมอแหละน่า `
+`...แต่ถ้าเป็นเรื่องความแก่ชรา หรือมีช่วงเวลาบางอย่าง `
+`...ที่กำหนดไว้ล่วงหน้าและรู้ดีว่าวันหนึ่งจะต้องมาถึง `
+`...เราก็ยังพอมีเวลาเจือจางความเศร้านั้นล่วงหน้าได้ `
+`...เพราะไม่มีโอกาสแบบนั้น...ความโชคร้ายที่กะทันหันมันถึงได้เศร้าไงล่ะ..." `
+`"............อย่างนี้นี่เอง `
+`...ถ้าป่วยแล้วนอนโคม่าอยู่ตั้งหลายปี ก็คงค่อยๆ ทำใจยอมรับได้ทีละนิดอยู่หรอก `
+`...แต่อยู่ๆ มาเกิดเรื่องกะทันหันแบบนี้ มันไม่มีเวลาให้ทำใจเลยสักนิดนี่หว่า" `
+`"...ความเศร้าที่ปกติควรต้องใช้เวลาหลายปีเจือจาง กลับถาโถมเข้ามาใส่พร้อมกันในคราวเดียว `
+`.........มันก็ต้องทรมานอยู่แล้วสิ `
+`...บางที มันก็อาจทิ้งบาดแผลลึกไว้ในชีวิตคนคนหนึ่งได้เลยด้วยซ้ำ..." `
+`"...ทิ้งบาดแผลไปตลอดชีวิต...งั้นเหรอ" `
+`"...อย่างความคลั่งไคล้เรื่องไสยศาสตร์ของท่านปู่ไงล่ะ `
+`ก็มีคนซุบซิบกันแบบนั้นนี่นะ `
+`...ว่าท่านเสียชู้รักที่ชื่อ{f:5:เบียทริเช่}ไปเมื่อนานมาแล้ว แล้วก็เศร้าเสียใจจนกู่ไม่กลับ `
+`...มีคนกระซิบกระซาบกันว่า... `
+`นั่นเป็นเหตุผลที่ท่านยอมอุทิศชีวิตที่เหลือทั้งหมดให้กับการวิจัยศาสตร์ลี้ลับเพื่อชุบชีวิตคนตายขึ้นมา" `
+`"ถ้าเป็นแบบนั้นจริง ท่านปู่ก็ทำปาฏิหาริย์สำเร็จเอาในวาระสุดท้ายสินะ `
+`...ก็แปลว่าคนร้ายคือ{f:5:เบียทริเช่}ที่ฟื้นคืนชีพขึ้นมา แล้วท่านปู่ก็ได้พบกับเธออีกครั้งในเสี้ยววินาทีที่ถูกฆ่าตาย `
+`...อุตส่าห์ชุบชีวิตขึ้นมาเองแท้ๆ แต่กลับโดนเจ้าตัวฆ่าตายเนี่ย ช่างตลกร้ายชะมัด" `
+`"............ถึงอย่างนั้น ท่านปู่ก็คงได้พบกับเธอแล้วล่ะนะ `
+`...ท่านยอมเดิมพันด้วยชีวิตครึ่งหลัง เพื่อผู้หญิงที่ปรารถนาจะได้พบอีกสักครั้ง `
+`แม้จะเป็นแค่ช่วงเวลาสั้นๆ แต่ก็คงได้พบกันอีกครั้งแล้วล่ะ" `
+`"...แต่ก็โดนย่างสดไปแล้วล่ะนะ `
+`เทียบกับการวิจัยที่แลกด้วยชีวิตไปครึ่งหนึ่งแล้ว ผลลัพธ์มันดูไม่ค่อยคุ้มเท่าไหร่เลยว่ะ" `
+`"ไม่จริงหรอกนะ `
+`.........ต่อให้เป็นเพียงชั่วพริบตาก็ตาม `
+`...ท่านปู่ที่ได้พบกับหญิงที่รักอีกครั้ง ก็ต้องมีความสุขอย่างแน่นอน" `
+`".........ต่อให้ความผิดที่ฝ่าฝืนสัจธรรมแห่งชีวิตจะถูกพระเจ้าลงทัณฑ์ `
+`จนร่างต้องมอดไหม้และถูกส่งลงนรกก็ตาม `
+`...แม้การได้พบกันเป็นการตอบแทนนั้น จะเป็นเพียงช่วงเวลาอันแสนสั้นก็ตาม ใช่ไหมล่ะ...?" `
+`"พี่จอร์จ......" `
+`"...ต่อให้ต้องเผชิญกับเพลิงพิโรธของพระเจ้าและทำให้ร่างนี้มอดไหม้ ผมก็ไม่สน `
+`.........ขอแค่เป็นเวลาสั้นๆ ก็ยังดี `
+`...ถ้าหากจะช่วยชุบชีวิตชาน่อนขึ้นมาได้อีกครั้ง `
+`..................ผมก็พร้อมจะอุทิศชีวิตที่เหลือทั้งหมด ให้กับการวิจัยแบบเดียวกับท่านปู่ `
+`...ขอแค่ห้านาทีก็พอ `
+`...ผมอยากจะคุยกับชาน่อนอีกสักครั้ง... `
+`...แค่นาทีเดียวก็ยังดี...... `
+`...เพื่อแลกกับสิ่งนั้น...ต่อให้ต้องสละทั้งชีวิตที่เหลือ...ผมก็ยอมทั้งนั้น......!" `
+`".........พี่......" `
+`เมื่อแบทเลอร์กับเจสสิก้าตระหนักได้ว่าเรื่องไร้สาระที่พวกตนพูดคุยกัน ได้ทำให้จอร์จต้องเจ็บปวด ทั้งสองจึงทำได้เพียงปิดปากเงียบ... `
+`...จอร์จส่งความคิดคำนึงไปยังช่วงชีวิตของคินโซ `
+`เขาอุทิศชีวิตครึ่งหลังให้กับการวิจัยที่ไม่มีผู้ใดเข้าใจ `
+`...และในวันสุดท้ายของชีวิต เขาก็ได้ชุบชีวิตคนที่รักที่สุดขึ้นมา `
+`...และคงได้พบกันอีกครั้งในวาระสุดท้ายอย่างแน่นอน `
+`เขาไม่อาจรู้ได้เลยว่าทั้งสองได้ใช้เวลาร่วมกันมากน้อยเพียงใด `
+`...จะได้รับเวลาหนึ่งชั่วโมง...หรือเพียงแค่ห้านาทีกันแน่...ไม่มีทางรู้ได้เลย `
+`ทว่า...เดือนปีที่เขาสละให้กับการวิจัย ย่อมได้รับการชดเชยอย่างสมบูรณ์แล้วในชั่วพริบตานั้น `
+`...ช่วงเวลาสั้นๆ ที่แลกมาด้วยเวลาหลายสิบปี ย่อมเพียงพอที่จะปลอบประโลมหัวใจของเขาแล้ว `
+`จนถึงวันนี้ ผมไม่เคยเชื่อเรื่องไสยศาสตร์หรือเวทมนตร์อะไรเลย `
+`แม้กระทั่งงานวิจัยของท่านปู่ `
+`...ในใจลึกๆ ผมก็ยังเคยหัวเราะเยาะว่ามันเป็นแค่เรื่องฆ่าเวลา `
+`ทว่า `
+`...ผมจะไม่ดูแคลนมันอีกแล้ว `
+`...ไม่สิ ยิ่งไปกว่านั้น ผมจะเชื่อมั่นอย่างแรงกล้าในการมีอยู่ของมัน `
+`...หากพลังแห่งความเชื่อนั้นจะนำพาไปสู่ปาฏิหาริย์ได้ `
+`ผมก็พร้อมจะทิ้งสรรพวิชาที่เคยร่ำเรียนมาจนถึงวันนี้ `
+`และจะทุ่มเทชีวิตที่เหลือทั้งหมดนับจากวันนี้ เพื่อศึกษาเวทมนตร์ `
+`.........ขอพลังแห่งเวทมนตร์แก่ผมเถิด `
+`...และมอบปาฏิหาริย์ที่จะได้พบกับชาน่อนอีกครั้งแก่ผมที... `
 `"............ `
-`...Haha, ...ha. `
-`...Sorry, you two. `
-`What am I talking about? `
-`...If you could revive the dead with magic, `
-`...people would probably be researching it everywhere around the world. `
-`...But things like that don't exist in reality. `
-`No one researches it. `
-`......That's because...they know the dead can't be revived with magic. `
-`......Sorry for saying something so weird. `
-`It's my fault that the atmosphere here has gotten so strange. `
-`...Sorry for making you tiptoe around me, even though this is tough for us all." `
-`...Even if I did it to divert myself from my sadness, maybe I did say something strange. `
-`If I keep talking about stuff that's so weird, I'm sure it won't do anything good for their sadness... `
-`But...that doesn't mean I can bear this silence. `
-`"...I'll go downstairs and get another cup of coffee. `
-`...Mom's very particular about how she likes hers. `
-`Does anyone else want a refill?" `
-`Battler-kun and Jessica-chan lightly shook their heads. `
-`Without pressing them any further, I took my mug and left the room. `
-`The shutters were all closed in the hallway, so the corridor was very dim. `
-`I tried visiting Doctor Nanjo's room and asking if he wanted more coffee, `
-`but he said he didn't need any either. `
-`...It seems my mother's orthodox method of making coffee isn't universally appreciated. `
-`One time, I made some for Shannon, `
-`...but she told me that while it was delicious, it was a little strong... `
-`......Shannon...... `
-`That's no good... `
-`...Even though I left the room to change my mood, `
-`...that image of Shannon's face filling my head hasn't faded in the slightest... `
-`I keep seeing those fun days with her, more and more vividly, `
-`......and it's saddening that I never even got a chance to see her dead face. `
-`According to our parents, she was apparently killed with something like a gun or a spear. `
-`...I'm sure they were just trying to console me, ...but they had said her dead face had been very beautiful and peaceful. `
-`I wonder if she had the engagement ring I gave her last night...on her finger. `
-`...If she accepted my engagement, she should have had it on the ring finger of her left hand... `
-`Last night, we were both on the edge of losing it and not calm at all. `
-`Shannon accepted my engagement pretty courageously, `
-`but she might have regretted that as a rash action once she cooled her head. `
-`She might have taken the ring off. `
-`...I wonder if she has the ring on now. `
-`...I want to be sure of at least that much. `
-`I want to know how she felt...at the very end... `
-`But...even if I do confirm that, ...it doesn't mean she'll come back. `
-`......I wonder what will happen to her body. `
-`After the autopsy, ...it will probably be immediately cremated. `
-`Then, I'll never be able to see her face, ...even her dead face, for all eternity... `
+`...ฮะๆ ...ฮะ `
+`...ขอโทษนะทุกคน `
+`ผมคงเพี้ยนไปแล้ว `
+`...ถ้าเวทมนตร์ชุบชีวิตคนตายได้จริง `
+`...คนทั้งโลกก็คงหันมาศึกษาเวทมนตร์กันหมดแล้วล่ะนะ `
+`...แต่ในความเป็นจริงมันไม่มีเรื่องแบบนั้นหรอก `
+`ไม่มีใครศึกษาเรื่องพรรค์นั้น `
+`.........เพราะทุกคนรู้ดีอยู่แล้ว...ว่าเวทมนตร์ไม่อาจชุบชีวิตคนตายได้ `
+`............ขอโทษนะที่พูดเรื่องแปลกๆ ออกไป `
+`เพราะผมคนเดียว บรรยากาศเลยพลอยแปลกไปด้วยเลย `
+`...ทั้งที่ทุกคนก็คงลำบากใจกันอยู่แล้วแท้ๆ แต่ต้องมาคอยเกรงใจผมอีก ขอโทษนะ" `
+`...แม้จะเป็นไปเพื่อคลายความเศร้า แต่ผมคงพูดเรื่องแปลกๆ ออกไปจริงๆ `
+`การที่ผมยังชวนคุยเรื่องประหลาดต่อไปเรื่อยๆ คงไม่มีทางช่วยเยียวยาความเศร้าของทั้งสองคนได้แน่... `
+`แต่ถึงอย่างนั้น...ผมก็ไม่อาจทนอยู่กับความเงียบงันนี้ได้เลย `
+`"...เดี๋ยวผมลงไปข้างล่าง ขอเติมกาแฟอีกสักถ้วยดีกว่า `
+`...แม่ของผมท่านค่อนข้างพิถีพิถันกับวิธีชงกาแฟอยู่นะ `
+`มีใครอยากได้เพิ่มอีกไหม?" `
+`แบทเลอร์คุงกับเจสสิก้าจังส่ายหน้าเบาๆ `
+`ผมจึงไม่เซ้าซี้อะไรอีก หยิบแก้วมัคแล้วเดินออกจากห้องไป `
+`เนื่องจากบานเกล็ดตรงโถงทางเดินปิดอยู่ทั้งหมด บรรยากาศในระเบียงจึงสลัวมาก `
+`ผมลองแวะไปที่ห้องของหมอนันโจเพื่อถามว่าต้องการกาแฟเพิ่มไหม `
+`แต่ทางนั้นก็บอกว่าไม่ต้องการเช่นกัน `
+`...ดูเหมือนว่ากาแฟสูตรทางการแบบที่แม่ชง จะไม่ค่อยถูกปากคนทั่วไปเท่าไหร่ `
+`ครั้งหนึ่งผมเคยชงตามสูตรนั้นให้ชาน่อนดื่ม `
+`...จำได้เลาๆ ว่าเธอเคยบอกว่า 'อร่อยดีนะคะ แต่รสเข้มไปนิดหน่อย' `
+`............ชาน่อน......... `
+`ไม่ได้การแล้ว... `
+`...ทั้งที่ออกจากห้องมาเพื่อเปลี่ยนบรรยากาศแท้ๆ `
+`...แต่ภาพใบหน้าของชาน่อนที่เปี่ยมล้นในหัวผม กลับไม่ได้เลือนรางลงแม้แต่น้อย... `
+`วันเวลาอันแสนสุขร่วมกับเธอยิ่งหวนกลับมาชัดเจนซ้ำแล้วซ้ำเล่า `
+`............และมันช่างน่าเศร้าเหลือเกิน ที่กระทั่งใบหน้ายามสิ้นลมของเธอ ผมก็ยังไม่มีโอกาสได้เห็น `
+`จากคำบอกเล่าของพวกผู้ใหญ่ ดูเหมือนเธอจะถูกสังหารด้วยของอย่างปืนหรือหอก `
+`...แน่นอนว่าคงเป็นการพูดเพื่อปลอบใจ...แต่พวกท่านก็บอกว่าใบหน้ายามสิ้นลมของเธอนั้นงดงามและสงบมาก `
+`ที่นิ้วของเธอ...จะสวมแหวนหมั้นที่ผมมอบให้เมื่อคืนไว้หรือเปล่านะ `
+`...ถ้าเธอยอมรับคำหมั้นหมายของผม ก็คงต้องสวมมันไว้ที่นิ้วนางข้างซ้ายอย่างแน่นอน... `
+`เมื่อคืนนี้พวกเราต่างก็ตื่นเต้นจนหัวหมุนและไม่เยือกเย็นเอาเสียเลย `
+`ชาน่อนรวบรวมความกล้าตอบรับการหมั้นของผมก็จริง `
+`แต่พอได้ใจเย็นลงแล้ว เธออาจจะนึกเสียใจว่าตัวเองวู่วามไปก็ได้ `
+`เธออาจจะถอดแหวนออกไปแล้วก็ได้ `
+`......ตอนนี้ เธอจะยังสวมแหวนวงนั้นอยู่ไหมนะ `
+`......อย่างน้อยที่สุด ขอแค่ได้ยืนยันเรื่องนั้นก็ยังดี `
+`ความรู้สึกสุดท้ายของชาน่อน ผมอยากจะรู้เหลือเกิน...... `
+`แต่ว่า...ต่อให้ยืนยันเรื่องนั้นได้ ...ก็ไม่ได้หมายความว่าเธอจะฟื้นคืนมา `
+`............ร่างของเธอ จะเป็นอย่างไรต่อไปกันนะ `
+`หลังจากชันสูตรพลิกศพแล้ว ...ก็คงจะถูกนำไปเผาโดยเร็ว `
+`แล้วผมก็จะไม่มีวันได้เห็นใบหน้าของเธอ ...แม้แต่ใบหน้ายามสิ้นลม ไปชั่วกาลนาน... `
 `"...... `
-`...Haha, ...has the shock of losing Shannon... `
-`made me go a little crazy...?" `
-`I don't want...her body to be burned. `
-`If she's burned and turned to ash, ...never again {i:will it be possible for her to revive}. `
-`They say cremation is frowned upon in Western tradition. `
-`...Because on the day of resurrection, there would be no body to revive. `
-`Because of that, it seems that great criminals in Western history were often cremated after execution as a punishment, `
-`and their ashes were sometimes scattered in rivers and such... `
-`In other words, to Western people, death is nothing more than a sleep until the resurrection. `
-`It is essential that the corpse is left after death. `
-`"In other words, `
-`that's because... `
-`...Western people... `
-`......knew of a miracle that can revive the dead. `
-`.........But that miracle didn't exist in Japan, so we burn them." `
-`Now I understand. `
-`...I understand why Grandfather idolized the Western occult. `
-`That was his only reason from the very beginning. `
-`...Just to revive the person dear to him, ...Grandfather spent the rest of his remaining life researching the Western occult. `
-`......The situation surrounding us now is abnormal. `
-`Grandfather did revive his beloved {f:5:Beatrice}. `
-`...And, that {f:5:Beatrice} has carried out a terrible serial murder, `
-`with linked closed rooms that force us to conclude that magic was used. `
-`...The Golden Witch, {f:5:Beatrice}. `
-`The incarnation of the miracle of the Western occult. `
-`......And also, the culprit who killed Shannon... `
-`She's an entity I should hate, ......and yet, for some reason, I want to cling to her. `
-`I wonder...if Shannon could be revived with the magic of miracles, which Grandfather bet his life on... `
-`According to the legend of the Ushiromiya family, Grandfather met with her long ago and was given a vast quantity of gold. `
-`...Then, if I also met with her, `
-`...instead of gold, would she give me Shannon's life? `
-`As collateral, I don't care what sort of devil's contract she imposed. `
-`I wouldn't mind sacrificing all of my remaining life... `
-`George probably couldn't believe or realize that his voiceless wish... `
-`was heard by the witch herself, who stood right behind him. `
-`{f:5:Beatrice} had been listening to that entire discussion between the children just now in the cousins' room. `
-`...Battler had told her that she didn't know the value of a human's life, `
-`...and wanting to understand that in her own way, she had stealthily visited, listening in on their discussion. `
+`.........ฮะๆ ...นี่เรา ช็อกเรื่องชาน่อน... `
+`จนเริ่มเพี้ยนไปแล้วหรือยังไงกันนะ..." `
+`ผมไม่อยาก...ให้ร่างของชาน่อนถูกเผาเลย `
+`ถ้าถูกเผาเป็นเถ้าถ่านไปแล้ว ...เธอ{i:จะไม่มีวันฟื้นคืนชีพได้อีกเป็นครั้งที่สอง} `
+`ได้ยินว่าในธรรมเนียมตะวันตก การเผาศพเป็นเรื่องที่ไม่พึงกระทำ `
+`......เพราะในวันแห่งการฟื้นคืนชีพ จะไม่มีร่างกายให้ฟื้นคืนกลับมา `
+`ด้วยเหตุนั้น คนบาปผู้ยิ่งใหญ่ในประวัติศาสตร์ตะวันตกจึงมักจะถูกเผาหลังการประหารเพื่อเป็นการลงทัณฑ์ `
+`และนำเถ้ากระดูกไปโปรยทิ้งตามแม่น้ำ... `
+`กล่าวคือ สำหรับชาวตะวันตกแล้ว ความตายเป็นเพียงการหลับใหลจนกว่าจะถึงเวลาฟื้นคืนชีพเท่านั้น `
+`การคงร่างไว้หลังความตายจึงเป็นเรื่องสำคัญอย่างยิ่ง `
+`"กล่าวคือ นั่นก็เพราะว่า `
+`......ชาวตะวันตก `
+`......ล่วงรู้ถึง `
+`...ปาฏิหาริย์ที่ชุบชีวิตคนตายได้ `
+`.........แต่เพราะที่ญี่ปุ่นไม่มีปาฏิหาริย์นั้น ถึงได้นำไปเผากันยังไงล่ะ" `
+`ตอนนี้ผมเข้าใจแล้ว `
+`...เข้าใจแล้วว่าทำไมท่านปู่ถึงได้หลงใหลในศาสตร์ลี้ลับของตะวันตก `
+`ตั้งแต่แรกเริ่ม ทั้งหมดก็เพื่อสิ่งนั้นเพียงสิ่งเดียว `
+`...เพียงเพื่อจะชุบชีวิตคนรัก ...ท่านปู่จึงยอมอุทิศชีวิตที่เหลืออยู่ทั้งหมดให้กับการค้นคว้าศาสตร์ลี้ลับตะวันตก `
+`.........สถานการณ์รอบตัวพวกเราในตอนนี้มันผิดปกติ `
+`ท่านปู่ชุบชีวิต{f:5:เบียทริเช่}ผู้เป็นที่รักขึ้นมาได้จริง `
+`...และ{f:5:เบียทริเช่}ผู้นั้นก็ได้ก่อคดีฆาตกรรมต่อเนื่องอันน่าสะพรึงกลัว `
+`ในห้องปิดตายต่อเนื่องที่ไม่อาจนึกเป็นอื่นได้เลยนอกจากใช้เวทมนตร์ `
+`......แม่มดทองคำ {f:5:เบียทริเช่} `
+`ตัวตนอันเป็นรูปธรรมแห่งปาฏิหาริย์ของศาสตร์ลี้ลับตะวันตก `
+`.........และยังเป็นคนร้ายที่ฆ่าชาน่อนด้วย...... `
+`ทั้งที่เป็นตัวตนที่ควรจะเคียดแค้นแท้ๆ ............แต่ทำไมกันนะ ผมถึงมีความรู้สึกอยากจะอ้อนวอนพึ่งพาเธอ `
+`ด้วยเวทมนตร์แห่งปาฏิหาริย์ที่ท่านปู่ยอมแลกทั้งชีวิตเพื่อสรรเสริญนั้น... จะช่วยชุบชีวิตชาน่อนขึ้นมาไม่ได้เชียวหรือ... `
+`ตามตำนานของตระกูลอุชิโรมิยะ ในอดีตท่านปู่ได้พบกับเธอ และได้รับทองคำมหาศาลมา `
+`...ถ้าอย่างนั้น หากผมได้พบกับเธอบ้าง `
+`......แทนที่จะเป็นทองคำ เธอจะมอบชีวิตของชาน่อนให้ผมไม่ได้เชียวหรือ `
+`เพื่อการนั้น ไม่ว่าต้องแลกด้วยพันธสัญญาปีศาจแบบไหนผมก็ยอม `
+`ต่อให้ต้องสังเวยชีวิตที่เหลืออยู่ทั้งหมดเพื่อสิ่งนั้น ผมก็ไม่เสียดายเลย... `
+`ความปรารถนาไร้เสียงนั้นของจอร์จ...... ด้านหลังของเขาในระยะประชิด `
+`...ถูกตัวแม่มดตนนั้นรับฟังอยู่ ตัวเขาคงไม่มีทางเชื่อหรือรู้ตัวได้เลย `
+`{f:5:เบียทริเช่}ได้ยินเรื่องที่พวกจอร์จคุยกันมาตลอด ตั้งแต่อยู่ในห้องลูกพี่ลูกน้องเมื่อครู่นี้แล้ว `
+`......ถูกแบทเลอร์บอกว่าไม่รู้ซึ้งถึงคุณค่าของชีวิตมนุษย์ `
+`......เธอจึงอยากจะทำความเข้าใจในแบบของตนเอง จึงได้แอบตามมาที่นี่และเงี่ยหูฟังเรื่องที่พวกเขาคุยกัน `
 `"......... `
-`...That is your wish, you say...? `
-`If I could grant that, would I be accepted as a witch...?" `
-`Beato looked at the palms of both of her hands. `
-`...She had handed over most of her once-surging magical power when the new witch succeeded the name of the Endless Witch. `
-`Of course, her current power still made her worthy of being called a witch, `
-`...but it could not begin to compare to her previous strength. `
-`"...Hmm. `
-`Even without the Endless Magic, I am a Great Witch whose name has been thundered for a thousand years. `
-`Reviving the dead will be no trouble at all." `
-`Inside her head, she thought about several magical steps she could take to revive the dead. `
-`...Even magic that should have been easy in the past would be difficult with her current power. `
-`She thought of something, then clicked her tongue, then did so again, over and over. `
-`In the end, ...she finally thought of a single spell. `
-`But that was a spell that she couldn't use by herself. `
-`It was a spell that witches with weak power used, one that relied on the aid of others. `
-`...In the past, Beato had looked down upon that type of magic. `
-`Therefore, she frantically tried to search for any conceivable alternative, `
-`......but in the end, she couldn't think of one and slumped over in self-derision. `
-`Then, ...careful not to surprise him, she softly called out. `
-`Softly, to George's heart... `
-`"......Ushiromiya George, `
-`...can you hear my voice...?" `
-`"...I can hear you. `
-`...Who are you...? `
-`Are you really the witch, {f:5:Beatrice}...? `
-`...Or are you an illusion created by my sorrow...?" `
-`"......If it's the former, please hear my wish. `
-`...And if it's the latter, just leave me alone..." `
-`Their conversation in a mental world was a lot like having one in a dream. `
-`When you dream, haven't you ever had the experience... `
-`of casually accepting something that would've been absurd in the real world? `
-`...The conversation in this world was like that. `
-`So even though a witch appeared and started talking to George, he was not surprised... `
-`"Indeed. `
-`...I am...the Golden Witch, {f:5:Beatrice}. `
-`......Normally, you and I would not be able to talk together in this manner. `
-`...However, you are strongly conscious of me and wish to have a discussion, `
-`...so both of our channels are able to match like this." `
-`"......I don't care if the person who killed Shannon was you... `
-`or someone else using your name. `
-`...As long as you exist as a real witch..." `
-`"......I'll pay whatever cost you ask for. `
-`If you desire my life, take it right now. `
-`...Please, I want you to bring Shannon back to life... `
-`......If that's impossible, I'd be satisfied if you'd just let me talk to her for a short while... `
-`...Please......" `
-`"......I ask for nothing in return. `
-`I shall grant that wish." `
-`"...Really...? `
-`Really, you'll revive Shannon......?" `
-`"Indeed. `
-`...However, my current magical power is not sufficient to use the magic of resurrection. `
-`...Therefore, I must rely on your help." `
-`"......If there's anything I can do, I'll do it. `
-`...Even if that means taking my heart out right here and now, I will not hesitate..." `
-`"...I told you, I don't need anything like that. `
-`......I will chant the magic. `
-`Then, a gap will open in the door to the Land of the Dead." `
-`"...But as I am now, I do not have the power to bring Shannon's soul up through that gap. `
-`......However, you have strong feelings for Shannon, `
-`and those feelings will surely become magic that can bring her soul out without fail." `
-`"...What do you say? `
-`Will you help me...?" `
-`"...I will. `
-`......If Shannon's life will be restored, `
-`...there's nothing I'm afraid to lose...!" `
-`George's fists shook in silence. `
-`...Then, he slowly came to his senses. `
-`He had been absent-mindedly standing near the window in the hall that whole time, his mug still in his hand... `
-`And... `
-`......the witch from his dream...was still there. `
-`"Wh...What the... ......I-It isn't...a dream......" `
-`"...Be quiet. `
-`I am very fragile now. `
-`If any more Humans appear, I will not be able to preserve this form. `
-`...I shall grant your wish, so stay silent for now. `
-`...Understand?" `
-`George covered his mouth with both hands, nodding enthusiastically several times. `
-`In that instant, he almost dropped the mug he was holding. `
-`George frantically juggled it around and caught it. `
-`...He was afraid that if it fell to the floor and made a loud sound, `
-`the witch's form might disappear like a bubble popping. `
-`He softly set the mug on the floor...and stared at the witch in front of him again. `
-`......Her form didn't disappear. `
-`It wasn't a dream... `
-`"Come, let us go to the parlor where Shannon sleeps. `
-`With the power of your feelings, we will bring back her soul." `
-`"Y-You say go, but how...? `
-`My mother and the rest are downstairs. `
-`There's no way they'd let us go outside. `
-`...And...didn't you just say that you wouldn't be able to preserve your form if another Human appeared?" `
-`"...Come to think of it, that is true. `
-`So, Krauss and the rest are downstairs. `
-`...In that case, we definitely cannot go down. `
-`...Well then, we just need to go to the mansion without going down to the first floor, right? `
-`It's simple." `
-`Beato laughed, as though she had thought of a pleasant prank. `
-`...And with her golden pipe, she lightly tapped a window with its shutter closed. `
-`When she did, three gold butterflies appeared from the pipe and opened the lock on the window as though melting it. `
-`Then, the window opened without a sound. `
-`The shutter beyond it was exactly the same. `
-`The clasp unset itself, also without making a sound, and it quietly opened. `
-`The window opened, exposing the wind and rain outside the mansion. `
-`...Perhaps because of the direction or something related to the construction of the building, the wind did not blow inside. `
-`Because of that, for a while, `
-`George felt as though this entrance that opened to the outside was a dream or an illusion, and he couldn't accept it as real. `
-`"Come, let us go. `
-`Come with me." `
-`Beato gently floated upwards. `
-`It was a natural action, like that of a diver enjoying an underwater stroll. `
-`...It made it easy to believe that if you acted like she did, `
-`you too might be able to float in the sky just as though you were swimming through the water. `
-`...No, George did believe that. `
-`...So without thinking, just as she had done, he also... `
-`...gently, `
-`...as though swimming in the water, lifted his feet... `
-`"...Ah, ......aaaaaaahh......" `
-`"Hoh. `
-`...Not bad. `
-`So, you learned how to dance in the sky faster than I could explain it." `
-`George was shocked to find himself floating in midair like he was swimming. `
-`...Of course, Beato was also shocked that George, who shouldn't have been able to use magic, had figured out how to do that just by instinct. `
-`"......To be able to... `
-`...fly in the air, `
-`...to swim in the air..." `
-`"...You mustn't be bound by reason. `
-`Accept it as a natural thing. `
-`...You mustn't fall back to your Human doctrines, such as those of Newton and Einstein." `
-`"Especially when flying high in the sky. `
-`...Inexperienced witches sometimes plummet to the earth." `
-`"...I-I accept things for what they appear to be... `
-`I-I accept things for what they appear to be..." `
-`George repeated those words over and over. `
-`...He must not deny magic, no matter what. `
-`Denying that would be like throwing away what might be `
-`his first and last chance to revive Shannon. `
-`However, compared to Beato, who was elegantly drifting like smoke, George's movements clearly resembled someone underwater. `
-`...Therefore, if he didn't act like he was kicking his feet in water every once in a while, he'd be caught by the force of gravity bit by bit. `
-`"I must say you're doing better than when I first danced through the sky. `
-`...Here we go. `
-`Come with me." `
-`When Beato beckoned to George, she gently flew into the stormy sky. `
-`...It was just like a scene from a fairy tale. `
-`The scene unfolding before George's eyes felt entirely like an extension of his dream. `
-`"...Being able to fly is...incredible, ...but so is the wind and the rain..." `
-`"What's this? Are the wind and rain tormenting you...? `
-`...I could teach you magic to block against that, `
-`but it may be too early for you, and it may be a misuse of time right now." `
-`".........Yes. `
-`...The magic I need...isn't that." `
-`George wore a strong-willed gaze, refusing to let the wind and rain get to him. `
-`"The mansion is coming into sight. `
-`...Hold out just a little longer. `
-`If you fall now, you'll hit the bushes in the rose garden." `
-`The undulating rose garden was spread beneath the witch and George's gazes. `
-`This illusion-like scene no longer surprised George. `
-`Only the gradually approaching mansion was reflected in his eyes. `
-`"Shannon, ......wait for me... `
-`...I will definitely...revive you...!" `
-`At that time, `
-`...the cruel new witch could be seen staring at the guesthouse from a different location. `
-`"......Now, all that's left is the seventh and eighth twilights. `
-`Just two more, and my obligation to that old hag Predecessor is finished. `
-`......I'll kill Krauss and Natsuhi. `
-`Let them die together like the good couple they are." `
-`"Nihi. `
-`Where's the target nyeh?" `
-`"...In the lobby on the first floor of the guesthouse, two targets and Ushiromiya Eva identified. `
-`Measuring Anti-Magic Power Levels. `
-`Data Link to 410." `
-`"410, Data Received. `
-`Anti-magic power levels are extremely low. `
-`If Eva just goes outside, they're tuna and abalone on a chopping board. `
-`Nihihihihi...!" `
-`"What do you think, Great Lady {f:5:Beatrice}? `
-`When you give the order, we shall snipe right away...! `
-`Please, your orders...!" `
-`"...You guys reeeally are convenient furniture. `
-`Not at all like that old, second-hand furniture that's only useful for gouging corpses. `
-`Right?" `
-`"............Nn..." `
-`"Chiester Sisters, please show me your skill once more. `
-`...Prepare to fire! `
-`*giggle*giggle*giggle*giggle*giggle*! `
-`And carry out the corpses again, got it? `
-`'Cause I'll play with them a lot. `
-`No complaints from you, right, Ronove?" `
-`"...Correct. `
-`As you command." `
-`"Nn..." `
-`At that moment, the witch noticed something. `
-`...It was as though some presence had disappeared... `
-`...Was it her imagination...? `
-`"......Was that someone's presence just now? `
-`Did anyone feel it?" `
-`"M-My apologies, I haven't noticed anything, ...so please forgive me...!!" `
-`"We were in the middle of observing the guesthouse, so our peripheral surveillance was set to off. Nihi. `
-`...What about you, Lucifer-chaaan? `
-`Did you feel any presence?" `
-`"......Nn-" `
-`For just an instant, Lucifer glanced at Ronove, asking whether she should answer honestly or not. `
-`Ronove gave a small nod in response. `
-`"No. `
-`...My apologies, {f:5:Beatrice}-sama. `
-`We noticed nothing. `
-`......Forgive us the stupidity of us second-hand furniture." `
+`......นั่นน่ะหรือ คือความปรารถนาของเจ้า...? `
+`หากข้าทำให้เป็นจริงได้แล้ว เจ้าจะยอมรับว่าข้าเป็นแม่มดหรือไม่...?" `
+`เบียโตะมองดูฝ่ามือทั้งสองข้างของตนเอง `
+`...พลังเวทที่เคยเอ่อล้นในอดีต บัดนี้เกือบทั้งหมดได้ถูกส่งต่อให้แก่แม่มดตนใหม่ ยามสืบทอดนามแห่งแม่มดแห่งนิรันดร์ไปแล้ว `
+`แน่นอนว่า แม้ในยามนี้จะมีพลังเวทคู่ควรกับนามแม่มดอยู่ก็ตาม `
+`...แต่มันก็ด้อยลงไปจากเดิมมากโข `
+`"...หึ `
+`ต่อให้ไม่มีเวทมนตร์นิรันดร์ ข้าก็คือมหาแม่มดผู้มีนามเกริกไกรตลอดหนึ่งพันปี `
+`กะอีแค่ชุบชีวิตคนตาย ไม่ใช่เรื่องยากเย็นอันใดเลย" `
+`ในหัว พลางขบคิดถึงขั้นตอนทางเวทมนตร์หลายวิธีที่จะชุบชีวิตคนตาย `
+`......เวทมนตร์ที่แต่ก่อนน่าจะทำได้อย่างง่ายดาย พอเป็นพลังเวทในยามนี้กลับกลายเป็นเรื่องยาก `
+`พอนึกขึ้นได้ก็เดาะลิ้น เป็นเช่นนั้นซ้ำแล้วซ้ำเล่า `
+`ในที่สุด ......ก็คิดเวทมนตร์บทหนึ่งขึ้นมาได้จนได้ `
+`ทว่านั่นคือเวทมนตร์ที่เธอไม่อาจใช้ได้เพียงลำพัง `
+`มันคือเวทมนตร์ที่แม่มดผู้มีพลังอ่อนแอใช้ ซึ่งต้องอาศัยความช่วยเหลือจากผู้อื่น `
+`...เมื่อก่อน เบียโตะเคยดูแคลนเวทมนตร์พรรค์นั้น `
+`ดังนั้น เธอจึงพยายามคิดหาอย่างเอาเป็นเอาตายว่าไม่มีเวทมนตร์อื่นที่พอจะทำได้แล้วหรือ `
+`.........ทว่าสุดท้าย ก็นึกไม่ออก จึงได้แต่ลู่ไหล่ลงพร้อมกับเยาะเย้ยตัวเอง `
+`แล้วจากนั้น ......เพื่อไม่ให้เขาตกใจจนเกินไป จึงเอ่ยเรียกออกไปแผ่วเบา `
+`เอ่ยสู่หัวใจของจอร์จ อย่างแผ่วเบา... `
+`".........อุชิโรมิยะ จอร์จเอ๋ย `
+`...เจ้าได้ยินเสียงของข้าหรือไม่...?" `
+`"...ได้ยินสิ `
+`......คุณคือใครกัน...? `
+`แม่มด{f:5:เบียทริเช่}จริงๆ งั้นเหรอ...? `
+`...หรือว่าเป็นแค่ภาพลวงตาที่ความโศกเศร้าของผมสร้างขึ้นมากันแน่..." `
+`".........ถ้าเป็นอย่างแรก ก็ช่วยรับฟังความปรารถนาของผมทีเถอะ `
+`...แต่ถ้าเป็นอย่างหลัง ก็ปล่อยให้ผมอยู่คนเดียวเงียบๆ เถอะนะ..." `
+`การสนทนาในโลกทางจิต มักคล้ายคลึงกับการสนทนาในความฝัน `
+`แม้จะเป็นเรื่องเหลวไหลไร้สาระหากเกิดขึ้นในโลกความเป็นจริง `
+`แต่ยามที่เห็นในความฝัน เคยมีประสบการณ์ที่ยอมรับมันได้อย่างเป็นเรื่องธรรมดาหรือเปล่าล่ะ? `
+`......การสนทนาในโลกแห่งนี้ ก็ละม้ายคล้ายกัน `
+`ดังนั้น ต่อให้มีแม่มดปรากฏตัวขึ้นมาคุยกับจอร์จ ตัวเขาจึงไม่ได้ประหลาดใจแต่อย่างใด... `
+`"อืม `
+`...ข้าคือ แม่มดทองคำ {f:5:เบียทริเช่} `
+`.........ตามธรรมดาแล้ว ข้ากับเจ้าหามีทางสนทนากันเช่นนี้ได้ไม่ `
+`...ทว่า เพราะเจ้านึกถึงข้าอย่างแรงกล้าและปรารถนาจะพูดคุย `
+`...จึงสามารถปรับคลื่นสัญญาณให้ตรงกันเช่นนี้ได้" `
+`"............คนที่ฆ่าชาน่อน `
+`จะเป็นคุณ หรือเป็นฝีมือของใครบางคนที่แอบอ้างชื่อคุณ ...ผมไม่สนใจทั้งนั้น `
+`......ขอแค่คุณมีตัวตนอยู่จริงในฐานะแม่มด" `
+`"............ไม่ว่าสิ่งตอบแทนจะเป็นอะไรผมก็ยอม `
+`...ถ้าต้องการชีวิตของผม จะเอาไปตอนนี้เลยก็ได้ `
+`......ได้โปรดช่วยชุบชีวิตชาน่อนขึ้นมาเถอะ... `
+`.........ถ้าเรื่องนั้นมันเป็นไปไม่ได้ อย่างน้อยที่สุด ขอแค่ให้ผมได้คุยกับเธอสักประเดี๋ยวก็ยังดี...... `
+`...ได้โปรดเถอะนะ........." `
+`".........สิ่งตอบแทนนั้นไม่จำเป็น `
+`ความปรารถนานั้น ข้าจะทำให้เป็นจริงเอง" `
+`"...จริงเหรอ......? `
+`จะช่วยชาน่อนจริงๆ น่ะเหรอ.........?" `
+`"อืม `
+`......แต่ว่า หากจะใช้เวทมนตร์ชุบวิญญาณ ในยามนี้ข้ายังมีพลังเวทไม่เพียงพอ `
+`...ดังนั้น จึงต้องขอยืมมือของเจ้าเข้าช่วย" `
+`".........ถ้าเป็นเรื่องที่ผมทำได้ ไม่ว่าอะไรผมก็ยอม `
+`...ต่อให้ต้องควักหัวใจตัวเองออกมาตรงนี้เดี๋ยวนี้ ผมก็จะไม่ลังเลเลย..." `
+`"...ข้าบอกแล้วไงว่าของพรรค์นั้นไม่จำเป็น `
+`............ข้าจะร่ายเวทมนตร์ `
+`เมื่อนั้น ประตูสู่ยมโลกก็จักเปิดเป็นช่อง" `
+`"...แต่ตัวข้าในยามนี้ ไม่มีพลังพอจะพาดวงวิญญาณของชาน่อนออกมาจากช่องนั้นได้ `
+`.........ทว่า หากเป็นเจ้าที่มีใจคำนึงถึงชาน่อนอย่างแรงกล้า `
+`ความรู้สึกนั้นย่อมแปรเป็นพลังเวท และพาเอาดวงวิญญาณของนางกลับมาได้อย่างแน่นอน" `
+`"......ว่าอย่างไรเล่า `
+`จะช่วยข้าหรือไม่...?" `
+`"...ช่วยสิครับ `
+`.........หากมันทำให้ชีวิตของชาน่อนฟื้นคืนมาได้ `
+`......ผมก็ไม่กลัวที่จะสูญเสียอะไรทั้งนั้น......!" `
+`จอร์จกำมือทั้งสองแน่นเงียบๆ จนกำปั้นสั่นสะท้าน `
+`...แล้วสติก็ค่อยๆ ตื่นขึ้นมาอย่างช้าๆ `
+`เขายังคงถือแก้วมัคยืนเหม่อลอยอยู่ริมหน้าต่างตรงทางเดินมาตลอด... `
+`และแล้ว...... `
+`............แม่มดในความฝันผู้นั้น......ยังคงอยู่ที่ตรงนั้น `
+`"บ...บ้าน่า.........ม...ไม่ใช่...ความฝัน......" `
+`"......เงียบเสีย `
+`ข้าในยามนี้เปราะบางยิ่งนัก `
+`หากมีพวกมนุษย์คนอื่นโผล่มาอีก ข้าคงรักษาร่างนี้ไว้ไม่ไหว `
+`...ความปรารถนาของเจ้า ข้าจะทำให้เป็นจริงเอง เพราะฉะนั้นจงสงบปากสงบคำไว้เสียตอนนี้ `
+`...เข้าใจหรือไม่?" `
+`จอร์จเอามือทั้งสองข้างปิดปากตัวเองแน่น พยักหน้าตอบรับอย่างกระตือรือร้นหลายครั้ง `
+`ในจังหวะนั้นเอง เขาก็เกือบทำแก้วมัคที่ถืออยู่หลุดมือ `
+`จอร์จรีบสลับมือรับลูกบอลอย่างลนลานจนคว้ามันไว้ได้ทัน `
+`...เขากลัวว่าหากมันตกลงบนพื้นแล้วส่งเสียงดัง `
+`ร่างของแม่มดอาจแตกสลายหายไปราวกับฟองสบู่ `
+`เขาวางแก้วมัคลงบนพื้นอย่างแผ่วเบา... แล้วเพ่งมองแม่มดที่อยู่ตรงหน้าอีกครั้ง `
+`.........ร่างนั้นไม่ได้หายไป `
+`ไม่ใช่ความฝันจริงๆ ด้วย...... `
+`"เอาล่ะ ไปยังห้องรับรองที่ชาน่อนหลับใหลอยู่กันเถิด `
+`ด้วยพลังแห่งความรู้สึกของเจ้า เราจะพาดวงวิญญาณของนางกลับมา" `
+`"ป...ไปเนี่ย จะไปยังไงล่ะครับ... `
+`ข้างล่างมีพวกคุณแม่อยู่ `
+`ไม่มีทางที่จะยอมให้เราออกไปข้างนอกแน่ `
+`......อีกอย่าง เมื่อกี้คุณเพิ่งบอกไม่ใช่เหรอครับ ว่าถ้ามีมนุษย์คนอื่นโผล่มาคุณจะรักษาร่างไว้ไม่ได้น่ะ?" `
+`"......พอนึกดูแล้วก็จริงของเจ้า `
+`ข้างล่างมีพวกเคราส์อยู่สินะ `
+`...เช่นนั้นก็ลงไปข้างล่างไม่ได้จริงๆ `
+`......ถ้างั้น ก็แค่ไปที่คฤหาสน์โดยไม่ต้องลงไปชั้นหนึ่งก็สิ้นเรื่องมิใช่หรือ `
+`เรื่องง่ายๆ แท้ๆ" `
+`เบียโตะหัวเราะ ราวกับนึกเรื่องแกล้งคนสนุกๆ ขึ้นมาได้ `
+`......แล้วนางก็ใช้กล้องยาสูบสีทอง เคาะเบาๆ บนหน้าต่างที่ปิดบานเกล็ดอยู่ `
+`ทันใดนั้น ผีเสื้อทองคำสามตัวก็ปรากฏออกมาจากกล้องยาสูบ แล้วเปิดกลอนหน้าต่างออกราวกับละลายมัน `
+`จากนั้นหน้าต่างก็เปิดแง้มออกอย่างไร้เสียง `
+`บานเกล็ดที่อยู่ถัดออกไปก็เช่นเดียวกัน `
+`สลักกลอนหลุดออกอย่างไร้เสียง แล้วเปิดอ้าออกอย่างเงียบเชียบ `
+`หน้าต่างเปิดออก เผยให้เห็นลมฝนที่โหมกระหน่ำอยู่ภายนอก `
+`...อาจเป็นเพราะทิศทางหรือโครงสร้างของตัวอาคาร ทำให้ไม่มีลมพัดเข้ามาข้างใน `
+`ด้วยเหตุนั้นเอง จอร์จจึงชะงักไปครู่หนึ่ง `
+`และรู้สึกว่าช่องทางสู่ภายนอกที่เปิดออกนี้เป็นดั่งความฝันหรือภาพลวงตา จนไม่อาจสัมผัสถึงความเป็นจริงได้ `
+`"เอาล่ะ ไปกันเถิด `
+`ตามข้ามา" `
+`เบียโตะลอยตัวขึ้นเบาๆ `
+`มันเป็นท่วงท่าที่เป็นธรรมชาติ ราวกับนักดำน้ำที่กำลังเพลิดเพลินกับการเดินเล่นใต้ผืนน้ำ `
+`......จนทำให้ชวนเชื่อว่า หากทำตามแบบนาง `
+`ตนเองก็น่าจะว่ายและลอยอยู่กลางอากาศได้ราวกับอยู่ในน้ำเช่นกัน `
+`...ไม่สิ จอร์จเชื่อเช่นนั้นไปแล้ว `
+`......เขาจึงเผลอทำตามแบบนาง โดยการ... `
+`...ค่อยๆ `
+`......ยกเท้าขึ้นมาราวกับแหวกว่ายอยู่ในน้ำ...... `
+`"......อ... .........อ๊าาา........." `
+`"โฮ่ `
+`...ทำได้ไม่เลวนี่ `
+`เรียนรู้วิธีเริงระบำบนนภากาศได้ไวกว่าที่ข้าจะอธิบายเสียอีกนะ" `
+`จอร์จตกตะลึงที่ตนเองสามารถลอยอยู่กลางอากาศได้ราวกับกำลังแหวกว่าย `
+`...แน่นอนว่าแม้แต่เบียโตะเอง ก็ยังประหลาดใจที่จอร์จซึ่งไม่น่าจะรู้เรื่องเวทมนตร์ กลับทำสิ่งนี้ได้ด้วยสัญชาตญาณล้วนๆ `
+`".........บนท้องฟ้านี่... `
+`......บินได้... `
+`......ว่ายได้จริงๆ ด้วย......" `
+`"...อย่ามัวคิดหาเหตุผล `
+`จงยอมรับว่ามันเป็นเรื่องธรรมชาติเสีย `
+`......อย่านึกถึงหลักคำสอนของพวกมนุษย์อย่างพวกนิวตันหรือไอน์สไตน์ขึ้นมาเชียวล่ะ" `
+`"โดยเฉพาะเวลาที่บินอยู่สูงลิบลิ่วบนฟ้านั่น `
+`...บางครั้งก็มีแม่มดฝึกหัดที่ร่วงตกลงไปเหมือนกัน" `
+`"...ย...ยอมรับในสิ่งที่เป็น... `
+`ยอมรับในสิ่งที่เป็น......" `
+`จอร์จพร่ำทวนคำเหล่านั้นซ้ำไปซ้ำมา `
+`......ไม่ว่าจะอย่างไร จะปฏิเสธเวทมนตร์ไม่ได้เด็ดขาด `
+`เพราะการปฏิเสธมัน ก็เท่ากับเป็นการโยนโอกาสนี้ทิ้งไปด้วยตัวเอง `
+`โอกาสที่อาจเป็นครั้งแรกและครั้งสุดท้ายในการชุบชีวิตชาน่อน `
+`ทว่า เมื่อเทียบกับเบียโตะที่ลอยละล่องอย่างสง่างามดั่งควันไฟแล้ว ท่วงท่าของจอร์จกลับเหมือนกับคนที่กำลังอยู่ในน้ำอย่างเห็นได้ชัด `
+`...ดังนั้น หากเขาไม่ทำท่าเหมือนถีบขาในน้ำเป็นระยะๆ แรงโน้มถ่วงก็จะค่อยๆ ดึงตัวเขาลงไปทีละน้อย `
+`"ข้าขอชมเชยแล้วกัน ว่าทำได้ดีกว่าตอนที่ข้าเริงระบำบนฟ้าเป็นครั้งแรกเสียอีก `
+`......ไปกันเถิด `
+`ตามข้ามา" `
+`เมื่อเบียโตะส่งสัญญาณชวนจอร์จแล้ว นางก็บินขึ้นสู่ท้องฟ้าท่ามกลางพายุฝนอย่างแผ่วเบา `
+`......มันช่างเหมือนกับฉากหนึ่งในเทพนิยาย `
+`ภาพที่ปรากฏต่อสายตานั้น ทำให้จอร์จรู้สึกราวกับว่าทิวทัศน์ตรงหน้าทั้งหมดเป็นเพียงความฝันที่ดำเนินต่อมา `
+`"......บินบนฟ้าได้เนี่ย...สุดยอดไปเลย แต่...ลมกับฝนแรงเหลือเกิน..." `
+`"อะไรกัน ลมกับฝนทรมานเจ้ากระนั้นหรือ...? `
+`......จะให้ข้าสอนเวทมนตร์กันมันให้ก็ได้อยู่หรอก `
+`แต่สำหรับเจ้าในตอนนี้มันยังเร็วเกินไป อีกอย่างการจะมาเจียดเวลาเรียนตอนนี้ก็น่าเสียดายเวลาแย่" `
+`"..................ครับ `
+`...เวทมนตร์ที่ผมต้องการ...ไม่ใช่ของแบบนั้น" `
+`จอร์จไม่ยอมแพ้ต่อพายุฝน และเผยแววตาที่เปี่ยมด้วยความมุ่งมั่นอันแรงกล้าออกมา `
+`"เห็นคฤหาสน์แล้ว `
+`...พยายามอีกนิดนะ `
+`ถ้าตกลงไปตอนนี้ ได้ไปนอนในพุ่มไม้ของสวนกุหลาบแน่" `
+`เบื้องล่างสายตาของแม่มดและจอร์จ สวนกุหลาบที่กำลังกระเพื่อมไหวใต้สายฝนและลมพายุกำลังแผ่กว้างออกไป `
+`จอร์จไม่ประหลาดใจกับภาพที่ดูราวกับภาพลวงตานี้อีกต่อไปแล้ว `
+`ในดวงตาคู่นั้น มีเพียงคฤหาสน์ที่กำลังค่อยๆ ใกล้เข้ามาเท่านั้นที่สะท้อนอยู่ `
+`"ชาน่อน...รอผมก่อนนะ... `
+`......ผมจะชุบชีวิตเธอขึ้นมา...ให้ได้อย่างแน่นอน......!" `
+`ในช่วงเวลานั้น `
+`......ร่างของแม่มดตนใหม่ผู้อำมหิตกำลังยืนจ้องมองเกสต์เฮาส์เขม็งอยู่ ณ อีกสถานที่หนึ่ง `
+`"............หลังจากนี้ ก็เหลือแค่ราตรีที่เจ็ดกับราตรีที่แปดสินะ `
+`อีกแค่ 2 คน พันธะที่มีต่อยัยแก่รุ่นก่อนก็จบสิ้นแล้วล่ะ `
+`.........ฉันจะฆ่าเคราส์กับนัตสึฮิ `
+`ให้ตายไปด้วยกันตามประสาคู่สามีภรรยาที่รักกันดี" `
+`"นิฮิ `
+`เป้าหมายเป็นไงบ้างเนี้ยะ?" `
+`"......จับเป้าหมาย 2 รายกับอุชิโรมิยะ เอวาได้ที่ล็อบบี้ชั้น 1 ของเกสต์เฮาส์ค่ะ `
+`ตรวจวัดระดับพลังต่อต้านเวทมนตร์ `
+`ดาต้าลิงก์ไปยัง 410" `
+`"410 รับข้อมูลแล้ว `
+`พลังต่อต้านเวทมนตร์ต่ำสุดๆ `
+`แค่เอวาผละออกไปเมื่อไหร่ ก็กลายเป็นปลามากุโร่กับหอยเป๋าฮื้อบนเขียงแล้วล่ะ `
+`นิฮิฮิฮิฮิ...!" `
+`"จะเอาอย่างไรดีคะ ท่าน{f:5:เบียทริเช่}ผู้ยิ่งใหญ่ `
+`หากท่านออกคำสั่ง พวกเราจะซุ่มยิงทันทีเลยค่ะ...! `
+`ได้โปรดสั่งการด้วยค่ะ...!" `
+`"...พวกเธอเนี่ยเป็นเครื่องเรือนที่สะด๊วกสะดวกจริงๆ นะ `
+`ต่างจากพวกเครื่องเรือนมือสองที่ไม่มีปัญญาทำอะไรนอกจากชำแหละศพลิบลับเลยล่ะ `
+`เนอะ?" `
+`"............อึ่ก..." `
+`"กองพี่น้องซีเอสต้า ช่วยแสดงฝีมือให้ฉันดูอีกสักรอบหน่อยสิ `
+`...เตรียมพร้อมโจมตีได้! `
+`คิกคิกคิกคิกคิก! `
+`แล้วก็ขนศพออกมาอีกเหมือนเดิมด้วยนะ `
+`เพราะฉันจะเล่นด้วยให้หนำใจเลยล่ะ `
+`ไม่มีข้อข้องใจอะไรใช่ไหมล่ะ โรโนเว่?" `
+`"......ขอรับ `
+`รับทราบขอรับ" `
+`"หือ......" `
+`ในตอนนั้นเอง แม่มดก็สังเกตเห็นอะไรบางอย่าง `
+`......ราวกับมีไอพลังบางอย่างเพิ่งจะผ่านพ้นไป... `
+`......คิดไปเองงั้นเหรอ......? `
+`".........เมื่อกี้นี้ ไม่รู้สึกถึงไอพลังอะไรบ้างเหรอ? `
+`มีใครรู้สึกบ้างไหม?" `
+`"ต-ต้องขออภัยด้วยค่ะ ดิฉันไม่ทันสังเกตเห็นอะไรเลย... ได้โปรดอภัยให้ด้วยนะคะ......!!" `
+`"พวกเรากำลังจับตาดูเกสต์เฮาส์อยู่ ก็เลยปิดระบบตรวจจับรอบข้างไว้น่ะเนี้ยะ นิฮิ `
+`...แล้วลูซิเฟอร์จังล่ะะะ? `
+`รู้สึกถึงไอพลังอะไรบ้างไหม?" `
+`".........อือ-" `
+`ลูซิเฟอร์ชำเลืองมองไปยังโรโนเว่เพียงชั่วพริบตา เพื่อถามว่าควรจะตอบไปตามตรงหรือไม่ `
+`โรโนเว่จึงพยักหน้าตอบรับเบาๆ `
+`"หามิได้ขอรับ `
+`...ต้องขออภัยด้วยขอรับ ท่าน{f:5:เบียทริเช่} `
+`พวกกระผมมิได้รับรู้สิ่งใดเลย `
+`.........ด้วยความเป็นเครื่องเรือนมือสอง โปรดอภัยให้กับความโง่เขลานี้ด้วยเถิดขอรับ" `
 `"............" `
 `"............" `
 `"............ `
-`...I see. `
-`If a great demon like you says that, then it must've been my imagination." `
-`The witch persistently stared in the direction the presence had disappeared to. `
-`...That was where the rose garden lay. `
-`And beyond that, she could see the mansion's dark silhouette creating by lightning. `
-`...It took quite some time before she pushed her unsatisfied feelings aside... `
-`and once again faced the guesthouse. `
+`......งั้นเหรอ `
+`ถ้ามหาปีศาจอย่างนายว่าอย่างนั้น ฉันคงคิดไปเองสินะ" `
+`แม่มดยังคงจ้องเขม็งไปยังทิศทางที่ไอพลังนั้นเลือนหายไปอย่างไม่วางตา `
+`......นั่นคือทิศทางของสวนกุหลาบ `
+`และเลยไปจากนั้น จะเห็นคฤหาสน์ทอดเงาดำทะมึนตัดกับแสงฟ้าแลบ `
+`......เธอต้องใช้เวลาไม่น้อยในการสะกดความรู้สึกค้างคาใจนั้นลง... `
+`ก่อนจะหันกลับมาประจันหน้ากับเกสต์เฮาส์อีกครั้ง `
